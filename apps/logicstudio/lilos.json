@@ -1,6 +1,6 @@
 {
   "id": "logicstudio",
-  "version": "1.21.0",
+  "version": "1.22.0",
   "kind": "local",
   "name": "Logic Studio IDE",
   "description": "Logic blocks linked together, as in OpenBack: schemas, projects with windows made of UI components, consoles. The engine runs them in lilOS, also with lilOS closed.",
@@ -49,7 +49,7 @@
   },
   "entry": "dist/index.js",
   "styles": [
-    "dist/index-5ZpopgbV.css"
+    "dist/index-Dj_51zjr.css"
   ],
   "locales": "locales.json",
   "files": {
@@ -63,26 +63,26 @@
     "dist/create-app-DL92JJ6E.js": "sha256-so7qeH8FXdG5YcND5Cg0eDW2kIAdprWwEjb/yZwBA4w=",
     "dist/docs-CrLtc1zy.js": "sha256-/vfmmeeqp7ExozT5e2zhN3BV73wwjfWciGfn+zjXHCM=",
     "dist/docs-S1JFSeo6.js": "sha256-ZOcQ09XfCKFgI3lFCUFd2f8g+dAPisMPzmxfKib9YOA=",
-    "dist/en-ClGMHpkx.js": "sha256-hi3ygYKh/KZSVSsTp5tlFkyKHiUpA1msOVzQI9Z2SrA=",
+    "dist/en-BMARkMJH.js": "sha256-/O9Y0xdaertPKRB0v8GRtOZxYUsz+CDWtQnDzxQ1WRE=",
     "dist/formats-CKWbHgkI.js": "sha256-hqhtezJvuGgfNjZqkgCewPb5ZBiC66nS8IWQ0QL9n40=",
     "dist/formats-DrqRXaUE.js": "sha256-ufaU/n5JIQg08IOMlL1dQVZ+c/U5iqCzpOfnOpuwG68=",
     "dist/groups-DOsI9bNr.js": "sha256-97smSvd3JcXcIAnKWcS+boQ1yWWeGfkJv+U3e+Ax/Qc=",
     "dist/groups-MfZcoVqg.js": "sha256-tOa26w+isgbv441FD22XcOo7PWyNzLfwwjgw093WQCs=",
-    "dist/index-5ZpopgbV.css": "sha256-5sTNR2Poo13O7FzWwqV+QMZPr+qcO9i3QER3MMvTbLg=",
-    "dist/index.js": "sha256-tVYopORwky7vjZfT+IUYR2tjR17UyBWZXuL7n96x3hM=",
-    "dist/it-Dy9qV3_M.js": "sha256-SXvnhFPO1Ae1r9/xbV+bb3CuPEYar2TyDmXnA1nrGe0=",
+    "dist/index-Dj_51zjr.css": "sha256-aSzeUYtLvspLhxk1JV5fEWoMazlLJ7qn6je6C8RbPqo=",
+    "dist/index.js": "sha256-hz1bjasucJdbe1Eh6JTe8y/kkngpRJk7sejH4URDU64=",
+    "dist/it-BnJ5S4fI.js": "sha256-tQMzu3Bu8hCQ3ejJShe54T7v171zPk1ksdK46XStBxY=",
     "dist/links-Cglcop7r.js": "sha256-oo/QBZz8XeE1ipAlxSlpbGYo7+dGLe8Kpkv/eSs3TvI=",
     "dist/links-Dml43tXB.js": "sha256-8/JWBSP8C99vluG735XPYqACfNUjH1CzI2gQCdfpo3M=",
     "dist/projects-Cy2TnvEN.js": "sha256-hfU6IUQ936F8RcCz3tfgr7j9w+cOHI61QYese6yKLd8=",
     "dist/projects-NtluOY23.js": "sha256-gyzhXeh681wnu8jYpa40VwrpaIM2SQ6GvKK1ipjJxvA=",
-    "dist/run-CV2-rohl.js": "sha256-2uVkMMmZR8+sBToccbwYg+JHe65RD13TdUXSJAi0xiM=",
-    "dist/run-Cr60cQ-0.js": "sha256-jyOZtU/RdIALmfa9V50IwEzE86qf/rEvFaPkHn+Pw4w=",
-    "dist/schemas-B_TkIoUg.js": "sha256-gjnNscw2DQmiXF23TUvrtlFfqEs5bwttGCO3iUty5Vk=",
-    "dist/schemas-DsTidpnE.js": "sha256-mKCCd/RDSmxZBaw1nm2eNbvcjqN93MkObZZRchDBp1A=",
-    "dist/shortcuts-BUbvQ_XC.js": "sha256-P05kgWWoDMh/kfe+GjDw7k1DJ5QgknL9ZHmGTBNpWFA=",
-    "dist/shortcuts-Rhd9tDfk.js": "sha256-PfRUOMenZyWN2bi1cZmSwu2SGyh/h/RuIR+GtVrg2Yg=",
-    "dist/windows-BMWABTFj.js": "sha256-b5pNuN2f4F31QvZhQTFYFRh8zIf42u46cj49n1+kknY=",
-    "dist/windows-Ck8_1y3K.js": "sha256-UHevdbwYQHrtB4NXvwUFs6Vkih1Kd/+dkN1fSNfbjh8=",
-    "locales.json": "sha256-B9k5w90kmqqZo4/17J6I/COmV8o3ULBnLO5Dp8pgsIE="
+    "dist/run-BbTLzKrL.js": "sha256-Bm5o+Ps3PM8LZqM14zNrL0KyYZlW9q/09pqy0VtWkVA=",
+    "dist/run-ILI68Zfi.js": "sha256-UcsqlfbxIUstDmNygten732bDV/t9KjXf/VtLbuPBBc=",
+    "dist/schemas-DrCZ2t4L.js": "sha256-VIe1on0eMvzfhwXMUodoj2w+mSzbS79w9VvZuIBXgBU=",
+    "dist/schemas-DxIid-nA.js": "sha256-oYTEh7GF7DuPSrI2BgpZe5goaT15cVz5fwTnKNP9glI=",
+    "dist/shortcuts-Bdii6T14.js": "sha256-6wsYUnU65zSM2NeNuWJOIAoyWWPRbTxkZWaBGk4mQBQ=",
+    "dist/shortcuts-CAD9T-b5.js": "sha256-CUBVzceS6mMe5kd4Je/rGsTd8HriN+1SvG3NMow47KQ=",
+    "dist/windows-D7LARgJH.js": "sha256-wxug3EpYDKBV2hnWsx3I4kmXV7PDDd+RNMwqbwVIn9Q=",
+    "dist/windows-DOS2Oix1.js": "sha256-lF+GIri1KdWLKz/LXGuQy41DF982PJpvaIhyvcUia74=",
+    "locales.json": "sha256-1Qredm51yk6BR7xi6YDXP4dHzl/S2f8M+E6jh3HDQYk="
   }
 }
