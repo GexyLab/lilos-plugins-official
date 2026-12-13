@@ -71,7 +71,7 @@ Dettagli che contano:
 
 - **Dentro un punto** la x si cerca, in quest'ordine, nei campi `x`, `t`, `time`, `date`, `name`, `label`, `category`, `key`; la y in `y`, `value`, `v`, `state`, `count`. Un punto senza y vale «vuoto» e interrompe la linea.
 - **I numeri scritti come testo** valgono: `"21,5"` e `"21.5"` sono 21,5. Un testo che non è un numero, come y, vale vuoto (tranne nel grafico a [Gradini](charts.step), dove è uno stato).
-- **Il tipo dell'asse x** lo decide il grafico: se una x è un testo che non è un numero e non è una data, le x sono **categorie** (nell'ordine in cui arrivano); se le x sono date in formato ISO (`"2026-11-11"`, `"2026-11-11T08:30:00Z"`), l'asse è il **tempo**; altrimenti sono **numeri** (in ordine crescente). Colonne, Barre, Radar e Torta hanno sempre categorie; Tempo reale e Gradini hanno sempre il tempo.
+- **Il tipo dell'asse x** lo decide il grafico: se una x è un testo che non è un numero e non è una data, le x sono **categorie** (nell'ordine in cui arrivano); se le x sono date in formato ISO (`"2026-11-11"`, `"2026-11-11T08:30:00Z"`), l'asse è il **tempo**; altrimenti sono **numeri** (in ordine crescente). Colonne, Barre, Radar e Torta hanno sempre categorie; Tempo reale e Gradini hanno sempre il tempo, e così Linee con porte serie aggiunte.
 - **I millisecondi non sono date**: un numero come `1762848000000` resta un numero sull'asse. Per un asse del tempo manda le date come testo ISO (per esempio l'uscita **ISO** di [Now (data e ora)](core.now)).
 - **Il colore di una serie** si può dare nei dati: `{"name": "Nord", "data": [3, 4], "color": "#e5484d"}`. Sono accettati solo `#rgb`…`#rrggbbaa`, `rgb(…)`, `rgba(…)`, `hsl(…)`, `hsla(…)` con numeri; ogni altro colore è ignorato.
 - **Le serie senza nome** si chiamano «Serie 1», «Serie 2»… nella legenda; se c'è una sola serie senza nome, la legenda non c'è e nei valori di **punto scelto** si chiama «Valore».
@@ -93,7 +93,7 @@ Quando un punto arriva senza x, la x la mette il grafico: sull'asse dei numeri �
 ## Quanti punti tiene un grafico
 
 - Ogni serie tiene al massimo **Punti tenuti per serie** (proprietà, 1000 se non la cambi). Quando arriva un punto in più, va via **il più vecchio**; con **dati** si tengono gli ultimi della lista (sull'asse dei numeri e del tempo: quelli con la x più grande).
-- C'è anche un limite per tutti, deciso da un amministratore: **Punti tenuti per serie dei grafici** (Logic Studio → Impostazioni → Limiti, 1000 di serie, da 10 a 100000). Vale il **più piccolo** dei due: alzare la proprietà sopra 1000 non serve finché l'amministratore non alza il limite. Vedi [Limiti](logicstudio-engine/limits).
+- C'è anche un limite per tutti, deciso da un amministratore: **Punti tenuti per serie dei grafici** (Pannello di controllo → Logic Studio → Limiti, 1000 di serie, da 10 a 100000). Vale il **più piccolo** dei due: alzare la proprietà sopra 1000 non serve finché l'amministratore non alza il limite. Vedi [Limiti](logicstudio-engine/limits).
 - Tempo reale e Gradini tolgono anche i punti usciti dal **Tempo mostrato** (ne tengono uno appena prima, perché la linea o lo stato entrino dal bordo sinistro).
 
 ## I punti stanno nella finestra, non nel programma

@@ -27,6 +27,8 @@ Elenca le porte seriali del computer dove gira lilOS: quelle vere, quelle degli 
 | **Sorveglia: manda quando cambiano** (`watch`) | sì/no | no | Il blocco legge l'elenco da solo, ogni tanto, e manda le uscite quando cambia (la prima volta subito). |
 | **Controlla ogni (secondi)** (`seconds`) | da 1 a 3600 | 5 | Ogni quanto rilegge l'elenco. Si vede solo con **Sorveglia**. |
 
+«Sorveglia: manda quando cambiano» e «Controlla ogni (secondi)» si leggono solo quando il blocco parte: non si collegano (vedi [Impostazioni collegabili](ide/linked-settings)).
+
 ## Come funziona
 
 Il kernel chiede l'elenco al sistema con la libreria `serialport`. Ogni porta è un oggetto:
@@ -48,10 +50,10 @@ Con **Sorveglia** l'uscita **cambiate** manda un impulso solo quando l'elenco ca
 ### 1. Scegliere la porta da una finestra
 
 ```
-[All'avvio (main)] impulso ──▶ elenca [SerialPort.list (porte seriali)] percorsi ──▶ opzioni [Selezione: select1] valore ──▶ percorso [SerialPort (porta seriale COM)]
+[All'avvio (main)] impulso ──▶ elenca [SerialPort.list (porte seriali)] percorsi ──▶ opzioni [Selezione: select1] valore ──▶ porta [SerialPort (porta seriale COM)]
 ```
 
-All'avvio la [Selezione](ui.select) della finestra si riempie con le porte; quella scelta va sull'ingresso **percorso** (nascosto: mostralo nelle Proprietà) della porta seriale, che poi si apre con **apri**.
+All'avvio la [Selezione](ui.select) della finestra si riempie con le porte; quella scelta va sull'ingresso **porta** (nascosto: mostralo nelle Proprietà con **Collega** accanto a **Porta**, o con l'occhio) della porta seriale, che poi si apre con **apri**.
 
 ### 2. Avvisare quando si collega un Arduino
 
@@ -66,7 +68,7 @@ Ogni volta che colleghi o scolleghi un adattatore USB-seriale ricevi una notific
 
 | Messaggio | Quando |
 |---|---|
-| Non hai il permesso di usare le porte seriali: chiedi a un amministratore (Logic Studio → Impostazioni → Hardware) | Non sei amministratore e non hai il permesso per le porte seriali. |
+| Non hai il permesso di usare le porte seriali: chiedi a un amministratore (Pannello di controllo → Logic Studio → Hardware) | Non sei amministratore e non hai il permesso per le porte seriali. |
 | La libreria serialport non funziona su questo computer: … | La libreria non si carica su questo computer. |
 | SerialPort.list (porte seriali) ha impiegato più di 30 s | Il sistema non ha risposto in tempo. |
 

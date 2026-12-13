@@ -1,0 +1,1 @@
+export{n as checkSystem}from"./systemPackage-CgzHZD7r.js";

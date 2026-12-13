@@ -3,9 +3,9 @@
   "language": "zh-Hans",
   "name": "简体中文",
   "englishName": "Chinese (Simplified)",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "lilos": ">=1.35.0",
   "files": {
-    "strings.json": "sha256-zED8b+HHVoFW3NghtldNyPi697kvk7Bw//b6GN3ubjg="
+    "strings.json": "sha256-rQQ3xI2JgK3duTpW1iQRV8tgD0LtEWdFJK91UHn6Gd0="
   }
 }

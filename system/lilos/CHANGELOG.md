@@ -1,5 +1,18 @@
 # Changelog di lilOS
 
+## 1.63.0 — 2026-12-14
+
+Comprende anche le 1.60.0, 1.60.1, 1.61.0 e 1.62.0, mai pubblicate da sole.
+
+- **Nuova funzionalità — dimensione dell'interfaccia (1.63.0).** Pannello di controllo → Aspetto → Dimensione → «Scala dell'interfaccia», da 80% a 200%: testi, pulsanti e icone di lilOS e delle app crescono o si rimpiccioliscono, le finestre tengono la loro misura e il contenuto si ridispone. Serve Pannello di controllo 1.28.0.
+- **Nuova funzionalità — impostazioni collegabili in Logic Studio (1.60.0).** «Collega» accanto a un'impostazione nelle Proprietà di un blocco la trasforma in un ingresso, per cambiarla mentre il programma gira. Serve Logic Studio IDE 1.24.0 e il motore 1.12.0.
+- **Nuova funzionalità — valori, frecce e colori dei collegamenti in Logic Studio (1.62.0).** Valori accanto alle porte, sui collegamenti o nascosti; frecce di direzione; colori dei tipi a scelta. Serve Logic Studio IDE 1.27.0 e il motore 1.13.0.
+- **Correzione bug — accesso rapido della barra multifunzione (1.60.1).** I pulsanti dell'accesso rapido non restavano più nello stato vecchio (per esempio «Salva tutto» attivo dopo il salvataggio).
+- **Miglioramento — pulsanti grandi della barra multifunzione (1.61.0).** Vanno a capo solo tra le parole, mai a metà di una parola.
+- **Per gli sviluppatori.** SDK 0.44.0: impostazioni collegabili (`linkableSettings`, `linkedSettings`, `settingPortLabel`, `SETTING_PORT`, `LogicSchema.setSettingLinked`). SDK 0.44.1: `Ribbon.refresh()` ridisegna anche l'accesso rapido. SDK 0.45.0: `tone` negli elementi delle barre. SDK 0.46.0: `display` e `typeColors` in `LogicCanvas`, `LOGIC_TYPE_COLORS`, `setLogicTypeColors`, `LiveProgram.values(on)`. SDK 0.47.0: scala dell'interfaccia (`scale: 'self'` nelle finestre e nel manifest, `UI_SCALES`, `uiScale()`, `--ui-scale`).
+- **Compatibilità.** Il campo `"scale"` del manifest delle app accetta solo `"self"`.
+- Cambia anche il kernel: dopo l'aggiornamento lilOS si riavvia.
+
 ## 1.59.0 — 2026-12-13
 
 Comprende anche le 1.56.0, 1.57.0, 1.58.0 e 1.58.1, mai pubblicate da sole.

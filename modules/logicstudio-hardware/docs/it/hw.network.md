@@ -26,6 +26,8 @@ Le interfacce di rete del computer dove gira lilOS (cavo, Wi-Fi, VPN): indirizzi
 | **Leggi da solo ogni (secondi, 0 = mai)** (`seconds`) | da 0 a 86400 | 0 | Con un numero, il blocco legge da solo e manda le uscite solo quando qualcosa cambia. |
 | **Anche quelle interne (loopback)** (`internal`) | sì/no | no | |
 
+«Leggi da solo ogni (secondi, 0 = mai)» si legge solo quando il blocco parte: non si collega (vedi [Impostazioni collegabili](ide/linked-settings)).
+
 ## Come funziona
 
 Ogni interfaccia: `{ name, label, ip4, ip6, mac, internal, up, type, speed, default }`. `up` dice se è collegata, `type` è `wired` o `wireless` quando il sistema lo sa, `speed` in Mbit/s, `default` è `true` per quella principale.
@@ -51,7 +53,7 @@ Le interfacce «cambiano» quando cambia un nome, un indirizzo IPv4 o IPv6, o lo
 
 | Messaggio | Quando |
 |---|---|
-| Non hai il permesso di usare le informazioni di sistema e le stampanti: chiedi a un amministratore (Logic Studio → Impostazioni → Hardware) | Non hai il permesso per le informazioni di sistema. |
+| Non hai il permesso di usare le informazioni di sistema e le stampanti: chiedi a un amministratore (Pannello di controllo → Logic Studio → Hardware) | Non hai il permesso per le informazioni di sistema. |
 | La libreria systeminformation non funziona su questo computer: … | La libreria non si carica. |
 
 ## Vedi anche

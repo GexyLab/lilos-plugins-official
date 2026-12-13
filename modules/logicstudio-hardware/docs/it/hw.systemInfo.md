@@ -27,6 +27,8 @@ Le informazioni del computer dove gira lilOS: il processore e quanto lavora, la 
 |---|---|---|---|
 | **Leggi da solo ogni (secondi, 0 = mai)** (`seconds`) | da 0 a 86400 | 0 | Con un numero, il blocco legge da solo e manda le uscite ogni tanto. |
 
+«Leggi da solo ogni (secondi, 0 = mai)» si legge solo quando il blocco parte: non si collega (vedi [Impostazioni collegabili](ide/linked-settings)).
+
 ## Come funziona
 
 L'oggetto **info**:
@@ -65,7 +67,7 @@ La memoria è in byte. Le temperature: su Linux e su un Raspberry Pi quasi sempr
 
 | Messaggio | Quando |
 |---|---|
-| Non hai il permesso di usare le informazioni di sistema e le stampanti: chiedi a un amministratore (Logic Studio → Impostazioni → Hardware) | Non hai il permesso per le informazioni di sistema. |
+| Non hai il permesso di usare le informazioni di sistema e le stampanti: chiedi a un amministratore (Pannello di controllo → Logic Studio → Hardware) | Non hai il permesso per le informazioni di sistema. |
 | La libreria systeminformation non funziona su questo computer: … | La libreria non si carica. |
 
 ## Vedi anche

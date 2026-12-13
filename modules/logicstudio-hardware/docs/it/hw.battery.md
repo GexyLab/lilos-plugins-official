@@ -28,6 +28,8 @@ La batteria del computer dove gira lilOS (un portatile, un Raspberry Pi con un U
 | **Leggi da solo ogni (secondi, 0 = mai)** (`seconds`) | da 0 a 86400 | 60 | Ogni quanto il blocco legge da solo. |
 | **Scarica sotto (%)** (`threshold`) | da 1 a 99 | 20 | |
 
+«Leggi da solo ogni (secondi, 0 = mai)» si legge solo quando il blocco parte: non si collega (vedi [Impostazioni collegabili](ide/linked-settings)).
+
 ## Come funziona
 
 L'oggetto **batteria**: `{ present, percent, charging, plugged, minutesLeft, cycles, health, voltage, model }`. `present` è `false` su un computer senza batteria (le altre uscite allora sono `null` o `false`); `minutesLeft` sono i minuti che restano quando il sistema lo sa; `health` è la capacità di adesso rispetto a quella da nuova, in percentuale.
@@ -53,7 +55,7 @@ L'oggetto **batteria**: `{ present, percent, charging, plugged, minutesLeft, cyc
 
 | Messaggio | Quando |
 |---|---|
-| Non hai il permesso di usare le informazioni di sistema e le stampanti: chiedi a un amministratore (Logic Studio → Impostazioni → Hardware) | Non hai il permesso per le informazioni di sistema. |
+| Non hai il permesso di usare le informazioni di sistema e le stampanti: chiedi a un amministratore (Pannello di controllo → Logic Studio → Hardware) | Non hai il permesso per le informazioni di sistema. |
 | La libreria systeminformation non funziona su questo computer: … | La libreria non si carica. |
 
 ## Vedi anche

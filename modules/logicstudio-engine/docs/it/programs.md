@@ -104,7 +104,7 @@ Un errore dentro un blocco **non** ferma il programma: esce dall'uscita **Except
 - **Togli** lo toglie dall'elenco (e un programma attivo anche dai programmi salvati). Nella Home e nelle Impostazioni di Logic Studio **Togli** compare solo per i programmi che non sono in esecuzione.
 - Le prove e le app fermate spariscono da sole dall'elenco dopo un minuto.
 
-Un amministratore può fermare i programmi di tutti da **Logic Studio → Impostazioni → In esecuzione**. Il motivo che resta è «Fermato da un amministratore».
+Un amministratore può fermare i programmi di tutti dal **Pannello di controllo → Logic Studio → In esecuzione**. Il motivo che resta è «Fermato da un amministratore».
 
 ### Sostituire un programma attivo
 
@@ -203,12 +203,16 @@ Un programma con finestre parla con le sue componenti attraverso i loro **oggett
 
 I programmi attivi con finestre compaiono nel menu delle applicazioni, scheda **Progetti**: un clic apre la finestra main, senza aprire l'IDE.
 
+## I valori sulle porte
+
+Mentre guardi un programma nell'IDE, il motore manda all'IDE i valori che passano sulle porte: l'IDE li mostra accanto alle porte o sui collegamenti. Se nell'IDE i valori sono **nascosti** (Visualizza → Collegamenti, oppure Impostazioni di Logic Studio → Schemi), il motore smette di raccoglierli e di mandarli: il programma lavora meno. Stati dei blocchi, console e finestre continuano come prima. Quando li mostri di nuovo, arrivano subito i valori di adesso.
+
 ## Esempi
 
 ### 1. Una prova che si ferma da sola
 
 ```
-[Intervallo (setInterval): 1 s] impulso ──▶ più [Contatore (++ −−)] conteggio ──▶ valore [Print (console.log)]
+[Intervallo (setInterval): 1 s] impulso ──▶ più [Incrementa (++)] conteggio ──▶ valore [Print (console.log)]
 ```
 
 Premi **Prova**: nella console principale compaiono 1, 2, 3… una riga al secondo. Dopo 5 minuti (di serie) la prova si ferma con «Fine della prova: è durata il tempo massimo». Se premi **Attiva** invece, il conteggio va avanti finché non premi **Ferma** nella Home.
@@ -219,7 +223,7 @@ Premi **Prova**: nella console principale compaiono 1, 2, 3… una riga al secon
 [Costante · Variabile: 1] valore ──▶ a [Somma (+)] risultato ──▶ b [la stessa Somma (+)]
 ```
 
-Il **risultato** del blocco [Somma (+)](core.add) torna al suo ingresso **b**: ogni risultato la fa lavorare di nuovo, e il blocco non si ferma mai (1, 2, 3, 4…). Dopo 10000 esecuzioni in 10 secondi il motore ferma il programma con «Troppe esecuzioni: più di 10000 in 10 secondi (un ciclo di collegamenti?)». Per contare davvero usa il blocco [Contatore (++ −−)](core.counter), o togli **lo avvia** dall'ingresso che chiude il giro.
+Il **risultato** del blocco [Somma (+)](core.add) torna al suo ingresso **b**: ogni risultato la fa lavorare di nuovo, e il blocco non si ferma mai (1, 2, 3, 4…). Dopo 10000 esecuzioni in 10 secondi il motore ferma il programma con «Troppe esecuzioni: più di 10000 in 10 secondi (un ciclo di collegamenti?)». Per contare davvero usa il blocco [Incrementa (++)](core.increment), o togli **lo avvia** dall'ingresso che chiude il giro.
 
 ### 3. Una domanda a un programma attivo
 
@@ -231,7 +235,7 @@ Attivi il progetto e chiudi l'IDE. Il blocco [All'avvio (main)](core.onStart) fa
 
 ### 4. Un programma attivo dopo un riavvio
 
-Hai attivato «Serra» (in esecuzione) e il computer di lilOS si riavvia. Dopo qualche secondo «Serra» è di nuovo **In esecuzione**, ma il suo [Contatore (++ −−)](core.counter) riparte dal valore iniziale e la console è vuota. Se vuoi che un valore sopravviva ai riavvii, scrivilo in un file con [writeFile](lilos.fileWrite) e rileggilo all'avvio con [readFile](lilos.fileRead).
+Hai attivato «Serra» (in esecuzione) e il computer di lilOS si riavvia. Dopo qualche secondo «Serra» è di nuovo **In esecuzione**, ma il suo [Incrementa (++)](core.increment) riparte dal valore iniziale e la console è vuota. Se vuoi che un valore sopravviva ai riavvii, scrivilo in un file con [writeFile](lilos.fileWrite) e rileggilo all'avvio con [readFile](lilos.fileRead).
 
 ## Vedi anche
 

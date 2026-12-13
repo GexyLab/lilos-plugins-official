@@ -30,6 +30,7 @@ Una o più serie di valori, ognuna disegnata come una linea che unisce i suoi pu
 | **pulisci** (`clear`) | impulso | Toglie tutti i punti; le serie restano, vuote. |
 | **abilitato** (`enabled`) | sì/no | `false` lo rende più chiaro e lo spegne (niente clic, riquadro, tastiera). |
 | **visibile** (`visible`) | sì/no | `false` lo nasconde. |
+| *serie aggiunte* | qualsiasi | Una per serie (vedi sotto): ogni numero che arriva è un punto di quella serie, adesso. |
 
 ### Uscite
 
@@ -37,6 +38,15 @@ Una o più serie di valori, ognuna disegnata come una linea che unisce i suoi pu
 |---|---|---|
 | **punto scelto** (`picked`) | oggetto | Il punto su cui chi guarda fa clic o preme **Invio**. |
 | **Exception** (`error`) | oggetto | Come ogni blocco; per questa componente oggi non ci passa niente. |
+
+## Porte aggiuntive
+
+Oltre a **dati** e **aggiungi punto**, puoi dare al grafico un ingresso per ogni serie, fino a **8**. Le aggiungi dalle **Proprietà** con **Aggiungi ingresso**: nell'editor della finestra con il grafico selezionato, oppure nello schema con il suo oggetto selezionato. Si chiamano «serie 1», «serie 2»… e **il nome della porta è il nome della serie** (legenda, riquadro, tabella, **punto scelto**). Vedi [L'oggetto di una componente](ide/components).
+
+- Un **numero** (anche scritto come testo, `"21,5"`) è un punto di quella serie all'**istante in cui arriva nella finestra**. Un testo che non è un numero è ignorato.
+- `[x, y]` o `{"x": …, "y": …}` mettono il punto a quella x.
+- Con almeno una porta aggiunta **l'asse x è sempre il tempo**: anche su **dati** e **aggiungi punto** usa date ISO (o millisecondi). Le serie partono vuote, nell'ordine delle porte.
+- A differenza di [Tempo reale](charts.live) il grafico non scorre: tiene i punti (fino a **Punti tenuti per serie**) e l'asse va dal primo all'ultimo.
 
 ## Come funziona
 
@@ -108,11 +118,11 @@ Le x sono date ISO: l'asse è il tempo, con le ore nell'ora locale di chi guarda
 ### 3. Un contatore che cresce, un punto alla volta
 
 ```
-[Intervallo (setInterval): 2 s] impulso ──▶ più [Contatore (++ −−)] conteggio ──▶ aggiungi punto [Linee: Contatore]
+[Intervallo (setInterval): 2 s] impulso ──▶ più [Incrementa (++)] conteggio ──▶ aggiungi punto [Linee: Contatore]
 [Pulsante: Ricomincia] premuto ──▶ pulisci [Linee: Contatore]
 ```
 
-Ogni 2 secondi arriva un numero (1, 2, 3…): il primo punto ha x = 0, il secondo x = 1, e così via. Il [Pulsante](ui.button) svuota il grafico; il punto dopo riparte da x = 0 (il blocco [Contatore (++ −−)](core.counter) invece continua: collega **premuto** anche al suo **azzera** se vuoi ripartire da capo). Se chiudi e riapri la finestra vedi un solo punto, l'ultimo: per tenere la storia usa [Accumula (push con limite)](coll.accumulate) e **dati** (vedi [Grafici](logicstudio-charts)).
+Ogni 2 secondi arriva un numero (1, 2, 3…): il primo punto ha x = 0, il secondo x = 1, e così via. Il [Pulsante](ui.button) svuota il grafico; il punto dopo riparte da x = 0 (il blocco [Incrementa (++)](core.increment) invece continua: collega **premuto** anche al suo **azzera** se vuoi ripartire da capo). Se chiudi e riapri la finestra vedi un solo punto, l'ultimo: per tenere la storia usa [Accumula (push con limite)](coll.accumulate) e **dati** (vedi [Grafici](logicstudio-charts)).
 
 ## Accessibilità e tastiera
 
@@ -121,5 +131,5 @@ Il grafico si raggiunge con **Tab**; le frecce passano da una x all'altra e most
 ## Vedi anche
 
 - [Aree](charts.area) per l'area sotto la linea, [Tempo reale](charts.live) per i valori che scorrono, [Mini linea](charts.spark)
-- [Accumula (push con limite)](coll.accumulate), [Contatore (++ −−)](core.counter), [Now (data e ora)](core.now)
+- [Accumula (push con limite)](coll.accumulate), [Incrementa (++)](core.increment), [Now (data e ora)](core.now)
 - [Grafici](logicstudio-charts): le forme dei dati, i limiti, la tastiera

@@ -36,6 +36,8 @@ Una linea GPIO di una scheda Linux, come un Raspberry Pi: leggere un pulsante o 
 | **Frequenza PWM (Hz)** (`frequency`) | da 1 a 1000000 | 1000 | |
 | **Parte da solo (fronti)** (`atStart`) | sì/no | sì | Con Ingresso: fronti, comincia a sorvegliare quando parte il programma. |
 
+«Uso» si legge solo quando il blocco parte: non si collega (vedi [Impostazioni collegabili](ide/linked-settings)).
+
 ## Come funziona
 
 Il kernel usa i programmi di **libgpiod** (`sudo apt install gpiod`, versioni 1 e 2), mai una shell: solo numeri controllati.
@@ -80,7 +82,7 @@ Ogni mezzo secondo il valore della [Memoria (set · get)](core.store) si inverte
 
 | Messaggio | Quando |
 |---|---|
-| Non hai il permesso di usare GPIO e I²C: chiedi a un amministratore (Logic Studio → Impostazioni → Hardware) | Non hai il permesso per GPIO e I²C. |
+| Non hai il permesso di usare GPIO e I²C: chiedi a un amministratore (Pannello di controllo → Logic Studio → Hardware) | Non hai il permesso per GPIO e I²C. |
 | GPIO e I²C ci sono solo su Linux (per esempio un Raspberry Pi) | Il computer di lilOS non è Linux. |
 | Manca il comando gpioget: installa gpiod (sudo apt install gpiod) | libgpiod non c'è (lo stesso per gpioset e gpiomon). |
 | Chip GPIO non valido: … (scrivi gpiochip0 oppure 0) | **Chip** sbagliato. |

@@ -28,6 +28,8 @@ The battery of the computer where lilOS runs (a laptop, a Raspberry Pi with a UP
 | **Read by itself every (seconds, 0 = never)** (`seconds`) | from 0 to 86400 | 60 | How often the block reads by itself. |
 | **Low under (%)** (`threshold`) | from 1 to 99 | 20 | |
 
+«Read by itself every (seconds, 0 = never)» is read only when the block starts: it cannot be linked (see [Linked settings](ide/linked-settings)).
+
 ## How it works
 
 The **battery** object: `{ present, percent, charging, plugged, minutesLeft, cycles, health, voltage, model }`. `present` is `false` on a computer without a battery (the other outputs are then `null` or `false`); `minutesLeft` is the minutes left when the system knows; `health` is the present capacity compared with the one when new, in percent.
@@ -55,7 +57,7 @@ The messages are in Italian, as users see them; the English meaning is in parent
 
 | Message | When |
 |---|---|
-| Non hai il permesso di usare le informazioni di sistema e le stampanti: chiedi a un amministratore (Logic Studio → Impostazioni → Hardware) ("You do not have permission to use the system information and the printers: ask an administrator (Logic Studio → Settings → Hardware)") | You do not have the permission for the system information. |
+| Non hai il permesso di usare le informazioni di sistema e le stampanti: chiedi a un amministratore (Pannello di controllo → Logic Studio → Hardware) ("You do not have permission to use the system information and the printers: ask an administrator (Control Panel → Logic Studio → Hardware)") | You do not have the permission for the system information. |
 | La libreria systeminformation non funziona su questo computer: … ("The systeminformation library does not work on this computer: …") | The library does not load. |
 
 ## See also

@@ -27,6 +27,8 @@ Lists the serial ports of the computer where lilOS runs: the real ones, those of
 | **Watch: send when they change** (`watch`) | yes/no | no | The block reads the list by itself, now and then, and sends the outputs when it changes (the first time right away). |
 | **Check every (seconds)** (`seconds`) | from 1 to 3600 | 5 | How often it reads the list again. It is seen only with **Watch**. |
 
+«Watch: send when they change» and «Check every (seconds)» are read only when the block starts: they cannot be linked (see [Linked settings](ide/linked-settings)).
+
 ## How it works
 
 The kernel asks the system for the list with the `serialport` library. Each port is an object:
@@ -48,10 +50,10 @@ With **Watch** the **changed** output sends a pulse only when the list changes c
 ### 1. Choosing the port from a window
 
 ```
-[On start (main)] pulse ──▶ list [SerialPort.list (serial ports)] paths ──▶ options [Selection: select1] value ──▶ path [SerialPort (COM port)]
+[On start (main)] pulse ──▶ list [SerialPort.list (serial ports)] paths ──▶ options [Selection: select1] value ──▶ port [SerialPort (COM port)]
 ```
 
-At start the [Selection](ui.select) of the window fills with the ports; the chosen one goes to the **path** input (hidden: show it in the Properties) of the serial port, which then opens with **open**.
+At start the [Selection](ui.select) of the window fills with the ports; the chosen one goes to the **port** input (hidden: show it in the Properties with **Link** beside **Port**, or with the eye) of the serial port, which then opens with **open**.
 
 ### 2. Warning when an Arduino is plugged in
 
@@ -68,7 +70,7 @@ The messages are in Italian, as users see them; the English meaning is in parent
 
 | Message | When |
 |---|---|
-| Non hai il permesso di usare le porte seriali: chiedi a un amministratore (Logic Studio → Impostazioni → Hardware) ("You do not have permission to use the serial ports: ask an administrator (Logic Studio → Settings → Hardware)") | You are not an administrator and you do not have the permission for the serial ports. |
+| Non hai il permesso di usare le porte seriali: chiedi a un amministratore (Pannello di controllo → Logic Studio → Hardware) ("You do not have permission to use the serial ports: ask an administrator (Control Panel → Logic Studio → Hardware)") | You are not an administrator and you do not have the permission for the serial ports. |
 | La libreria serialport non funziona su questo computer: … ("The serialport library does not work on this computer: …") | The library does not load on this computer. |
 | SerialPort.list (porte seriali) ha impiegato più di 30 s ("SerialPort.list (porte seriali) took more than 30 s") | The system did not answer in time. |
 

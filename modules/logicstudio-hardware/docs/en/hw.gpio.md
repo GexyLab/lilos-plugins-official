@@ -36,6 +36,8 @@ A GPIO line of a Linux board, like a Raspberry Pi: reading a button or a sensor,
 | **PWM frequency (Hz)** (`frequency`) | from 1 to 1000000 | 1000 | |
 | **Starts on its own (edges)** (`atStart`) | yes/no | yes | With Input: edges, starts watching when the program starts. |
 
+«Use» is read only when the block starts: it cannot be linked (see [Linked settings](ide/linked-settings)).
+
 ## How it works
 
 The kernel uses the programs of **libgpiod** (`sudo apt install gpiod`, versions 1 and 2), never a shell: only checked numbers.
@@ -82,7 +84,7 @@ The messages are in Italian, as users see them; the English meaning is in parent
 
 | Message | When |
 |---|---|
-| Non hai il permesso di usare GPIO e I²C: chiedi a un amministratore (Logic Studio → Impostazioni → Hardware) ("You do not have permission to use GPIO and I²C: ask an administrator (Logic Studio → Settings → Hardware)") | You do not have the permission for GPIO and I²C. |
+| Non hai il permesso di usare GPIO e I²C: chiedi a un amministratore (Pannello di controllo → Logic Studio → Hardware) ("You do not have permission to use GPIO and I²C: ask an administrator (Control Panel → Logic Studio → Hardware)") | You do not have the permission for GPIO and I²C. |
 | GPIO e I²C ci sono solo su Linux (per esempio un Raspberry Pi) ("GPIO and I²C exist only on Linux (for example a Raspberry Pi)") | The lilOS computer is not Linux. |
 | Manca il comando gpioget: installa gpiod (sudo apt install gpiod) ("The gpioget command is missing: install gpiod (sudo apt install gpiod)") | libgpiod is not there (the same for gpioset and gpiomon). |
 | Chip GPIO non valido: … (scrivi gpiochip0 oppure 0) ("GPIO chip not valid: … (write gpiochip0 or 0)") | Wrong **Chip**. |

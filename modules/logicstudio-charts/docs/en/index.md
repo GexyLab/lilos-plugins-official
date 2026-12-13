@@ -71,7 +71,7 @@ Details that matter:
 
 - **Inside a point** the x is looked for, in this order, in the fields `x`, `t`, `time`, `date`, `name`, `label`, `category`, `key`; the y in `y`, `value`, `v`, `state`, `count`. A point without a y is "empty" and breaks the line.
 - **Numbers written as text** count: `"21,5"` and `"21.5"` are 21.5. A text that is not a number, as a y, is empty (except in the [Steps](charts.step) chart, where it is a state).
-- **The type of the x axis** is decided by the chart: if an x is a text that is not a number and not a date, the x values are **categories** (in the order they arrive); if the x values are dates in ISO format (`"2026-11-11"`, `"2026-11-11T08:30:00Z"`), the axis is **time**; otherwise they are **numbers** (in increasing order). Columns, Bars, Radar and Pie always have categories; Real time and Steps always have time.
+- **The type of the x axis** is decided by the chart: if an x is a text that is not a number and not a date, the x values are **categories** (in the order they arrive); if the x values are dates in ISO format (`"2026-11-11"`, `"2026-11-11T08:30:00Z"`), the axis is **time**; otherwise they are **numbers** (in increasing order). Columns, Bars, Radar and Pie always have categories; Real time and Steps always have time, and so do Lines with added series ports.
 - **Milliseconds are not dates**: a number like `1762848000000` stays a number on the axis. For a time axis send the dates as ISO text (for example the **ISO** output of [Now (date and time)](core.now)).
 - **The colour of a series** can be given in the data: `{"name": "North", "data": [3, 4], "color": "#e5484d"}`. Only `#rgb`...`#rrggbbaa`, `rgb(…)`, `rgba(…)`, `hsl(…)`, `hsla(…)` with numbers are accepted; any other colour is ignored.
 - **Series without a name** are called "Series 1", "Series 2"... in the legend; if there is only one series without a name, there is no legend and in the **picked point** values it is called "Value".
@@ -93,7 +93,7 @@ When a point arrives without an x, the chart sets it: on the number axis it is t
 ## How many points a chart keeps
 
 - Every series keeps at most **Points kept per series** (property, 1000 if you do not change it). When one more point arrives, **the oldest** goes away; with **data** the last ones of the list are kept (on the number and time axes: the ones with the largest x).
-- There is also a limit for everyone, set by an administrator: **Points kept per chart series** (Logic Studio → Settings → Limits, 1000 by default, from 10 to 100000). The **smaller** of the two applies: raising the property above 1000 does nothing until the administrator raises the limit. See [Limits](logicstudio-engine/limits).
+- There is also a limit for everyone, set by an administrator: **Points kept per chart series** (Control Panel → Logic Studio → Limits, 1000 by default, from 10 to 100000). The **smaller** of the two applies: raising the property above 1000 does nothing until the administrator raises the limit. See [Limits](logicstudio-engine/limits).
 - Real time and Steps also remove the points that left the **Time shown** (they keep one just before it, so that the line or the state enters from the left edge).
 
 ## The points are in the window, not in the program
