@@ -705,6 +705,8 @@
     "zoomReset": "Zoomen naar 100%",
     "help": "Bediening",
     "withKey": "{text} ({keys})",
+    "fullscreen": "Volledig scherm",
+    "window": "Venster",
     "help.wheel": "Scrollwiel: zoomen",
     "help.move": "Spatiebalk + slepen of middelste knop: verplaatsen",
     "help.select": "Achtergrond slepen: selecteren",
@@ -2083,6 +2085,21 @@
     "number": "getal",
     "bool": "ja/nee",
     "key": "een toets"
+  },
+  "sdk.menuBar": {
+    "bar": "Menubalk",
+    "toolbar": "Werkbalk",
+    "quick": "Snelle toegang",
+    "autoHide": "Automatisch verbergen",
+    "titles": "Paneeltitels",
+    "reset": "Zoals de app het instelt",
+    "pin": "Balk geopend houden",
+    "unpin": "Balk automatisch verbergen",
+    "menus": "Andere menu's",
+    "more": "Meer",
+    "moreCommands": "Meer opdrachten",
+    "keepOpen": "Geopend houden",
+    "options": "{name}: opties"
   },
   "sdk.menus": {
     "unknown": "Menu niet geregistreerd: {id}"

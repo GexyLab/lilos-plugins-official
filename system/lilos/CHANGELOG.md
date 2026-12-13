@@ -1,5 +1,18 @@
 # Changelog di lilOS
 
+## 1.59.0 — 2026-12-13
+
+Comprende anche le 1.56.0, 1.57.0, 1.58.0 e 1.58.1, mai pubblicate da sole.
+
+- **Nuova funzionalità — schermo intero dal pannello dello zoom (1.56.0).** Un pulsante tra «Mostra tutto» e «?» passa allo schermo intero e torna alla finestra: nel programma lilOS per il computer cambia la stessa impostazione di F11, nel browser usa lo schermo intero del browser. In modalità kiosk non c'è.
+- **Nuova funzionalità — servizi facoltativi dei moduli (1.57.0).** Un modulo del kernel può dichiarare in `module.json` (`uses`) i servizi che usa se ci sono: parte dopo il modulo che li fornisce, oppure senza, e non blocca l'avvio quando manca.
+- **Nuova funzionalità — pulsanti delle app nell'area di notifica e angoli della scrivania (1.57.0).** Le app di sistema possono mettere un pulsante tra i trasferimenti e la campanella (`tray.add`) e fissare un elemento in un angolo della scrivania (`deskCorners.add`).
+- **Miglioramento — le console di Logic Studio seguono le righe nuove (1.58.1).** Finché la barra di scorrimento è in fondo, le righe nuove si vedono da sole. Serve Logic Studio IDE 1.22.1.
+- **Per gli sviluppatori — barre dei comandi (1.58.0, 1.59.0).** SDK 0.43.0: `MenuBar` (barra dei menu classica), `Toolbar` (pulsanti a icone) e `Ribbon` (barra multifunzione, fissa o a scomparsa). Per ora nessuna app li usa.
+- **Compatibilità.** SDK 0.43.0 sostituisce la `MenuBar` a tre stili dell'SDK 0.42.0; le scelte salvate passano da `lilos:menubar` a `lilos:ribbon`.
+- **Per gli sviluppatori — altre aggiunte.** Simboli `fullscreen`, `fullscreenExit`, `mic`, `micOff`, `speaker`, `pin`, `more` e `menu` in `icon()`; `openMenu` con `focusFirst`, `anchor`, `onEdge` e `onClose`; `shortcuts.active(id)` e `shortcuts.run(id, event)`.
+- Cambia anche il kernel: dopo l'aggiornamento lilOS si riavvia.
+
 ## 1.55.0 — 2026-11-11
 
 Comprende anche le 1.53.0 e 1.54.0, mai pubblicate da sole.

@@ -705,6 +705,8 @@
     "zoomReset": "Zoom auf 100 %",
     "help": "Steuerung",
     "withKey": "{text} ({keys})",
+    "fullscreen": "Vollbild",
+    "window": "Fenster",
     "help.wheel": "Mausrad: Zoom",
     "help.move": "Leertaste + Ziehen oder mittlere Taste: verschieben",
     "help.select": "Hintergrund ziehen: auswählen",
@@ -2083,6 +2085,21 @@
     "number": "Zahl",
     "bool": "Ja/Nein",
     "key": "eine Taste"
+  },
+  "sdk.menuBar": {
+    "bar": "Menüleiste",
+    "toolbar": "Symbolleiste",
+    "quick": "Schnellzugriff",
+    "autoHide": "Automatisch ausblenden",
+    "titles": "Gruppentitel",
+    "reset": "Wie von der App vorgegeben",
+    "pin": "Leiste geöffnet lassen",
+    "unpin": "Leiste automatisch ausblenden",
+    "menus": "Weitere Menüs",
+    "more": "Mehr",
+    "moreCommands": "Weitere Befehle",
+    "keepOpen": "Geöffnet lassen",
+    "options": "{name}: Optionen"
   },
   "sdk.menus": {
     "unknown": "Menü nicht registriert: {id}"

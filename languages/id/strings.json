@@ -688,6 +688,8 @@
     "zoomReset": "Zoom ke 100%",
     "help": "Kontrol",
     "withKey": "{text} ({keys})",
+    "fullscreen": "Layar penuh",
+    "window": "Jendela",
     "help.wheel": "Roda: zoom",
     "help.move": "Spasi + seret atau tombol tengah: geser",
     "help.select": "Seret latar belakang: pilih",
@@ -2041,6 +2043,21 @@
     "number": "angka",
     "bool": "ya/tidak",
     "key": "sebuah tombol"
+  },
+  "sdk.menuBar": {
+    "bar": "Bilah menu",
+    "toolbar": "Bilah alat",
+    "quick": "Akses Cepat",
+    "autoHide": "Sembunyikan otomatis",
+    "titles": "Judul panel",
+    "reset": "Sesuai pengaturan aplikasi",
+    "pin": "Biarkan bilah tetap terbuka",
+    "unpin": "Sembunyikan bilah otomatis",
+    "menus": "Menu lainnya",
+    "more": "Lainnya",
+    "moreCommands": "Perintah lainnya",
+    "keepOpen": "Biarkan terbuka",
+    "options": "{name}: opsi"
   },
   "sdk.menus": {
     "unknown": "Menu tidak terdaftar: {id}"

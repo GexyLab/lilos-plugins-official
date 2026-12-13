@@ -739,6 +739,8 @@
     "zoomReset": "Powiększenie 100%",
     "help": "Sterowanie",
     "withKey": "{text} ({keys})",
+    "fullscreen": "Pełny ekran",
+    "window": "Okno",
     "help.wheel": "Kółko: powiększenie",
     "help.move": "Spacja + przeciąganie lub środkowy przycisk: przesuwanie",
     "help.select": "Przeciąganie tła: zaznaczanie",
@@ -2167,6 +2169,21 @@
     "number": "liczba",
     "bool": "tak/nie",
     "key": "klawisz"
+  },
+  "sdk.menuBar": {
+    "bar": "Pasek menu",
+    "toolbar": "Pasek narzędzi",
+    "quick": "Szybki dostęp",
+    "autoHide": "Autoukrywanie",
+    "titles": "Tytuły paneli",
+    "reset": "Tak, jak ustawia aplikacja",
+    "pin": "Pozostaw pasek otwarty",
+    "unpin": "Ukrywaj pasek automatycznie",
+    "menus": "Inne menu",
+    "more": "Więcej",
+    "moreCommands": "Więcej poleceń",
+    "keepOpen": "Pozostaw otwarte",
+    "options": "{name}: opcje"
   },
   "sdk.menus": {
     "unknown": "Menu niezarejestrowane: {id}"

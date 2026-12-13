@@ -688,6 +688,8 @@
     "zoomReset": "100%로 확대/축소",
     "help": "조작 방법",
     "withKey": "{text}({keys})",
+    "fullscreen": "전체 화면",
+    "window": "창",
     "help.wheel": "휠: 확대/축소",
     "help.move": "Space + 끌기 또는 가운데 버튼: 이동",
     "help.select": "배경 끌기: 선택",
@@ -2041,6 +2043,21 @@
     "number": "숫자",
     "bool": "예/아니요",
     "key": "키"
+  },
+  "sdk.menuBar": {
+    "bar": "메뉴 모음",
+    "toolbar": "도구 모음",
+    "quick": "빠른 실행",
+    "autoHide": "자동 숨기기",
+    "titles": "패널 제목",
+    "reset": "앱 설정대로",
+    "pin": "모음을 열어 둠",
+    "unpin": "모음 자동 숨기기",
+    "menus": "다른 메뉴",
+    "more": "더 보기",
+    "moreCommands": "명령 더 보기",
+    "keepOpen": "열어 둠",
+    "options": "{name}: 옵션"
   },
   "sdk.menus": {
     "unknown": "등록되지 않은 메뉴: {id}"

@@ -726,6 +726,8 @@
     "zoomReset": "Zoom la 100%",
     "help": "Comenzi",
     "withKey": "{text} ({keys})",
+    "fullscreen": "Ecran complet",
+    "window": "Fereastră",
     "help.wheel": "Rotiță: zoom",
     "help.move": "Spațiu + glisare sau butonul din mijloc: deplasare",
     "help.select": "Glisare pe fundal: selectare",
@@ -2133,6 +2135,21 @@
     "number": "număr",
     "bool": "da/nu",
     "key": "o tastă"
+  },
+  "sdk.menuBar": {
+    "bar": "Bară de meniuri",
+    "toolbar": "Bară de instrumente",
+    "quick": "Acces rapid",
+    "autoHide": "Ascundere automată",
+    "titles": "Titlurile panourilor",
+    "reset": "Așa cum o setează aplicația",
+    "pin": "Păstrează bara deschisă",
+    "unpin": "Ascunde automat bara",
+    "menus": "Alte meniuri",
+    "more": "Mai multe",
+    "moreCommands": "Mai multe comenzi",
+    "keepOpen": "Păstrează deschis",
+    "options": "{name}: opțiuni"
   },
   "sdk.menus": {
     "unknown": "Meniu neînregistrat: {id}"

@@ -1263,7 +1263,7 @@ var je = (e) => {
 ], L = /^[a-z][a-z0-9]*\.[a-zA-Z][a-zA-Z0-9]{0,40}$/, Fe = /^[a-z][a-z0-9-]{0,40}$/, Ie = /^[a-z][a-z0-9-]{0,40}$/, Le = /* #__PURE__ */ Object.assign({
 	"./docs/en/blocks.md": () => import("./blocks-CqGegEm1.js").then((e) => e.default),
 	"./docs/en/components.md": () => import("./components-qRQqEpRU.js").then((e) => e.default),
-	"./docs/en/consoles.md": () => import("./consoles-B8Rf9cjG.js").then((e) => e.default),
+	"./docs/en/consoles.md": () => import("./consoles-BxkRJSp7.js").then((e) => e.default),
 	"./docs/en/create-app.md": () => import("./create-app-D249mcH_.js").then((e) => e.default),
 	"./docs/en/docs.md": () => import("./docs-S1JFSeo6.js").then((e) => e.default),
 	"./docs/en/formats.md": () => import("./formats-CKWbHgkI.js").then((e) => e.default),
@@ -1277,7 +1277,7 @@ var je = (e) => {
 	"./docs/en/windows.md": () => import("./windows-D7LARgJH.js").then((e) => e.default),
 	"./docs/it/blocks.md": () => import("./blocks-DRsABwYX.js").then((e) => e.default),
 	"./docs/it/components.md": () => import("./components-NWoyFtRu.js").then((e) => e.default),
-	"./docs/it/consoles.md": () => import("./consoles-DPIOV4TB.js").then((e) => e.default),
+	"./docs/it/consoles.md": () => import("./consoles-ZD_t8Ouc.js").then((e) => e.default),
 	"./docs/it/create-app.md": () => import("./create-app-DL92JJ6E.js").then((e) => e.default),
 	"./docs/it/docs.md": () => import("./docs-CrLtc1zy.js").then((e) => e.default),
 	"./docs/it/formats.md": () => import("./formats-DrqRXaUE.js").then((e) => e.default),
@@ -3554,7 +3554,7 @@ var it = class {
 					key: k("kind.key")
 				}
 			}
-		}), this.#i.set(this.#r, s)), this.#t.replaceChildren(s.el);
+		}), this.#i.set(this.#r, s)), (this.#t.childNodes.length !== 1 || this.#t.firstChild !== s.el) && this.#t.replaceChildren(s.el);
 	}
 	#c() {
 		return this.#a.length ? _("ul", { class: "ls-problems" }, ...this.#a.map((e) => _("li", {

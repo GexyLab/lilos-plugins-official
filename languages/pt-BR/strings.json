@@ -705,6 +705,8 @@
     "zoomReset": "Zoom em 100%",
     "help": "Controles",
     "withKey": "{text} ({keys})",
+    "fullscreen": "Tela cheia",
+    "window": "Janela",
     "help.wheel": "Roda: zoom",
     "help.move": "Espaço + arrastar ou botão do meio: mover",
     "help.select": "Arrastar o fundo: selecionar",
@@ -2083,6 +2085,21 @@
     "number": "número",
     "bool": "sim/não",
     "key": "uma tecla"
+  },
+  "sdk.menuBar": {
+    "bar": "Barra de menus",
+    "toolbar": "Barra de ferramentas",
+    "quick": "Acesso Rápido",
+    "autoHide": "Ocultar automaticamente",
+    "titles": "Títulos dos painéis",
+    "reset": "Como o app define",
+    "pin": "Manter a barra aberta",
+    "unpin": "Ocultar a barra automaticamente",
+    "menus": "Outros menus",
+    "more": "Mais",
+    "moreCommands": "Mais comandos",
+    "keepOpen": "Manter aberto",
+    "options": "{name}: opções"
   },
   "sdk.menus": {
     "unknown": "Menu não registrado: {id}"
