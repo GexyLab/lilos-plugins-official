@@ -1,5 +1,11 @@
 # Changelog di lilOS
 
+## 1.66.1 — 2026-12-14
+
+- **Correzione bug — finestre in primo piano sopra i messaggi.** Una finestra sempre in primo piano (per esempio i blocchi di Logic Studio) non copre più i messaggi e le finestre di dialogo della sua app: questi salgono sopra le finestre in primo piano della stessa app, sotto quelle delle altre app.
+- **Per gli sviluppatori.** SDK 0.50.1: `messageBox` manda l'evento `cover` (true o false) alla finestra che copre.
+- Il kernel non cambia: dopo l'aggiornamento basta ricaricare la pagina.
+
 ## 1.66.0 — 2026-12-14
 
 Comprende anche la 1.65.0, mai pubblicata da sola.

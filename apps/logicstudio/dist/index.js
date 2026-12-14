@@ -2395,10 +2395,10 @@ var It = (e) => {
 	"./docs/en/links.md": () => import("./links-C8NayyXY.js").then((e) => e.default),
 	"./docs/en/projects.md": () => import("./projects-BxVcMhzA.js").then((e) => e.default),
 	"./docs/en/run.md": () => import("./run-ChR9S4VC.js").then((e) => e.default),
-	"./docs/en/schemas.md": () => import("./schemas-Dk3i2V8T.js").then((e) => e.default),
+	"./docs/en/schemas.md": () => import("./schemas-DvTSjiyk.js").then((e) => e.default),
 	"./docs/en/shortcuts.md": () => import("./shortcuts-bNR-JfHV.js").then((e) => e.default),
 	"./docs/en/templates.md": () => import("./templates-BiBhIsBI.js").then((e) => e.default),
-	"./docs/en/windows.md": () => import("./windows-CAtO9yIf.js").then((e) => e.default),
+	"./docs/en/windows.md": () => import("./windows-dOa5rBrV.js").then((e) => e.default),
 	"./docs/it/blocks.md": () => import("./blocks-CMOAO3nS.js").then((e) => e.default),
 	"./docs/it/components.md": () => import("./components-CrJeAaXu.js").then((e) => e.default),
 	"./docs/it/consoles.md": () => import("./consoles-nt7YbHJi.js").then((e) => e.default),
@@ -2411,10 +2411,10 @@ var It = (e) => {
 	"./docs/it/links.md": () => import("./links-5aQTGIp0.js").then((e) => e.default),
 	"./docs/it/projects.md": () => import("./projects-CN7UltZz.js").then((e) => e.default),
 	"./docs/it/run.md": () => import("./run-B8BejV-O.js").then((e) => e.default),
-	"./docs/it/schemas.md": () => import("./schemas-qlFFc4Rp.js").then((e) => e.default),
+	"./docs/it/schemas.md": () => import("./schemas-CU3L9fmZ.js").then((e) => e.default),
 	"./docs/it/shortcuts.md": () => import("./shortcuts-CXHDrEZ4.js").then((e) => e.default),
 	"./docs/it/templates.md": () => import("./templates-CZr3aILy.js").then((e) => e.default),
-	"./docs/it/windows.md": () => import("./windows-BMCpQT-L.js").then((e) => e.default)
+	"./docs/it/windows.md": () => import("./windows-JZ6cf_qq.js").then((e) => e.default)
 }), Wt = /* @__PURE__ */ new Map(), Gt = null;
 function Kt() {
 	return Gt ??= Promise.all(Rt.map(async (e) => {

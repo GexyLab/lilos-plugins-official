@@ -1,6 +1,6 @@
 {
   "id": "logicstudio",
-  "version": "1.31.0",
+  "version": "1.31.1",
   "kind": "local",
   "name": "Logic Studio IDE",
   "description": "Logic blocks linked together, as in OpenBack: schemas, projects with windows made of UI components, consoles. The engine runs them in lilOS, also with lilOS closed.",
@@ -75,7 +75,7 @@
     "dist/groups-DXTNZYAy.js": "sha256-W9ip2dUGEh1QVeEiXmEkwU1h2cqNphCADbxqmDp9y1g=",
     "dist/groups-UscrQVoq.js": "sha256-FyDWjauDtWCl/iRVAtQmVpBBJ6o+KTRnyJM2qCIO2Vs=",
     "dist/index-pFOunYVw.css": "sha256-CKDxqCwFK6M2MP+ra+ZBi4HBr+5YV9O3pw4buc4qQ0k=",
-    "dist/index.js": "sha256-WzBqPA0BRWf/ARJPmJlnuo2mrbmEzl5Tux2MoQuQl/8=",
+    "dist/index.js": "sha256-edfZHaLxe8ENslxKgosczpb8yB9+nGqacTjMUXvDMdU=",
     "dist/it-JBsGX3r2.js": "sha256-i6vhYW/sKSXj6pZFR5PWySdcOIotR5i54xkLkwWkbkc=",
     "dist/linked-settings-BoL3MfII.js": "sha256-GnRhyqxG9qeRaS224v3N3XK3kC2wIZ5h9wdwwi/zGZE=",
     "dist/linked-settings-bsCcCzKh.js": "sha256-ROhLhveJ2I3lxdE23W2U1T3uMVhAN7+Dxn3+hag1oQE=",
@@ -85,14 +85,14 @@
     "dist/projects-CN7UltZz.js": "sha256-1OaZUgDl5JTxtznE77N5OVw+MSDIPuG2gTlxqDb+Z0w=",
     "dist/run-B8BejV-O.js": "sha256-Z2wXubRnzLrKUuDSxqYxDwS5W2x/sW0yMfZFG7ciLVA=",
     "dist/run-ChR9S4VC.js": "sha256-rCS98WNWA/RDAh+929uraySPz7fV4UC5YhtQj3BUibU=",
-    "dist/schemas-Dk3i2V8T.js": "sha256-nSUsSczl5z0bYq+jfAOg2b5XGL42FImTxFtVkoGWIi8=",
-    "dist/schemas-qlFFc4Rp.js": "sha256-Pp4TTs6gwKqPc7aDYXvh5Z9G1Qa1h3xjG5y1f/H444M=",
+    "dist/schemas-CU3L9fmZ.js": "sha256-Jc3pG4hzisf0tktwzo/+tFXZZwJIBF6oOqlUjmZVJq4=",
+    "dist/schemas-DvTSjiyk.js": "sha256-f1G2H1oR9JqHQQTJRQjeE5PkbpAM9ZKTMNu3XDYahPM=",
     "dist/shortcuts-CXHDrEZ4.js": "sha256-iioNB9K+Peby+ihTvTPPSP9Clrb3PytjG+E8bZjAy+U=",
     "dist/shortcuts-bNR-JfHV.js": "sha256-7PvmgtER5sSOrg4VAsYujMCykC9nke+E2bbAub/iSpM=",
     "dist/templates-BiBhIsBI.js": "sha256-MdWW/8n2xj3ZfsJf0j5fu7RR4SjYUuf+Wv9Kfm3hw/c=",
     "dist/templates-CZr3aILy.js": "sha256-BAyNDhRWHHdEG71bYXbrYwhGMTuSvzhYaQaqwbN3rms=",
-    "dist/windows-BMCpQT-L.js": "sha256-X05nICOYDgWbxBoTD4r8lbTD6MU0iry43ieazz7uLN4=",
-    "dist/windows-CAtO9yIf.js": "sha256-uiPeuL2+4B3oHh7bQj6jOk+h0wl/R+g0Sbnv9IYGvY0=",
+    "dist/windows-JZ6cf_qq.js": "sha256-RhKC/I78MQpICNtaNCwULGmXLowxqOqWUHZVogpEDno=",
+    "dist/windows-dOa5rBrV.js": "sha256-PPNJM7YqOUqQbG61v0rcTEIQVmDz1ZuLdqS7//HiVME=",
     "locales.json": "sha256-aJ/FZH9Y9jxCZ01hHPr+KkiO9w0rX4O56D298RYA8F8="
   }
 }
