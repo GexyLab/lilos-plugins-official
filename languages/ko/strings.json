@@ -23,6 +23,7 @@
     "otherHint": "시스템과 다른 앱이 시작합니다",
     "window": "창",
     "background": "백그라운드",
+    "panel": "제어판 탭",
     "permissions": "권한",
     "noPermissions": "권한 없음",
     "noPermissionsHint": "앱은 자체 데이터와 이 앱으로 연 파일만 사용합니다",
@@ -1136,7 +1137,8 @@
     "signature": "매니페스트: 잘못된 서명",
     "tooLarge": "매니페스트: 너무 큼",
     "entry.shape": "매니페스트: 진입점 {entry}: 이름 또는 형식이 잘못되었습니다",
-    "entry.kind": "매니페스트: 진입점 {entry}: kind는 \"window\", \"background\" 또는 \"service\"여야 합니다",
+    "entry.kind": "매니페스트: 진입점 {entry}: kind는 \"window\", \"background\", \"service\" 또는 \"panel\"여야 합니다",
+    "entry.panelSystem": "매니페스트: 진입점 {entry}: 시스템 앱만 panel을 가질 수 있습니다",
     "entry.file": "매니페스트: 진입점 {entry}: 파일이 패키지에 없거나 .js가 아닙니다",
     "entry.label": "매니페스트: 진입점 {entry}: 잘못된 label",
     "entry.window": "매니페스트: 진입점 {entry}: 잘못된 창 크기",
@@ -1239,7 +1241,8 @@
     "moduleDep.reason": "module.json: dependencies: {key}: 잘못된 reason",
     "moduleDep.modulesOnly": "module.json: dependencies: 모듈은 모듈에만 종속될 수 있습니다",
     "fileMissing": "{path} 파일이 없습니다",
-    "fileHash": "{path} 파일이 매니페스트의 파일과 다릅니다(해시)"
+    "fileHash": "{path} 파일이 매니페스트의 파일과 다릅니다(해시)",
+    "controlPanel": "매니페스트: controlPanel이 올바르지 않습니다 ({ entry: 종류가 \"panel\"인 진입점, admin?: true })"
   },
   "kernel.modulePackage": {
     "badJson": "잘못된 module.json",
@@ -1786,27 +1789,6 @@
     "reload.now": "지금 새로 고침",
     "reload.later": "나중에"
   },
-  "logic": {
-    "asks": "{name}: 콘솔 {console}에서 무언가를 요청합니다",
-    "failed": "{name}이(가) 중지되었습니다: {error}",
-    "consoleTitle": "콘솔 {name}",
-    "consoleAll": "콘솔",
-    "noWindows": "{name}에는 창이 없습니다",
-    "notRunning": "{name}이(가) 실행 중이 아닙니다: Logic Studio에서 활성화하세요",
-    "gone": "프로그램이 더 이상 없습니다",
-    "badApp": "Logic Studio로 만든 앱이 아니거나 파일이 없습니다",
-    "consentTitle": "«{name}»을(를) 실행할까요?",
-    "consentText": "이 앱은 Logic Studio로 만들어졌으며 내 권한으로 실행됩니다. 다음을 할 수 있습니다:",
-    "consentFrom": "{path}에서 가져왔습니다. 만든 사람을 신뢰할 때만 실행하세요.",
-    "capFiles": "내 파일 읽기 및 변경",
-    "capNet": "인터넷에 요청 보내기",
-    "capNotify": "알림 보내기",
-    "capEvents": "내 lilOS로 이벤트 보내기",
-    "capHardware": "lilOS가 실행되는 컴퓨터의 하드웨어 사용(시리얼 포트, USB, 웹캠, 오디오…)",
-    "run": "실행",
-    "cancel": "취소",
-    "appFailed": "{name}을(를) 시작하지 못했습니다: {error}"
-  },
   "messageBox": {
     "ok": "확인",
     "cancel": "취소",
@@ -2081,28 +2063,6 @@
     "status": "오류 {status}",
     "badModule": "잘못된 모듈",
     "badPath": "잘못된 경로"
-  },
-  "sdk.logic": {
-    "noGrow": "여기에는 포트를 추가할 수 없습니다",
-    "maxAdded": "추가 포트는 최대 {n}개입니다",
-    "unknownBlock": "알 수 없는 블록",
-    "onlyAdded": "추가한 포트만 제거할 수 있습니다",
-    "notSchema": "Logic Studio 스키마(.lsch)가 아닙니다",
-    "notWindow": "Logic Studio 창(.lsui)이 아닙니다",
-    "notProject": "Logic Studio 프로젝트(.lsproj)가 아닙니다",
-    "intoContainer": "구성 요소는 컨테이너 안에만 넣을 수 있습니다",
-    "unknownComponent": "알 수 없는 구성 요소",
-    "mainConsole": "기본 콘솔은 제거할 수 없습니다",
-    "error": "Exception",
-    "missing": "패키지가 없습니다"
-  },
-  "sdk.logicConsole": {
-    "hint": "Enter로 전송 · Esc로 취소",
-    "answer": "응답",
-    "text": "텍스트",
-    "number": "숫자",
-    "bool": "예/아니요",
-    "key": "키"
   },
   "sdk.menuBar": {
     "bar": "메뉴 모음",
@@ -2430,9 +2390,7 @@
     "moveDown": "아래로 이동",
     "onDesk": "이미 바탕 화면에 있음",
     "showOnDesk": "바탕 화면에 표시",
-    "backOnDesk": "“{name}”이(가) 바탕 화면에 다시 표시됩니다",
-    "projects": "프로젝트",
-    "projectHint": "실행 중인 Logic Studio 프로젝트: 해당 기본 창"
+    "backOnDesk": "“{name}”이(가) 바탕 화면에 다시 표시됩니다"
   },
   "system": {
     "unsaved": "변경 사항이 저장되지 않았습니다: {error}. 다시 시도하는 중…",

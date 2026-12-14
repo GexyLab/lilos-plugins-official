@@ -23,6 +23,7 @@
     "otherHint": "Pornit de sistem și de alte aplicații",
     "window": "Fereastră",
     "background": "În fundal",
+    "panel": "Filă a Panoului de control",
     "permissions": "Permisiuni",
     "noPermissions": "Nicio permisiune",
     "noPermissionsHint": "Aplicația folosește doar propriile date și fișierele pe care le deschideți cu ea",
@@ -1192,7 +1193,8 @@
     "signature": "Manifest: semnătură nevalidă",
     "tooLarge": "Manifest: prea mare",
     "entry.shape": "Manifest: punctul de intrare {entry}: nume sau formă nevalidă",
-    "entry.kind": "Manifest: punctul de intrare {entry}: kind trebuie să fie \"window\", \"background\" sau \"service\"",
+    "entry.kind": "Manifest: punctul de intrare {entry}: kind trebuie să fie \"window\", \"background\", \"service\" sau \"panel\"",
+    "entry.panelSystem": "Manifest: punctul de intrare {entry}: doar aplicațiile de sistem au un panou",
     "entry.file": "Manifest: punctul de intrare {entry}: fișierul nu este în pachet sau nu este .js",
     "entry.label": "Manifest: punctul de intrare {entry}: etichetă nevalidă",
     "entry.window": "Manifest: punctul de intrare {entry}: dimensiunile ferestrei nevalide",
@@ -1295,7 +1297,8 @@
     "moduleDep.reason": "module.json: dependencies: {key}: reason nevalid",
     "moduleDep.modulesOnly": "module.json: dependencies: un modul depinde doar de module",
     "fileMissing": "Lipsește fișierul {path}",
-    "fileHash": "Fișierul {path} diferă de cel din manifest (hash)"
+    "fileHash": "Fișierul {path} diferă de cel din manifest (hash)",
+    "controlPanel": "Manifest: controlPanel nevalid ({ entry: un punct de intrare de tipul \"panel\", admin?: true })"
   },
   "kernel.modulePackage": {
     "badJson": "module.json nevalid",
@@ -1870,27 +1873,6 @@
     "reload.now": "Reîncărcați acum",
     "reload.later": "Mai târziu"
   },
-  "logic": {
-    "asks": "{name}: consola {console} cere ceva",
-    "failed": "{name} s-a oprit: {error}",
-    "consoleTitle": "Consola {name}",
-    "consoleAll": "Consolă",
-    "noWindows": "{name} nu are ferestre",
-    "notRunning": "{name} nu rulează: activează-l în Logic Studio",
-    "gone": "Programul nu mai există",
-    "badApp": "Aceasta nu este o aplicație creată cu Logic Studio sau îi lipsesc fișierele",
-    "consentTitle": "Executați «{name}»?",
-    "consentText": "Această aplicație a fost creată cu Logic Studio și rulează în numele dvs. Poate:",
-    "consentFrom": "Din {path}. Rulați-o numai dacă aveți încredere în cine a creat-o.",
-    "capFiles": "să citească și să modifice fișierele dvs.",
-    "capNet": "să facă cereri pe internet",
-    "capNotify": "să vă trimită notificări",
-    "capEvents": "să trimită evenimente către lilOS-ul dvs.",
-    "capHardware": "să folosească hardware-ul computerului pe care rulează lilOS (porturi seriale, USB, cameră web, audio…)",
-    "run": "Executați",
-    "cancel": "Anulați",
-    "appFailed": "{name} nu a pornit: {error}"
-  },
   "messageBox": {
     "ok": "OK",
     "cancel": "Anulați",
@@ -2173,28 +2155,6 @@
     "status": "Eroare {status}",
     "badModule": "Modul nevalid",
     "badPath": "Cale nevalidă"
-  },
-  "sdk.logic": {
-    "noGrow": "Aici nu se pot adăuga porturi",
-    "maxAdded": "Cel mult {n} porturi adăugate",
-    "unknownBlock": "Bloc necunoscut",
-    "onlyAdded": "Se pot elimina doar porturile adăugate",
-    "notSchema": "Aceasta nu este o schemă Logic Studio (.lsch)",
-    "notWindow": "Aceasta nu este o fereastră Logic Studio (.lsui)",
-    "notProject": "Acesta nu este un proiect Logic Studio (.lsproj)",
-    "intoContainer": "Componentele se pun doar într-un container",
-    "unknownComponent": "Componentă necunoscută",
-    "mainConsole": "Consola principală nu poate fi eliminată",
-    "error": "Exception",
-    "missing": "Pachetul lipsește"
-  },
-  "sdk.logicConsole": {
-    "hint": "Enter trimite · Esc anulează",
-    "answer": "Răspuns",
-    "text": "text",
-    "number": "număr",
-    "bool": "da/nu",
-    "key": "o tastă"
   },
   "sdk.menuBar": {
     "bar": "Bară de meniuri",
@@ -2546,9 +2506,7 @@
     "moveDown": "Mutați în jos",
     "onDesk": "Deja pe desktop",
     "showOnDesk": "Afișați pe desktop",
-    "backOnDesk": "„{name}” este din nou pe desktop",
-    "projects": "Proiecte",
-    "projectHint": "Un proiect Logic Studio în execuție: fereastra lui principală"
+    "backOnDesk": "„{name}” este din nou pe desktop"
   },
   "system": {
     "unsaved": "Modificările nu au fost salvate: {error}. Se reîncearcă…",

@@ -23,6 +23,7 @@
     "otherHint": "Gestart door het systeem en door andere apps",
     "window": "Venster",
     "background": "Op de achtergrond",
+    "panel": "Tabblad van het Configuratiescherm",
     "permissions": "Machtigingen",
     "noPermissions": "Geen machtigingen",
     "noPermissionsHint": "De app gebruikt alleen haar eigen gegevens en de bestanden die je ermee opent",
@@ -1160,7 +1161,8 @@
     "signature": "Manifest: ongeldige handtekening",
     "tooLarge": "Manifest: te groot",
     "entry.shape": "Manifest: ingangspunt {entry}: naam of vorm ongeldig",
-    "entry.kind": "Manifest: ingangspunt {entry}: kind moet \"window\", \"background\" of \"service\" zijn",
+    "entry.kind": "Manifest: ingangspunt {entry}: kind moet \"window\", \"background\", \"service\" of \"panel\" zijn",
+    "entry.panelSystem": "Manifest: ingangspunt {entry}: alleen systeem-apps hebben een paneel",
     "entry.file": "Manifest: ingangspunt {entry}: bestand niet in het pakket of geen .js",
     "entry.label": "Manifest: ingangspunt {entry}: ongeldig label",
     "entry.window": "Manifest: ingangspunt {entry}: ongeldige venstergrootte",
@@ -1263,7 +1265,8 @@
     "moduleDep.reason": "module.json: dependencies: {key}: ongeldige reason",
     "moduleDep.modulesOnly": "module.json: dependencies: een module is alleen afhankelijk van modules",
     "fileMissing": "Bestand {path} ontbreekt",
-    "fileHash": "Het bestand {path} wijkt af van dat in het manifest (hash)"
+    "fileHash": "Het bestand {path} wijkt af van dat in het manifest (hash)",
+    "controlPanel": "Manifest: controlPanel ongeldig ({ entry: een ingangspunt van het soort \"panel\", admin?: true })"
   },
   "kernel.modulePackage": {
     "badJson": "module.json ongeldig",
@@ -1824,27 +1827,6 @@
     "reload.now": "Nu opnieuw laden",
     "reload.later": "Later"
   },
-  "logic": {
-    "asks": "{name}: de console {console} vraagt iets",
-    "failed": "{name} is gestopt: {error}",
-    "consoleTitle": "Console {name}",
-    "consoleAll": "Console",
-    "noWindows": "{name} heeft geen vensters",
-    "notRunning": "{name} draait niet: activeer het in Logic Studio",
-    "gone": "Het programma is er niet meer",
-    "badApp": "Dit is geen app gemaakt met Logic Studio, of de bestanden ontbreken",
-    "consentTitle": "«{name}» uitvoeren?",
-    "consentText": "Deze app is gemaakt met Logic Studio en draait onder jouw naam. Ze kan:",
-    "consentFrom": "Van {path}. Voer haar alleen uit als je de maker vertrouwt.",
-    "capFiles": "je bestanden lezen en wijzigen",
-    "capNet": "verzoeken op internet doen",
-    "capNotify": "je meldingen sturen",
-    "capEvents": "gebeurtenissen naar je lilOS sturen",
-    "capHardware": "de hardware gebruiken van de computer waarop lilOS draait (seriële poorten, USB, webcam, audio…)",
-    "run": "Uitvoeren",
-    "cancel": "Annuleren",
-    "appFailed": "{name} is niet gestart: {error}"
-  },
   "messageBox": {
     "ok": "OK",
     "cancel": "Annuleren",
@@ -2123,28 +2105,6 @@
     "status": "Fout {status}",
     "badModule": "Ongeldige module",
     "badPath": "Ongeldig pad"
-  },
-  "sdk.logic": {
-    "noGrow": "Hier kunnen geen poorten worden toegevoegd",
-    "maxAdded": "Hoogstens {n} toegevoegde poorten",
-    "unknownBlock": "Onbekend blok",
-    "onlyAdded": "Alleen toegevoegde poorten kunnen worden verwijderd",
-    "notSchema": "Dit is geen Logic Studio-schema (.lsch)",
-    "notWindow": "Dit is geen Logic Studio-venster (.lsui)",
-    "notProject": "Dit is geen Logic Studio-project (.lsproj)",
-    "intoContainer": "Componenten horen alleen in een container",
-    "unknownComponent": "Onbekende component",
-    "mainConsole": "De hoofdconsole kan niet worden verwijderd",
-    "error": "Exception",
-    "missing": "Het pakket ontbreekt"
-  },
-  "sdk.logicConsole": {
-    "hint": "Enter verstuurt · Esc annuleert",
-    "answer": "Antwoord",
-    "text": "tekst",
-    "number": "getal",
-    "bool": "ja/nee",
-    "key": "een toets"
   },
   "sdk.menuBar": {
     "bar": "Menubalk",
@@ -2484,9 +2444,7 @@
     "moveDown": "Omlaag",
     "onDesk": "Al op het bureaublad",
     "showOnDesk": "Tonen op het bureaublad",
-    "backOnDesk": "‘{name}’ staat weer op het bureaublad",
-    "projects": "Projecten",
-    "projectHint": "Een draaiend Logic Studio-project: het hoofdvenster"
+    "backOnDesk": "‘{name}’ staat weer op het bureaublad"
   },
   "system": {
     "unsaved": "Wijzigingen niet opgeslagen: {error}. Opnieuw proberen…",

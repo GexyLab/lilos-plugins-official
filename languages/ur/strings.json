@@ -23,6 +23,7 @@
     "otherHint": "سسٹم اور دوسری ایپس اسے شروع کرتی ہیں",
     "window": "ونڈو",
     "background": "پس منظر میں",
+    "panel": "کنٹرول پینل کا ٹیب",
     "permissions": "اجازتیں",
     "noPermissions": "کوئی اجازت نہیں",
     "noPermissionsHint": "ایپ صرف اپنا ڈیٹا اور وہ فائلیں استعمال کرتی ہے جو آپ اس سے کھولتے ہیں",
@@ -1160,7 +1161,8 @@
     "signature": "مینی فیسٹ: غلط دستخط",
     "tooLarge": "مینی فیسٹ: بہت بڑا ہے",
     "entry.shape": "مینی فیسٹ: انٹری پوائنٹ {entry}: غلط نام یا ساخت",
-    "entry.kind": "مینی فیسٹ: انٹری پوائنٹ {entry}: kind کو \"window\"، \"background\" یا \"service\" ہونا چاہیے",
+    "entry.kind": "مینی فیسٹ: انٹری پوائنٹ {entry}: kind کو \"window\"، \"background\"، \"service\" یا \"panel\" ہونا چاہیے",
+    "entry.panelSystem": "مینی فیسٹ: انٹری پوائنٹ {entry}: صرف سسٹم ایپس میں panel ہوتا ہے",
     "entry.file": "مینی فیسٹ: انٹری پوائنٹ {entry}: فائل پیکیج میں نہیں یا .js نہیں",
     "entry.label": "مینی فیسٹ: انٹری پوائنٹ {entry}: غلط لیبل",
     "entry.window": "مینی فیسٹ: انٹری پوائنٹ {entry}: ونڈو کا غلط سائز",
@@ -1263,7 +1265,8 @@
     "moduleDep.reason": "module.json: dependencies: {key}: غلط reason",
     "moduleDep.modulesOnly": "module.json: dependencies: ماڈیول صرف ماڈیولز پر منحصر ہوتا ہے",
     "fileMissing": "فائل {path} موجود نہیں",
-    "fileHash": "فائل {path} مینی فیسٹ والی فائل سے مختلف ہے (hash)"
+    "fileHash": "فائل {path} مینی فیسٹ والی فائل سے مختلف ہے (hash)",
+    "controlPanel": "مینی فیسٹ: controlPanel درست نہیں ({ entry: \"panel\" قسم کا انٹری پوائنٹ، admin?: true })"
   },
   "kernel.modulePackage": {
     "badJson": "غلط module.json",
@@ -1824,27 +1827,6 @@
     "reload.now": "ابھی دوبارہ لوڈ کریں",
     "reload.later": "بعد میں"
   },
-  "logic": {
-    "asks": "{name}: کنسول {console} کچھ پوچھ رہا ہے",
-    "failed": "{name} رک گیا: {error}",
-    "consoleTitle": "کنسول {name}",
-    "consoleAll": "کنسول",
-    "noWindows": "{name} کی کوئی ونڈو نہیں",
-    "notRunning": "{name} نہیں چل رہا: اسے Logic Studio میں فعال کریں",
-    "gone": "پروگرام اب موجود نہیں",
-    "badApp": "یہ Logic Studio سے بنی ایپ نہیں ہے، یا اس کی فائلیں غائب ہیں",
-    "consentTitle": "«{name}» چلائیں؟",
-    "consentText": "یہ ایپ Logic Studio سے بنائی گئی ہے اور آپ کے نام پر چلتی ہے۔ یہ کر سکتی ہے:",
-    "consentFrom": "{path} سے۔ اسے صرف تب چلائیں جب آپ بنانے والے پر بھروسا کرتے ہوں۔",
-    "capFiles": "آپ کی فائلیں پڑھنا اور بدلنا",
-    "capNet": "انٹرنیٹ پر درخواستیں بھیجنا",
-    "capNotify": "آپ کو اطلاعات بھیجنا",
-    "capEvents": "آپ کے lilOS کو ایونٹس بھیجنا",
-    "capHardware": "اس کمپیوٹر کا ہارڈویئر استعمال کرنا جس پر lilOS چلتا ہے (سیریل پورٹس، USB، ویب کیم، آڈیو…)",
-    "run": "چلائیں",
-    "cancel": "منسوخ کریں",
-    "appFailed": "{name} شروع نہیں ہوا: {error}"
-  },
   "messageBox": {
     "ok": "ٹھیک ہے",
     "cancel": "منسوخ کریں",
@@ -2123,28 +2105,6 @@
     "status": "خرابی {status}",
     "badModule": "غلط ماڈیول",
     "badPath": "غلط راستہ"
-  },
-  "sdk.logic": {
-    "noGrow": "اس میں پورٹس شامل نہیں کیے جا سکتے",
-    "maxAdded": "زیادہ سے زیادہ {n} شامل کردہ پورٹس",
-    "unknownBlock": "نامعلوم بلاک",
-    "onlyAdded": "صرف شامل کردہ پورٹس ہٹائے جا سکتے ہیں",
-    "notSchema": "یہ Logic Studio کا اسکیما (.lsch) نہیں ہے",
-    "notWindow": "یہ Logic Studio کی ونڈو (.lsui) نہیں ہے",
-    "notProject": "یہ Logic Studio کا پروجیکٹ (.lsproj) نہیں ہے",
-    "intoContainer": "اجزاء صرف کنٹینر کے اندر رکھے جاتے ہیں",
-    "unknownComponent": "نامعلوم جزو",
-    "mainConsole": "مرکزی کنسول ہٹایا نہیں جا سکتا",
-    "error": "Exception",
-    "missing": "پیکیج غائب ہے"
-  },
-  "sdk.logicConsole": {
-    "hint": "Enter بھیجتا ہے · Esc منسوخ کرتا ہے",
-    "answer": "جواب",
-    "text": "متن",
-    "number": "نمبر",
-    "bool": "ہاں/نہیں",
-    "key": "ایک کلید"
   },
   "sdk.menuBar": {
     "bar": "مینو بار",
@@ -2484,9 +2444,7 @@
     "moveDown": "نیچے منتقل کریں",
     "onDesk": "پہلے سے ڈیسک ٹاپ پر ہے",
     "showOnDesk": "ڈیسک ٹاپ پر دکھائیں",
-    "backOnDesk": "«{name}» دوبارہ ڈیسک ٹاپ پر ہے",
-    "projects": "پروجیکٹس",
-    "projectHint": "چلتا ہوا Logic Studio پروجیکٹ: اس کی مرکزی ونڈو"
+    "backOnDesk": "«{name}» دوبارہ ڈیسک ٹاپ پر ہے"
   },
   "system": {
     "unsaved": "تبدیلیاں محفوظ نہیں ہوئیں: {error}۔ دوبارہ کوشش کی جا رہی ہے…",

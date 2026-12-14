@@ -23,6 +23,7 @@
     "otherHint": "Dijalankan oleh sistem dan oleh aplikasi lain",
     "window": "Jendela",
     "background": "Di latar belakang",
+    "panel": "Tab Panel Kontrol",
     "permissions": "Izin",
     "noPermissions": "Tanpa izin",
     "noPermissionsHint": "Aplikasi hanya menggunakan datanya sendiri dan file yang Anda buka dengannya",
@@ -1136,7 +1137,8 @@
     "signature": "Manifes: tanda tangan tidak valid",
     "tooLarge": "Manifes: terlalu besar",
     "entry.shape": "Manifes: titik masuk {entry}: nama atau bentuk tidak valid",
-    "entry.kind": "Manifes: titik masuk {entry}: kind harus \"window\", \"background\", atau \"service\"",
+    "entry.kind": "Manifes: titik masuk {entry}: kind harus \"window\", \"background\", \"service\", atau \"panel\"",
+    "entry.panelSystem": "Manifes: titik masuk {entry}: hanya aplikasi sistem yang memiliki panel",
     "entry.file": "Manifes: titik masuk {entry}: file tidak ada di paket atau bukan .js",
     "entry.label": "Manifes: titik masuk {entry}: label tidak valid",
     "entry.window": "Manifes: titik masuk {entry}: ukuran jendela tidak valid",
@@ -1239,7 +1241,8 @@
     "moduleDep.reason": "module.json: dependencies: {key}: reason tidak valid",
     "moduleDep.modulesOnly": "module.json: dependencies: modul hanya bergantung pada modul",
     "fileMissing": "File {path} tidak ada",
-    "fileHash": "File {path} berbeda dari yang ada di manifes (hash)"
+    "fileHash": "File {path} berbeda dari yang ada di manifes (hash)",
+    "controlPanel": "Manifes: controlPanel tidak valid ({ entry: titik masuk dengan jenis \"panel\", admin?: true })"
   },
   "kernel.modulePackage": {
     "badJson": "module.json tidak valid",
@@ -1786,27 +1789,6 @@
     "reload.now": "Muat ulang sekarang",
     "reload.later": "Nanti"
   },
-  "logic": {
-    "asks": "{name}: konsol {console} menanyakan sesuatu",
-    "failed": "{name} berhenti: {error}",
-    "consoleTitle": "Konsol {name}",
-    "consoleAll": "Konsol",
-    "noWindows": "{name} tidak punya jendela",
-    "notRunning": "{name} tidak berjalan: aktifkan di Logic Studio",
-    "gone": "Program tidak ada lagi",
-    "badApp": "Ini bukan aplikasi buatan Logic Studio, atau filenya hilang",
-    "consentTitle": "Jalankan «{name}»?",
-    "consentText": "Aplikasi ini dibuat dengan Logic Studio dan berjalan atas nama Anda. Aplikasi ini dapat:",
-    "consentFrom": "Dari {path}. Jalankan hanya jika Anda memercayai pembuatnya.",
-    "capFiles": "membaca dan mengubah file Anda",
-    "capNet": "membuat permintaan ke internet",
-    "capNotify": "mengirimi Anda notifikasi",
-    "capEvents": "mengirim peristiwa ke lilOS Anda",
-    "capHardware": "memakai perangkat keras komputer yang menjalankan lilOS (port serial, USB, webcam, audio…)",
-    "run": "Jalankan",
-    "cancel": "Batal",
-    "appFailed": "{name} tidak dapat dimulai: {error}"
-  },
   "messageBox": {
     "ok": "OK",
     "cancel": "Batal",
@@ -2081,28 +2063,6 @@
     "status": "Kesalahan {status}",
     "badModule": "Modul tidak valid",
     "badPath": "Jalur tidak valid"
-  },
-  "sdk.logic": {
-    "noGrow": "Ini tidak memungkinkan penambahan port",
-    "maxAdded": "Paling banyak {n} port tambahan",
-    "unknownBlock": "Blok tidak dikenal",
-    "onlyAdded": "Hanya port tambahan yang dapat dihapus",
-    "notSchema": "Ini bukan skema Logic Studio (.lsch)",
-    "notWindow": "Ini bukan jendela Logic Studio (.lsui)",
-    "notProject": "Ini bukan proyek Logic Studio (.lsproj)",
-    "intoContainer": "Komponen hanya masuk ke dalam kontainer",
-    "unknownComponent": "Komponen tidak dikenal",
-    "mainConsole": "Konsol utama tidak dapat dihapus",
-    "error": "Exception",
-    "missing": "Paket hilang"
-  },
-  "sdk.logicConsole": {
-    "hint": "Enter mengirim · Esc membatalkan",
-    "answer": "Jawaban",
-    "text": "teks",
-    "number": "angka",
-    "bool": "ya/tidak",
-    "key": "sebuah tombol"
   },
   "sdk.menuBar": {
     "bar": "Bilah menu",
@@ -2430,9 +2390,7 @@
     "moveDown": "Pindahkan ke bawah",
     "onDesk": "Sudah ada di desktop",
     "showOnDesk": "Tampilkan di desktop",
-    "backOnDesk": "“{name}” kembali ada di desktop",
-    "projects": "Proyek",
-    "projectHint": "Proyek Logic Studio yang sedang berjalan: jendela utamanya"
+    "backOnDesk": "“{name}” kembali ada di desktop"
   },
   "system": {
     "unsaved": "Perubahan tidak disimpan: {error}. Mencoba lagi…",

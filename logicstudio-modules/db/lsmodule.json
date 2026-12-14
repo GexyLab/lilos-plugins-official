@@ -1,0 +1,839 @@
+{
+  "name": "db",
+  "version": "2.0.0",
+  "label": {
+    "en": "Database blocks (SQL)",
+    "it": "Blocchi database (SQL)"
+  },
+  "description": {
+    "en": "SQL database blocks (PostgreSQL, MySQL and MariaDB, SQL Server, SQLite, Oracle, ClickHouse): parameterized queries, tables without SQL, transactions, cursors, sealed passwords; lilOS's own database always excluded",
+    "it": "I blocchi dei database SQL (PostgreSQL, MySQL e MariaDB, SQL Server, SQLite, Oracle, ClickHouse): query con parametri, tabelle senza SQL, transazioni, cursori e LISTEN di PostgreSQL, con password cifrate e il database di lilOS sempre escluso"
+  },
+  "icon": {
+    "glyph": "database",
+    "color": "#b7791f"
+  },
+  "category": "data",
+  "publisher": {
+    "id": "gexylab",
+    "name": "GexyLab"
+  },
+  "engine": ">=2.0.0",
+  "dependencies": [
+    {
+      "module": "core",
+      "version": ">=2.0.0",
+      "reason": {
+        "en": "The base blocks, needed together with these (values, text, exceptions)",
+        "it": "I blocchi di base, che servono insieme a questi (valori, testo, eccezioni)"
+      }
+    }
+  ],
+  "replaces": [
+    "logicstudio-db"
+  ],
+  "blocks": "blocks.js",
+  "docs": "docs",
+  "server": "server.js",
+  "capabilities": [
+    "net",
+    "files"
+  ],
+  "settings": [
+    {
+      "key": "allowPrivate",
+      "type": "checkbox",
+      "default": false,
+      "label": {
+        "en": "Allow databases on this computer and on the local network",
+        "it": "Permetti i database su questo computer e sulla rete locale"
+      }
+    },
+    {
+      "key": "timeoutSeconds",
+      "type": "number",
+      "min": 1,
+      "max": 600,
+      "default": 30,
+      "label": {
+        "en": "Time limit of an operation (seconds)",
+        "it": "Tempo massimo di un'operazione (secondi)"
+      }
+    },
+    {
+      "key": "maxRows",
+      "type": "number",
+      "min": 1,
+      "max": 1000000,
+      "default": 10000,
+      "label": {
+        "en": "Rows of a result, at most",
+        "it": "Righe massime di un risultato"
+      }
+    },
+    {
+      "key": "maxResultKb",
+      "type": "number",
+      "min": 16,
+      "max": 65536,
+      "default": 4096,
+      "label": {
+        "en": "Size of a result, at most (KB)",
+        "it": "Dimensione massima di un risultato (KB)"
+      }
+    },
+    {
+      "key": "maxConnections",
+      "type": "number",
+      "min": 1,
+      "max": 100,
+      "default": 10,
+      "label": {
+        "en": "Open connections per user, at most",
+        "it": "Connessioni aperte per utente, al massimo"
+      }
+    },
+    {
+      "key": "perMinute",
+      "type": "number",
+      "min": 1,
+      "max": 100000,
+      "default": 600,
+      "label": {
+        "en": "Operations per minute per user, at most",
+        "it": "Operazioni al minuto per utente, al massimo"
+      }
+    },
+    {
+      "key": "sqliteMaxMb",
+      "type": "number",
+      "min": 1,
+      "max": 1024,
+      "default": 1024,
+      "label": {
+        "en": "Size of a SQLite file, at most (MB)",
+        "it": "Dimensione massima di un file SQLite (MB)"
+      }
+    },
+    {
+      "key": "allowPostgres",
+      "type": "checkbox",
+      "default": true,
+      "label": {
+        "en": "Allow PostgreSQL",
+        "it": "Permetti PostgreSQL"
+      }
+    },
+    {
+      "key": "allowMysql",
+      "type": "checkbox",
+      "default": true,
+      "label": {
+        "en": "Allow MySQL and MariaDB",
+        "it": "Permetti MySQL e MariaDB"
+      }
+    },
+    {
+      "key": "allowMssql",
+      "type": "checkbox",
+      "default": true,
+      "label": {
+        "en": "Allow SQL Server",
+        "it": "Permetti SQL Server"
+      }
+    },
+    {
+      "key": "allowSqlite",
+      "type": "checkbox",
+      "default": true,
+      "label": {
+        "en": "Allow SQLite (files of the user's home)",
+        "it": "Permetti SQLite (file della home dell'utente)"
+      }
+    },
+    {
+      "key": "allowOracle",
+      "type": "checkbox",
+      "default": true,
+      "label": {
+        "en": "Allow Oracle",
+        "it": "Permetti Oracle"
+      }
+    },
+    {
+      "key": "allowClickhouse",
+      "type": "checkbox",
+      "default": true,
+      "label": {
+        "en": "Allow ClickHouse",
+        "it": "Permetti ClickHouse"
+      }
+    }
+  ],
+  "defaultConfig": {
+    "allowPrivate": false,
+    "timeoutSeconds": 30,
+    "maxRows": 10000,
+    "maxResultKb": 4096,
+    "maxConnections": 10,
+    "perMinute": 600,
+    "sqliteMaxMb": 1024,
+    "allowPostgres": true,
+    "allowMysql": true,
+    "allowMssql": true,
+    "allowSqlite": true,
+    "allowOracle": true,
+    "allowClickhouse": true
+  },
+  "types": [
+    "db"
+  ],
+  "blockCount": 16,
+  "componentCount": 0,
+  "credits": [
+    {
+      "name": "@azure-rest/core-client",
+      "version": "2.9.0",
+      "license": "MIT",
+      "copyright": "Copyright (c) Microsoft Corporation.",
+      "url": "https://github.com/Azure/azure-sdk-for-js/blob/main/sdk/core/core-client-rest/"
+    },
+    {
+      "name": "@azure/abort-controller",
+      "version": "2.2.0",
+      "license": "MIT",
+      "copyright": "Copyright (c) Microsoft Corporation.",
+      "url": "https://github.com/Azure/azure-sdk-for-js/tree/main/sdk/core/abort-controller/README.md"
+    },
+    {
+      "name": "@azure/core-auth",
+      "version": "1.11.0",
+      "license": "MIT",
+      "copyright": "Copyright (c) Microsoft Corporation.",
+      "url": "https://github.com/Azure/azure-sdk-for-js/tree/main/sdk/core/core-auth/README.md"
+    },
+    {
+      "name": "@azure/core-client",
+      "version": "1.11.2",
+      "license": "MIT",
+      "copyright": "Copyright (c) Microsoft Corporation.",
+      "url": "https://github.com/Azure/azure-sdk-for-js/blob/main/sdk/core/core-client/"
+    },
+    {
+      "name": "@azure/core-lro",
+      "version": "2.7.2",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2020 Microsoft",
+      "url": "https://github.com/Azure/azure-sdk-for-js/blob/main/sdk/core/core-lro/README.md"
+    },
+    {
+      "name": "@azure/core-paging",
+      "version": "1.7.0",
+      "license": "MIT",
+      "copyright": "Copyright (c) Microsoft Corporation.",
+      "url": "https://github.com/Azure/azure-sdk-for-js/tree/main/sdk/core/core-paging/README.md"
+    },
+    {
+      "name": "@azure/core-process",
+      "version": "1.0.0",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2018 Microsoft",
+      "url": "https://github.com/Azure/azure-sdk-for-js/tree/main/sdk/core/core-process"
+    },
+    {
+      "name": "@azure/core-rest-pipeline",
+      "version": "1.25.1",
+      "license": "MIT",
+      "copyright": "Copyright (c) Microsoft Corporation.",
+      "url": "https://github.com/Azure/azure-sdk-for-js/tree/main/sdk/core/core-rest-pipeline/README.md"
+    },
+    {
+      "name": "@azure/core-tracing",
+      "version": "1.4.0",
+      "license": "MIT",
+      "copyright": "Copyright (c) Microsoft Corporation.",
+      "url": "https://github.com/Azure/azure-sdk-for-js/blob/main/sdk/core/core-tracing/README.md"
+    },
+    {
+      "name": "@azure/core-util",
+      "version": "1.14.0",
+      "license": "MIT",
+      "copyright": "Copyright (c) Microsoft Corporation.",
+      "url": "https://github.com/Azure/azure-sdk-for-js/blob/main/sdk/core/core-util/"
+    },
+    {
+      "name": "@azure/identity",
+      "version": "4.14.1",
+      "license": "MIT",
+      "copyright": "Copyright (c) Microsoft Corporation.",
+      "url": "https://github.com/Azure/azure-sdk-for-js/tree/main/sdk/identity/identity/README.md"
+    },
+    {
+      "name": "@azure/keyvault-common",
+      "version": "2.1.1",
+      "license": "MIT",
+      "copyright": "Copyright (c) Microsoft Corporation.",
+      "url": "https://github.com/Azure/azure-sdk-for-js/tree/main/sdk/keyvault/keyvault-common/README.md"
+    },
+    {
+      "name": "@azure/keyvault-keys",
+      "version": "4.10.2",
+      "license": "MIT",
+      "copyright": "Copyright (c) Microsoft Corporation.",
+      "url": "https://github.com/Azure/azure-sdk-for-js/tree/main/sdk/keyvault/keyvault-keys/README.md"
+    },
+    {
+      "name": "@azure/logger",
+      "version": "1.4.0",
+      "license": "MIT",
+      "copyright": "Copyright (c) Microsoft Corporation.",
+      "url": "https://github.com/Azure/azure-sdk-for-js/tree/main/sdk/core/logger/README.md"
+    },
+    {
+      "name": "@azure/msal-browser",
+      "version": "5.29.0",
+      "license": "MIT",
+      "copyright": "Copyright (c) Microsoft Corporation. All rights reserved.",
+      "url": "https://github.com/AzureAD/microsoft-authentication-library-for-js"
+    },
+    {
+      "name": "@azure/msal-common",
+      "version": "16.16.1",
+      "license": "MIT",
+      "copyright": "Copyright (c) Microsoft Corporation. All rights reserved.",
+      "url": "https://github.com/AzureAD/microsoft-authentication-library-for-js"
+    },
+    {
+      "name": "@azure/msal-node",
+      "version": "7.2.1",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2020 Microsoft",
+      "url": "https://github.com/AzureAD/microsoft-authentication-library-for-js"
+    },
+    {
+      "name": "@js-joda/core",
+      "version": "6.3.2",
+      "license": "BSD-3-Clause",
+      "copyright": "Copyright (c) 2016, Philipp Thürwächter & Pattrick Hüper",
+      "url": "https://js-joda.github.io/js-joda"
+    },
+    {
+      "name": "@typespec/ts-http-runtime",
+      "version": "0.3.10",
+      "license": "MIT",
+      "copyright": "Copyright (c) Microsoft Corporation.",
+      "url": "https://github.com/Azure/azure-sdk-for-js/tree/main/sdk/core/ts-http-runtime/README.md"
+    },
+    {
+      "name": "abort-controller",
+      "version": "3.0.0",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2017 Toru Nagashima",
+      "url": "https://github.com/mysticatea/abort-controller"
+    },
+    {
+      "name": "agent-base",
+      "version": "9.0.0",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2013 Nathan Rajlich <nathan@tootallnate.net>",
+      "url": "https://github.com/TooTallNate/proxy-agents"
+    },
+    {
+      "name": "aws-ssl-profiles",
+      "version": "1.1.2",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2024 Andrey Sidorov, Douglas Wilson, Weslley Araújo and contributors.",
+      "url": "https://github.com/mysqljs/aws-ssl-profiles"
+    },
+    {
+      "name": "base64-js",
+      "version": "1.5.1",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2014 Jameson Little",
+      "url": "https://github.com/beatgammit/base64-js"
+    },
+    {
+      "name": "bl",
+      "version": "6.1.6",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2013-2019 bl contributors",
+      "url": "https://github.com/rvagg/bl"
+    },
+    {
+      "name": "buffer",
+      "version": "6.0.3",
+      "license": "MIT",
+      "copyright": "Copyright (c) Feross Aboukhadijeh, and other contributors.",
+      "url": "https://github.com/feross/buffer"
+    },
+    {
+      "name": "buffer-equal-constant-time",
+      "version": "1.0.1",
+      "license": "BSD-3-Clause",
+      "copyright": "Copyright (c) 2013, GoInstant Inc., a salesforce.com company",
+      "url": "git@github.com:goinstant/buffer-equal-constant-time"
+    },
+    {
+      "name": "bundle-name",
+      "version": "4.1.1",
+      "license": "MIT",
+      "copyright": "Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)",
+      "url": "https://github.com/sindresorhus/bundle-name"
+    },
+    {
+      "name": "debug",
+      "version": "4.4.3",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2014-2017 TJ Holowaychuk <tj@vision-media.ca>",
+      "url": "https://github.com/debug-js/debug"
+    },
+    {
+      "name": "default-browser",
+      "version": "5.5.1",
+      "license": "MIT",
+      "copyright": "Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)",
+      "url": "https://github.com/sindresorhus/default-browser"
+    },
+    {
+      "name": "default-browser-id",
+      "version": "5.0.1",
+      "license": "MIT",
+      "copyright": "Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)",
+      "url": "https://github.com/sindresorhus/default-browser-id"
+    },
+    {
+      "name": "define-lazy-prop",
+      "version": "3.0.0",
+      "license": "MIT",
+      "copyright": "Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)",
+      "url": "https://github.com/sindresorhus/define-lazy-prop"
+    },
+    {
+      "name": "ecdsa-sig-formatter",
+      "version": "1.0.11",
+      "license": "Apache-2.0",
+      "copyright": "Copyright 2015 D2L Corporation",
+      "url": "https://github.com/Brightspace/node-ecdsa-sig-formatter"
+    },
+    {
+      "name": "event-target-shim",
+      "version": "5.0.1",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2015 Toru Nagashima",
+      "url": "https://github.com/mysticatea/event-target-shim"
+    },
+    {
+      "name": "events",
+      "version": "3.3.0",
+      "license": "MIT",
+      "copyright": "Copyright Joyent, Inc. and other Node contributors.",
+      "url": "https://github.com/Gozala/events"
+    },
+    {
+      "name": "generate-function",
+      "version": "2.3.1",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2014 Mathias Buus",
+      "url": "https://github.com/mafintosh/generate-function"
+    },
+    {
+      "name": "http-proxy-agent",
+      "version": "9.1.0",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2013 Nathan Rajlich <nathan@tootallnate.net>",
+      "url": "https://github.com/TooTallNate/proxy-agents"
+    },
+    {
+      "name": "https-proxy-agent",
+      "version": "9.1.0",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2013 Nathan Rajlich <nathan@tootallnate.net>",
+      "url": "https://github.com/TooTallNate/proxy-agents"
+    },
+    {
+      "name": "iconv-lite",
+      "version": "0.7.3",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2011 Alexander Shtuchkin",
+      "url": "https://github.com/pillarjs/iconv-lite"
+    },
+    {
+      "name": "ieee754",
+      "version": "1.2.1",
+      "license": "BSD-3-Clause",
+      "copyright": "Copyright 2008 Fair Oaks Labs, Inc.",
+      "url": "https://github.com/feross/ieee754"
+    },
+    {
+      "name": "inherits",
+      "version": "2.0.4",
+      "license": "ISC",
+      "copyright": "Copyright (c) Isaac Z. Schlueter",
+      "url": "https://github.com/isaacs/inherits"
+    },
+    {
+      "name": "is-docker",
+      "version": "3.0.0",
+      "license": "MIT",
+      "copyright": "Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)",
+      "url": "https://github.com/sindresorhus/is-docker"
+    },
+    {
+      "name": "is-in-ssh",
+      "version": "1.0.0",
+      "license": "MIT",
+      "copyright": "Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)",
+      "url": "https://github.com/sindresorhus/is-in-ssh"
+    },
+    {
+      "name": "is-inside-container",
+      "version": "1.0.0",
+      "license": "MIT",
+      "copyright": "Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)",
+      "url": "https://github.com/sindresorhus/is-inside-container"
+    },
+    {
+      "name": "is-property",
+      "version": "1.0.2",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2013 Mikola Lysenko",
+      "url": "https://github.com/mikolalysenko/is-property"
+    },
+    {
+      "name": "is-wsl",
+      "version": "3.1.1",
+      "license": "MIT",
+      "copyright": "Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)",
+      "url": "https://github.com/sindresorhus/is-wsl"
+    },
+    {
+      "name": "js-md4",
+      "version": "0.3.2",
+      "license": "MIT",
+      "copyright": "Copyright 2015-2017 Yi-Cyuan Chen",
+      "url": "https://github.com/emn178/js-md4"
+    },
+    {
+      "name": "jsonwebtoken",
+      "version": "9.0.3",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2015 Auth0, Inc. <support@auth0.com> (http://auth0.com)",
+      "url": "https://github.com/auth0/node-jsonwebtoken"
+    },
+    {
+      "name": "jwa",
+      "version": "2.0.1",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2013 Brian J. Brennan",
+      "url": "https://github.com/brianloveswords/node-jwa"
+    },
+    {
+      "name": "jws",
+      "version": "4.0.1",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2013 Brian J. Brennan",
+      "url": "https://github.com/brianloveswords/node-jws"
+    },
+    {
+      "name": "lodash.includes",
+      "version": "4.3.0",
+      "license": "MIT",
+      "copyright": "Copyright jQuery Foundation and other contributors <https://jquery.org/>",
+      "url": "https://lodash.com/"
+    },
+    {
+      "name": "lodash.isboolean",
+      "version": "3.0.3",
+      "license": "MIT",
+      "copyright": "Copyright 2012-2016 The Dojo Foundation <http://dojofoundation.org/>",
+      "url": "https://lodash.com/"
+    },
+    {
+      "name": "lodash.isinteger",
+      "version": "4.0.4",
+      "license": "MIT",
+      "copyright": "Copyright jQuery Foundation and other contributors <https://jquery.org/>",
+      "url": "https://lodash.com/"
+    },
+    {
+      "name": "lodash.isnumber",
+      "version": "3.0.3",
+      "license": "MIT",
+      "copyright": "Copyright 2012-2016 The Dojo Foundation <http://dojofoundation.org/>",
+      "url": "https://lodash.com/"
+    },
+    {
+      "name": "lodash.isplainobject",
+      "version": "4.0.6",
+      "license": "MIT",
+      "copyright": "Copyright jQuery Foundation and other contributors <https://jquery.org/>",
+      "url": "https://lodash.com/"
+    },
+    {
+      "name": "lodash.isstring",
+      "version": "4.0.1",
+      "license": "MIT",
+      "copyright": "Copyright 2012-2016 The Dojo Foundation <http://dojofoundation.org/>",
+      "url": "https://lodash.com/"
+    },
+    {
+      "name": "lodash.once",
+      "version": "4.1.1",
+      "license": "MIT",
+      "copyright": "Copyright jQuery Foundation and other contributors <https://jquery.org/>",
+      "url": "https://lodash.com/"
+    },
+    {
+      "name": "long",
+      "version": "5.3.2",
+      "license": "Apache-2.0",
+      "copyright": "© Daniel Wirtz",
+      "url": "https://github.com/dcodeIO/long.js"
+    },
+    {
+      "name": "lru.min",
+      "version": "1.1.5",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2024-current Weslley Araújo (@wellwelwel)",
+      "url": "https://github.com/wellwelwel/lru.min"
+    },
+    {
+      "name": "ms",
+      "version": "2.1.3",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2020 Vercel, Inc.",
+      "url": "https://github.com/vercel/ms"
+    },
+    {
+      "name": "mysql2",
+      "version": "3.24.6",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2016 Andrey Sidorov (sidorares@yandex.ru) and contributors",
+      "url": "https://sidorares.github.io/node-mysql2/docs"
+    },
+    {
+      "name": "named-placeholders",
+      "version": "1.1.6",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2014 Andrey Sidorov",
+      "url": "https://github.com/mysqljs/named-placeholders"
+    },
+    {
+      "name": "native-duplexpair",
+      "version": "1.0.0",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2017 Anna Henningsen",
+      "url": "https://github.com/tediousjs/native-duplexpair"
+    },
+    {
+      "name": "open",
+      "version": "11.0.4",
+      "license": "MIT",
+      "copyright": "Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)",
+      "url": "https://github.com/sindresorhus/open"
+    },
+    {
+      "name": "oracledb",
+      "version": "26.0.0",
+      "license": "(Apache-2.0 OR UPL-1.0)",
+      "copyright": "Copyright (c) 2015, 2026, Oracle and/or its affiliates.",
+      "url": "https://oracle.github.io/node-oracledb/"
+    },
+    {
+      "name": "pg",
+      "version": "8.23.1",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2010 - 2021 Brian Carlson",
+      "url": "https://github.com/brianc/node-postgres"
+    },
+    {
+      "name": "pg-cloudflare",
+      "version": "1.4.1",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2010 - 2021 Brian Carlson",
+      "url": "https://github.com/brianc/node-postgres"
+    },
+    {
+      "name": "pg-connection-string",
+      "version": "2.14.1",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2014 Iced Development",
+      "url": "https://github.com/brianc/node-postgres/tree/master/packages/pg-connection-string"
+    },
+    {
+      "name": "pg-int8",
+      "version": "1.0.1",
+      "license": "ISC",
+      "copyright": "Copyright © 2017, Charmander <~@charmander.me>",
+      "url": "https://github.com/charmander/pg-int8"
+    },
+    {
+      "name": "pg-pool",
+      "version": "3.14.0",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2017 Brian M. Carlson",
+      "url": "https://github.com/brianc/node-postgres/tree/master/packages/pg-pool"
+    },
+    {
+      "name": "pg-protocol",
+      "version": "1.16.1",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2010 - 2021 Brian Carlson",
+      "url": "https://github.com/brianc/node-postgres"
+    },
+    {
+      "name": "pg-types",
+      "version": "2.2.0",
+      "license": "MIT",
+      "copyright": "© Brian M. Carlson",
+      "url": "https://github.com/brianc/node-pg-types"
+    },
+    {
+      "name": "pgpass",
+      "version": "1.0.5",
+      "license": "MIT",
+      "copyright": "© Hannes Hörl",
+      "url": "https://github.com/hoegaarden/pgpass"
+    },
+    {
+      "name": "postgres-array",
+      "version": "2.0.0",
+      "license": "MIT",
+      "copyright": "Copyright (c) Ben Drucker <bvdrucker@gmail.com> (bendrucker.me)",
+      "url": "https://github.com/bendrucker/postgres-array"
+    },
+    {
+      "name": "postgres-bytea",
+      "version": "1.0.1",
+      "license": "MIT",
+      "copyright": "Copyright (c) Ben Drucker <bvdrucker@gmail.com> (bendrucker.me)",
+      "url": "https://github.com/bendrucker/postgres-bytea"
+    },
+    {
+      "name": "postgres-date",
+      "version": "1.0.7",
+      "license": "MIT",
+      "copyright": "Copyright (c) Ben Drucker <bvdrucker@gmail.com> (bendrucker.me)",
+      "url": "https://github.com/bendrucker/postgres-date"
+    },
+    {
+      "name": "postgres-interval",
+      "version": "1.2.0",
+      "license": "MIT",
+      "copyright": "Copyright (c) Ben Drucker <bvdrucker@gmail.com> (bendrucker.me)",
+      "url": "https://github.com/bendrucker/postgres-interval"
+    },
+    {
+      "name": "powershell-utils",
+      "version": "0.2.1",
+      "license": "MIT",
+      "copyright": "Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)",
+      "url": "https://github.com/sindresorhus/powershell-utils"
+    },
+    {
+      "name": "process",
+      "version": "0.11.10",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2013 Roman Shtylman <shtylman@gmail.com>",
+      "url": "https://github.com/shtylman/node-process"
+    },
+    {
+      "name": "proxy-agent-negotiate",
+      "version": "1.1.0",
+      "license": "MIT",
+      "copyright": "© Nathan Rajlich",
+      "url": "https://github.com/TooTallNate/proxy-agents"
+    },
+    {
+      "name": "readable-stream",
+      "version": "4.8.0",
+      "license": "MIT",
+      "copyright": "Copyright Node.js contributors. All rights reserved.",
+      "url": "https://github.com/nodejs/readable-stream"
+    },
+    {
+      "name": "run-applescript",
+      "version": "7.1.0",
+      "license": "MIT",
+      "copyright": "Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)",
+      "url": "https://github.com/sindresorhus/run-applescript"
+    },
+    {
+      "name": "safe-buffer",
+      "version": "5.2.1",
+      "license": "MIT",
+      "copyright": "Copyright (c) Feross Aboukhadijeh",
+      "url": "https://github.com/feross/safe-buffer"
+    },
+    {
+      "name": "safer-buffer",
+      "version": "2.1.2",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2018 Nikita Skovoroda <chalkerx@gmail.com>",
+      "url": "https://github.com/ChALkeR/safer-buffer"
+    },
+    {
+      "name": "semver",
+      "version": "7.8.6",
+      "license": "ISC",
+      "copyright": "Copyright (c) Isaac Z. Schlueter and Contributors",
+      "url": "https://github.com/npm/node-semver"
+    },
+    {
+      "name": "split2",
+      "version": "4.2.0",
+      "license": "ISC",
+      "copyright": "Copyright (c) 2014-2018, Matteo Collina <hello@matteocollina.com>",
+      "url": "https://github.com/mcollina/split2"
+    },
+    {
+      "name": "sql-escaper",
+      "version": "1.5.2",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2026 Weslley Araújo, Andrey Sidorov, Douglas Wilson, and contributors.",
+      "url": "https://github.com/mysqljs/sql-escaper"
+    },
+    {
+      "name": "sql.js",
+      "version": "1.16.0",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2017 sql.js authors (see AUTHORS)",
+      "url": "https://github.com/sql-js/sql.js"
+    },
+    {
+      "name": "string_decoder",
+      "version": "1.3.0",
+      "license": "MIT",
+      "copyright": "Copyright Node.js contributors. All rights reserved.",
+      "url": "https://github.com/nodejs/string_decoder"
+    },
+    {
+      "name": "tedious",
+      "version": "20.3.8",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2010-2026 Mike D Pilsbury",
+      "url": "https://github.com/tediousjs/tedious"
+    },
+    {
+      "name": "tslib",
+      "version": "2.9.1",
+      "license": "0BSD",
+      "copyright": "Copyright (c) Microsoft Corporation.",
+      "url": "https://www.typescriptlang.org/"
+    },
+    {
+      "name": "wsl-utils",
+      "version": "1.0.1",
+      "license": "MIT",
+      "copyright": "Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)",
+      "url": "https://github.com/sindresorhus/wsl-utils"
+    },
+    {
+      "name": "xtend",
+      "version": "4.0.2",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2012-2014 Raynos.",
+      "url": "https://github.com/Raynos/xtend"
+    }
+  ]
+}

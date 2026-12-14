@@ -23,6 +23,7 @@
     "otherHint": "システムや他のアプリから起動されます",
     "window": "ウィンドウ",
     "background": "バックグラウンド",
+    "panel": "コントロールパネルのタブ",
     "permissions": "アクセス許可",
     "noPermissions": "アクセス許可なし",
     "noPermissionsHint": "このアプリは自身のデータと、このアプリで開いたファイルだけを使用します",
@@ -1136,7 +1137,8 @@
     "signature": "マニフェスト：署名が無効です",
     "tooLarge": "マニフェスト：大きすぎます",
     "entry.shape": "マニフェスト：エントリポイント {entry}：名前または構造が無効です",
-    "entry.kind": "マニフェスト：エントリポイント {entry}：kind は \"window\"、\"background\"、\"service\" のいずれかである必要があります",
+    "entry.kind": "マニフェスト：エントリポイント {entry}：kind は \"window\"、\"background\"、\"service\"、\"panel\" のいずれかである必要があります",
+    "entry.panelSystem": "マニフェスト：エントリポイント {entry}：panel を持てるのはシステムアプリだけです",
     "entry.file": "マニフェスト：エントリポイント {entry}：ファイルがパッケージにないか .js ではありません",
     "entry.label": "マニフェスト：エントリポイント {entry}：label が無効です",
     "entry.window": "マニフェスト：エントリポイント {entry}：ウィンドウのサイズが無効です",
@@ -1239,7 +1241,8 @@
     "moduleDep.reason": "module.json：dependencies：{key}：reason が無効です",
     "moduleDep.modulesOnly": "module.json：dependencies：モジュールはモジュールにのみ依存できます",
     "fileMissing": "ファイル {path} がありません",
-    "fileHash": "ファイル {path} がマニフェストのものと異なります（ハッシュ）"
+    "fileHash": "ファイル {path} がマニフェストのものと異なります（ハッシュ）",
+    "controlPanel": "マニフェスト：controlPanel が無効です（{ entry: 種類 \"panel\" のエントリポイント, admin?: true }）"
   },
   "kernel.modulePackage": {
     "badJson": "module.json が無効です",
@@ -1786,27 +1789,6 @@
     "reload.now": "今すぐ再読み込み",
     "reload.later": "後で"
   },
-  "logic": {
-    "asks": "{name}: コンソール {console} が何かを求めています",
-    "failed": "{name} が停止しました: {error}",
-    "consoleTitle": "コンソール {name}",
-    "consoleAll": "コンソール",
-    "noWindows": "{name} にはウィンドウがありません",
-    "notRunning": "{name} は実行されていません: Logic Studio で有効にしてください",
-    "gone": "プログラムが見つかりません",
-    "badApp": "Logic Studio で作られたアプリではないか、ファイルが足りません",
-    "consentTitle": "「{name}」を実行しますか？",
-    "consentText": "このアプリは Logic Studio で作られ、あなたの権限で実行されます。次のことができます：",
-    "consentFrom": "{path} から。作成者を信頼できる場合のみ実行してください。",
-    "capFiles": "ファイルの読み取りと変更",
-    "capNet": "インターネットへのリクエスト",
-    "capNotify": "通知の送信",
-    "capEvents": "lilOS へのイベントの送信",
-    "capHardware": "lilOS が動いているコンピューターのハードウェアを使う(シリアルポート、USB、Web カメラ、オーディオ…)",
-    "run": "実行",
-    "cancel": "キャンセル",
-    "appFailed": "{name} を起動できませんでした: {error}"
-  },
   "messageBox": {
     "ok": "OK",
     "cancel": "キャンセル",
@@ -2081,28 +2063,6 @@
     "status": "エラー {status}",
     "badModule": "無効なモジュール",
     "badPath": "無効なパス"
-  },
-  "sdk.logic": {
-    "noGrow": "これにはポートを追加できません",
-    "maxAdded": "追加できるポートは最大 {n} 個です",
-    "unknownBlock": "不明なブロック",
-    "onlyAdded": "削除できるのは追加したポートだけです",
-    "notSchema": "Logic Studio のスキーマ (.lsch) ではありません",
-    "notWindow": "Logic Studio のウィンドウ (.lsui) ではありません",
-    "notProject": "Logic Studio のプロジェクト (.lsproj) ではありません",
-    "intoContainer": "コンポーネントはコンテナの中にのみ置けます",
-    "unknownComponent": "不明なコンポーネント",
-    "mainConsole": "メインコンソールは削除できません",
-    "error": "Exception",
-    "missing": "パッケージがありません"
-  },
-  "sdk.logicConsole": {
-    "hint": "Enter で送信 · Esc で取り消し",
-    "answer": "回答",
-    "text": "テキスト",
-    "number": "数値",
-    "bool": "はい/いいえ",
-    "key": "キー"
   },
   "sdk.menuBar": {
     "bar": "メニュー バー",
@@ -2430,9 +2390,7 @@
     "moveDown": "下へ移動",
     "onDesk": "すでにデスクトップにあります",
     "showOnDesk": "デスクトップに表示",
-    "backOnDesk": "「{name}」がデスクトップに戻りました",
-    "projects": "プロジェクト",
-    "projectHint": "実行中の Logic Studio プロジェクト: そのメインウィンドウ"
+    "backOnDesk": "「{name}」がデスクトップに戻りました"
   },
   "system": {
     "unsaved": "変更は保存されていません：{error}。再試行しています…",

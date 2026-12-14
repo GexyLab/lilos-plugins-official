@@ -3,9 +3,9 @@
   "language": "fr",
   "name": "Français",
   "englishName": "French",
-  "version": "1.10.0",
+  "version": "1.11.0",
   "lilos": ">=1.35.0",
   "files": {
-    "strings.json": "sha256-KmhdZ08tCiKTYJVNl2rXFDHYAAyd4Wt/a8hOA5Qd5p4="
+    "strings.json": "sha256-3IFoazaHb/Sm2gCUdFH7qj9wEyxmwnk32D6qKcF7Udc="
   }
 }

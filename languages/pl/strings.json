@@ -23,6 +23,7 @@
     "otherHint": "Uruchamiany przez system i inne aplikacje",
     "window": "Okno",
     "background": "W tle",
+    "panel": "Karta Panelu sterowania",
     "permissions": "Uprawnienia",
     "noPermissions": "Brak uprawnień",
     "noPermissionsHint": "Aplikacja używa tylko własnych danych i plików, które w niej otwierasz",
@@ -1208,7 +1209,8 @@
     "signature": "Manifest: nieprawidłowy podpis",
     "tooLarge": "Manifest: za duży",
     "entry.shape": "Manifest: punkt wejścia {entry}: nieprawidłowa nazwa lub struktura",
-    "entry.kind": "Manifest: punkt wejścia {entry}: kind musi mieć wartość \"window\", \"background\" lub \"service\"",
+    "entry.kind": "Manifest: punkt wejścia {entry}: kind musi mieć wartość \"window\", \"background\", \"service\" lub \"panel\"",
+    "entry.panelSystem": "Manifest: punkt wejścia {entry}: tylko aplikacje systemowe mają panel",
     "entry.file": "Manifest: punkt wejścia {entry}: pliku nie ma w pakiecie lub nie jest to .js",
     "entry.label": "Manifest: punkt wejścia {entry}: nieprawidłowa etykieta",
     "entry.window": "Manifest: punkt wejścia {entry}: nieprawidłowy rozmiar okna",
@@ -1311,7 +1313,8 @@
     "moduleDep.reason": "module.json: dependencies: {key}: nieprawidłowe reason",
     "moduleDep.modulesOnly": "module.json: dependencies: moduł zależy tylko od modułów",
     "fileMissing": "Brak pliku {path}",
-    "fileHash": "Plik {path} różni się od tego w manifeście (skrót)"
+    "fileHash": "Plik {path} różni się od tego w manifeście (skrót)",
+    "controlPanel": "Manifest: nieprawidłowy controlPanel ({ entry: punkt wejścia rodzaju \"panel\", admin?: true })"
   },
   "kernel.modulePackage": {
     "badJson": "Nieprawidłowy module.json",
@@ -1900,27 +1903,6 @@
     "reload.now": "Odśwież teraz",
     "reload.later": "Później"
   },
-  "logic": {
-    "asks": "{name}: konsola {console} o coś pyta",
-    "failed": "{name} zatrzymał się: {error}",
-    "consoleTitle": "Konsola {name}",
-    "consoleAll": "Konsola",
-    "noWindows": "{name} nie ma okien",
-    "notRunning": "{name} nie jest uruchomiony: włącz go w Logic Studio",
-    "gone": "Programu już nie ma",
-    "badApp": "To nie jest aplikacja utworzona w Logic Studio albo brakuje jej plików",
-    "consentTitle": "Uruchomić «{name}»?",
-    "consentText": "Ta aplikacja została utworzona w Logic Studio i działa w Twoim imieniu. Może:",
-    "consentFrom": "Z {path}. Uruchamiaj ją tylko wtedy, gdy ufasz jej autorowi.",
-    "capFiles": "odczytywać i zmieniać Twoje pliki",
-    "capNet": "wysyłać żądania w internecie",
-    "capNotify": "wysyłać Ci powiadomienia",
-    "capEvents": "wysyłać zdarzenia do Twojego lilOS",
-    "capHardware": "używać sprzętu komputera, na którym działa lilOS (porty szeregowe, USB, kamera, dźwięk…)",
-    "run": "Uruchom",
-    "cancel": "Anuluj",
-    "appFailed": "{name} nie uruchomił się: {error}"
-  },
   "messageBox": {
     "ok": "OK",
     "cancel": "Anuluj",
@@ -2207,28 +2189,6 @@
     "status": "Błąd {status}",
     "badModule": "Nieprawidłowy moduł",
     "badPath": "Nieprawidłowa ścieżka"
-  },
-  "sdk.logic": {
-    "noGrow": "Tu nie można dodawać portów",
-    "maxAdded": "Najwyżej {n} dodanych portów",
-    "unknownBlock": "Nieznany blok",
-    "onlyAdded": "Można usunąć tylko dodane porty",
-    "notSchema": "To nie jest schemat Logic Studio (.lsch)",
-    "notWindow": "To nie jest okno Logic Studio (.lsui)",
-    "notProject": "To nie jest projekt Logic Studio (.lsproj)",
-    "intoContainer": "Komponenty trafiają tylko do kontenera",
-    "unknownComponent": "Nieznany komponent",
-    "mainConsole": "Konsoli głównej nie można usunąć",
-    "error": "Exception",
-    "missing": "Brakuje pakietu"
-  },
-  "sdk.logicConsole": {
-    "hint": "Enter wysyła · Esc anuluje",
-    "answer": "Odpowiedź",
-    "text": "tekst",
-    "number": "liczba",
-    "bool": "tak/nie",
-    "key": "klawisz"
   },
   "sdk.menuBar": {
     "bar": "Pasek menu",
@@ -2592,9 +2552,7 @@
     "moveDown": "Przenieś w dół",
     "onDesk": "Już jest na pulpicie",
     "showOnDesk": "Pokaż na pulpicie",
-    "backOnDesk": "„{name}” wrócił na pulpit",
-    "projects": "Projekty",
-    "projectHint": "Uruchomiony projekt Logic Studio: jego okno główne"
+    "backOnDesk": "„{name}” wrócił na pulpit"
   },
   "system": {
     "unsaved": "Nie zapisano zmian: {error}. Ponawianie…",

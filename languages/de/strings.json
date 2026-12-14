@@ -23,6 +23,7 @@
     "otherHint": "Wird vom System und von anderen Apps gestartet",
     "window": "Fenster",
     "background": "Im Hintergrund",
+    "panel": "Registerkarte der Systemsteuerung",
     "permissions": "Berechtigungen",
     "noPermissions": "Keine Berechtigungen",
     "noPermissionsHint": "Die App verwendet nur ihre eigenen Daten und die Dateien, die Sie mit ihr öffnen",
@@ -1160,7 +1161,8 @@
     "signature": "Manifest: ungültige Signatur",
     "tooLarge": "Manifest: zu groß",
     "entry.shape": "Manifest: Einstiegspunkt {entry}: Name oder Form ungültig",
-    "entry.kind": "Manifest: Einstiegspunkt {entry}: kind muss \"window\", \"background\" oder \"service\" sein",
+    "entry.kind": "Manifest: Einstiegspunkt {entry}: kind muss \"window\", \"background\", \"service\" oder \"panel\" sein",
+    "entry.panelSystem": "Manifest: Einstiegspunkt {entry}: nur System-Apps haben ein Panel",
     "entry.file": "Manifest: Einstiegspunkt {entry}: Datei nicht im Paket oder nicht .js",
     "entry.label": "Manifest: Einstiegspunkt {entry}: ungültige Bezeichnung",
     "entry.window": "Manifest: Einstiegspunkt {entry}: ungültige Fenstergröße",
@@ -1263,7 +1265,8 @@
     "moduleDep.reason": "module.json: dependencies: {key}: ungültiges reason",
     "moduleDep.modulesOnly": "module.json: dependencies: Ein Modul hängt nur von Modulen ab",
     "fileMissing": "Datei {path} fehlt",
-    "fileHash": "Die Datei {path} weicht von der im Manifest ab (Hash)"
+    "fileHash": "Die Datei {path} weicht von der im Manifest ab (Hash)",
+    "controlPanel": "Manifest: controlPanel ungültig ({ entry: ein Einstiegspunkt der Art \"panel\", admin?: true })"
   },
   "kernel.modulePackage": {
     "badJson": "module.json ungültig",
@@ -1824,27 +1827,6 @@
     "reload.now": "Jetzt neu laden",
     "reload.later": "Später"
   },
-  "logic": {
-    "asks": "{name}: Die Konsole {console} fragt etwas",
-    "failed": "{name} wurde angehalten: {error}",
-    "consoleTitle": "Konsole {name}",
-    "consoleAll": "Konsole",
-    "noWindows": "{name} hat keine Fenster",
-    "notRunning": "{name} läuft nicht: In Logic Studio aktivieren",
-    "gone": "Das Programm ist nicht mehr da",
-    "badApp": "Das ist keine mit Logic Studio erstellte App, oder ihre Dateien fehlen",
-    "consentTitle": "„{name}“ ausführen?",
-    "consentText": "Diese App wurde mit Logic Studio erstellt und läuft unter deinem Namen. Sie kann:",
-    "consentFrom": "Von {path}. Führe sie nur aus, wenn du der Person vertraust, die sie erstellt hat.",
-    "capFiles": "deine Dateien lesen und ändern",
-    "capNet": "Anfragen im Internet senden",
-    "capNotify": "dir Benachrichtigungen senden",
-    "capEvents": "Ereignisse an dein lilOS senden",
-    "capHardware": "die Hardware des Computers nutzen, auf dem lilOS läuft (serielle Ports, USB, Webcam, Audio…)",
-    "run": "Ausführen",
-    "cancel": "Abbrechen",
-    "appFailed": "{name} wurde nicht gestartet: {error}"
-  },
   "messageBox": {
     "ok": "OK",
     "cancel": "Abbrechen",
@@ -2123,28 +2105,6 @@
     "status": "Fehler {status}",
     "badModule": "Ungültiges Modul",
     "badPath": "Ungültiger Pfad"
-  },
-  "sdk.logic": {
-    "noGrow": "Hier können keine Anschlüsse hinzugefügt werden",
-    "maxAdded": "Höchstens {n} hinzugefügte Anschlüsse",
-    "unknownBlock": "Unbekannter Block",
-    "onlyAdded": "Nur hinzugefügte Anschlüsse können entfernt werden",
-    "notSchema": "Das ist kein Logic-Studio-Schema (.lsch)",
-    "notWindow": "Das ist kein Logic-Studio-Fenster (.lsui)",
-    "notProject": "Das ist kein Logic-Studio-Projekt (.lsproj)",
-    "intoContainer": "Komponenten gehören nur in einen Container",
-    "unknownComponent": "Unbekannte Komponente",
-    "mainConsole": "Die Hauptkonsole kann nicht entfernt werden",
-    "error": "Exception",
-    "missing": "Das Paket fehlt"
-  },
-  "sdk.logicConsole": {
-    "hint": "Eingabe sendet · Esc bricht ab",
-    "answer": "Antwort",
-    "text": "Text",
-    "number": "Zahl",
-    "bool": "Ja/Nein",
-    "key": "eine Taste"
   },
   "sdk.menuBar": {
     "bar": "Menüleiste",
@@ -2484,9 +2444,7 @@
     "moveDown": "Nach unten",
     "onDesk": "Bereits auf dem Schreibtisch",
     "showOnDesk": "Auf dem Schreibtisch anzeigen",
-    "backOnDesk": "„{name}“ ist wieder auf dem Schreibtisch",
-    "projects": "Projekte",
-    "projectHint": "Ein laufendes Logic-Studio-Projekt: sein Hauptfenster"
+    "backOnDesk": "„{name}“ ist wieder auf dem Schreibtisch"
   },
   "system": {
     "unsaved": "Änderungen nicht gespeichert: {error}. Neuer Versuch…",

@@ -23,6 +23,7 @@
     "otherHint": "Εκκινείται από το σύστημα και από άλλες εφαρμογές",
     "window": "Παράθυρο",
     "background": "Στο παρασκήνιο",
+    "panel": "Καρτέλα του Πίνακα Ελέγχου",
     "permissions": "Δικαιώματα",
     "noPermissions": "Κανένα δικαίωμα",
     "noPermissionsHint": "Η εφαρμογή χρησιμοποιεί μόνο τα δικά της δεδομένα και τα αρχεία που ανοίγετε με αυτήν",
@@ -1160,7 +1161,8 @@
     "signature": "Manifest: μη έγκυρη υπογραφή",
     "tooLarge": "Manifest: πολύ μεγάλο",
     "entry.shape": "Manifest: σημείο εισόδου {entry}: μη έγκυρο όνομα ή μορφή",
-    "entry.kind": "Manifest: σημείο εισόδου {entry}: το kind πρέπει να είναι \"window\", \"background\" ή \"service\"",
+    "entry.kind": "Manifest: σημείο εισόδου {entry}: το kind πρέπει να είναι \"window\", \"background\", \"service\" ή \"panel\"",
+    "entry.panelSystem": "Manifest: σημείο εισόδου {entry}: μόνο οι εφαρμογές συστήματος έχουν panel",
     "entry.file": "Manifest: σημείο εισόδου {entry}: το αρχείο δεν είναι στο πακέτο ή δεν είναι .js",
     "entry.label": "Manifest: σημείο εισόδου {entry}: μη έγκυρη ετικέτα",
     "entry.window": "Manifest: σημείο εισόδου {entry}: μη έγκυρο μέγεθος παραθύρου",
@@ -1263,7 +1265,8 @@
     "moduleDep.reason": "module.json: dependencies: {key}: μη έγκυρο reason",
     "moduleDep.modulesOnly": "module.json: dependencies: μια λειτουργική μονάδα εξαρτάται μόνο από λειτουργικές μονάδες",
     "fileMissing": "Λείπει το αρχείο {path}",
-    "fileHash": "Το αρχείο {path} διαφέρει από αυτό του manifest (hash)"
+    "fileHash": "Το αρχείο {path} διαφέρει από αυτό του manifest (hash)",
+    "controlPanel": "Manifest: μη έγκυρο controlPanel ({ entry: σημείο εισόδου τύπου \"panel\", admin?: true })"
   },
   "kernel.modulePackage": {
     "badJson": "Μη έγκυρο module.json",
@@ -1824,27 +1827,6 @@
     "reload.now": "Επαναφόρτωση τώρα",
     "reload.later": "Αργότερα"
   },
-  "logic": {
-    "asks": "{name}: η κονσόλα {console} ζητά κάτι",
-    "failed": "Το {name} σταμάτησε: {error}",
-    "consoleTitle": "Κονσόλα {name}",
-    "consoleAll": "Κονσόλα",
-    "noWindows": "Το {name} δεν έχει παράθυρα",
-    "notRunning": "Το {name} δεν εκτελείται: ενεργοποίησέ το στο Logic Studio",
-    "gone": "Το πρόγραμμα δεν υπάρχει πια",
-    "badApp": "Αυτό δεν είναι εφαρμογή του Logic Studio ή λείπουν τα αρχεία της",
-    "consentTitle": "Εκτέλεση του «{name}»;",
-    "consentText": "Αυτή η εφαρμογή δημιουργήθηκε με το Logic Studio και εκτελείται στο όνομά σας. Μπορεί:",
-    "consentFrom": "Από {path}. Εκτελέστε την μόνο αν εμπιστεύεστε όποιον την δημιούργησε.",
-    "capFiles": "να διαβάζει και να αλλάζει τα αρχεία σας",
-    "capNet": "να κάνει αιτήματα στο διαδίκτυο",
-    "capNotify": "να σας στέλνει ειδοποιήσεις",
-    "capEvents": "να στέλνει συμβάντα στο lilOS σας",
-    "capHardware": "να χρησιμοποιεί το υλικό του υπολογιστή όπου τρέχει το lilOS (σειριακές θύρες, USB, κάμερα, ήχος…)",
-    "run": "Εκτέλεση",
-    "cancel": "Ακύρωση",
-    "appFailed": "Το {name} δεν ξεκίνησε: {error}"
-  },
   "messageBox": {
     "ok": "OK",
     "cancel": "Ακύρωση",
@@ -2123,28 +2105,6 @@
     "status": "Σφάλμα {status}",
     "badModule": "Μη έγκυρη λειτουργική μονάδα",
     "badPath": "Μη έγκυρη διαδρομή"
-  },
-  "sdk.logic": {
-    "noGrow": "Εδώ δεν επιτρέπεται η προσθήκη θυρών",
-    "maxAdded": "Το πολύ {n} προστιθέμενες θύρες",
-    "unknownBlock": "Άγνωστο μπλοκ",
-    "onlyAdded": "Μπορούν να αφαιρεθούν μόνο οι θύρες που προστέθηκαν",
-    "notSchema": "Αυτό δεν είναι σχέδιο του Logic Studio (.lsch)",
-    "notWindow": "Αυτό δεν είναι παράθυρο του Logic Studio (.lsui)",
-    "notProject": "Αυτό δεν είναι έργο του Logic Studio (.lsproj)",
-    "intoContainer": "Τα στοιχεία μπαίνουν μόνο μέσα σε κοντέινερ",
-    "unknownComponent": "Άγνωστο στοιχείο",
-    "mainConsole": "Η κύρια κονσόλα δεν μπορεί να αφαιρεθεί",
-    "error": "Exception",
-    "missing": "Το πακέτο λείπει"
-  },
-  "sdk.logicConsole": {
-    "hint": "Enter στέλνει · Esc ακυρώνει",
-    "answer": "Απάντηση",
-    "text": "κείμενο",
-    "number": "αριθμός",
-    "bool": "ναι/όχι",
-    "key": "ένα πλήκτρο"
   },
   "sdk.menuBar": {
     "bar": "Γραμμή μενού",
@@ -2484,9 +2444,7 @@
     "moveDown": "Μετακίνηση κάτω",
     "onDesk": "Βρίσκεται ήδη στην επιφάνεια εργασίας",
     "showOnDesk": "Εμφάνιση στην επιφάνεια εργασίας",
-    "backOnDesk": "Το «{name}» επέστρεψε στην επιφάνεια εργασίας",
-    "projects": "Έργα",
-    "projectHint": "Ένα έργο Logic Studio που εκτελείται: το κύριο παράθυρό του"
+    "backOnDesk": "Το «{name}» επέστρεψε στην επιφάνεια εργασίας"
   },
   "system": {
     "unsaved": "Οι αλλαγές δεν αποθηκεύτηκαν: {error}. Νέα προσπάθεια…",

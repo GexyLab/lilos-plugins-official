@@ -23,6 +23,7 @@
     "otherHint": "يشغّلها النظام والتطبيقات الأخرى",
     "window": "نافذة",
     "background": "في الخلفية",
+    "panel": "علامة تبويب في لوحة التحكم",
     "permissions": "الأذونات",
     "noPermissions": "لا توجد أذونات",
     "noPermissionsHint": "يستخدم التطبيق بياناته فقط والملفات التي تفتحها به",
@@ -1236,7 +1237,8 @@
     "signature": "البيان: توقيع غير صالح",
     "tooLarge": "البيان: كبير جدًا",
     "entry.shape": "البيان: نقطة الدخول {entry}: الاسم أو الشكل غير صالح",
-    "entry.kind": "البيان: نقطة الدخول {entry}: يجب أن تكون قيمة kind \"window\" أو \"background\" أو \"service\"",
+    "entry.kind": "البيان: نقطة الدخول {entry}: يجب أن تكون قيمة kind \"window\" أو \"background\" أو \"service\" أو \"panel\"",
+    "entry.panelSystem": "البيان: نقطة الدخول {entry}: لوحة فقط لتطبيقات النظام",
     "entry.file": "البيان: نقطة الدخول {entry}: الملف ليس في الحزمة أو ليس .js",
     "entry.label": "البيان: نقطة الدخول {entry}: التسمية غير صالحة",
     "entry.window": "البيان: نقطة الدخول {entry}: حجم النافذة غير صالح",
@@ -1339,7 +1341,8 @@
     "moduleDep.reason": "module.json: dependencies: {key}: قيمة reason غير صالحة",
     "moduleDep.modulesOnly": "module.json: dependencies: الوحدة تعتمد على وحدات فقط",
     "fileMissing": "الملف {path} مفقود",
-    "fileHash": "الملف {path} يختلف عن الملف الموجود في البيان (hash)"
+    "fileHash": "الملف {path} يختلف عن الملف الموجود في البيان (hash)",
+    "controlPanel": "البيان: controlPanel غير صالح ({ entry: نقطة دخول من النوع \"panel\"، admin?: true })"
   },
   "kernel.modulePackage": {
     "badJson": "module.json غير صالح",
@@ -1956,27 +1959,6 @@
     "reload.now": "إعادة التحميل الآن",
     "reload.later": "لاحقًا"
   },
-  "logic": {
-    "asks": "{name}: وحدة التحكم {console} تطلب شيئًا",
-    "failed": "توقف {name}: {error}",
-    "consoleTitle": "وحدة التحكم {name}",
-    "consoleAll": "وحدة التحكم",
-    "noWindows": "{name} ليس له نوافذ",
-    "notRunning": "{name} غير قيد التشغيل: فعّله في Logic Studio",
-    "gone": "البرنامج لم يعد موجودًا",
-    "badApp": "هذا ليس تطبيقًا أنشأه Logic Studio، أو ملفاته مفقودة",
-    "consentTitle": "تشغيل «{name}»؟",
-    "consentText": "أُنشئ هذا التطبيق باستخدام Logic Studio ويعمل باسمك. يمكنه:",
-    "consentFrom": "من {path}. لا تشغّله إلا إذا كنت تثق بمن أنشأه.",
-    "capFiles": "قراءة ملفاتك وتغييرها",
-    "capNet": "إرسال طلبات عبر الإنترنت",
-    "capNotify": "إرسال إشعارات إليك",
-    "capEvents": "إرسال أحداث إلى lilOS لديك",
-    "capHardware": "استخدام عتاد الحاسوب الذي يشغّل lilOS (المنافذ التسلسلية، USB، الكاميرا، الصوت…)",
-    "run": "تشغيل",
-    "cancel": "إلغاء",
-    "appFailed": "لم يبدأ {name}: {error}"
-  },
   "messageBox": {
     "ok": "موافق",
     "cancel": "إلغاء",
@@ -2271,28 +2253,6 @@
     "status": "خطأ {status}",
     "badModule": "وحدة غير صالحة",
     "badPath": "مسار غير صالح"
-  },
-  "sdk.logic": {
-    "noGrow": "هذا لا يسمح بإضافة منافذ",
-    "maxAdded": "{n} منافذ مضافة كحد أقصى",
-    "unknownBlock": "كتلة غير معروفة",
-    "onlyAdded": "يمكن إزالة المنافذ المضافة فقط",
-    "notSchema": "هذا ليس مخططًا من Logic Studio (.lsch)",
-    "notWindow": "هذه ليست نافذة من Logic Studio (.lsui)",
-    "notProject": "هذا ليس مشروعًا من Logic Studio (.lsproj)",
-    "intoContainer": "تُوضع المكوّنات داخل حاوية فقط",
-    "unknownComponent": "مكوّن غير معروف",
-    "mainConsole": "لا يمكن إزالة وحدة التحكم الرئيسية",
-    "error": "Exception",
-    "missing": "الحزمة مفقودة"
-  },
-  "sdk.logicConsole": {
-    "hint": "Enter يرسل · Esc يلغي",
-    "answer": "إجابة",
-    "text": "نص",
-    "number": "رقم",
-    "bool": "نعم/لا",
-    "key": "مفتاح"
   },
   "sdk.menuBar": {
     "bar": "شريط القوائم",
@@ -2680,9 +2640,7 @@
     "moveDown": "نقل لأسفل",
     "onDesk": "موجود بالفعل على سطح المكتب",
     "showOnDesk": "إظهار على سطح المكتب",
-    "backOnDesk": "عاد «{name}» إلى سطح المكتب",
-    "projects": "المشاريع",
-    "projectHint": "مشروع Logic Studio قيد التشغيل: نافذته الرئيسية"
+    "backOnDesk": "عاد «{name}» إلى سطح المكتب"
   },
   "system": {
     "unsaved": "لم يتم حفظ التغييرات: {error}. جارٍ إعادة المحاولة…",

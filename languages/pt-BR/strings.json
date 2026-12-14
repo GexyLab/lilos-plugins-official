@@ -23,6 +23,7 @@
     "otherHint": "Iniciados pelo sistema e por outros apps",
     "window": "Janela",
     "background": "Em segundo plano",
+    "panel": "Aba do Painel de controle",
     "permissions": "Permissões",
     "noPermissions": "Nenhuma permissão",
     "noPermissionsHint": "O app usa apenas os próprios dados e os arquivos que você abre com ele",
@@ -1160,7 +1161,8 @@
     "signature": "Manifesto: assinatura inválida",
     "tooLarge": "Manifesto: grande demais",
     "entry.shape": "Manifesto: ponto de entrada {entry}: nome ou forma inválidos",
-    "entry.kind": "Manifesto: ponto de entrada {entry}: kind deve ser \"window\", \"background\" ou \"service\"",
+    "entry.kind": "Manifesto: ponto de entrada {entry}: kind deve ser \"window\", \"background\", \"service\" ou \"panel\"",
+    "entry.panelSystem": "Manifesto: ponto de entrada {entry}: só os apps do sistema têm um painel",
     "entry.file": "Manifesto: ponto de entrada {entry}: arquivo fora do pacote ou que não é .js",
     "entry.label": "Manifesto: ponto de entrada {entry}: rótulo inválido",
     "entry.window": "Manifesto: ponto de entrada {entry}: tamanho da janela inválido",
@@ -1263,7 +1265,8 @@
     "moduleDep.reason": "module.json: dependencies: {key}: reason inválido",
     "moduleDep.modulesOnly": "module.json: dependencies: um módulo depende somente de módulos",
     "fileMissing": "Falta o arquivo {path}",
-    "fileHash": "O arquivo {path} é diferente do indicado no manifesto (hash)"
+    "fileHash": "O arquivo {path} é diferente do indicado no manifesto (hash)",
+    "controlPanel": "Manifesto: controlPanel inválido ({ entry: um ponto de entrada do tipo \"panel\", admin?: true })"
   },
   "kernel.modulePackage": {
     "badJson": "module.json inválido",
@@ -1824,27 +1827,6 @@
     "reload.now": "Recarregar agora",
     "reload.later": "Mais tarde"
   },
-  "logic": {
-    "asks": "{name}: o console {console} pede algo",
-    "failed": "{name} parou: {error}",
-    "consoleTitle": "Console {name}",
-    "consoleAll": "Console",
-    "noWindows": "{name} não tem janelas",
-    "notRunning": "{name} não está em execução: ative-o no Logic Studio",
-    "gone": "O programa não existe mais",
-    "badApp": "Este não é um app criado pelo Logic Studio, ou faltam seus arquivos",
-    "consentTitle": "Executar «{name}»?",
-    "consentText": "Este app foi criado com o Logic Studio e é executado em seu nome. Ele pode:",
-    "consentFrom": "De {path}. Execute-o somente se confiar em quem o criou.",
-    "capFiles": "ler e alterar seus arquivos",
-    "capNet": "fazer solicitações na internet",
-    "capNotify": "enviar notificações para você",
-    "capEvents": "enviar eventos ao seu lilOS",
-    "capHardware": "usar o hardware do computador onde o lilOS roda (portas seriais, USB, webcam, áudio…)",
-    "run": "Executar",
-    "cancel": "Cancelar",
-    "appFailed": "{name} não iniciou: {error}"
-  },
   "messageBox": {
     "ok": "OK",
     "cancel": "Cancelar",
@@ -2123,28 +2105,6 @@
     "status": "Erro {status}",
     "badModule": "Módulo inválido",
     "badPath": "Caminho inválido"
-  },
-  "sdk.logic": {
-    "noGrow": "Este não permite adicionar portas",
-    "maxAdded": "No máximo {n} portas adicionadas",
-    "unknownBlock": "Bloco desconhecido",
-    "onlyAdded": "Só é possível remover portas adicionadas",
-    "notSchema": "Este não é um esquema do Logic Studio (.lsch)",
-    "notWindow": "Esta não é uma janela do Logic Studio (.lsui)",
-    "notProject": "Este não é um projeto do Logic Studio (.lsproj)",
-    "intoContainer": "Os componentes só vão dentro de um contêiner",
-    "unknownComponent": "Componente desconhecido",
-    "mainConsole": "O console principal não pode ser removido",
-    "error": "Exception",
-    "missing": "O pacote está faltando"
-  },
-  "sdk.logicConsole": {
-    "hint": "Enter envia · Esc cancela",
-    "answer": "Resposta",
-    "text": "texto",
-    "number": "número",
-    "bool": "sim/não",
-    "key": "uma tecla"
   },
   "sdk.menuBar": {
     "bar": "Barra de menus",
@@ -2484,9 +2444,7 @@
     "moveDown": "Mover para baixo",
     "onDesk": "Já está na área de trabalho",
     "showOnDesk": "Mostrar na área de trabalho",
-    "backOnDesk": "“{name}” voltou para a área de trabalho",
-    "projects": "Projetos",
-    "projectHint": "Um projeto do Logic Studio em execução: sua janela principal"
+    "backOnDesk": "“{name}” voltou para a área de trabalho"
   },
   "system": {
     "unsaved": "Alterações não salvas: {error}. Tentando de novo…",

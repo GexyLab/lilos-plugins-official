@@ -1,5 +1,12 @@
 # Changelog di lilOS
 
+## 1.69.0 — 2026-12-15
+
+- **Nuova funzionalità — Logic Studio esce dal sistema.** La scheda «Progetti» del menu di avvio non c'è più: i programmi attivi di Logic Studio si riaprono dalla sua Home. I gruppi di blocchi si installano dal Marketplace di Logic Studio IDE 2.0.0, anche per un solo utente e senza riavviare il kernel.
+- **Nuova funzionalità — schede delle app nel Pannello di controllo.** Le app di sistema possono aggiungere una scheda al Pannello di controllo (`contributes.controlPanel`, punto d'ingresso `panel`). Quella di Logic Studio è la prima.
+- **Per gli sviluppatori — SDK 0.53.0, incompatibile.** Gli export di Logic Studio (`logic`, `LiveProgram`, `LogicCanvas`, `LogicUI`…) e `logic.css` non sono più nell'SDK. `chart()` resta, con gli stili in `sdk/styles/charts.css`. `openWindow` accetta `group` e `maximized`.
+- Dopo l'aggiornamento riavvia il kernel. Aggiorna insieme anche Logic Studio IDE 2.0.0, Pannello di controllo 1.29.0, Motore di Logic Studio 2.0.0 e Terminale a riga di comando 1.2.0.
+
 ## 1.68.2 — 2026-12-15
 
 - **Correzione bug — la scelta dei file resta davanti.** La finestra per aprire o salvare un file è una finestra di dialogo: resta sopra le finestre in primo piano della sua app.

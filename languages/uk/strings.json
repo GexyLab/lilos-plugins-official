@@ -23,6 +23,7 @@
     "otherHint": "Запускається системою та іншими застосунками",
     "window": "Вікно",
     "background": "У фоновому режимі",
+    "panel": "Вкладка Панелі керування",
     "permissions": "Дозволи",
     "noPermissions": "Немає дозволів",
     "noPermissionsHint": "Застосунок використовує лише власні дані та файли, які ви відкриваєте за його допомогою",
@@ -1213,7 +1214,8 @@
     "signature": "Маніфест: недійсний підпис",
     "tooLarge": "Маніфест: завеликий",
     "entry.shape": "Маніфест: точка входу {entry}: недійсна назва або структура",
-    "entry.kind": "Маніфест: точка входу {entry}: kind має бути \"window\", \"background\" або \"service\"",
+    "entry.kind": "Маніфест: точка входу {entry}: kind має бути \"window\", \"background\", \"service\" або \"panel\"",
+    "entry.panelSystem": "Маніфест: точка входу {entry}: панель мають лише системні застосунки",
     "entry.file": "Маніфест: точка входу {entry}: файлу немає в пакеті або він не .js",
     "entry.label": "Маніфест: точка входу {entry}: недійсний label",
     "entry.window": "Маніфест: точка входу {entry}: недійсний розмір вікна",
@@ -1316,7 +1318,8 @@
     "moduleDep.reason": "module.json: dependencies: {key}: недійсний reason",
     "moduleDep.modulesOnly": "module.json: dependencies: модуль залежить лише від модулів",
     "fileMissing": "Відсутній файл {path}",
-    "fileHash": "Файл {path} відрізняється від зазначеного в маніфесті (хеш)"
+    "fileHash": "Файл {path} відрізняється від зазначеного в маніфесті (хеш)",
+    "controlPanel": "Маніфест: недійсний controlPanel ({ entry: точка входу виду \"panel\", admin?: true })"
   },
   "kernel.modulePackage": {
     "badJson": "Недійсний module.json",
@@ -1905,27 +1908,6 @@
     "reload.now": "Перезавантажити зараз",
     "reload.later": "Пізніше"
   },
-  "logic": {
-    "asks": "{name}: консоль {console} про щось запитує",
-    "failed": "{name} зупинився: {error}",
-    "consoleTitle": "Консоль {name}",
-    "consoleAll": "Консоль",
-    "noWindows": "У {name} немає вікон",
-    "notRunning": "{name} не запущено: увімкніть його в Logic Studio",
-    "gone": "Програми більше немає",
-    "badApp": "Це не застосунок, створений у Logic Studio, або його файлів бракує",
-    "consentTitle": "Запустити «{name}»?",
-    "consentText": "Цей застосунок створено в Logic Studio, і він працює від вашого імені. Він може:",
-    "consentFrom": "З {path}. Запускайте його, лише якщо довіряєте його автору.",
-    "capFiles": "читати й змінювати ваші файли",
-    "capNet": "надсилати запити в інтернет",
-    "capNotify": "надсилати вам сповіщення",
-    "capEvents": "надсилати події у ваш lilOS",
-    "capHardware": "використовувати обладнання комп’ютера, на якому працює lilOS (послідовні порти, USB, вебкамера, звук…)",
-    "run": "Запустити",
-    "cancel": "Скасувати",
-    "appFailed": "{name} не запустився: {error}"
-  },
   "messageBox": {
     "ok": "OK",
     "cancel": "Скасувати",
@@ -2212,28 +2194,6 @@
     "status": "Помилка {status}",
     "badModule": "Недійсний модуль",
     "badPath": "Недійсний шлях"
-  },
-  "sdk.logic": {
-    "noGrow": "Сюди не можна додавати порти",
-    "maxAdded": "Не більше ніж {n} доданих портів",
-    "unknownBlock": "Невідомий блок",
-    "onlyAdded": "Видаляти можна лише додані порти",
-    "notSchema": "Це не схема Logic Studio (.lsch)",
-    "notWindow": "Це не вікно Logic Studio (.lsui)",
-    "notProject": "Це не проєкт Logic Studio (.lsproj)",
-    "intoContainer": "Компоненти розміщуються лише всередині контейнера",
-    "unknownComponent": "Невідомий компонент",
-    "mainConsole": "Головну консоль видалити не можна",
-    "error": "Exception",
-    "missing": "Пакета бракує"
-  },
-  "sdk.logicConsole": {
-    "hint": "Enter надсилає · Esc скасовує",
-    "answer": "Відповідь",
-    "text": "текст",
-    "number": "число",
-    "bool": "так/ні",
-    "key": "клавіша"
   },
   "sdk.menuBar": {
     "bar": "Рядок меню",
@@ -2597,9 +2557,7 @@
     "moveDown": "Перемістити вниз",
     "onDesk": "Уже на робочому столі",
     "showOnDesk": "Показати на робочому столі",
-    "backOnDesk": "«{name}» знову на робочому столі",
-    "projects": "Проєкти",
-    "projectHint": "Запущений проєкт Logic Studio: його головне вікно"
+    "backOnDesk": "«{name}» знову на робочому столі"
   },
   "system": {
     "unsaved": "Зміни не збережено: {error}. Повторна спроба…",

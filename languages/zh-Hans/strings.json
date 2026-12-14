@@ -23,6 +23,7 @@
     "otherHint": "由系统和其他应用启动",
     "window": "窗口",
     "background": "后台",
+    "panel": "控制面板的选项卡",
     "permissions": "权限",
     "noPermissions": "无权限",
     "noPermissionsHint": "该应用只使用自己的数据和你用它打开的文件",
@@ -1136,7 +1137,8 @@
     "signature": "清单：签名无效",
     "tooLarge": "清单：过大",
     "entry.shape": "清单：入口点 {entry}：名称或结构无效",
-    "entry.kind": "清单：入口点 {entry}：kind 必须为 \"window\"、\"background\" 或 \"service\"",
+    "entry.kind": "清单：入口点 {entry}：kind 必须为 \"window\"、\"background\"、\"service\" 或 \"panel\"",
+    "entry.panelSystem": "清单：入口点 {entry}：只有系统应用才能有 panel",
     "entry.file": "清单：入口点 {entry}：文件不在软件包中或不是 .js",
     "entry.label": "清单：入口点 {entry}：label 无效",
     "entry.window": "清单：入口点 {entry}：窗口大小无效",
@@ -1239,7 +1241,8 @@
     "moduleDep.reason": "module.json：dependencies：{key}：reason 无效",
     "moduleDep.modulesOnly": "module.json：dependencies：模块只能依赖模块",
     "fileMissing": "缺少文件 {path}",
-    "fileHash": "文件 {path} 与清单中的不同（哈希值）"
+    "fileHash": "文件 {path} 与清单中的不同（哈希值）",
+    "controlPanel": "清单：controlPanel 无效（{ entry: 类型为 \"panel\" 的入口点, admin?: true }）"
   },
   "kernel.modulePackage": {
     "badJson": "module.json 无效",
@@ -1786,27 +1789,6 @@
     "reload.now": "立即重新加载",
     "reload.later": "稍后"
   },
-  "logic": {
-    "asks": "{name}：控制台 {console} 正在请求输入",
-    "failed": "{name} 已停止：{error}",
-    "consoleTitle": "控制台 {name}",
-    "consoleAll": "控制台",
-    "noWindows": "{name} 没有窗口",
-    "notRunning": "{name} 未在运行：请在 Logic Studio 中启用",
-    "gone": "该程序已不存在",
-    "badApp": "这不是由 Logic Studio 制作的应用，或缺少其文件",
-    "consentTitle": "运行“{name}”？",
-    "consentText": "此应用由 Logic Studio 制作，并以你的身份运行。它可以：",
-    "consentFrom": "来自 {path}。仅当你信任其制作者时才运行。",
-    "capFiles": "读取和更改你的文件",
-    "capNet": "在互联网上发出请求",
-    "capNotify": "向你发送通知",
-    "capEvents": "向你的 lilOS 发送事件",
-    "capHardware": "使用运行 lilOS 的计算机的硬件(串口、USB、摄像头、音频…)",
-    "run": "运行",
-    "cancel": "取消",
-    "appFailed": "{name} 未能启动：{error}"
-  },
   "messageBox": {
     "ok": "确定",
     "cancel": "取消",
@@ -2081,28 +2063,6 @@
     "status": "错误 {status}",
     "badModule": "无效的模块",
     "badPath": "无效的路径"
-  },
-  "sdk.logic": {
-    "noGrow": "此项不允许添加端口",
-    "maxAdded": "最多添加 {n} 个端口",
-    "unknownBlock": "未知的块",
-    "onlyAdded": "只能移除添加的端口",
-    "notSchema": "这不是 Logic Studio 原理图 (.lsch)",
-    "notWindow": "这不是 Logic Studio 窗口 (.lsui)",
-    "notProject": "这不是 Logic Studio 项目 (.lsproj)",
-    "intoContainer": "组件只能放在容器内",
-    "unknownComponent": "未知的组件",
-    "mainConsole": "主控制台不能移除",
-    "error": "Exception",
-    "missing": "缺少该包"
-  },
-  "sdk.logicConsole": {
-    "hint": "回车发送 · Esc 取消",
-    "answer": "回答",
-    "text": "文本",
-    "number": "数字",
-    "bool": "是/否",
-    "key": "一个按键"
   },
   "sdk.menuBar": {
     "bar": "菜单栏",
@@ -2430,9 +2390,7 @@
     "moveDown": "下移",
     "onDesk": "已在桌面上",
     "showOnDesk": "在桌面上显示",
-    "backOnDesk": "“{name}”已回到桌面上",
-    "projects": "项目",
-    "projectHint": "正在运行的 Logic Studio 项目：其主窗口"
+    "backOnDesk": "“{name}”已回到桌面上"
   },
   "system": {
     "unsaved": "更改未保存：{error}。正在重试…",
