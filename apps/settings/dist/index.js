@@ -1920,6 +1920,15 @@ var Et = {
 		},
 		{
 			kind: "library",
+			name: "cividis, coolwarm (colour maps, sampled from Matplotlib)",
+			version: "",
+			license: "Matplotlib License (PSF-based)",
+			copyright: "Matplotlib Development Team; cividis: Jamie R. Nuñez, Christopher R. Anderton, Ryan S. Renslow; coolwarm: Kenneth Moreland",
+			url: "https://matplotlib.org/stable/project/license.html",
+			usedBy: ["lilos"]
+		},
+		{
+			kind: "library",
 			name: "cluster-key-slot",
 			version: "1.1.1",
 			license: "Apache-2.0",
@@ -3085,6 +3094,15 @@ var Et = {
 		},
 		{
 			kind: "library",
+			name: "Turbo (colour map)",
+			version: "",
+			license: "Apache-2.0",
+			copyright: "Copyright 2019 Google LLC; polynomial by Anton Mikhailov",
+			url: "https://research.google/blog/turbo-an-improved-rainbow-colormap-for-visualization/",
+			usedBy: ["lilos"]
+		},
+		{
+			kind: "library",
 			name: "tweetnacl",
 			version: "0.14.5",
 			license: "Unlicense",
@@ -3171,6 +3189,24 @@ var Et = {
 			url: "https://github.com/vfile/vfile-message",
 			usedBy: ["editor"],
 			via: ["@shikijs/core"]
+		},
+		{
+			kind: "library",
+			name: "viridis polynomial fit",
+			version: "",
+			license: "CC0-1.0",
+			copyright: "Matt Zucker",
+			url: "https://www.shadertoy.com/view/WlfXRN",
+			usedBy: ["lilos"]
+		},
+		{
+			kind: "library",
+			name: "viridis, magma (colour maps)",
+			version: "",
+			license: "CC0-1.0",
+			copyright: "Stéfan van der Walt, Nathaniel Smith",
+			url: "https://bids.github.io/colormap/",
+			usedBy: ["lilos"]
 		},
 		{
 			kind: "library",

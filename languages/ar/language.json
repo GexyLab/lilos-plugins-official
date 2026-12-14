@@ -3,9 +3,9 @@
   "language": "ar",
   "name": "العربية",
   "englishName": "Arabic",
-  "version": "1.6.0",
+  "version": "1.8.0",
   "lilos": ">=1.35.0",
   "files": {
-    "strings.json": "sha256-Q0SK6hr6QGZQG/T/L/wRN8d0pXzqDBuaE//bgSx1OCs="
+    "strings.json": "sha256-XcVl7fg6FQsjHP0ZO+vA+wzSoK0sTGFO1HRLmvsWh68="
   }
 }

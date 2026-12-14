@@ -1,5 +1,14 @@
 # Changelog di lilOS
 
+## 1.66.0 — 2026-12-14
+
+Comprende anche la 1.65.0, mai pubblicata da sola.
+
+- **Nuova funzionalità — piano cartesiano (1.65.0).** Grafico di punti (x, y) su uno, due o quattro quadranti, scala fissa o automatica, zoom con il mouse, fino a 8 serie con il loro stile. Lo usa il pacchetto Piano cartesiano di Logic Studio.
+- **Nuova funzionalità — grafici scientifici (1.66.0).** Scale logaritmiche sui grafici con assi; diagramma di Bode, di Nyquist, carta di Nichols, mappa di poli e zeri, luogo delle radici, risposta nel tempo, spettrogramma, steli, barre di errore, box plot. Li usano Logic Studio IDE 1.31.0 e i pacchetti Grafici 1.3.0 e Grafici dei controlli 1.0.0.
+- **Per gli sviluppatori.** SDK 0.49.0: tipo `cartesian`, `LogicWindow.setPortProp`. SDK 0.50.0: `xScale`, `yScale`, `logLabels`; tipi `bode`, `nyquist`, `nichols`, `pzmap`, `rlocus`, `timeresp`, `spectrogram`, `stem`, `errorbar`, `box`.
+- Il kernel non cambia: dopo l'aggiornamento basta ricaricare la pagina.
+
 ## 1.64.0 — 2026-12-14
 
 - **Nuova funzionalità — copiare, incollare e i template in Logic Studio.** L'SDK dà a Logic Studio IDE 1.29.0 quello che serve per tagliare, copiare e incollare blocchi, gruppi e componenti (Ctrl+X, Ctrl+C, Ctrl+V, anche tra schemi e progetti) e per salvarli come template da usare di nuovo. Duplica (Ctrl+D) ora si annulla in un solo passo.
