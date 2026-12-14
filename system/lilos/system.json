@@ -1,14 +1,14 @@
 {
   "name": "lilos",
-  "version": "1.63.0",
+  "version": "1.64.0",
   "kernel": 1,
   "sdk": [
     "1",
     "2"
   ],
   "node": 22,
-  "commit": "05af5b0e22f76bf52793bf1cb7df015eaa61b95c",
-  "date": "2026-12-13",
+  "commit": "852e393a7097cfe589c7f2b88c1723dc260e2397",
+  "date": "2026-12-14",
   "files": {
     "EULA.md": "sha256-ACsC0GIVznsVJo3ertofUyFre0vAq8kXDRJMZn2TWOM=",
     "package.json": "sha256-+eIoEoTo8Q1ydUjHGd993yoTtyp85aX5Sc7P3UtKB5Y=",
@@ -51,15 +51,15 @@
     "system/kernel/tools/install.js": "sha256-p3+rMq/XX2uNKekSMpPZuU5wClIQb0bVcDOpRCYRhag=",
     "system/kernel/tools/lilos-install.json": "sha256-dEOqrQQdHvVCLpHdp3AlTe2E7CKm0rwKEqwxiFDs/0E=",
     "system/kernel/tools/pack.js": "sha256-CY8f9MV3Rqg/pRIwIf0j+QA6z8cawjA9zZrDqmxOLH0=",
-    "web/assets/boot-DFfChi7t.js": "sha256-dOQRt+RQVbVYyg/hfA8HZRohsr+Bsw4bQkgrgv4lBwg=",
+    "web/assets/boot-H64M5AtR.js": "sha256-af/B+FZOZ795WSjivixN+mgSTnNbUvNlDGczHsQAZMY=",
     "web/assets/boot-o7u_jeh9.css": "sha256-fuQHs0WcUMXfCWvrqD9ucN/uvYsMj8AoXl0iyJXXzO4=",
+    "web/assets/index-DLGu8qtI.js": "sha256-h+8ULWtTIrTL/x869uEnZAH3L0rWR6x0sR5JrgltXNE=",
     "web/assets/index-Dx3l-BDz.css": "sha256-NCEpZQl3D8fduR8vrH0x2PpsSj6g3at45l92kETny00=",
-    "web/assets/index-qzXIYIxf.js": "sha256-a/+7mHB+RR7liQYomcN868j4ANCVNCKESpn5o31yIaI=",
     "web/assets/system-B57_SZgQ.css": "sha256-fJLzO+FRAJb3m542vODVXzOGquutBQ8D84nzMGfYvg4=",
-    "web/assets/system-Dx3czLec.js": "sha256-BWT8SIpMdrilYYOiog6M9JCSy1hkM4ep4r+hC/Sse9k=",
+    "web/assets/system-Dbf1cfqq.js": "sha256-dz4QxI9sx1dzeFQd5Lp2fnwjmioXvC49VtuUL0PZiIc=",
     "web/favicon.svg": "sha256-79XhGd7Mhuct5Q4XQ5QnMYkI6NOXEZcwROrWH9/9aiA=",
-    "web/host/sdk.js": "sha256-lD+Ozek2WOHEhhC6dgh6gM9wnMbjzh6x10DSLo3bHJs=",
+    "web/host/sdk.js": "sha256-fTmIr2xQKIE/W/jpDJtxXvlc5DV8c+O1P3TGebxh5Lk=",
     "web/host/system.js": "sha256-7YoIbvVD60WCWiptdJ1LHBLuUi7r5f5iyPkr/kRqzlM=",
-    "web/index.html": "sha256-PRqohxLV8pS9cNxf7UIz+o8aty9DkZIz1tPE5OLidCo="
+    "web/index.html": "sha256-uz+G3Oz+df5l4oDyQ7DoukBoOuNMhheQPOhi4SSFSeU="
   }
 }

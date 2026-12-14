@@ -1,5 +1,12 @@
 # Changelog di lilOS
 
+## 1.64.0 — 2026-12-14
+
+- **Nuova funzionalità — copiare, incollare e i template in Logic Studio.** L'SDK dà a Logic Studio IDE 1.29.0 quello che serve per tagliare, copiare e incollare blocchi, gruppi e componenti (Ctrl+X, Ctrl+C, Ctrl+V, anche tra schemi e progetti) e per salvarli come template da usare di nuovo. Duplica (Ctrl+D) ora si annulla in un solo passo.
+- **Miglioramento — suggerimenti nei campi di testo dei messaggi.** Un campo di testo di una finestra di messaggio può proporre i valori già usati mentre si scrive (per esempio le categorie dei template).
+- **Per gli sviluppatori.** SDK 0.48.0: `LogicSchema.extract`, `insert` e `LogicSchema.fragment`; `LogicWindow.extractNode` e `insertNode`; in `LogicCanvas` l'opzione `clipboard`, `LOGIC_PAGE_CLIPBOARD`, `copySelection()`, `cutSelection()`, `paste()`, `canPaste`; `LOGIC_FORMATS.template` (`lilos-lstpl/1`) e `.clipboard` (`lilos-lsclip/1`), `LOGIC_EXTENSIONS.template` (`lstpl`); `suggestions` nei campi di testo di `messageBox`; simboli `cut`, `paste`, `template`.
+- Il kernel non cambia: dopo l'aggiornamento basta ricaricare la pagina.
+
 ## 1.63.0 — 2026-12-14
 
 Comprende anche le 1.60.0, 1.60.1, 1.61.0 e 1.62.0, mai pubblicate da sole.

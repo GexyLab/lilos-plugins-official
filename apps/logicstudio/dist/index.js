@@ -1,9 +1,9 @@
 import * as e from "/host/sdk.js";
-import { Emitter as t, LOGIC_EXTENSIONS as n, LOGIC_FORMATS as r, LOGIC_TYPE_COLORS as i, LogicCanvas as a, LogicConsoleView as o, LogicConsoles as s, LogicProject as c, LogicSchema as l, LogicUI as u, LogicWindow as d, Ribbon as f, SETTING_PORT as p, SettingsWindow as m, Window as h, actionButton as g, appIcon as ee, checkbox as _, fs as v, h as y, icon as b, kernel as te, linkKey as ne, logic as x, markdown as re, messageBox as S, openMenu as C, portsOf as w, radios as ie, resizeHandle as ae, selectField as T, setLogicTypeColors as E, settingPortLabel as oe, shortcuts as se, storage as D, textField as O, typesMatch as ce } from "/host/sdk.js";
-import * as k from "/host/system.js";
-import { launch as le, openFile as ue, pickFile as de } from "/host/system.js";
+import { Emitter as t, LOGIC_EXTENSIONS as n, LOGIC_FORMATS as r, LOGIC_TYPE_COLORS as i, LogicCanvas as a, LogicConsoleView as o, LogicConsoles as s, LogicProject as c, LogicSchema as l, LogicUI as u, LogicWindow as d, Ribbon as f, SETTING_PORT as p, SettingsWindow as m, Window as h, actionButton as g, appIcon as ee, checkbox as _, fs as v, h as y, icon as b, kernel as te, linkKey as ne, logic as x, markdown as re, messageBox as S, notifications as ie, openMenu as C, portsOf as w, radios as ae, resizeHandle as oe, selectField as T, setLogicTypeColors as se, settingPortLabel as ce, shortcuts as le, storage as E, textField as D, typesMatch as ue } from "/host/sdk.js";
+import * as O from "/host/system.js";
+import { launch as de, openFile as fe, pickFile as pe } from "/host/system.js";
 // src/shared/TabBar.js
-var fe = class extends t {
+var me = class extends t {
 	#e;
 	#t = /* @__PURE__ */ new Map();
 	#n = /* @__PURE__ */ new Map();
@@ -173,7 +173,7 @@ var fe = class extends t {
 	}
 };
 // src/shared/i18n.js
-function pe(t, n) {
+function he(t, n) {
 	if (e.locale) return e.locale.forApp(t).i18n;
 	let r = {
 		...n.en.strings,
@@ -193,10 +193,10 @@ function pe(t, n) {
 	};
 }
 // src/logicstudio/i18n.js
-var A = pe("logicstudio", {
-	en: /* @__PURE__ */ JSON.parse("{\"strings\":{\"@name\":\"Logic Studio IDE\",\"@description\":\"Logic blocks linked together, as in OpenBack: schemas, projects with windows made of UI components, consoles. The engine runs them in lilOS, also with lilOS closed.\",\"app.name\":\"Logic Studio IDE\",\"tabs.label\":\"Open editors\",\"tabs.home\":\"Home\",\"tabs.map\":\"{name} · Map\",\"left.project\":\"Project\",\"left.blocks\":\"Blocks\",\"left.components\":\"Components\",\"left.resize\":\"Resize the panel\",\"side.collapse\":\"Hide the panel\",\"side.expand\":\"Show the panel\",\"block.obsolete\":\"Obsolete block: it still works, but it is no longer in the list of blocks.\",\"common.save\":\"Save\",\"common.create\":\"Create\",\"common.ok\":\"OK\",\"tb.undo\":\"Undo\",\"tb.redo\":\"Redo\",\"tb.test\":\"Test\",\"tb.stop\":\"Stop\",\"tb.activate\":\"Activate\",\"tb.activateHint\":\"Run the saved project as an active program: it goes on with lilOS closed\",\"tb.map\":\"Map\",\"tb.home\":\"Home\",\"empty.text\":\"No open tabs.\",\"tb.options\":\"Project options\",\"tb.fit\":\"Fit\",\"tb.zoomIn\":\"Zoom in\",\"tb.zoomOut\":\"Zoom out\",\"tb.zoomReset\":\"Actual size\",\"tb.align\":\"Align\",\"tb.alignHint\":\"Line up the selected blocks, horizontally or vertically (select at least 2)\",\"align.left\":\"Left edges\",\"align.center\":\"Centres (horizontally)\",\"align.right\":\"Right edges\",\"align.spreadX\":\"Spread horizontally\",\"align.top\":\"Top edges\",\"align.middle\":\"Middles (vertically)\",\"align.bottom\":\"Bottom edges\",\"align.spreadY\":\"Spread vertically\",\"status.engine\":\"Logic Studio Engine · {n} packages\",\"status.noEngine\":\"The engine does not answer\",\"status.project\":\"Project {name}\",\"status.single\":\"A schema alone\",\"status.schema\":\"Blocks {blocks} / {maxBlocks} · links {links} / {maxLinks} · {zoom}%\",\"status.map\":\"{schemas} schemas · {windows} windows · {links} links between schemas\",\"open.uiAlone\":\"This window is not in a project\",\"open.uiAloneText\":\"A window (.lsui) opens with its project: no .lsproj was found in its folder or above.\",\"open.failed\":\"It could not be opened\",\"open.pick\":\"Open a project or a schema\",\"new.title\":\"New project\",\"new.text\":\"The project is a folder in «{folder}», with the folders schemi, ui and risorse.\",\"new.folder\":\"Logic Studio\",\"new.name\":\"Name\",\"new.default\":\"My project\",\"new.create\":\"Create\",\"close.unsaved\":\"«{name}» has changes not saved\",\"close.unsavedText\":\"If you do not save them, they are lost.\",\"close.discard\":\"Do not save\",\"close.project\":\"The project «{name}» has changes not saved\",\"close.saveAll\":\"Save all\",\"save.failed\":\"Saving failed\",\"ws.gone\":\"The file is not there any more\",\"ws.notLogic\":\"It is not a project (.lsproj) or a schema (.lsch) of Logic Studio\",\"ws.noName\":\"The project needs a name\",\"ws.missingFile\":\"The file {path} is missing\",\"ws.nameTaken\":\"The project already has an element called «{name}»\",\"ws.newFolder\":\"New folder\",\"explorer.none\":\"Open or create a project from Home.\",\"group.schemas\":\"Schemas\",\"group.windows\":\"Windows\",\"group.resources\":\"Resources\",\"explorer.new.schemas\":\"New schema\",\"explorer.new.windows\":\"New window\",\"explorer.new.resources\":\"Add a resource\",\"explorer.newFolder\":\"New folder\",\"explorer.open\":\"Open\",\"explorer.rename\":\"Rename\",\"explorer.remove\":\"Remove\",\"explorer.makeMain\":\"Make it the main window\",\"explorer.main\":\"Main window: opens from the apps menu\",\"explorer.unsaved\":\"Not saved\",\"explorer.name\":\"Name\",\"explorer.badName\":\"A name without / \\\\ : * ? \\\" < > |\",\"explorer.failed\":\"It could not be done\",\"explorer.removeItem\":\"Remove «{name}»?\",\"explorer.removeItemText\":\"It goes to the trash. Its links in the project are removed.\",\"explorer.removeFolder\":\"Remove the folder «{name}»?\",\"explorer.removeFolderText\":\"It goes to the trash with everything inside.\",\"entry.none\":\"Opens only from other windows of the app\",\"entry.file\":\"Opens a type of file\",\"entry.action\":\"Item in the menu of files\",\"entry.call\":\"Called by other apps\",\"entry.login\":\"When the user signs in\",\"entry.main\":\"Apps menu (main window)\",\"entry.extPlaceholder\":\"Extensions: csv, txt\",\"entry.label\":\"Label\",\"cat.blocks.value\":\"Values\",\"cat.blocks.constMath\":\"Math constants\",\"cat.blocks.constPhysics\":\"Physical constants\",\"cat.blocks.constAstro\":\"Astronomical constants\",\"cat.blocks.logic\":\"Logic\",\"cat.blocks.math\":\"Math\",\"cat.blocks.text\":\"Text\",\"cat.blocks.object\":\"Objects\",\"cat.blocks.list\":\"Lists\",\"cat.blocks.matrix\":\"Matrices\",\"cat.blocks.units\":\"Unit conversions\",\"cat.blocks.signal\":\"Signals\",\"cat.blocks.geometry\":\"Geometry\",\"cat.blocks.trig\":\"Trigonometry\",\"cat.blocks.functions\":\"Functions\",\"cat.blocks.integrals\":\"Integrals\",\"cat.blocks.analysis\":\"Numerical analysis\",\"cat.blocks.hardware\":\"Hardware\",\"cat.blocks.time\":\"Time\",\"cat.blocks.console\":\"Console\",\"cat.blocks.schema\":\"Schema ports\",\"cat.blocks.ui\":\"UI components\",\"cat.blocks.lilos\":\"lilOS\",\"cat.blocks.net\":\"Network\",\"cat.blocks.db\":\"Databases\",\"cat.blocks.exception\":\"Exceptions\",\"cat.blocks.other\":\"Other\",\"cat.components.text\":\"Text\",\"cat.components.values\":\"Text and values\",\"cat.components.commands\":\"Commands\",\"cat.components.containers\":\"Containers\",\"cat.components.charts\":\"Charts\",\"cat.components.other\":\"Other\",\"cat.blocks.draw\":\"Drawing\",\"cat.components.draw\":\"Drawing\",\"menu.editText\":\"Write the text\",\"inspector.drawingHint\":\"A drawing on the schema: it has no ports and the program does not run it. Drag its corner to resize it; double click on it to write its text.\",\"field.themeColor\":\"theme colour\",\"field.pickColor\":\"Choose a colour\",\"palette.search\":\"Search…\",\"palette.empty\":\"No package installed\",\"palette.noMatch\":\"Nothing found\",\"palette.noEngine\":\"The engine of Logic Studio does not answer\",\"palette.collapse\":\"Collapse\",\"palette.expand\":\"Expand\",\"palette.collapseAll\":\"Collapse all\",\"palette.expandAll\":\"Expand all\",\"palette.collapseSubs\":\"Collapse the groups of this category\",\"palette.expandSubs\":\"Expand the groups of this category\",\"palette.otherSub\":\"Others\",\"port.error\":\"Exception\",\"block.missing\":\"The package is missing\",\"block.missingText\":\"This block ({type}) comes from a package that is not installed. Install it from the AppStore, or remove the block.\",\"limit.blocks\":\"At most {n} blocks per schema\",\"menu.duplicate\":\"Duplicate\",\"menu.mirror\":\"Mirror\",\"menu.label\":\"Label…\",\"menu.labelText\":\"A name for this block, shown on it instead of its kind.\",\"menu.openWindow\":\"Open its window\",\"menu.removeBlock\":\"Remove the block\",\"menu.removeBlocks\":{\"one\":\"Remove the block\",\"other\":\"Remove {n} blocks\"},\"menu.removeLink\":\"Remove the link\",\"menu.addHere\":\"Add a block here\",\"menu.selectAll\":\"Select all\",\"inspector.title\":\"Properties\",\"inspector.nothing\":\"Nothing selected\",\"inspector.many\":{\"one\":\"1 block selected\",\"other\":\"{n} blocks selected\"},\"inspector.links\":{\"one\":\"1 link selected\",\"other\":\"{n} links selected\"},\"inspector.schema\":\"Schema\",\"inspector.name\":\"Name\",\"inspector.blocks\":\"Blocks\",\"inspector.schemaPorts\":\"Schema ports\",\"inspector.noSchemaPorts\":\"No ports: add a Parameter (schema input) or Return (schema output) block to link this schema to the others of the project.\",\"inspector.schemaHint\":\"Schemas of a project are linked only through their schema ports, in the map.\",\"inspector.label\":\"Label\",\"inspector.settings\":\"Settings\",\"inspector.ports\":\"Ports\",\"inspector.block\":\"Block\",\"inspector.inputs\":\"Inputs\",\"inspector.outputs\":\"Outputs\",\"inspector.addInput\":\"Add input\",\"inspector.addOutput\":\"Add output\",\"inspector.addedCount\":\"Added: {n} of {max}\",\"inspector.basePort\":\"Base port: it cannot be removed\",\"inspector.ofComponent\":\"of the component\",\"inspector.up\":\"Move up\",\"inspector.down\":\"Move down\",\"inspector.removePort\":\"Remove\",\"inspector.hidePort\":\"Hide on the drawing\",\"inspector.showPort\":\"Show on the drawing\",\"inspector.linkedPort\":\"Linked: it cannot be hidden\",\"inspector.starts\":\"starts it\",\"inspector.startValue\":\"at start\",\"inspector.removeQ\":\"Remove the port «{name}»?\",\"inspector.removeLinks\":{\"one\":\"It has 1 link, which is removed too. Ctrl+Z puts them back.\",\"other\":\"It has {n} links, which are removed too. Ctrl+Z puts them back.\"},\"inspector.componentRemoveLinks\":{\"one\":\"It has 1 link in the schemas, which is removed too.\",\"other\":\"It has {n} links in the schemas, which are removed too.\"},\"inspector.componentPortsHint\":\"The added ports belong to the component in its window: every object of it in the schemas has them.\",\"inspector.aloneHint\":\"In a project, this port can be linked to other schemas in the map.\",\"inspector.projectLinks\":\"Links in the project\",\"inspector.noProjectLinks\":\"Not linked yet: link it in the map.\",\"inspector.unlink\":\"Unlink\",\"inspector.linkSetting\":\"Link: it becomes an input of the block\",\"inspector.unlinkSetting\":\"Unlink: a fixed setting again\",\"inspector.notLinkable\":\"This setting cannot be linked (a password, code, a console, a setting read only at the start, or the block does not allow it)\",\"inspector.settingLinked\":\"The value written here is the one at the start: while the program runs, the input «{name}» changes it\",\"inspector.settingInput\":\"The block's input «{name}» sets it while the program runs\",\"inspector.unlinkSettingQ\":\"Unlink «{name}»?\",\"inspector.unlinkShort\":\"Unlink\",\"inspector.secretSaved\":\"Saved, encrypted: type to change it\",\"inspector.secretEmpty\":\"Not set\",\"inspector.secretClear\":\"Clear\",\"inspector.secretFailed\":\"The password was not saved: {message}\",\"inspector.inMap\":\"In the map\",\"inspector.component\":\"UI component\",\"inspector.componentAlone\":\"A schema alone has no windows.\",\"inspector.window\":\"Window\",\"inspector.componentName\":\"Component\",\"type.number\":\"number\",\"opt.type.number\":\"number\",\"type.bool\":\"yes/no\",\"opt.type.bool\":\"yes/no\",\"type.text\":\"text\",\"opt.type.text\":\"text\",\"type.object\":\"object\",\"opt.type.object\":\"object\",\"type.list\":\"list\",\"opt.type.list\":\"list\",\"type.matrix\":\"matrix\",\"opt.type.matrix\":\"matrix\",\"type.any\":\"any\",\"opt.type.any\":\"any\",\"type.pulse\":\"pulse\",\"opt.type.pulse\":\"pulse\",\"opt.op.eq\":\"a = b\",\"opt.op.ne\":\"a ≠ b\",\"opt.op.gt\":\"a > b\",\"opt.op.ge\":\"a ≥ b\",\"opt.op.lt\":\"a < b\",\"opt.op.le\":\"a ≤ b\",\"opt.op.min\":\"minimum\",\"opt.op.max\":\"maximum\",\"opt.op.avg\":\"average\",\"opt.op.abs\":\"absolute value\",\"opt.op.round\":\"round\",\"opt.op.floor\":\"round down\",\"opt.op.ceil\":\"round up\",\"opt.op.sqrt\":\"square root\",\"opt.op.neg\":\"change sign\",\"opt.op.sin\":\"sine\",\"opt.op.cos\":\"cosine\",\"opt.op.log\":\"natural log\",\"opt.op.exp\":\"exponential\",\"opt.op.upper\":\"UPPER CASE\",\"opt.op.lower\":\"lower case\",\"opt.op.trim\":\"trim spaces\",\"opt.op.length\":\"length\",\"opt.op.contains\":\"contains\",\"opt.op.replace\":\"replace\",\"opt.op.sum\":\"sum\",\"opt.level.normal\":\"normal\",\"opt.level.info\":\"information\",\"opt.level.warning\":\"warning\",\"opt.level.error\":\"error\",\"opt.format.text\":\"text\",\"opt.format.json\":\"readable JSON\",\"opt.kind.number\":\"number\",\"opt.kind.text\":\"text\",\"opt.kind.bool\":\"yes/no\",\"opt.kind.json\":\"JSON\",\"opt.kind.key\":\"a key\",\"opt.to.number\":\"number\",\"opt.to.text\":\"text\",\"opt.to.bool\":\"yes/no\",\"opt.to.json\":\"JSON text\",\"opt.to.parse\":\"from JSON text\",\"opt.order.asc\":\"ascending\",\"opt.order.desc\":\"descending\",\"opt.where.append\":\"at the end\",\"opt.where.prepend\":\"at the start\",\"kind.text\":\"text\",\"kind.number\":\"number\",\"kind.bool\":\"yes/no\",\"kind.key\":\"a key\",\"kind.test\":\"Test\",\"kind.active\":\"Active\",\"state.starting\":\"Starting\",\"state.running\":\"Running\",\"state.stopped\":\"Stopped\",\"state.failed\":\"Stopped by an error\",\"state.waiting\":\"Waiting for a package\",\"console.main\":\"Main\",\"console.mainHint\":\"The main console: it is always there and gets the exceptions no block handles\",\"console.asking\":\"Waiting for an answer\",\"console.detach\":\"Detach\",\"console.expand\":\"Show the panel\",\"console.collapse\":\"Hide the panel\",\"console.add\":\"New console\",\"console.idle\":\"Test the project to see its consoles here.\",\"console.hint\":\"Enter sends · Esc cancels\",\"console.windowTitle\":\"Console {name}\",\"problems.title\":\"Problems\",\"problems.none\":\"No problems\",\"problems.missingBlock\":\"The block {block} ({type}) comes from a package that is not installed\",\"problems.noWindow\":\"The block {block} stands for a component of the window «{window}», which is not there\",\"problems.noComponent\":\"The block {block} stands for the component «{component}», which is not there\",\"problems.noPortName\":\"A schema port has no name\",\"problems.noMain\":\"The project has windows but no main window\",\"run.testing\":\"Testing {time}\",\"run.saveFirst\":\"Save before activating?\",\"run.saveFirstText\":\"An active program runs the saved project.\",\"run.alreadyActive\":\"«{name}» is already active\",\"run.alreadyActiveText\":\"The active program stops and starts again with the project as it is now.\",\"run.replace\":\"Replace\",\"run.activated\":\"«{name}» is active\",\"run.activatedText\":\"It runs in lilOS also with this window and lilOS closed, until you stop it from Home.\",\"cat.blocks.program\":\"Program\",\"tb.args\":\"Arguments\",\"tb.argsHint\":\"The command line of the tests (read by the blocks Arguments and Option)\",\"args.title\":\"Arguments of the tests\",\"args.text\":\"As if the program were run with lilos logic run FILE followed by these. Spaces separate them; put one with spaces between quotes.\",\"args.label\":\"Arguments\",\"args.placeholder\":\"e.g. report.csv --verbose --port=8080 -o \\\"My file.txt\\\"\",\"args.save\":\"Keep\",\"run.closed\":\"Closed by the program with the value {value}\",\"home.intro\":\"Logic blocks linked together: data go along the links and each block does something with them. A project groups schemas and windows; the engine runs it in lilOS.\",\"home.new\":\"New project\",\"home.open\":\"Open…\",\"home.recent\":\"Recent\",\"home.noRecent\":\"No project opened yet\",\"home.programs\":\"My programs\",\"home.noPrograms\":\"Nothing running: test a project, or activate it\",\"home.noEngine\":\"The engine of Logic Studio (module logicstudio-engine) is not installed or does not answer.\",\"home.appstore\":\"Open the AppStore\",\"home.colName\":\"Program\",\"home.colKind\":\"Kind\",\"home.colState\":\"State\",\"home.colSince\":\"Since\",\"home.openProject\":\"Open the project\",\"home.stop\":\"Stop\",\"home.forget\":\"Remove\",\"home.stopQ\":\"Stop «{name}»?\",\"home.stopText\":\"It does not start again with lilOS until you activate it again.\",\"home.usage\":\"What I use\",\"usage.active\":\"Active programs\",\"usage.tests\":\"Tests\",\"usage.net\":\"Network requests this minute\",\"usage.log\":\"Log\",\"usage.cpuMem\":\"At most {cpu}% of the CPU and {mem} MB of memory for all my programs.\",\"map.objectsIn\":\"{n} components · objects in {list}\",\"map.noObjects\":\"{n} components · no object in the schemas\",\"map.project\":\"Project\",\"map.main\":\"Main window\",\"map.links\":\"Links between schemas\",\"map.noLinks\":\"No links yet\",\"map.hint\":\"Drag from an output of a schema to an input of another to link them. Windows are reached through the objects of their components in the schemas.\",\"options.title\":\"Project options\",\"options.general\":\"General\",\"options.windows\":\"Windows\",\"options.consoles\":\"Consoles\",\"options.app\":\"The app and its windows\",\"options.name\":\"Name\",\"options.version\":\"Version\",\"options.versionHint\":\"Three numbers: 1.0.0\",\"options.description\":\"Description\",\"options.windowsHint\":\"lilOS opens the windows of the project. The main window is required: it opens from the apps menu.\",\"options.noWindows\":\"The project has no windows yet.\",\"options.main\":\"Main window\",\"options.mainHint\":\"It can be changed, never removed.\",\"options.window\":\"Window\",\"options.opensFrom\":\"Opens from\",\"options.unlinkedHint\":\"A window with no entry point opens only from another window of the app (a button with «Open a window»).\",\"options.consoleList\":\"Consoles of the project\",\"options.consoleName\":\"Name\",\"options.color\":\"Color\",\"options.keep\":\"Lines kept\",\"options.mainConsole\":\"fixed: renamed, never removed\",\"options.remove\":\"Remove\",\"options.removeHint\":\"Removing a console, its blocks write to the main one.\",\"options.newConsole\":\"Console {n}\",\"options.removeConsoleQ\":\"Remove the console «{name}»?\",\"options.outside\":\"Outside the IDE\",\"outside.all\":\"Show them all\",\"outside.all.hint\":\"each console opens in a window when the project starts\",\"outside.onInput\":\"Only when they ask for something\",\"outside.onInput.hint\":\"a console opens when an Input (readline) block waits\",\"outside.hidden\":\"Do not show them\",\"outside.hidden.hint\":\"nothing on screen: lines go to the log as «Copy to the log» says, questions get their default value\",\"outside.main\":\"All in the main console\",\"outside.main.hint\":\"one window, each line with the name of its console\",\"options.details\":\"Details\",\"options.closeAfter\":\"Close the console after the answer\",\"options.notify\":\"A notification when a console asks for something and the project has no windows open\",\"options.copyToLog\":\"Copy to the log of the project\",\"log.none\":\"nothing\",\"log.warnings\":\"warnings and errors\",\"log.all\":\"every line\",\"options.mainOpens\":\"With «All in the main console», the main one opens\",\"mainOpens.start\":\"when the project starts\",\"mainOpens.onInput\":\"when it asks for something\",\"options.consoleQuota\":\"Lines kept in memory count in your memory quota; lines copied to the log count in your log quota.\",\"options.appHint\":\"What the windows of the project share while it runs: also in the app made from it.\",\"options.keepValues\":\"A window opened again shows the last values at once\",\"options.keepValuesHint\":\"The engine keeps the last value sent to each component.\",\"options.syncCopies\":\"Copies of the same window stay in step\",\"options.syncCopiesHint\":\"The same window open on two devices shows the same values; a change on one shows on the other.\",\"options.commandsHint\":\"Buttons, switches and sliders send something only when someone uses them in an open window: nothing is pressed again when a window opens.\",\"status.window\":\"{n} components / {max} · {w} × {h}\",\"window.design\":\"Design\",\"window.preview\":\"Preview\",\"window.previewOf\":\"Preview\",\"window.window\":\"Window\",\"window.title\":\"Title\",\"window.width\":\"Width (px)\",\"window.height\":\"Height (px)\",\"window.resizable\":\"The user can resize it\",\"window.resize\":\"Drag to resize the window\",\"window.resizeHint\":\"Or drag the right edge, the bottom edge or the corner of the window. The size is that of its content, without the title bar.\",\"window.opening\":\"When it opens\",\"window.state\":\"State\",\"window.state.normal\":\"Normal\",\"window.state.maximized\":\"Maximized\",\"window.modal\":\"Dialog\",\"window.modalHint\":\"While it is open, the other windows of the app opened before it cannot be used: a click on them brings this one forward.\",\"window.onTop\":\"Always on top\",\"window.flag.modal\":\"Dialog\",\"window.flag.onTop\":\"On top\",\"window.opens\":\"Opens from\",\"window.hint\":\"Add components from the palette on the left: a click puts it into the container selected, dragging puts it where the blue line shows.\",\"window.missing\":\"This component ({type}) comes from a package that is not installed.\",\"window.portsHint\":\"← what a schema sets, → what the user does. The schemas reach the component through its object.\",\"window.object\":\"Objects in the schemas\",\"window.openObject\":\"Open it in the schema\",\"window.noObject\":\"No schema has its object yet: without it the component shows and does nothing.\",\"window.inSchema\":\"In the schema\",\"window.makeObject\":\"Make its object\",\"window.inOtherSchema\":\"Also in the schema\",\"window.makeObjectToo\":\"Put it in this schema too\",\"window.askTitle\":\"Where does the logic block of «{name}» go?\",\"window.askText\":\"Every UI component has its object in a schema: the other blocks of that schema link to it. You can also make it later in Properties.\",\"window.newSchema\":\"New schema…\",\"window.later\":\"Later\",\"window.remove\":\"Remove the component\",\"window.removeQ\":\"Remove the component?\",\"window.removeLinked\":\"Its objects in the schemas go too, and they are linked to other blocks: {list}. Those links will be removed.\",\"window.linkedOne\":\"«{schema}» (1 link)\",\"window.linkedMany\":\"«{schema}» ({n} links)\",\"limit.components\":\"At most {n} components per window\",\"action.none\":\"Nothing\",\"action.open\":\"Open a window\",\"action.close\":\"Close this window\",\"action.hint\":\"It also sends «pressed» to its object in the schema.\",\"opt.size.small\":\"small\",\"opt.size.normal\":\"normal\",\"opt.size.title\":\"title\",\"opt.align.start\":\"start\",\"opt.align.center\":\"center\",\"opt.align.end\":\"end\",\"opt.align.stretch\":\"stretch\",\"opt.variant.primary\":\"primary\",\"opt.variant.normal\":\"normal\",\"opt.variant.danger\":\"danger\",\"opt.color.green\":\"green\",\"opt.color.red\":\"red\",\"opt.color.yellow\":\"yellow\",\"opt.color.blue\":\"blue\",\"opt.fit.contain\":\"whole image\",\"opt.fit.cover\":\"fill the space\",\"opt.kind.date\":\"date\",\"opt.kind.time\":\"time\",\"opt.kind.datetime-local\":\"date and time\",\"opt.kind.file\":\"a file\",\"opt.kind.folder\":\"a folder\",\"opt.kind.line\":\"line\",\"opt.kind.space\":\"space\",\"home.openWindow\":\"Open its window\",\"tb.createApp\":\"Make app…\",\"tb.createAppHint\":\"Make a lilOS app from the project, and run it\",\"app.title\":\"Make an app from «{name}»\",\"app.text\":\"The app has the windows of the project and uses the engine of this lilOS. For now it is not installed: it runs from its folder, only for you, while its windows are open.\",\"app.where\":\"The package goes into {folder}<id>: open its .lsapp file to run it again.\",\"app.folder\":\"Apps made\",\"app.id\":\"Id\",\"app.badId\":\"Lower-case letters, digits and -, starting with a letter\",\"app.version\":\"Version\",\"app.description\":\"Description\",\"app.icon\":\"Icon\",\"app.color\":\"Color\",\"app.color.green\":\"green\",\"app.color.blue\":\"blue\",\"app.color.violet\":\"violet\",\"app.color.teal\":\"teal\",\"app.color.orange\":\"orange\",\"app.color.red\":\"red\",\"app.create\":\"Make\",\"app.createRun\":\"Make and run\",\"app.needsLilos\":\"Running apps made from projects needs lilOS 1.37.0 or later\",\"app.done\":\"«{name}» is ready\",\"app.doneText\":\"The package is in {path}. Open its .lsapp file to run it.\",\"app.failed\":\"The app could not be made\",\"app.appName\":\"Name of the app\",\"kind.app\":\"App (not installed)\",\"kind.cli\":\"Command line\",\"tb.docs\":\"Documentation\",\"menu.docs\":\"Documentation\",\"menu.docsSchema\":\"Documentation of the schema editor\",\"menu.docsWindow\":\"Documentation of the window editor\",\"menu.openObject\":\"Show its object in the schema\",\"palette.add\":\"Add\",\"docs.title\":\"Logic Studio documentation\",\"docs.back\":\"Back (Alt+←)\",\"docs.forward\":\"Forward (Alt+→)\",\"docs.home\":\"Start page\",\"docs.search\":\"Search the documentation\",\"docs.contents\":\"Contents\",\"docs.loading\":\"Loading…\",\"docs.failed\":\"The page could not be read: {error}\",\"docs.missingTitle\":\"Page not found\",\"docs.missingType\":\"«{name}» ({type}) has no documentation page yet.\",\"docs.missing\":\"There is no page at «{address}».\",\"docs.packIndex\":\"Go to the package's page\",\"docs.ide\":\"Guide to the IDE\",\"docs.overview\":\"Overview\",\"docs.noResults\":\"Nothing found.\",\"group.run\":\"Run\",\"group.name\":\"Group\",\"group.blocks\":\"{n} blocks\",\"group.thread\":\"Thread\",\"group.collapse\":\"Collapse\",\"group.expand\":\"Expand\",\"group.runOff\":\"Nothing is linked to Run: the blocks of the group do not start\",\"group.runOn\":\"Run is linked ({n}): at every pulse the group starts again, from its blocks that go by themselves (such as Value)\",\"group.runInside\":\"Inside the group, Run sends its pulse to {n} ports\",\"group.make\":\"Group\",\"group.addTo\":\"Add to group\",\"group.takeOut\":\"Take out of the group\",\"group.rename\":\"Rename group\",\"group.threadToggle\":\"Run in a thread of its own\",\"group.ungroup\":\"Ungroup\",\"group.remove\":\"Remove the group and its blocks\",\"group.manySel\":\"{blocks} blocks and {groups} groups selected\",\"group.collapsedField\":\"Collapsed into one block\",\"group.threadField\":\"Run in a thread of its own\",\"group.threadHint\":\"The blocks of the group run apart from the rest of the program: a slow block does not slow down the others. Each thread has half of your memory quota.\",\"group.threadNo\":\"Schema inputs and outputs and UI objects cannot be in a group with a thread of its own: the engine refuses the schema.\",\"group.exposed\":\"Exposed ports\",\"group.noExposed\":\"No port exposed: nothing outside the group reaches its blocks.\",\"group.exposeHint\":\"To expose a port, link it from outside the group, or use the button beside its eye in the properties of the block.\",\"group.expose\":\"Expose outside the group\",\"group.unexpose\":\"Do not expose\",\"group.unexposeQ\":\"Stop exposing «{name}»?\",\"group.inGroup\":\"In the group «{name}»\",\"group.show\":\"Show the group\",\"settings.loading\":\"Reading…\",\"settings.noEngine\":\"The engine of Logic Studio (module logicstudio-engine) is not installed or does not answer.\",\"settings.mine.label\":\"My use\",\"settings.mine.usage\":\"What my programs use\",\"settings.mine.programs\":\"My programs\",\"settings.admin.title\":\"Administration\",\"settings.admin.where\":\"Limits, quotas, everybody's programs and hardware\",\"settings.admin.whereHint\":\"What administrators decide for every user of Logic Studio is in Control Panel → Logic Studio.\",\"settings.admin.open\":\"Open Control Panel\",\"settings.active\":\"Active programs\",\"settings.activeHint\":\"They run also with lilOS closed.\",\"settings.tests\":\"Tests running\",\"settings.testsHint\":\"A test stops by itself after {min} minutes.\",\"settings.net\":\"Network requests this minute\",\"settings.log\":\"Log\",\"settings.cpuMem\":\"CPU and memory\",\"settings.cpuMemValue\":\"at most {cpu}% · {mem} MB\",\"settings.noPrograms\":\"No programs\",\"settings.program\":\"Program\",\"settings.kind\":\"Kind\",\"settings.state\":\"State\",\"settings.since\":\"Since\",\"settings.kind.test\":\"Test\",\"settings.kind.active\":\"Active\",\"settings.state.starting\":\"Starting\",\"settings.state.running\":\"Running\",\"settings.state.stopped\":\"Stopped\",\"settings.state.failed\":\"Stopped by an error\",\"settings.state.waiting\":\"Waiting for a package\",\"settings.stop\":\"Stop\",\"settings.stopConfirm\":\"Stop it\",\"settings.forget\":\"Remove\",\"settings.packages.label\":\"Packages\",\"settings.packages.title\":\"Packages of blocks and components\",\"settings.packages.counts\":\"{blocks} blocks · {components} components\",\"settings.packages.more\":\"More packages\",\"settings.packages.moreHint\":\"New blocks and components come with kernel modules: install them from the AppStore.\",\"settings.kind.app\":\"App (not installed)\",\"settings.kind.cli\":\"Command line\",\"settings.title\":\"Logic Studio settings\",\"settings.mine.description\":\"What your programs use of your quota, and your programs.\",\"settings.packages.description\":\"The packages of blocks and components installed in this lilOS.\",\"tb.settings\":\"Logic Studio settings\",\"home.settings\":\"Settings\",\"pw.foot\":\"Click: add · Drag into the editor · F1: help\",\"pw.searchIn\":\"Search in {group}…\",\"pw.searchAllBlocks\":\"Search all blocks…\",\"pw.searchAllComponents\":\"Search all components…\",\"pw.scopeGroup\":\"Searches only in {group}\",\"pw.scopeAll\":\"Searches everywhere\",\"pw.groups\":\"Groups\",\"pw.count\":\"{groups} groups · {items}\",\"pw.open\":\"Open ›\",\"pw.noMatch\":\"Nothing matches «{q}»\",\"pw.noMatchIn\":\"Nothing matches «{q}» in {group}\",\"pw.alsoElsewhere\":\"Also in other groups: {n}\",\"pw.searchEverywhere\":\"Search everywhere\",\"settings.palette.label\":\"Blocks and components\",\"settings.palette.description\":\"Where you pick the blocks of schemas and the components of windows, and how you see them.\",\"settings.palette.where\":\"Where they are\",\"settings.palette.show\":\"Show blocks and components\",\"settings.palette.panel\":\"In the left panel\",\"settings.palette.window\":\"In a window, as icons\",\"settings.palette.panelHint\":\"A list by category, beside the project.\",\"settings.palette.windowHint\":\"Groups and icons in a window of their own; the left panel keeps only the project. Ctrl+B opens and closes it.\",\"settings.palette.windowTitle\":\"The window\",\"settings.palette.iconSize\":\"Icon size\",\"settings.palette.size.s\":\"Small\",\"settings.palette.size.m\":\"Medium\",\"settings.palette.size.l\":\"Large\",\"settings.palette.names\":\"Name under the icon\",\"settings.palette.namesHint\":\"Many blocks share an icon: without the name they look alike\",\"settings.palette.onTop\":\"Always on top\",\"settings.palette.onTopHint\":\"The window does not go behind the editor\",\"settings.palette.autoOpen\":\"Open by itself\",\"settings.palette.autoOpenHint\":\"When you open a schema or a window of the project\",\"settings.panels.label\":\"Panels\",\"settings.panels.description\":\"When the Properties panel and the consoles open by themselves.\",\"settings.panels.title\":\"Panels that open by themselves\",\"settings.panels.auto\":\"Open the panels when needed\",\"settings.panels.autoHint\":\"Properties and the consoles start folded: Properties opens when you select a block, a link, a component or an element of the map; the consoles open when a line arrives. Questions and problems always open the consoles. Off, the panels stay as you leave them.\",\"settings.schemas.label\":\"Schemas\",\"settings.schemas.description\":\"How the schemas show values, links and the colours of the types.\",\"settings.schemas.values\":\"Values during a test\",\"settings.schemas.portValues\":\"Values on the ports\",\"settings.schemas.portValuesHint\":\"The last value that reached an input, next to its name.\",\"settings.schemas.linkValues\":\"Values on the links\",\"settings.schemas.linkValuesHint\":\"A label halfway along each link with the last value that passed. With values on the ports or on the links, the pointer over a link shows its value too.\",\"settings.schemas.hidden\":\"Values hidden\",\"settings.schemas.hiddenHint\":\"With both off, the values are not shown anywhere, not even with the pointer over a link: the engine does not even send them, so the test does less work.\",\"settings.schemas.links\":\"Links\",\"settings.schemas.arrows\":\"Direction of the links\",\"settings.schemas.arrowsHint\":\"Small arrows show which way the value goes: 20 px from the blocks in view, 50 px from the edge of the view on the side of a block out of view.\",\"settings.schemas.colors\":\"Colours of the types\",\"settings.schemas.type.number\":\"Number\",\"settings.schemas.type.bool\":\"Yes/No\",\"settings.schemas.type.text\":\"Text\",\"settings.schemas.type.object\":\"Object\",\"settings.schemas.type.list\":\"List\",\"settings.schemas.type.matrix\":\"Matrix\",\"settings.schemas.type.any\":\"Any\",\"settings.schemas.type.pulse\":\"Pulse\",\"settings.schemas.type.error\":\"Error\",\"settings.schemas.reset\":\"Default colours\",\"settings.schemas.resetHint\":\"The colours of all the types go back to the starting ones.\",\"settings.schemas.resetButton\":\"Reset the colours\",\"settings.palette.openNow\":\"The window of blocks\",\"settings.palette.openButton\":\"Open\",\"cmd.save\":\"Save all\",\"cmd.test\":\"Test or stop\",\"cmd.docs\":\"Documentation\",\"cmd.palette\":\"Blocks in a window\",\"bar.file\":\"File\",\"bar.home\":\"Home\",\"bar.undo\":\"Undo\",\"bar.run\":\"Run\",\"bar.view\":\"View\",\"bar.help\":\"Help\",\"bar.new\":\"New\",\"bar.open\":\"Open\",\"bar.save\":\"Save\",\"bar.tab\":\"Tab\",\"bar.newProject\":\"New project…\",\"bar.openProject\":\"Open project…\",\"bar.recent\":\"Open recent\",\"bar.saveAll\":\"Save all\",\"bar.closeTab\":\"Close tab\",\"bar.test\":\"Test\",\"bar.service\":\"Service\",\"bar.zoom\":\"Zoom\",\"bar.leftPanel\":\"Project and blocks\",\"bar.rightPanel\":\"Properties\",\"bar.consoles\":\"Consoles\",\"bar.blocksWindow\":\"Blocks in a window\",\"bar.componentsWindow\":\"Components in a window\",\"bar.panels\":\"Panels\",\"bar.links\":\"Links\",\"bar.portValues\":\"Values on the ports\",\"bar.portValuesHint\":\"During a test, the last value of each input next to its name\",\"bar.linkValues\":\"Values on the links\",\"bar.linkValuesHint\":\"During a test, the last value on each link. Both values off: hidden, the engine does not send them\",\"bar.linkArrows\":\"Direction\",\"bar.linkArrowsHint\":\"Small arrows with the direction of the links\",\"bar.goTo\":\"Go to\",\"bar.guide.schema\":\"Guide to schemas\",\"bar.guide.window\":\"Guide to windows\",\"bar.guide.map\":\"Guide to projects\",\"bar.guideIde\":\"Logic Studio guide\",\"bar.shortcuts\":\"Keyboard shortcuts\",\"bar.selection\":\"Selection\",\"bar.remove\":\"Delete\",\"bar.blocks\":\"Blocks\",\"bar.addBlock\":\"Add block\",\"bar.components\":\"Components\",\"bar.addComponent\":\"Add component\",\"bar.arrange\":\"Arrange\",\"bar.mode\":\"Mode\",\"bar.project\":\"Project\",\"bar.ctx.block\":\"Block\",\"bar.ctx.link\":\"Link\",\"bar.ctx.component\":\"Component\",\"bar.ctx.element\":\"Element\",\"bar.group\":\"Group\",\"bar.blockDocs\":\"Block documentation\",\"bar.removeBlocks\":\"Delete\",\"bar.groupCollapsed\":\"Collapsed\",\"bar.groupDocs\":\"Group documentation\",\"bar.linkDocs\":\"Link documentation\",\"bar.componentDocs\":\"Component documentation\"}}"),
-	it: /* @__PURE__ */ JSON.parse("{\"strings\":{\"@name\":\"Logic Studio IDE\",\"@description\":\"Blocchi logici collegati tra loro, come in OpenBack: schemi, progetti con finestre fatte di componenti UI, console. Il motore li fa girare in lilOS, anche a lilOS chiuso.\",\"app.name\":\"Logic Studio IDE\",\"tabs.label\":\"Editor aperti\",\"tabs.home\":\"Home\",\"tabs.map\":\"{name} · Mappa\",\"left.project\":\"Progetto\",\"left.blocks\":\"Blocchi\",\"left.components\":\"Componenti\",\"left.resize\":\"Ridimensiona il pannello\",\"side.collapse\":\"Nascondi il pannello\",\"side.expand\":\"Mostra il pannello\",\"block.obsolete\":\"Blocco obsoleto: funziona ancora, ma non è più nell'elenco dei blocchi.\",\"common.save\":\"Salva\",\"common.create\":\"Crea\",\"common.ok\":\"OK\",\"tb.undo\":\"Annulla\",\"tb.redo\":\"Ripeti\",\"tb.test\":\"Prova\",\"tb.stop\":\"Ferma\",\"tb.activate\":\"Attiva\",\"tb.activateHint\":\"Fa girare il progetto salvato come programma attivo: va avanti anche a lilOS chiuso\",\"tb.map\":\"Mappa\",\"tb.home\":\"Home\",\"empty.text\":\"Nessuna scheda aperta.\",\"tb.options\":\"Opzioni del progetto\",\"tb.fit\":\"Adatta\",\"tb.zoomIn\":\"Ingrandisci\",\"tb.zoomOut\":\"Rimpicciolisci\",\"tb.zoomReset\":\"Dimensione reale\",\"tb.align\":\"Allinea\",\"tb.alignHint\":\"Mette in fila i blocchi selezionati, in orizzontale o in verticale (selezionane almeno 2)\",\"align.left\":\"Bordi a sinistra\",\"align.center\":\"Centri (in orizzontale)\",\"align.right\":\"Bordi a destra\",\"align.spreadX\":\"Distribuisci in orizzontale\",\"align.top\":\"Bordi in alto\",\"align.middle\":\"Centri (in verticale)\",\"align.bottom\":\"Bordi in basso\",\"align.spreadY\":\"Distribuisci in verticale\",\"status.engine\":\"Logic Studio Engine · {n} pacchetti\",\"status.noEngine\":\"Il motore non risponde\",\"status.project\":\"Progetto {name}\",\"status.single\":\"Uno schema da solo\",\"status.schema\":\"Blocchi {blocks} / {maxBlocks} · collegamenti {links} / {maxLinks} · {zoom}%\",\"status.map\":\"{schemas} schemi · {windows} finestre · {links} collegamenti tra schemi\",\"open.uiAlone\":\"Questa finestra non è in un progetto\",\"open.uiAloneText\":\"Una finestra (.lsui) si apre con il suo progetto: nella sua cartella e in quelle sopra non c'è un .lsproj.\",\"open.failed\":\"Non si è potuto aprire\",\"open.pick\":\"Apri un progetto o uno schema\",\"new.title\":\"Nuovo progetto\",\"new.text\":\"Il progetto è una cartella in «{folder}», con le cartelle schemi, ui e risorse.\",\"new.folder\":\"Logic Studio\",\"new.name\":\"Nome\",\"new.default\":\"Il mio progetto\",\"new.create\":\"Crea\",\"close.unsaved\":\"«{name}» ha modifiche non salvate\",\"close.unsavedText\":\"Se non le salvi, si perdono.\",\"close.discard\":\"Non salvare\",\"close.project\":\"Il progetto «{name}» ha modifiche non salvate\",\"close.saveAll\":\"Salva tutto\",\"save.failed\":\"Salvataggio non riuscito\",\"ws.gone\":\"Il file non c'è più\",\"ws.notLogic\":\"Non è un progetto (.lsproj) o uno schema (.lsch) di Logic Studio\",\"ws.noName\":\"Il progetto ha bisogno di un nome\",\"ws.missingFile\":\"Manca il file {path}\",\"ws.nameTaken\":\"Il progetto ha già un elemento che si chiama «{name}»\",\"ws.newFolder\":\"Nuova cartella\",\"explorer.none\":\"Apri o crea un progetto dalla Home.\",\"group.schemas\":\"Schemi\",\"group.windows\":\"Finestre\",\"group.resources\":\"Risorse\",\"explorer.new.schemas\":\"Nuovo schema\",\"explorer.new.windows\":\"Nuova finestra\",\"explorer.new.resources\":\"Aggiungi una risorsa\",\"explorer.newFolder\":\"Nuova cartella\",\"explorer.open\":\"Apri\",\"explorer.rename\":\"Rinomina\",\"explorer.remove\":\"Elimina\",\"explorer.makeMain\":\"Rendila la finestra main\",\"explorer.main\":\"Finestra main: si apre dal menu applicazioni\",\"explorer.unsaved\":\"Non salvato\",\"explorer.name\":\"Nome\",\"explorer.badName\":\"Un nome senza / \\\\ : * ? \\\" < > |\",\"explorer.failed\":\"Non si è potuto fare\",\"explorer.removeItem\":\"Eliminare «{name}»?\",\"explorer.removeItemText\":\"Va nel cestino. I suoi collegamenti nel progetto vengono tolti.\",\"explorer.removeFolder\":\"Eliminare la cartella «{name}»?\",\"explorer.removeFolderText\":\"Va nel cestino con tutto quello che contiene.\",\"entry.none\":\"Si apre solo da altre finestre dell'app\",\"entry.file\":\"Apre un tipo di file\",\"entry.action\":\"Voce nel menu dei file\",\"entry.call\":\"Chiamata da altre app\",\"entry.login\":\"All'ingresso dell'utente\",\"entry.main\":\"Menu applicazioni (finestra main)\",\"entry.extPlaceholder\":\"Estensioni: csv, txt\",\"entry.label\":\"Etichetta\",\"cat.blocks.value\":\"Valori\",\"cat.blocks.constMath\":\"Costanti matematiche\",\"cat.blocks.constPhysics\":\"Costanti fisiche\",\"cat.blocks.constAstro\":\"Costanti astronomiche\",\"cat.blocks.logic\":\"Logica\",\"cat.blocks.math\":\"Matematica\",\"cat.blocks.text\":\"Testo\",\"cat.blocks.object\":\"Oggetti\",\"cat.blocks.list\":\"Liste\",\"cat.blocks.matrix\":\"Matrici\",\"cat.blocks.units\":\"Conversioni unità di misura\",\"cat.blocks.signal\":\"Segnali\",\"cat.blocks.geometry\":\"Geometria\",\"cat.blocks.trig\":\"Trigonometria\",\"cat.blocks.functions\":\"Funzioni\",\"cat.blocks.integrals\":\"Integrali\",\"cat.blocks.analysis\":\"Analisi numerica\",\"cat.blocks.hardware\":\"Hardware\",\"cat.blocks.time\":\"Tempo\",\"cat.blocks.console\":\"Console\",\"cat.blocks.schema\":\"Porte di schema\",\"cat.blocks.ui\":\"Componenti UI\",\"cat.blocks.lilos\":\"lilOS\",\"cat.blocks.net\":\"Rete\",\"cat.blocks.db\":\"Database\",\"cat.blocks.exception\":\"Eccezioni\",\"cat.blocks.other\":\"Altro\",\"cat.components.text\":\"Testo\",\"cat.components.values\":\"Testo e valori\",\"cat.components.commands\":\"Comandi\",\"cat.components.containers\":\"Contenitori\",\"cat.components.charts\":\"Grafici\",\"cat.components.other\":\"Altro\",\"cat.blocks.draw\":\"Disegno\",\"cat.components.draw\":\"Disegno\",\"menu.editText\":\"Scrivi il testo\",\"inspector.drawingHint\":\"Un disegno sullo schema: non ha porte e il programma non lo esegue. Trascina il suo angolo per ridimensionarlo; doppio clic per scriverne il testo.\",\"field.themeColor\":\"colore del tema\",\"field.pickColor\":\"Scegli un colore\",\"palette.search\":\"Cerca…\",\"palette.empty\":\"Nessun pacchetto installato\",\"palette.noMatch\":\"Non c'è niente\",\"palette.noEngine\":\"Il motore di Logic Studio non risponde\",\"palette.collapse\":\"Comprimi\",\"palette.expand\":\"Espandi\",\"palette.collapseAll\":\"Comprimi tutte\",\"palette.expandAll\":\"Espandi tutte\",\"palette.collapseSubs\":\"Comprimi i gruppi di questa categoria\",\"palette.expandSubs\":\"Espandi i gruppi di questa categoria\",\"palette.otherSub\":\"Altri\",\"port.error\":\"Exception\",\"block.missing\":\"Manca il pacchetto\",\"block.missingText\":\"Questo blocco ({type}) viene da un pacchetto che non è installato. Installalo dall'AppStore, o togli il blocco.\",\"limit.blocks\":\"Al massimo {n} blocchi per schema\",\"menu.duplicate\":\"Duplica\",\"menu.mirror\":\"Specchia\",\"menu.label\":\"Etichetta…\",\"menu.labelText\":\"Un nome per questo blocco, che si vede al posto del suo tipo.\",\"menu.openWindow\":\"Apri la sua finestra\",\"menu.removeBlock\":\"Elimina il blocco\",\"menu.removeBlocks\":{\"one\":\"Elimina il blocco\",\"other\":\"Elimina {n} blocchi\"},\"menu.removeLink\":\"Elimina il collegamento\",\"menu.addHere\":\"Aggiungi un blocco qui\",\"menu.selectAll\":\"Seleziona tutto\",\"inspector.title\":\"Proprietà\",\"inspector.nothing\":\"Niente di selezionato\",\"inspector.many\":{\"one\":\"1 blocco selezionato\",\"other\":\"{n} blocchi selezionati\"},\"inspector.links\":{\"one\":\"1 collegamento selezionato\",\"other\":\"{n} collegamenti selezionati\"},\"inspector.schema\":\"Schema\",\"inspector.name\":\"Nome\",\"inspector.blocks\":\"Blocchi\",\"inspector.schemaPorts\":\"Porte di schema\",\"inspector.noSchemaPorts\":\"Nessuna porta: aggiungi un blocco Parametro (ingresso di schema) o Return (uscita di schema) per collegare questo schema agli altri del progetto.\",\"inspector.schemaHint\":\"Gli schemi di un progetto si collegano solo con le loro porte di schema, nella mappa.\",\"inspector.label\":\"Etichetta\",\"inspector.settings\":\"Impostazioni\",\"inspector.ports\":\"Porte\",\"inspector.block\":\"Blocco\",\"inspector.inputs\":\"Ingressi\",\"inspector.outputs\":\"Uscite\",\"inspector.addInput\":\"Aggiungi ingresso\",\"inspector.addOutput\":\"Aggiungi uscita\",\"inspector.addedCount\":\"Aggiunte: {n} di {max}\",\"inspector.basePort\":\"Porta di base: non si toglie\",\"inspector.ofComponent\":\"della componente\",\"inspector.up\":\"Sposta su\",\"inspector.down\":\"Sposta giù\",\"inspector.removePort\":\"Togli\",\"inspector.hidePort\":\"Nascondi nel disegno\",\"inspector.showPort\":\"Mostra nel disegno\",\"inspector.linkedPort\":\"Collegata: non si può nascondere\",\"inspector.starts\":\"lo avvia\",\"inspector.startValue\":\"iniziale\",\"inspector.removeQ\":\"Togliere la porta «{name}»?\",\"inspector.removeLinks\":{\"one\":\"Ha 1 collegamento, che viene tolto. Ctrl+Z li rimette.\",\"other\":\"Ha {n} collegamenti, che vengono tolti. Ctrl+Z li rimette.\"},\"inspector.componentRemoveLinks\":{\"one\":\"Ha 1 collegamento negli schemi, che viene tolto.\",\"other\":\"Ha {n} collegamenti negli schemi, che vengono tolti.\"},\"inspector.componentPortsHint\":\"Le porte aggiunte sono della componente nella sua finestra: le ha ogni suo oggetto negli schemi.\",\"inspector.aloneHint\":\"In un progetto, questa porta si collega agli altri schemi nella mappa.\",\"inspector.projectLinks\":\"Collegamenti nel progetto\",\"inspector.noProjectLinks\":\"Non ancora collegata: collegala nella mappa.\",\"inspector.unlink\":\"Scollega\",\"inspector.linkSetting\":\"Collega: diventa un ingresso del blocco\",\"inspector.unlinkSetting\":\"Scollega: torna un'impostazione fissa\",\"inspector.notLinkable\":\"Questa impostazione non si collega (una password, del codice, una console, un'impostazione letta solo all'avvio, o il blocco non lo permette)\",\"inspector.settingLinked\":\"Il valore scritto qui è quello di partenza: mentre il programma gira lo cambia l'ingresso «{name}»\",\"inspector.settingInput\":\"Mentre il programma gira la imposta l'ingresso «{name}» del blocco\",\"inspector.unlinkSettingQ\":\"Scollegare «{name}»?\",\"inspector.unlinkShort\":\"Scollega\",\"inspector.secretSaved\":\"Salvata, cifrata: scrivi per cambiarla\",\"inspector.secretEmpty\":\"Non impostata\",\"inspector.secretClear\":\"Cancella\",\"inspector.secretFailed\":\"La password non è stata salvata: {message}\",\"inspector.inMap\":\"Nella mappa\",\"inspector.component\":\"Componente UI\",\"inspector.componentAlone\":\"Uno schema da solo non ha finestre.\",\"inspector.window\":\"Finestra\",\"inspector.componentName\":\"Componente\",\"type.number\":\"numero\",\"opt.type.number\":\"numero\",\"type.bool\":\"sì/no\",\"opt.type.bool\":\"sì/no\",\"type.text\":\"testo\",\"opt.type.text\":\"testo\",\"type.object\":\"oggetto\",\"opt.type.object\":\"oggetto\",\"type.list\":\"lista\",\"opt.type.list\":\"lista\",\"type.matrix\":\"matrice\",\"opt.type.matrix\":\"matrice\",\"type.any\":\"qualsiasi\",\"opt.type.any\":\"qualsiasi\",\"type.pulse\":\"impulso\",\"opt.type.pulse\":\"impulso\",\"opt.op.eq\":\"a = b\",\"opt.op.ne\":\"a ≠ b\",\"opt.op.gt\":\"a > b\",\"opt.op.ge\":\"a ≥ b\",\"opt.op.lt\":\"a < b\",\"opt.op.le\":\"a ≤ b\",\"opt.op.min\":\"minimo\",\"opt.op.max\":\"massimo\",\"opt.op.avg\":\"media\",\"opt.op.abs\":\"valore assoluto\",\"opt.op.round\":\"arrotonda\",\"opt.op.floor\":\"arrotonda per difetto\",\"opt.op.ceil\":\"arrotonda per eccesso\",\"opt.op.sqrt\":\"radice quadrata\",\"opt.op.neg\":\"cambia segno\",\"opt.op.sin\":\"seno\",\"opt.op.cos\":\"coseno\",\"opt.op.log\":\"logaritmo naturale\",\"opt.op.exp\":\"esponenziale\",\"opt.op.upper\":\"MAIUSCOLO\",\"opt.op.lower\":\"minuscolo\",\"opt.op.trim\":\"togli gli spazi ai lati\",\"opt.op.length\":\"lunghezza\",\"opt.op.contains\":\"contiene\",\"opt.op.replace\":\"sostituisci\",\"opt.op.sum\":\"somma\",\"opt.level.normal\":\"normale\",\"opt.level.info\":\"informazione\",\"opt.level.warning\":\"avviso\",\"opt.level.error\":\"errore\",\"opt.format.text\":\"testo\",\"opt.format.json\":\"JSON leggibile\",\"opt.kind.number\":\"numero\",\"opt.kind.text\":\"testo\",\"opt.kind.bool\":\"sì/no\",\"opt.kind.json\":\"JSON\",\"opt.kind.key\":\"un tasto\",\"opt.to.number\":\"numero\",\"opt.to.text\":\"testo\",\"opt.to.bool\":\"sì/no\",\"opt.to.json\":\"testo JSON\",\"opt.to.parse\":\"da testo JSON\",\"opt.order.asc\":\"crescente\",\"opt.order.desc\":\"decrescente\",\"opt.where.append\":\"in fondo\",\"opt.where.prepend\":\"all'inizio\",\"kind.text\":\"testo\",\"kind.number\":\"numero\",\"kind.bool\":\"sì/no\",\"kind.key\":\"un tasto\",\"kind.test\":\"Prova\",\"kind.active\":\"Attivo\",\"state.starting\":\"Si avvia\",\"state.running\":\"In esecuzione\",\"state.stopped\":\"Fermo\",\"state.failed\":\"Fermo per un errore\",\"state.waiting\":\"Aspetta un pacchetto\",\"console.main\":\"Principale\",\"console.mainHint\":\"La console principale: c'è sempre e riceve le eccezioni che nessun blocco gestisce\",\"console.asking\":\"Aspetta una risposta\",\"console.detach\":\"Stacca\",\"console.expand\":\"Mostra il pannello\",\"console.collapse\":\"Nascondi il pannello\",\"console.add\":\"Nuova console\",\"console.idle\":\"Prova il progetto per vedere qui le sue console.\",\"console.hint\":\"Invio manda · Esc annulla\",\"console.windowTitle\":\"Console {name}\",\"problems.title\":\"Problemi\",\"problems.none\":\"Nessun problema\",\"problems.missingBlock\":\"Il blocco {block} ({type}) viene da un pacchetto che non è installato\",\"problems.noWindow\":\"Il blocco {block} rappresenta una componente della finestra «{window}», che non c'è\",\"problems.noComponent\":\"Il blocco {block} rappresenta la componente «{component}», che non c'è\",\"problems.noPortName\":\"Una porta di schema non ha nome\",\"problems.noMain\":\"Il progetto ha finestre ma nessuna finestra main\",\"run.testing\":\"Prova in corso {time}\",\"run.saveFirst\":\"Salvare prima di attivare?\",\"run.saveFirstText\":\"Un programma attivo fa girare il progetto salvato.\",\"run.alreadyActive\":\"«{name}» è già attivo\",\"run.alreadyActiveText\":\"Il programma attivo si ferma e riparte con il progetto com'è adesso.\",\"run.replace\":\"Sostituisci\",\"run.activated\":\"«{name}» è attivo\",\"run.activatedText\":\"Gira in lilOS anche con questa finestra e lilOS chiusi, finché non lo fermi dalla Home.\",\"cat.blocks.program\":\"Programma\",\"tb.args\":\"Argomenti\",\"tb.argsHint\":\"La riga di comando delle prove (la leggono i blocchi Argomenti e Opzione)\",\"args.title\":\"Argomenti delle prove\",\"args.text\":\"Come se il programma partisse con lilos logic run FILE seguito da questi. Gli spazi li separano; uno con degli spazi va tra virgolette.\",\"args.label\":\"Argomenti\",\"args.placeholder\":\"per esempio report.csv --verbose --port=8080 -o \\\"Il mio file.txt\\\"\",\"args.save\":\"Tieni\",\"run.closed\":\"Chiuso dal programma con il valore {value}\",\"home.intro\":\"Blocchi logici collegati tra loro: i dati passano sui collegamenti e ogni blocco ci fa qualcosa. Un progetto riunisce schemi e finestre; il motore lo fa girare in lilOS.\",\"home.new\":\"Nuovo progetto\",\"home.open\":\"Apri…\",\"home.recent\":\"Recenti\",\"home.noRecent\":\"Nessun progetto aperto finora\",\"home.programs\":\"I miei programmi\",\"home.noPrograms\":\"Niente in esecuzione: prova un progetto, o attivalo\",\"home.noEngine\":\"Il motore di Logic Studio (modulo logicstudio-engine) non è installato o non risponde.\",\"home.appstore\":\"Apri l'AppStore\",\"home.colName\":\"Programma\",\"home.colKind\":\"Tipo\",\"home.colState\":\"Stato\",\"home.colSince\":\"Da\",\"home.openProject\":\"Apri il progetto\",\"home.stop\":\"Ferma\",\"home.forget\":\"Togli\",\"home.stopQ\":\"Fermare «{name}»?\",\"home.stopText\":\"Non riparte con lilOS finché non lo attivi di nuovo.\",\"home.usage\":\"Quello che uso\",\"usage.active\":\"Programmi attivi\",\"usage.tests\":\"Prove\",\"usage.net\":\"Richieste di rete in questo minuto\",\"usage.log\":\"Registro\",\"usage.cpuMem\":\"Al massimo il {cpu}% della CPU e {mem} MB di memoria per tutti i miei programmi.\",\"map.objectsIn\":\"{n} componenti · oggetti in {list}\",\"map.noObjects\":\"{n} componenti · nessun oggetto negli schemi\",\"map.project\":\"Progetto\",\"map.main\":\"Finestra main\",\"map.links\":\"Collegamenti tra schemi\",\"map.noLinks\":\"Nessun collegamento\",\"map.hint\":\"Trascina da un'uscita di uno schema a un ingresso di un altro per collegarli. Le finestre si raggiungono con gli oggetti delle loro componenti negli schemi.\",\"options.title\":\"Opzioni del progetto\",\"options.general\":\"Generale\",\"options.windows\":\"Finestre\",\"options.consoles\":\"Console\",\"options.app\":\"L'app e le sue finestre\",\"options.name\":\"Nome\",\"options.version\":\"Versione\",\"options.versionHint\":\"Tre numeri: 1.0.0\",\"options.description\":\"Descrizione\",\"options.windowsHint\":\"Le finestre del progetto le apre lilOS. La finestra main è obbligatoria: si apre dal menu applicazioni.\",\"options.noWindows\":\"Il progetto non ha ancora finestre.\",\"options.main\":\"Finestra main\",\"options.mainHint\":\"Si cambia, non si toglie.\",\"options.window\":\"Finestra\",\"options.opensFrom\":\"Si apre da\",\"options.unlinkedHint\":\"Una finestra senza punto d'ingresso si apre solo da un'altra finestra dell'app (un pulsante con «Apri una finestra»).\",\"options.consoleList\":\"Console del progetto\",\"options.consoleName\":\"Nome\",\"options.color\":\"Colore\",\"options.keep\":\"Righe tenute\",\"options.mainConsole\":\"fissa: si rinomina, non si toglie\",\"options.remove\":\"Togli\",\"options.removeHint\":\"Togliendo una console, i suoi blocchi passano alla principale.\",\"options.newConsole\":\"Console {n}\",\"options.removeConsoleQ\":\"Togliere la console «{name}»?\",\"options.outside\":\"Fuori dall'IDE\",\"outside.all\":\"Mostrale tutte\",\"outside.all.hint\":\"ogni console si apre in una finestra quando parte il progetto\",\"outside.onInput\":\"Solo quando chiedono un dato\",\"outside.onInput.hint\":\"una console si apre quando un blocco Input (readline) aspetta\",\"outside.hidden\":\"Non mostrarle\",\"outside.hidden.hint\":\"niente sullo schermo: le righe vanno nel registro come dice «Copia nel registro», le domande prendono il valore predefinito\",\"outside.main\":\"Tutte nella console principale\",\"outside.main.hint\":\"una finestra, ogni riga con il nome della sua console\",\"options.details\":\"Dettagli\",\"options.closeAfter\":\"Chiudi la console dopo la risposta\",\"options.notify\":\"Una notifica quando una console chiede un dato e il progetto non ha finestre aperte\",\"options.copyToLog\":\"Copia nel registro del progetto\",\"log.none\":\"niente\",\"log.warnings\":\"avvisi ed errori\",\"log.all\":\"tutte le righe\",\"options.mainOpens\":\"Con «Tutte nella principale», la principale si apre\",\"mainOpens.start\":\"all'avvio\",\"mainOpens.onInput\":\"quando chiede un dato\",\"options.consoleQuota\":\"Le righe tenute in memoria contano nella tua quota di memoria; quelle copiate nel registro nella quota del registro.\",\"options.appHint\":\"Cosa condividono le finestre del progetto mentre gira: anche nell'app fatta da questo progetto.\",\"options.keepValues\":\"Una finestra riaperta mostra subito gli ultimi valori\",\"options.keepValuesHint\":\"Il motore tiene l'ultimo valore mandato a ogni componente.\",\"options.syncCopies\":\"Le copie della stessa finestra restano allineate\",\"options.syncCopiesHint\":\"La stessa finestra aperta su due dispositivi mostra gli stessi valori; un cambiamento su una si vede sull'altra.\",\"options.commandsHint\":\"Pulsanti, interruttori e cursori mandano qualcosa solo quando qualcuno li usa in una finestra aperta: quando una finestra si apre non viene «ripremuto» niente.\",\"status.window\":\"{n} componenti / {max} · {w} × {h}\",\"window.design\":\"Progetta\",\"window.preview\":\"Anteprima\",\"window.previewOf\":\"Anteprima\",\"window.window\":\"Finestra\",\"window.title\":\"Titolo\",\"window.width\":\"Larghezza (px)\",\"window.height\":\"Altezza (px)\",\"window.resizable\":\"L'utente può ridimensionarla\",\"window.resize\":\"Trascina per ridimensionare la finestra\",\"window.resizeHint\":\"Oppure trascina il bordo destro, il bordo in basso o l'angolo della finestra. La dimensione è quella del contenuto, senza la barra del titolo.\",\"window.opening\":\"All'apertura\",\"window.state\":\"Stato\",\"window.state.normal\":\"Normale\",\"window.state.maximized\":\"Estesa\",\"window.modal\":\"Finestra di dialogo\",\"window.modalHint\":\"Finché è aperta, le altre finestre dell'app aperte prima non si possono usare: un clic su di loro porta avanti questa.\",\"window.onTop\":\"Sempre in primo piano\",\"window.flag.modal\":\"Dialogo\",\"window.flag.onTop\":\"In primo piano\",\"window.opens\":\"Si apre da\",\"window.hint\":\"Aggiungi le componenti dalla tavolozza a sinistra: un clic la mette nel contenitore selezionato, trascinandola va dove mostra la linea blu.\",\"window.missing\":\"Questa componente ({type}) viene da un pacchetto che non è installato.\",\"window.portsHint\":\"← quello che imposta uno schema, → quello che fa l'utente. Gli schemi raggiungono la componente con il suo oggetto.\",\"window.object\":\"Oggetti negli schemi\",\"window.openObject\":\"Aprilo nello schema\",\"window.noObject\":\"Nessuno schema ha ancora il suo oggetto: senza, la componente si vede ma non fa niente.\",\"window.inSchema\":\"Nello schema\",\"window.makeObject\":\"Crea il suo oggetto\",\"window.inOtherSchema\":\"Anche nello schema\",\"window.makeObjectToo\":\"Mettilo anche in questo schema\",\"window.askTitle\":\"In quale schema va il blocco logico di «{name}»?\",\"window.askText\":\"Ogni componente UI ha il suo oggetto in uno schema: gli altri blocchi di quello schema si collegano a lui. Puoi crearlo anche dopo, in Proprietà.\",\"window.newSchema\":\"Nuovo schema…\",\"window.later\":\"Dopo\",\"window.remove\":\"Elimina la componente\",\"window.removeQ\":\"Eliminare la componente?\",\"window.removeLinked\":\"Si eliminano anche i suoi oggetti negli schemi, e sono collegati ad altri blocchi: {list}. Quei collegamenti verranno tolti.\",\"window.linkedOne\":\"«{schema}» (1 collegamento)\",\"window.linkedMany\":\"«{schema}» ({n} collegamenti)\",\"limit.components\":\"Al massimo {n} componenti per finestra\",\"action.none\":\"Niente\",\"action.open\":\"Apri una finestra\",\"action.close\":\"Chiudi questa finestra\",\"action.hint\":\"Manda anche «premuto» al suo oggetto nello schema.\",\"opt.size.small\":\"piccolo\",\"opt.size.normal\":\"normale\",\"opt.size.title\":\"titolo\",\"opt.align.start\":\"inizio\",\"opt.align.center\":\"centro\",\"opt.align.end\":\"fine\",\"opt.align.stretch\":\"tutta la larghezza\",\"opt.variant.primary\":\"principale\",\"opt.variant.normal\":\"normale\",\"opt.variant.danger\":\"pericolo\",\"opt.color.green\":\"verde\",\"opt.color.red\":\"rosso\",\"opt.color.yellow\":\"giallo\",\"opt.color.blue\":\"blu\",\"opt.fit.contain\":\"tutta l'immagine\",\"opt.fit.cover\":\"riempi lo spazio\",\"opt.kind.date\":\"data\",\"opt.kind.time\":\"ora\",\"opt.kind.datetime-local\":\"data e ora\",\"opt.kind.file\":\"un file\",\"opt.kind.folder\":\"una cartella\",\"opt.kind.line\":\"linea\",\"opt.kind.space\":\"spazio\",\"home.openWindow\":\"Apri la finestra\",\"tb.createApp\":\"Crea app…\",\"tb.createAppHint\":\"Fa un'app di lilOS dal progetto, e la esegue\",\"app.title\":\"Crea un'app da «{name}»\",\"app.text\":\"L'app ha le finestre del progetto e usa il motore di questo lilOS. Per ora non si installa: gira dalla sua cartella, solo per te, mentre le sue finestre sono aperte.\",\"app.where\":\"Il pacchetto va in {folder}<id>: apri il suo file .lsapp per eseguirla di nuovo.\",\"app.folder\":\"App create\",\"app.id\":\"Id\",\"app.badId\":\"Lettere minuscole, cifre e -, iniziando con una lettera\",\"app.version\":\"Versione\",\"app.description\":\"Descrizione\",\"app.icon\":\"Icona\",\"app.color\":\"Colore\",\"app.color.green\":\"verde\",\"app.color.blue\":\"blu\",\"app.color.violet\":\"viola\",\"app.color.teal\":\"verde acqua\",\"app.color.orange\":\"arancione\",\"app.color.red\":\"rosso\",\"app.create\":\"Crea\",\"app.createRun\":\"Crea ed esegui\",\"app.needsLilos\":\"Eseguire le app fatte dai progetti richiede lilOS 1.37.0 o successivo\",\"app.done\":\"«{name}» è pronta\",\"app.doneText\":\"Il pacchetto è in {path}. Apri il suo file .lsapp per eseguirla.\",\"app.failed\":\"Non si è potuta creare l'app\",\"app.appName\":\"Nome dell'app\",\"kind.app\":\"App (non installata)\",\"kind.cli\":\"Riga di comando\",\"tb.docs\":\"Documentazione\",\"menu.docs\":\"Documentazione\",\"menu.docsSchema\":\"Documentazione dell'editor degli schemi\",\"menu.docsWindow\":\"Documentazione dell'editor delle finestre\",\"menu.openObject\":\"Mostra il suo oggetto nello schema\",\"palette.add\":\"Aggiungi\",\"docs.title\":\"Documentazione di Logic Studio\",\"docs.back\":\"Indietro (Alt+←)\",\"docs.forward\":\"Avanti (Alt+→)\",\"docs.home\":\"Pagina iniziale\",\"docs.search\":\"Cerca nella documentazione\",\"docs.contents\":\"Indice\",\"docs.loading\":\"Caricamento…\",\"docs.failed\":\"Non è stato possibile leggere la pagina: {error}\",\"docs.missingTitle\":\"Pagina non trovata\",\"docs.missingType\":\"«{name}» ({type}) non ha ancora una pagina di documentazione.\",\"docs.missing\":\"Non c'è nessuna pagina all'indirizzo «{address}».\",\"docs.packIndex\":\"Vai alla pagina del pacchetto\",\"docs.ide\":\"Guida dell'IDE\",\"docs.overview\":\"Panoramica\",\"docs.noResults\":\"Nessun risultato.\",\"group.run\":\"Run\",\"group.name\":\"Gruppo\",\"group.blocks\":\"{n} blocchi\",\"group.thread\":\"Thread\",\"group.collapse\":\"Comprimi\",\"group.expand\":\"Espandi\",\"group.runOff\":\"Run non è collegata: i blocchi del gruppo non partono\",\"group.runOn\":\"Run è collegata ({n}): a ogni impulso il gruppo riparte, dai blocchi che partono da soli (come Valore)\",\"group.runInside\":\"Dentro il gruppo, Run manda il suo impulso a {n} porte\",\"group.make\":\"Raggruppa\",\"group.addTo\":\"Aggiungi al gruppo\",\"group.takeOut\":\"Togli dal gruppo\",\"group.rename\":\"Rinomina il gruppo\",\"group.threadToggle\":\"Esegui in un thread a parte\",\"group.ungroup\":\"Sciogli il gruppo\",\"group.remove\":\"Elimina il gruppo e i suoi blocchi\",\"group.manySel\":\"{blocks} blocchi e {groups} gruppi selezionati\",\"group.collapsedField\":\"Compresso in un blocco\",\"group.threadField\":\"Esegui in un thread a parte\",\"group.threadHint\":\"I blocchi del gruppo girano a parte dal resto del programma: un blocco lento non rallenta gli altri. Ogni thread ha metà della tua quota di memoria.\",\"group.threadNo\":\"Ingressi e Uscite di schema e oggetti della UI non possono stare in un gruppo con un thread a parte: il motore rifiuta lo schema.\",\"group.exposed\":\"Porte esposte\",\"group.noExposed\":\"Nessuna porta esposta: niente fuori dal gruppo raggiunge i suoi blocchi.\",\"group.exposeHint\":\"Per esporre una porta collegala da fuori del gruppo, oppure usa il pulsante accanto al suo occhio nelle proprietà del blocco.\",\"group.expose\":\"Esponi fuori dal gruppo\",\"group.unexpose\":\"Non esporre\",\"group.unexposeQ\":\"Non esporre più «{name}»?\",\"group.inGroup\":\"Nel gruppo «{name}»\",\"group.show\":\"Mostra il gruppo\",\"settings.loading\":\"Lettura…\",\"settings.noEngine\":\"Il motore di Logic Studio (modulo logicstudio-engine) non è installato o non risponde.\",\"settings.mine.label\":\"Il mio uso\",\"settings.mine.usage\":\"Quello che usano i miei programmi\",\"settings.mine.programs\":\"I miei programmi\",\"settings.admin.title\":\"Amministrazione\",\"settings.admin.where\":\"Limiti, quote, programmi di tutti e hardware\",\"settings.admin.whereHint\":\"Quello che gli amministratori decidono per tutti gli utenti di Logic Studio è in Pannello di controllo → Logic Studio.\",\"settings.admin.open\":\"Apri il Pannello di controllo\",\"settings.active\":\"Programmi attivi\",\"settings.activeHint\":\"Girano anche a lilOS chiuso.\",\"settings.tests\":\"Prove in corso\",\"settings.testsHint\":\"Una prova si ferma da sola dopo {min} minuti.\",\"settings.net\":\"Richieste di rete in questo minuto\",\"settings.log\":\"Registro\",\"settings.cpuMem\":\"CPU e memoria\",\"settings.cpuMemValue\":\"al massimo {cpu}% · {mem} MB\",\"settings.noPrograms\":\"Nessun programma\",\"settings.program\":\"Programma\",\"settings.kind\":\"Tipo\",\"settings.state\":\"Stato\",\"settings.since\":\"Da\",\"settings.kind.test\":\"Prova\",\"settings.kind.active\":\"Attivo\",\"settings.state.starting\":\"Si avvia\",\"settings.state.running\":\"In esecuzione\",\"settings.state.stopped\":\"Fermo\",\"settings.state.failed\":\"Fermo per un errore\",\"settings.state.waiting\":\"Aspetta un pacchetto\",\"settings.stop\":\"Ferma\",\"settings.stopConfirm\":\"Fermalo\",\"settings.forget\":\"Togli\",\"settings.packages.label\":\"Pacchetti\",\"settings.packages.title\":\"Pacchetti di blocchi e componenti\",\"settings.packages.counts\":\"{blocks} blocchi · {components} componenti\",\"settings.packages.more\":\"Altri pacchetti\",\"settings.packages.moreHint\":\"Blocchi e componenti nuovi arrivano con i moduli del kernel: installali dall'AppStore.\",\"settings.kind.app\":\"App (non installata)\",\"settings.kind.cli\":\"Riga di comando\",\"settings.title\":\"Impostazioni di Logic Studio\",\"settings.mine.description\":\"Quanto usano i tuoi programmi della tua quota, e i tuoi programmi.\",\"settings.packages.description\":\"I pacchetti di blocchi e componenti installati in questo lilOS.\",\"tb.settings\":\"Impostazioni di Logic Studio\",\"home.settings\":\"Impostazioni\",\"pw.foot\":\"Clic: aggiungi · Trascina nell'editor · F1: guida\",\"pw.searchIn\":\"Cerca in {group}…\",\"pw.searchAllBlocks\":\"Cerca in tutti i blocchi…\",\"pw.searchAllComponents\":\"Cerca in tutti i componenti…\",\"pw.scopeGroup\":\"Cerca solo in {group}\",\"pw.scopeAll\":\"Cerca ovunque\",\"pw.groups\":\"Gruppi\",\"pw.count\":\"{groups} gruppi · {items}\",\"pw.open\":\"Apri ›\",\"pw.noMatch\":\"Nessun risultato per «{q}»\",\"pw.noMatchIn\":\"Nessun risultato per «{q}» in {group}\",\"pw.alsoElsewhere\":\"Anche in altri gruppi: {n}\",\"pw.searchEverywhere\":\"Cerca ovunque\",\"settings.palette.label\":\"Blocchi e componenti\",\"settings.palette.description\":\"Dove scegli i blocchi degli schemi e i componenti delle finestre, e come li vedi.\",\"settings.palette.where\":\"Dove sono\",\"settings.palette.show\":\"Mostra blocchi e componenti\",\"settings.palette.panel\":\"Nel pannello a sinistra\",\"settings.palette.window\":\"In una finestra, come icone\",\"settings.palette.panelHint\":\"Un elenco per categorie, accanto al progetto.\",\"settings.palette.windowHint\":\"Gruppi e icone in una finestra a parte; il pannello a sinistra tiene solo il progetto. Ctrl+B la apre e la chiude.\",\"settings.palette.windowTitle\":\"La finestra\",\"settings.palette.iconSize\":\"Dimensione delle icone\",\"settings.palette.size.s\":\"Piccole\",\"settings.palette.size.m\":\"Medie\",\"settings.palette.size.l\":\"Grandi\",\"settings.palette.names\":\"Nome sotto l'icona\",\"settings.palette.namesHint\":\"Molti blocchi hanno la stessa icona: senza il nome si confondono\",\"settings.palette.onTop\":\"Sempre in primo piano\",\"settings.palette.onTopHint\":\"La finestra non finisce dietro l'editor\",\"settings.palette.autoOpen\":\"Apri da sola\",\"settings.palette.autoOpenHint\":\"Quando apri uno schema o una finestra del progetto\",\"settings.panels.label\":\"Pannelli\",\"settings.panels.description\":\"Quando il pannello Proprietà e le console si aprono da soli.\",\"settings.panels.title\":\"Pannelli che si aprono da soli\",\"settings.panels.auto\":\"Apri i pannelli quando servono\",\"settings.panels.autoHint\":\"Proprietà e le console partono chiusi: Proprietà si apre quando selezioni un blocco, un collegamento, una componente o un elemento della mappa; le console si aprono quando arriva una riga. Domande e problemi aprono sempre le console. Se lo spegni, i pannelli restano come li lasci.\",\"settings.schemas.label\":\"Schemi\",\"settings.schemas.description\":\"Come gli schemi mostrano i valori, i collegamenti e i colori dei tipi.\",\"settings.schemas.values\":\"Valori durante la prova\",\"settings.schemas.portValues\":\"Valori sulle porte\",\"settings.schemas.portValuesHint\":\"L'ultimo valore arrivato a un ingresso, accanto al suo nome.\",\"settings.schemas.linkValues\":\"Valori sui collegamenti\",\"settings.schemas.linkValuesHint\":\"Un'etichetta a metà di ogni collegamento con l'ultimo valore passato. Con i valori sulle porte o sui collegamenti, il valore compare anche passando il mouse su un collegamento.\",\"settings.schemas.hidden\":\"Valori nascosti\",\"settings.schemas.hiddenHint\":\"Con tutti e due spenti i valori non si vedono da nessuna parte, nemmeno passando il mouse su un collegamento: il motore non li manda nemmeno, e la prova lavora meno.\",\"settings.schemas.links\":\"Collegamenti\",\"settings.schemas.arrows\":\"Direzione dei collegamenti\",\"settings.schemas.arrowsHint\":\"Piccole frecce indicano in che verso passa il valore: a 20 px dai blocchi visibili, a 50 px dal bordo della vista dal lato di un blocco fuori vista.\",\"settings.schemas.colors\":\"Colori dei tipi\",\"settings.schemas.type.number\":\"Numero\",\"settings.schemas.type.bool\":\"Sì/No\",\"settings.schemas.type.text\":\"Testo\",\"settings.schemas.type.object\":\"Oggetto\",\"settings.schemas.type.list\":\"Lista\",\"settings.schemas.type.matrix\":\"Matrice\",\"settings.schemas.type.any\":\"Qualsiasi\",\"settings.schemas.type.pulse\":\"Impulso\",\"settings.schemas.type.error\":\"Errore\",\"settings.schemas.reset\":\"Colori di partenza\",\"settings.schemas.resetHint\":\"I colori di tutti i tipi tornano quelli di partenza.\",\"settings.schemas.resetButton\":\"Ripristina i colori\",\"settings.palette.openNow\":\"La finestra dei blocchi\",\"settings.palette.openButton\":\"Apri\",\"cmd.save\":\"Salva tutto\",\"cmd.test\":\"Prova o ferma\",\"cmd.docs\":\"Documentazione\",\"cmd.palette\":\"Blocchi in una finestra\",\"bar.file\":\"File\",\"bar.home\":\"Home\",\"bar.undo\":\"Annulla\",\"bar.run\":\"Esegui\",\"bar.view\":\"Visualizza\",\"bar.help\":\"Aiuto\",\"bar.new\":\"Nuovo\",\"bar.open\":\"Apri\",\"bar.save\":\"Salva\",\"bar.tab\":\"Scheda\",\"bar.newProject\":\"Nuovo progetto…\",\"bar.openProject\":\"Apri progetto…\",\"bar.recent\":\"Apri recenti\",\"bar.saveAll\":\"Salva tutto\",\"bar.closeTab\":\"Chiudi scheda\",\"bar.test\":\"Prova\",\"bar.service\":\"Servizio\",\"bar.zoom\":\"Zoom\",\"bar.leftPanel\":\"Progetto e blocchi\",\"bar.rightPanel\":\"Proprietà\",\"bar.consoles\":\"Console\",\"bar.blocksWindow\":\"Blocchi in una finestra\",\"bar.componentsWindow\":\"Componenti in una finestra\",\"bar.panels\":\"Pannelli\",\"bar.links\":\"Collegamenti\",\"bar.portValues\":\"Valori sulle porte\",\"bar.portValuesHint\":\"Durante la prova, l'ultimo valore di ogni ingresso accanto al suo nome\",\"bar.linkValues\":\"Valori sui collegamenti\",\"bar.linkValuesHint\":\"Durante la prova, l'ultimo valore su ogni collegamento. Tutti e due spenti: nascosti, il motore non li manda\",\"bar.linkArrows\":\"Direzione\",\"bar.linkArrowsHint\":\"Piccole frecce con la direzione dei collegamenti\",\"bar.goTo\":\"Vai a\",\"bar.guide.schema\":\"Guida degli schemi\",\"bar.guide.window\":\"Guida delle finestre\",\"bar.guide.map\":\"Guida dei progetti\",\"bar.guideIde\":\"Guida di Logic Studio\",\"bar.shortcuts\":\"Scorciatoie da tastiera\",\"bar.selection\":\"Selezione\",\"bar.remove\":\"Elimina\",\"bar.blocks\":\"Blocchi\",\"bar.addBlock\":\"Aggiungi blocco\",\"bar.components\":\"Componenti\",\"bar.addComponent\":\"Aggiungi componente\",\"bar.arrange\":\"Disponi\",\"bar.mode\":\"Modalità\",\"bar.project\":\"Progetto\",\"bar.ctx.block\":\"Blocco\",\"bar.ctx.link\":\"Collegamento\",\"bar.ctx.component\":\"Componente\",\"bar.ctx.element\":\"Elemento\",\"bar.group\":\"Gruppo\",\"bar.blockDocs\":\"Documentazione del blocco\",\"bar.removeBlocks\":\"Elimina\",\"bar.groupCollapsed\":\"Ridotto\",\"bar.groupDocs\":\"Documentazione dei gruppi\",\"bar.linkDocs\":\"Documentazione dei collegamenti\",\"bar.componentDocs\":\"Documentazione del componente\"}}")
-}), { t: j } = A, me = Object.freeze([
+var k = he("logicstudio", {
+	en: /* @__PURE__ */ JSON.parse("{\"strings\":{\"@name\":\"Logic Studio IDE\",\"@description\":\"Logic blocks linked together, as in OpenBack: schemas, projects with windows made of UI components, consoles. The engine runs them in lilOS, also with lilOS closed.\",\"app.name\":\"Logic Studio IDE\",\"tabs.label\":\"Open editors\",\"tabs.home\":\"Home\",\"tabs.map\":\"{name} · Map\",\"left.project\":\"Project\",\"left.blocks\":\"Blocks\",\"left.components\":\"Components\",\"left.resize\":\"Resize the panel\",\"side.collapse\":\"Hide the panel\",\"side.expand\":\"Show the panel\",\"block.obsolete\":\"Obsolete block: it still works, but it is no longer in the list of blocks.\",\"common.save\":\"Save\",\"common.create\":\"Create\",\"common.ok\":\"OK\",\"tb.undo\":\"Undo\",\"tb.redo\":\"Redo\",\"tb.test\":\"Test\",\"tb.stop\":\"Stop\",\"tb.activate\":\"Activate\",\"tb.activateHint\":\"Run the saved project as an active program: it goes on with lilOS closed\",\"tb.map\":\"Map\",\"tb.home\":\"Home\",\"empty.text\":\"No open tabs.\",\"tb.options\":\"Project options\",\"tb.fit\":\"Fit\",\"tb.zoomIn\":\"Zoom in\",\"tb.zoomOut\":\"Zoom out\",\"tb.zoomReset\":\"Actual size\",\"tb.align\":\"Align\",\"tb.alignHint\":\"Line up the selected blocks, horizontally or vertically (select at least 2)\",\"align.left\":\"Left edges\",\"align.center\":\"Centres (horizontally)\",\"align.right\":\"Right edges\",\"align.spreadX\":\"Spread horizontally\",\"align.top\":\"Top edges\",\"align.middle\":\"Middles (vertically)\",\"align.bottom\":\"Bottom edges\",\"align.spreadY\":\"Spread vertically\",\"status.engine\":\"Logic Studio Engine · {n} packages\",\"status.noEngine\":\"The engine does not answer\",\"status.project\":\"Project {name}\",\"status.single\":\"A schema alone\",\"status.schema\":\"Blocks {blocks} / {maxBlocks} · links {links} / {maxLinks} · {zoom}%\",\"status.map\":\"{schemas} schemas · {windows} windows · {links} links between schemas\",\"open.uiAlone\":\"This window is not in a project\",\"open.uiAloneText\":\"A window (.lsui) opens with its project: no .lsproj was found in its folder or above.\",\"open.failed\":\"It could not be opened\",\"open.pick\":\"Open a project or a schema\",\"new.title\":\"New project\",\"new.text\":\"The project is a folder in «{folder}», with the folders schemi, ui and risorse.\",\"new.folder\":\"Logic Studio\",\"new.name\":\"Name\",\"new.default\":\"My project\",\"new.create\":\"Create\",\"close.unsaved\":\"«{name}» has changes not saved\",\"close.unsavedText\":\"If you do not save them, they are lost.\",\"close.discard\":\"Do not save\",\"close.project\":\"The project «{name}» has changes not saved\",\"close.saveAll\":\"Save all\",\"save.failed\":\"Saving failed\",\"ws.gone\":\"The file is not there any more\",\"ws.notLogic\":\"It is not a project (.lsproj) or a schema (.lsch) of Logic Studio\",\"ws.noName\":\"The project needs a name\",\"ws.missingFile\":\"The file {path} is missing\",\"ws.nameTaken\":\"The project already has an element called «{name}»\",\"ws.newFolder\":\"New folder\",\"explorer.none\":\"Open or create a project from Home.\",\"group.schemas\":\"Schemas\",\"group.windows\":\"Windows\",\"group.resources\":\"Resources\",\"explorer.new.schemas\":\"New schema\",\"explorer.new.windows\":\"New window\",\"explorer.new.resources\":\"Add a resource\",\"explorer.newFolder\":\"New folder\",\"explorer.open\":\"Open\",\"explorer.rename\":\"Rename\",\"explorer.remove\":\"Remove\",\"explorer.makeMain\":\"Make it the main window\",\"explorer.main\":\"Main window: opens from the apps menu\",\"explorer.unsaved\":\"Not saved\",\"explorer.name\":\"Name\",\"explorer.badName\":\"A name without / \\\\ : * ? \\\" < > |\",\"explorer.failed\":\"It could not be done\",\"explorer.removeItem\":\"Remove «{name}»?\",\"explorer.removeItemText\":\"It goes to the trash. Its links in the project are removed.\",\"explorer.removeFolder\":\"Remove the folder «{name}»?\",\"explorer.removeFolderText\":\"It goes to the trash with everything inside.\",\"entry.none\":\"Opens only from other windows of the app\",\"entry.file\":\"Opens a type of file\",\"entry.action\":\"Item in the menu of files\",\"entry.call\":\"Called by other apps\",\"entry.login\":\"When the user signs in\",\"entry.main\":\"Apps menu (main window)\",\"entry.extPlaceholder\":\"Extensions: csv, txt\",\"entry.label\":\"Label\",\"cat.blocks.value\":\"Values\",\"cat.blocks.constMath\":\"Math constants\",\"cat.blocks.constPhysics\":\"Physical constants\",\"cat.blocks.constAstro\":\"Astronomical constants\",\"cat.blocks.logic\":\"Logic\",\"cat.blocks.math\":\"Math\",\"cat.blocks.text\":\"Text\",\"cat.blocks.object\":\"Objects\",\"cat.blocks.list\":\"Lists\",\"cat.blocks.matrix\":\"Matrices\",\"cat.blocks.units\":\"Unit conversions\",\"cat.blocks.signal\":\"Signals\",\"cat.blocks.geometry\":\"Geometry\",\"cat.blocks.trig\":\"Trigonometry\",\"cat.blocks.functions\":\"Functions\",\"cat.blocks.integrals\":\"Integrals\",\"cat.blocks.analysis\":\"Numerical analysis\",\"cat.blocks.hardware\":\"Hardware\",\"cat.blocks.time\":\"Time\",\"cat.blocks.console\":\"Console\",\"cat.blocks.schema\":\"Schema ports\",\"cat.blocks.ui\":\"UI components\",\"cat.blocks.lilos\":\"lilOS\",\"cat.blocks.net\":\"Network\",\"cat.blocks.db\":\"Databases\",\"cat.blocks.exception\":\"Exceptions\",\"cat.blocks.other\":\"Other\",\"cat.components.text\":\"Text\",\"cat.components.values\":\"Text and values\",\"cat.components.commands\":\"Commands\",\"cat.components.containers\":\"Containers\",\"cat.components.charts\":\"Charts\",\"cat.components.other\":\"Other\",\"cat.blocks.draw\":\"Drawing\",\"cat.components.draw\":\"Drawing\",\"menu.editText\":\"Write the text\",\"inspector.drawingHint\":\"A drawing on the schema: it has no ports and the program does not run it. Drag its corner to resize it; double click on it to write its text.\",\"field.themeColor\":\"theme colour\",\"field.pickColor\":\"Choose a colour\",\"palette.search\":\"Search…\",\"palette.empty\":\"No package installed\",\"palette.noMatch\":\"Nothing found\",\"palette.noEngine\":\"The engine of Logic Studio does not answer\",\"palette.collapse\":\"Collapse\",\"palette.expand\":\"Expand\",\"palette.collapseAll\":\"Collapse all\",\"palette.expandAll\":\"Expand all\",\"palette.collapseSubs\":\"Collapse the groups of this category\",\"palette.expandSubs\":\"Expand the groups of this category\",\"palette.otherSub\":\"Others\",\"port.error\":\"Exception\",\"block.missing\":\"The package is missing\",\"block.missingText\":\"This block ({type}) comes from a package that is not installed. Install it from the AppStore, or remove the block.\",\"limit.blocks\":\"At most {n} blocks per schema\",\"menu.duplicate\":\"Duplicate\",\"menu.mirror\":\"Mirror\",\"menu.label\":\"Label…\",\"menu.labelText\":\"A name for this block, shown on it instead of its kind.\",\"menu.openWindow\":\"Open its window\",\"menu.removeBlock\":\"Remove the block\",\"menu.removeBlocks\":{\"one\":\"Remove the block\",\"other\":\"Remove {n} blocks\"},\"menu.removeLink\":\"Remove the link\",\"menu.addHere\":\"Add a block here\",\"menu.selectAll\":\"Select all\",\"inspector.title\":\"Properties\",\"inspector.nothing\":\"Nothing selected\",\"inspector.many\":{\"one\":\"1 block selected\",\"other\":\"{n} blocks selected\"},\"inspector.links\":{\"one\":\"1 link selected\",\"other\":\"{n} links selected\"},\"inspector.schema\":\"Schema\",\"inspector.name\":\"Name\",\"inspector.blocks\":\"Blocks\",\"inspector.schemaPorts\":\"Schema ports\",\"inspector.noSchemaPorts\":\"No ports: add a Parameter (schema input) or Return (schema output) block to link this schema to the others of the project.\",\"inspector.schemaHint\":\"Schemas of a project are linked only through their schema ports, in the map.\",\"inspector.label\":\"Label\",\"inspector.settings\":\"Settings\",\"inspector.ports\":\"Ports\",\"inspector.block\":\"Block\",\"inspector.inputs\":\"Inputs\",\"inspector.outputs\":\"Outputs\",\"inspector.addInput\":\"Add input\",\"inspector.addOutput\":\"Add output\",\"inspector.addedCount\":\"Added: {n} of {max}\",\"inspector.basePort\":\"Base port: it cannot be removed\",\"inspector.ofComponent\":\"of the component\",\"inspector.up\":\"Move up\",\"inspector.down\":\"Move down\",\"inspector.removePort\":\"Remove\",\"inspector.hidePort\":\"Hide on the drawing\",\"inspector.showPort\":\"Show on the drawing\",\"inspector.linkedPort\":\"Linked: it cannot be hidden\",\"inspector.starts\":\"starts it\",\"inspector.startValue\":\"at start\",\"inspector.removeQ\":\"Remove the port «{name}»?\",\"inspector.removeLinks\":{\"one\":\"It has 1 link, which is removed too. Ctrl+Z puts them back.\",\"other\":\"It has {n} links, which are removed too. Ctrl+Z puts them back.\"},\"inspector.componentRemoveLinks\":{\"one\":\"It has 1 link in the schemas, which is removed too.\",\"other\":\"It has {n} links in the schemas, which are removed too.\"},\"inspector.componentPortsHint\":\"The added ports belong to the component in its window: every object of it in the schemas has them.\",\"inspector.aloneHint\":\"In a project, this port can be linked to other schemas in the map.\",\"inspector.projectLinks\":\"Links in the project\",\"inspector.noProjectLinks\":\"Not linked yet: link it in the map.\",\"inspector.unlink\":\"Unlink\",\"inspector.linkSetting\":\"Link: it becomes an input of the block\",\"inspector.unlinkSetting\":\"Unlink: a fixed setting again\",\"inspector.notLinkable\":\"This setting cannot be linked (a password, code, a console, a setting read only at the start, or the block does not allow it)\",\"inspector.settingLinked\":\"The value written here is the one at the start: while the program runs, the input «{name}» changes it\",\"inspector.settingInput\":\"The block's input «{name}» sets it while the program runs\",\"inspector.unlinkSettingQ\":\"Unlink «{name}»?\",\"inspector.unlinkShort\":\"Unlink\",\"inspector.secretSaved\":\"Saved, encrypted: type to change it\",\"inspector.secretEmpty\":\"Not set\",\"inspector.secretClear\":\"Clear\",\"inspector.secretFailed\":\"The password was not saved: {message}\",\"inspector.inMap\":\"In the map\",\"inspector.component\":\"UI component\",\"inspector.componentAlone\":\"A schema alone has no windows.\",\"inspector.window\":\"Window\",\"inspector.componentName\":\"Component\",\"type.number\":\"number\",\"opt.type.number\":\"number\",\"type.bool\":\"yes/no\",\"opt.type.bool\":\"yes/no\",\"type.text\":\"text\",\"opt.type.text\":\"text\",\"type.object\":\"object\",\"opt.type.object\":\"object\",\"type.list\":\"list\",\"opt.type.list\":\"list\",\"type.matrix\":\"matrix\",\"opt.type.matrix\":\"matrix\",\"type.any\":\"any\",\"opt.type.any\":\"any\",\"type.pulse\":\"pulse\",\"opt.type.pulse\":\"pulse\",\"opt.op.eq\":\"a = b\",\"opt.op.ne\":\"a ≠ b\",\"opt.op.gt\":\"a > b\",\"opt.op.ge\":\"a ≥ b\",\"opt.op.lt\":\"a < b\",\"opt.op.le\":\"a ≤ b\",\"opt.op.min\":\"minimum\",\"opt.op.max\":\"maximum\",\"opt.op.avg\":\"average\",\"opt.op.abs\":\"absolute value\",\"opt.op.round\":\"round\",\"opt.op.floor\":\"round down\",\"opt.op.ceil\":\"round up\",\"opt.op.sqrt\":\"square root\",\"opt.op.neg\":\"change sign\",\"opt.op.sin\":\"sine\",\"opt.op.cos\":\"cosine\",\"opt.op.log\":\"natural log\",\"opt.op.exp\":\"exponential\",\"opt.op.upper\":\"UPPER CASE\",\"opt.op.lower\":\"lower case\",\"opt.op.trim\":\"trim spaces\",\"opt.op.length\":\"length\",\"opt.op.contains\":\"contains\",\"opt.op.replace\":\"replace\",\"opt.op.sum\":\"sum\",\"opt.level.normal\":\"normal\",\"opt.level.info\":\"information\",\"opt.level.warning\":\"warning\",\"opt.level.error\":\"error\",\"opt.format.text\":\"text\",\"opt.format.json\":\"readable JSON\",\"opt.kind.number\":\"number\",\"opt.kind.text\":\"text\",\"opt.kind.bool\":\"yes/no\",\"opt.kind.json\":\"JSON\",\"opt.kind.key\":\"a key\",\"opt.to.number\":\"number\",\"opt.to.text\":\"text\",\"opt.to.bool\":\"yes/no\",\"opt.to.json\":\"JSON text\",\"opt.to.parse\":\"from JSON text\",\"opt.order.asc\":\"ascending\",\"opt.order.desc\":\"descending\",\"opt.where.append\":\"at the end\",\"opt.where.prepend\":\"at the start\",\"kind.text\":\"text\",\"kind.number\":\"number\",\"kind.bool\":\"yes/no\",\"kind.key\":\"a key\",\"kind.test\":\"Test\",\"kind.active\":\"Active\",\"state.starting\":\"Starting\",\"state.running\":\"Running\",\"state.stopped\":\"Stopped\",\"state.failed\":\"Stopped by an error\",\"state.waiting\":\"Waiting for a package\",\"console.main\":\"Main\",\"console.mainHint\":\"The main console: it is always there and gets the exceptions no block handles\",\"console.asking\":\"Waiting for an answer\",\"console.detach\":\"Detach\",\"console.expand\":\"Show the panel\",\"console.collapse\":\"Hide the panel\",\"console.add\":\"New console\",\"console.idle\":\"Test the project to see its consoles here.\",\"console.hint\":\"Enter sends · Esc cancels\",\"console.windowTitle\":\"Console {name}\",\"problems.title\":\"Problems\",\"problems.none\":\"No problems\",\"problems.missingBlock\":\"The block {block} ({type}) comes from a package that is not installed\",\"problems.noWindow\":\"The block {block} stands for a component of the window «{window}», which is not there\",\"problems.noComponent\":\"The block {block} stands for the component «{component}», which is not there\",\"problems.noPortName\":\"A schema port has no name\",\"problems.noMain\":\"The project has windows but no main window\",\"run.testing\":\"Testing {time}\",\"run.saveFirst\":\"Save before activating?\",\"run.saveFirstText\":\"An active program runs the saved project.\",\"run.alreadyActive\":\"«{name}» is already active\",\"run.alreadyActiveText\":\"The active program stops and starts again with the project as it is now.\",\"run.replace\":\"Replace\",\"run.activated\":\"«{name}» is active\",\"run.activatedText\":\"It runs in lilOS also with this window and lilOS closed, until you stop it from Home.\",\"cat.blocks.program\":\"Program\",\"tb.args\":\"Arguments\",\"tb.argsHint\":\"The command line of the tests (read by the blocks Arguments and Option)\",\"args.title\":\"Arguments of the tests\",\"args.text\":\"As if the program were run with lilos logic run FILE followed by these. Spaces separate them; put one with spaces between quotes.\",\"args.label\":\"Arguments\",\"args.placeholder\":\"e.g. report.csv --verbose --port=8080 -o \\\"My file.txt\\\"\",\"args.save\":\"Keep\",\"run.closed\":\"Closed by the program with the value {value}\",\"home.intro\":\"Logic blocks linked together: data go along the links and each block does something with them. A project groups schemas and windows; the engine runs it in lilOS.\",\"home.new\":\"New project\",\"home.open\":\"Open…\",\"home.recent\":\"Recent\",\"home.noRecent\":\"No project opened yet\",\"home.programs\":\"My programs\",\"home.noPrograms\":\"Nothing running: test a project, or activate it\",\"home.noEngine\":\"The engine of Logic Studio (module logicstudio-engine) is not installed or does not answer.\",\"home.appstore\":\"Open the AppStore\",\"home.colName\":\"Program\",\"home.colKind\":\"Kind\",\"home.colState\":\"State\",\"home.colSince\":\"Since\",\"home.openProject\":\"Open the project\",\"home.stop\":\"Stop\",\"home.forget\":\"Remove\",\"home.stopQ\":\"Stop «{name}»?\",\"home.stopText\":\"It does not start again with lilOS until you activate it again.\",\"home.usage\":\"What I use\",\"usage.active\":\"Active programs\",\"usage.tests\":\"Tests\",\"usage.net\":\"Network requests this minute\",\"usage.log\":\"Log\",\"usage.cpuMem\":\"At most {cpu}% of the CPU and {mem} MB of memory for all my programs.\",\"map.objectsIn\":\"{n} components · objects in {list}\",\"map.noObjects\":\"{n} components · no object in the schemas\",\"map.project\":\"Project\",\"map.main\":\"Main window\",\"map.links\":\"Links between schemas\",\"map.noLinks\":\"No links yet\",\"map.hint\":\"Drag from an output of a schema to an input of another to link them. Windows are reached through the objects of their components in the schemas.\",\"options.title\":\"Project options\",\"options.general\":\"General\",\"options.windows\":\"Windows\",\"options.consoles\":\"Consoles\",\"options.app\":\"The app and its windows\",\"options.name\":\"Name\",\"options.version\":\"Version\",\"options.versionHint\":\"Three numbers: 1.0.0\",\"options.description\":\"Description\",\"options.windowsHint\":\"lilOS opens the windows of the project. The main window is required: it opens from the apps menu.\",\"options.noWindows\":\"The project has no windows yet.\",\"options.main\":\"Main window\",\"options.mainHint\":\"It can be changed, never removed.\",\"options.window\":\"Window\",\"options.opensFrom\":\"Opens from\",\"options.unlinkedHint\":\"A window with no entry point opens only from another window of the app (a button with «Open a window»).\",\"options.consoleList\":\"Consoles of the project\",\"options.consoleName\":\"Name\",\"options.color\":\"Color\",\"options.keep\":\"Lines kept\",\"options.mainConsole\":\"fixed: renamed, never removed\",\"options.remove\":\"Remove\",\"options.removeHint\":\"Removing a console, its blocks write to the main one.\",\"options.newConsole\":\"Console {n}\",\"options.removeConsoleQ\":\"Remove the console «{name}»?\",\"options.outside\":\"Outside the IDE\",\"outside.all\":\"Show them all\",\"outside.all.hint\":\"each console opens in a window when the project starts\",\"outside.onInput\":\"Only when they ask for something\",\"outside.onInput.hint\":\"a console opens when an Input (readline) block waits\",\"outside.hidden\":\"Do not show them\",\"outside.hidden.hint\":\"nothing on screen: lines go to the log as «Copy to the log» says, questions get their default value\",\"outside.main\":\"All in the main console\",\"outside.main.hint\":\"one window, each line with the name of its console\",\"options.details\":\"Details\",\"options.closeAfter\":\"Close the console after the answer\",\"options.notify\":\"A notification when a console asks for something and the project has no windows open\",\"options.copyToLog\":\"Copy to the log of the project\",\"log.none\":\"nothing\",\"log.warnings\":\"warnings and errors\",\"log.all\":\"every line\",\"options.mainOpens\":\"With «All in the main console», the main one opens\",\"mainOpens.start\":\"when the project starts\",\"mainOpens.onInput\":\"when it asks for something\",\"options.consoleQuota\":\"Lines kept in memory count in your memory quota; lines copied to the log count in your log quota.\",\"options.appHint\":\"What the windows of the project share while it runs: also in the app made from it.\",\"options.keepValues\":\"A window opened again shows the last values at once\",\"options.keepValuesHint\":\"The engine keeps the last value sent to each component.\",\"options.syncCopies\":\"Copies of the same window stay in step\",\"options.syncCopiesHint\":\"The same window open on two devices shows the same values; a change on one shows on the other.\",\"options.commandsHint\":\"Buttons, switches and sliders send something only when someone uses them in an open window: nothing is pressed again when a window opens.\",\"status.window\":\"{n} components / {max} · {w} × {h}\",\"window.design\":\"Design\",\"window.preview\":\"Preview\",\"window.previewOf\":\"Preview\",\"window.window\":\"Window\",\"window.title\":\"Title\",\"window.width\":\"Width (px)\",\"window.height\":\"Height (px)\",\"window.resizable\":\"The user can resize it\",\"window.resize\":\"Drag to resize the window\",\"window.resizeHint\":\"Or drag the right edge, the bottom edge or the corner of the window. The size is that of its content, without the title bar.\",\"window.opening\":\"When it opens\",\"window.state\":\"State\",\"window.state.normal\":\"Normal\",\"window.state.maximized\":\"Maximized\",\"window.modal\":\"Dialog\",\"window.modalHint\":\"While it is open, the other windows of the app opened before it cannot be used: a click on them brings this one forward.\",\"window.onTop\":\"Always on top\",\"window.flag.modal\":\"Dialog\",\"window.flag.onTop\":\"On top\",\"window.opens\":\"Opens from\",\"window.hint\":\"Add components from the palette on the left: a click puts it into the container selected, dragging puts it where the blue line shows.\",\"window.missing\":\"This component ({type}) comes from a package that is not installed.\",\"window.portsHint\":\"← what a schema sets, → what the user does. The schemas reach the component through its object.\",\"window.object\":\"Objects in the schemas\",\"window.openObject\":\"Open it in the schema\",\"window.noObject\":\"No schema has its object yet: without it the component shows and does nothing.\",\"window.inSchema\":\"In the schema\",\"window.makeObject\":\"Make its object\",\"window.inOtherSchema\":\"Also in the schema\",\"window.makeObjectToo\":\"Put it in this schema too\",\"window.askTitle\":\"Where does the logic block of «{name}» go?\",\"window.askText\":\"Every UI component has its object in a schema: the other blocks of that schema link to it. You can also make it later in Properties.\",\"window.newSchema\":\"New schema…\",\"window.later\":\"Later\",\"window.remove\":\"Remove the component\",\"window.removeQ\":\"Remove the component?\",\"window.removeLinked\":\"Its objects in the schemas go too, and they are linked to other blocks: {list}. Those links will be removed.\",\"window.linkedOne\":\"«{schema}» (1 link)\",\"window.linkedMany\":\"«{schema}» ({n} links)\",\"limit.components\":\"At most {n} components per window\",\"action.none\":\"Nothing\",\"action.open\":\"Open a window\",\"action.close\":\"Close this window\",\"action.hint\":\"It also sends «pressed» to its object in the schema.\",\"opt.size.small\":\"small\",\"opt.size.normal\":\"normal\",\"opt.size.title\":\"title\",\"opt.align.start\":\"start\",\"opt.align.center\":\"center\",\"opt.align.end\":\"end\",\"opt.align.stretch\":\"stretch\",\"opt.variant.primary\":\"primary\",\"opt.variant.normal\":\"normal\",\"opt.variant.danger\":\"danger\",\"opt.color.green\":\"green\",\"opt.color.red\":\"red\",\"opt.color.yellow\":\"yellow\",\"opt.color.blue\":\"blue\",\"opt.fit.contain\":\"whole image\",\"opt.fit.cover\":\"fill the space\",\"opt.kind.date\":\"date\",\"opt.kind.time\":\"time\",\"opt.kind.datetime-local\":\"date and time\",\"opt.kind.file\":\"a file\",\"opt.kind.folder\":\"a folder\",\"opt.kind.line\":\"line\",\"opt.kind.space\":\"space\",\"home.openWindow\":\"Open its window\",\"tb.createApp\":\"Make app…\",\"tb.createAppHint\":\"Make a lilOS app from the project, and run it\",\"app.title\":\"Make an app from «{name}»\",\"app.text\":\"The app has the windows of the project and uses the engine of this lilOS. For now it is not installed: it runs from its folder, only for you, while its windows are open.\",\"app.where\":\"The package goes into {folder}<id>: open its .lsapp file to run it again.\",\"app.folder\":\"Apps made\",\"app.id\":\"Id\",\"app.badId\":\"Lower-case letters, digits and -, starting with a letter\",\"app.version\":\"Version\",\"app.description\":\"Description\",\"app.icon\":\"Icon\",\"app.color\":\"Color\",\"app.color.green\":\"green\",\"app.color.blue\":\"blue\",\"app.color.violet\":\"violet\",\"app.color.teal\":\"teal\",\"app.color.orange\":\"orange\",\"app.color.red\":\"red\",\"app.create\":\"Make\",\"app.createRun\":\"Make and run\",\"app.needsLilos\":\"Running apps made from projects needs lilOS 1.37.0 or later\",\"app.done\":\"«{name}» is ready\",\"app.doneText\":\"The package is in {path}. Open its .lsapp file to run it.\",\"app.failed\":\"The app could not be made\",\"app.appName\":\"Name of the app\",\"kind.app\":\"App (not installed)\",\"kind.cli\":\"Command line\",\"tb.docs\":\"Documentation\",\"menu.docs\":\"Documentation\",\"menu.docsSchema\":\"Documentation of the schema editor\",\"menu.docsWindow\":\"Documentation of the window editor\",\"menu.openObject\":\"Show its object in the schema\",\"palette.add\":\"Add\",\"docs.title\":\"Logic Studio documentation\",\"docs.back\":\"Back (Alt+←)\",\"docs.forward\":\"Forward (Alt+→)\",\"docs.home\":\"Start page\",\"docs.search\":\"Search the documentation\",\"docs.contents\":\"Contents\",\"docs.loading\":\"Loading…\",\"docs.failed\":\"The page could not be read: {error}\",\"docs.missingTitle\":\"Page not found\",\"docs.missingType\":\"«{name}» ({type}) has no documentation page yet.\",\"docs.missing\":\"There is no page at «{address}».\",\"docs.packIndex\":\"Go to the package's page\",\"docs.ide\":\"Guide to the IDE\",\"docs.overview\":\"Overview\",\"docs.noResults\":\"Nothing found.\",\"group.run\":\"Run\",\"group.name\":\"Group\",\"group.blocks\":\"{n} blocks\",\"group.thread\":\"Thread\",\"group.collapse\":\"Collapse\",\"group.expand\":\"Expand\",\"group.runOff\":\"Nothing is linked to Run: the blocks of the group do not start\",\"group.runOn\":\"Run is linked ({n}): at every pulse the group starts again, from its blocks that go by themselves (such as Value)\",\"group.runInside\":\"Inside the group, Run sends its pulse to {n} ports\",\"group.make\":\"Group\",\"group.addTo\":\"Add to group\",\"group.takeOut\":\"Take out of the group\",\"group.rename\":\"Rename group\",\"group.threadToggle\":\"Run in a thread of its own\",\"group.ungroup\":\"Ungroup\",\"group.remove\":\"Remove the group and its blocks\",\"group.manySel\":\"{blocks} blocks and {groups} groups selected\",\"group.collapsedField\":\"Collapsed into one block\",\"group.threadField\":\"Run in a thread of its own\",\"group.threadHint\":\"The blocks of the group run apart from the rest of the program: a slow block does not slow down the others. Each thread has half of your memory quota.\",\"group.threadNo\":\"Schema inputs and outputs and UI objects cannot be in a group with a thread of its own: the engine refuses the schema.\",\"group.exposed\":\"Exposed ports\",\"group.noExposed\":\"No port exposed: nothing outside the group reaches its blocks.\",\"group.exposeHint\":\"To expose a port, link it from outside the group, or use the button beside its eye in the properties of the block.\",\"group.expose\":\"Expose outside the group\",\"group.unexpose\":\"Do not expose\",\"group.unexposeQ\":\"Stop exposing «{name}»?\",\"group.inGroup\":\"In the group «{name}»\",\"group.show\":\"Show the group\",\"settings.loading\":\"Reading…\",\"settings.noEngine\":\"The engine of Logic Studio (module logicstudio-engine) is not installed or does not answer.\",\"settings.mine.label\":\"My use\",\"settings.mine.usage\":\"What my programs use\",\"settings.mine.programs\":\"My programs\",\"settings.admin.title\":\"Administration\",\"settings.admin.where\":\"Limits, quotas, everybody's programs and hardware\",\"settings.admin.whereHint\":\"What administrators decide for every user of Logic Studio is in Control Panel → Logic Studio.\",\"settings.admin.open\":\"Open Control Panel\",\"settings.active\":\"Active programs\",\"settings.activeHint\":\"They run also with lilOS closed.\",\"settings.tests\":\"Tests running\",\"settings.testsHint\":\"A test stops by itself after {min} minutes.\",\"settings.net\":\"Network requests this minute\",\"settings.log\":\"Log\",\"settings.cpuMem\":\"CPU and memory\",\"settings.cpuMemValue\":\"at most {cpu}% · {mem} MB\",\"settings.noPrograms\":\"No programs\",\"settings.program\":\"Program\",\"settings.kind\":\"Kind\",\"settings.state\":\"State\",\"settings.since\":\"Since\",\"settings.kind.test\":\"Test\",\"settings.kind.active\":\"Active\",\"settings.state.starting\":\"Starting\",\"settings.state.running\":\"Running\",\"settings.state.stopped\":\"Stopped\",\"settings.state.failed\":\"Stopped by an error\",\"settings.state.waiting\":\"Waiting for a package\",\"settings.stop\":\"Stop\",\"settings.stopConfirm\":\"Stop it\",\"settings.forget\":\"Remove\",\"settings.packages.label\":\"Packages\",\"settings.packages.title\":\"Packages of blocks and components\",\"settings.packages.counts\":\"{blocks} blocks · {components} components\",\"settings.packages.more\":\"More packages\",\"settings.packages.moreHint\":\"New blocks and components come with kernel modules: install them from the AppStore.\",\"settings.kind.app\":\"App (not installed)\",\"settings.kind.cli\":\"Command line\",\"settings.title\":\"Logic Studio settings\",\"settings.mine.description\":\"What your programs use of your quota, and your programs.\",\"settings.packages.description\":\"The packages of blocks and components installed in this lilOS.\",\"tb.settings\":\"Logic Studio settings\",\"home.settings\":\"Settings\",\"pw.foot\":\"Click: add · Drag into the editor · F1: help\",\"pw.searchIn\":\"Search in {group}…\",\"pw.searchAllBlocks\":\"Search all blocks…\",\"pw.searchAllComponents\":\"Search all components…\",\"pw.scopeGroup\":\"Searches only in {group}\",\"pw.scopeAll\":\"Searches everywhere\",\"pw.groups\":\"Groups\",\"pw.count\":\"{groups} groups · {items}\",\"pw.open\":\"Open ›\",\"pw.noMatch\":\"Nothing matches «{q}»\",\"pw.noMatchIn\":\"Nothing matches «{q}» in {group}\",\"pw.alsoElsewhere\":\"Also in other groups: {n}\",\"pw.searchEverywhere\":\"Search everywhere\",\"settings.palette.label\":\"Blocks and components\",\"settings.palette.description\":\"Where you pick the blocks of schemas and the components of windows, and how you see them.\",\"settings.palette.where\":\"Where they are\",\"settings.palette.show\":\"Show blocks and components\",\"settings.palette.panel\":\"In the left panel\",\"settings.palette.window\":\"In a window, as icons\",\"settings.palette.panelHint\":\"A list by category, beside the project.\",\"settings.palette.windowHint\":\"Groups and icons in a window of their own; the left panel keeps only the project. Ctrl+B opens and closes it.\",\"settings.palette.windowTitle\":\"The window\",\"settings.palette.iconSize\":\"Icon size\",\"settings.palette.size.s\":\"Small\",\"settings.palette.size.m\":\"Medium\",\"settings.palette.size.l\":\"Large\",\"settings.palette.names\":\"Name under the icon\",\"settings.palette.namesHint\":\"Many blocks share an icon: without the name they look alike\",\"settings.palette.onTop\":\"Always on top\",\"settings.palette.onTopHint\":\"The window does not go behind the editor\",\"settings.palette.autoOpen\":\"Open by itself\",\"settings.palette.autoOpenHint\":\"When you open a schema or a window of the project\",\"settings.panels.label\":\"Panels\",\"settings.panels.description\":\"When the Properties panel and the consoles open by themselves.\",\"settings.panels.title\":\"Panels that open by themselves\",\"settings.panels.auto\":\"Open the panels when needed\",\"settings.panels.autoHint\":\"Properties and the consoles start folded: Properties opens when you select a block, a link, a component or an element of the map; the consoles open when a line arrives. Questions and problems always open the consoles. Off, the panels stay as you leave them.\",\"settings.schemas.label\":\"Schemas\",\"settings.schemas.description\":\"How the schemas show values, links and the colours of the types.\",\"settings.schemas.values\":\"Values during a test\",\"settings.schemas.portValues\":\"Values on the ports\",\"settings.schemas.portValuesHint\":\"The last value that reached an input, next to its name.\",\"settings.schemas.linkValues\":\"Values on the links\",\"settings.schemas.linkValuesHint\":\"A label halfway along each link with the last value that passed. With values on the ports or on the links, the pointer over a link shows its value too.\",\"settings.schemas.hidden\":\"Values hidden\",\"settings.schemas.hiddenHint\":\"With both off, the values are not shown anywhere, not even with the pointer over a link: the engine does not even send them, so the test does less work.\",\"settings.schemas.links\":\"Links\",\"settings.schemas.arrows\":\"Direction of the links\",\"settings.schemas.arrowsHint\":\"Small arrows show which way the value goes: 20 px from the blocks in view, 50 px from the edge of the view on the side of a block out of view.\",\"settings.schemas.colors\":\"Colours of the types\",\"settings.schemas.type.number\":\"Number\",\"settings.schemas.type.bool\":\"Yes/No\",\"settings.schemas.type.text\":\"Text\",\"settings.schemas.type.object\":\"Object\",\"settings.schemas.type.list\":\"List\",\"settings.schemas.type.matrix\":\"Matrix\",\"settings.schemas.type.any\":\"Any\",\"settings.schemas.type.pulse\":\"Pulse\",\"settings.schemas.type.error\":\"Error\",\"settings.schemas.reset\":\"Default colours\",\"settings.schemas.resetHint\":\"The colours of all the types go back to the starting ones.\",\"settings.schemas.resetButton\":\"Reset the colours\",\"settings.palette.openNow\":\"The window of blocks\",\"settings.palette.openButton\":\"Open\",\"cmd.save\":\"Save all\",\"cmd.test\":\"Test or stop\",\"cmd.docs\":\"Documentation\",\"cmd.palette\":\"Blocks in a window\",\"bar.file\":\"File\",\"bar.home\":\"Home\",\"bar.undo\":\"Undo\",\"bar.run\":\"Run\",\"bar.view\":\"View\",\"bar.help\":\"Help\",\"bar.new\":\"New\",\"bar.open\":\"Open\",\"bar.save\":\"Save\",\"bar.tab\":\"Tab\",\"bar.newProject\":\"New project…\",\"bar.openProject\":\"Open project…\",\"bar.recent\":\"Open recent\",\"bar.saveAll\":\"Save all\",\"bar.closeTab\":\"Close tab\",\"bar.test\":\"Test\",\"bar.service\":\"Service\",\"bar.zoom\":\"Zoom\",\"bar.leftPanel\":\"Project and blocks\",\"bar.rightPanel\":\"Properties\",\"bar.consoles\":\"Consoles\",\"bar.blocksWindow\":\"Blocks in a window\",\"bar.componentsWindow\":\"Components in a window\",\"bar.panels\":\"Panels\",\"bar.links\":\"Links\",\"bar.portValues\":\"Values on the ports\",\"bar.portValuesHint\":\"During a test, the last value of each input next to its name\",\"bar.linkValues\":\"Values on the links\",\"bar.linkValuesHint\":\"During a test, the last value on each link. Both values off: hidden, the engine does not send them\",\"bar.linkArrows\":\"Direction\",\"bar.linkArrowsHint\":\"Small arrows with the direction of the links\",\"bar.goTo\":\"Go to\",\"bar.guide.schema\":\"Guide to schemas\",\"bar.guide.window\":\"Guide to windows\",\"bar.guide.map\":\"Guide to projects\",\"bar.guideIde\":\"Logic Studio guide\",\"bar.shortcuts\":\"Keyboard shortcuts\",\"bar.selection\":\"Selection\",\"bar.remove\":\"Delete\",\"bar.blocks\":\"Blocks\",\"bar.addBlock\":\"Add block\",\"bar.components\":\"Components\",\"bar.addComponent\":\"Add component\",\"bar.arrange\":\"Arrange\",\"bar.mode\":\"Mode\",\"bar.project\":\"Project\",\"bar.ctx.block\":\"Block\",\"bar.ctx.link\":\"Link\",\"bar.ctx.component\":\"Component\",\"bar.ctx.element\":\"Element\",\"bar.group\":\"Group\",\"bar.blockDocs\":\"Block documentation\",\"bar.removeBlocks\":\"Delete\",\"bar.groupCollapsed\":\"Collapsed\",\"bar.groupDocs\":\"Group documentation\",\"bar.linkDocs\":\"Link documentation\",\"bar.componentDocs\":\"Component documentation\",\"clip.group\":\"Clipboard\",\"clip.cut\":\"Cut\",\"clip.copy\":\"Copy\",\"clip.paste\":\"Paste\",\"clip.pasteHere\":\"Paste here\",\"cat.blocks.templates\":\"Templates\",\"cat.components.templates\":\"Templates\",\"tpl.group\":\"Templates\",\"tpl.pack\":\"Template\",\"tpl.saveAs\":\"Save as template…\",\"tpl.saveAsHint\":\"The schema or window shown (on the map, the whole project) as a template, to use it again\",\"tpl.saveWindow\":\"Save the window as template…\",\"tpl.saveSelection\":\"Save the selection as template…\",\"tpl.saveSelectionShort\":\"Save as template\",\"tpl.saveProject\":\"Save the project as template…\",\"tpl.manager\":\"My templates\",\"tpl.saveTitle\":\"Save as template\",\"tpl.name\":\"Name\",\"tpl.description\":\"Description\",\"tpl.category\":\"Category\",\"tpl.noCategory\":\"— none —\",\"tpl.replaceQ\":\"Replace the template «{name}»?\",\"tpl.replaceText\":\"There is already a template with this name in this category: it is replaced by the new one.\",\"tpl.replace\":\"Replace\",\"tpl.saved\":\"Template «{name}» saved.\",\"tpl.saveFailed\":\"The template could not be saved\",\"tpl.useFailed\":\"The template could not be used\",\"tpl.openFailed\":\"The template could not be opened\",\"tpl.notTemplate\":\"This is not a Logic Studio template (.lstpl)\",\"tpl.gone\":\"The template file is no longer there\",\"tpl.tooBig\":\"The template file is too big\",\"tpl.warn.secrets\":{\"one\":\"The password of 1 block is not saved: it is asked again where the template is used.\",\"other\":\"The passwords of {n} blocks are not saved: they are asked again where the template is used.\"},\"tpl.warn.linkOne\":\"1 link to blocks outside the selection is not saved.\",\"tpl.warn.links\":\"{n} links to blocks outside the selection are not saved.\",\"tpl.warn.objects\":\"The objects of UI components get their window and component chosen again where they do not fit.\",\"tpl.warn.resources\":\"Too big to go into the template (more than 10 MB together), left out: {list}\",\"tpl.warn.opens\":\"Buttons that open another window do nothing where the project has no window with that name.\",\"tpl.note.components\":{\"one\":\"1 object of a UI component needs its component chosen again (Properties).\",\"other\":\"{n} objects of UI components need their component chosen again (Properties).\"},\"tpl.note.consoles\":\"Consoles missing in this project, the main one is used instead: {list}.\",\"tpl.note.missing\":\"Packages not installed (their blocks are dashed): {list}.\",\"tpl.note.actions\":{\"one\":\"1 button opened a window this project does not have: now it does nothing.\",\"other\":\"{n} buttons opened a window this project does not have: now they do nothing.\"},\"tpl.note.noResources\":\"A schema alone has no risorse/ folder: the images of the template were not copied.\",\"tpl.sum.blocks\":{\"one\":\"1 block\",\"other\":\"{n} blocks\"},\"tpl.sum.groups\":{\"one\":\"1 group\",\"other\":\"{n} groups\"},\"tpl.sum.links\":{\"one\":\"1 link\",\"other\":\"{n} links\"},\"tpl.sum.components\":{\"one\":\"1 component\",\"other\":\"{n} components\"},\"tpl.sum.schemas\":{\"one\":\"1 schema\",\"other\":\"{n} schemas\"},\"tpl.sum.windows\":{\"one\":\"1 window\",\"other\":\"{n} windows\"},\"tpl.sum.files\":{\"one\":\"1 file of risorse/\",\"other\":\"{n} files of risorse/\"},\"tpl.addQ\":\"Add the template «{name}» to yours?\",\"tpl.add\":\"Add\",\"tpl.filters\":\"Show\",\"tpl.import\":\"Import…\",\"tpl.showFolder\":\"Open the folder\",\"tpl.all\":\"All\",\"tpl.categories\":\"Categories\",\"tpl.none\":\"No templates yet. Save one with «Save as template…» from a schema, a window or the project.\",\"tpl.noneHere\":\"None here.\",\"tpl.broken\":\"Unreadable file\",\"tpl.use\":\"Use\",\"tpl.editDescription\":\"Description…\",\"tpl.moveTo\":\"Category…\",\"tpl.showFile\":\"Show in File Manager\",\"tpl.pick\":\"Choose a template.\",\"tpl.kindLabel\":\"Kind\",\"tpl.uses\":\"Uses\",\"tpl.savedAt\":\"Saved\",\"tpl.file\":\"File\",\"tpl.useHint.fragment\":\"Open a schema to put it there.\",\"tpl.useHint.schema\":\"Open a schema to put it there, or choose it in New schema.\",\"tpl.useHint.window\":\"Open a window in Design to put its components there, or choose it in New window.\",\"tpl.useHint.windowPart\":\"Open a window in Design to put it there.\",\"tpl.nameTaken\":\"There is already a template with this name in this category\",\"tpl.removeQ\":\"Remove the template «{name}»?\",\"tpl.removeText\":\"Its file goes to the trash.\",\"tpl.startFrom\":\"Start from\",\"tpl.startEmptyProject\":\"Empty project\",\"tpl.startEmptySchema\":\"Empty schema\",\"tpl.startEmptyWindow\":\"Empty window\",\"tpl.kind.fragment\":\"Part of a schema\",\"tpl.kinds.fragment\":\"Parts of schemas\",\"tpl.kind.schema\":\"Schema\",\"tpl.kinds.schema\":\"Schemas\",\"tpl.kind.window\":\"Window\",\"tpl.kinds.window\":\"Windows\",\"tpl.kind.windowPart\":\"Part of a window\",\"tpl.kinds.windowPart\":\"Parts of windows\",\"tpl.kind.project\":\"Project\",\"tpl.kinds.project\":\"Projects\"}}"),
+	it: /* @__PURE__ */ JSON.parse("{\"strings\":{\"@name\":\"Logic Studio IDE\",\"@description\":\"Blocchi logici collegati tra loro, come in OpenBack: schemi, progetti con finestre fatte di componenti UI, console. Il motore li fa girare in lilOS, anche a lilOS chiuso.\",\"app.name\":\"Logic Studio IDE\",\"tabs.label\":\"Editor aperti\",\"tabs.home\":\"Home\",\"tabs.map\":\"{name} · Mappa\",\"left.project\":\"Progetto\",\"left.blocks\":\"Blocchi\",\"left.components\":\"Componenti\",\"left.resize\":\"Ridimensiona il pannello\",\"side.collapse\":\"Nascondi il pannello\",\"side.expand\":\"Mostra il pannello\",\"block.obsolete\":\"Blocco obsoleto: funziona ancora, ma non è più nell'elenco dei blocchi.\",\"common.save\":\"Salva\",\"common.create\":\"Crea\",\"common.ok\":\"OK\",\"tb.undo\":\"Annulla\",\"tb.redo\":\"Ripeti\",\"tb.test\":\"Prova\",\"tb.stop\":\"Ferma\",\"tb.activate\":\"Attiva\",\"tb.activateHint\":\"Fa girare il progetto salvato come programma attivo: va avanti anche a lilOS chiuso\",\"tb.map\":\"Mappa\",\"tb.home\":\"Home\",\"empty.text\":\"Nessuna scheda aperta.\",\"tb.options\":\"Opzioni del progetto\",\"tb.fit\":\"Adatta\",\"tb.zoomIn\":\"Ingrandisci\",\"tb.zoomOut\":\"Rimpicciolisci\",\"tb.zoomReset\":\"Dimensione reale\",\"tb.align\":\"Allinea\",\"tb.alignHint\":\"Mette in fila i blocchi selezionati, in orizzontale o in verticale (selezionane almeno 2)\",\"align.left\":\"Bordi a sinistra\",\"align.center\":\"Centri (in orizzontale)\",\"align.right\":\"Bordi a destra\",\"align.spreadX\":\"Distribuisci in orizzontale\",\"align.top\":\"Bordi in alto\",\"align.middle\":\"Centri (in verticale)\",\"align.bottom\":\"Bordi in basso\",\"align.spreadY\":\"Distribuisci in verticale\",\"status.engine\":\"Logic Studio Engine · {n} pacchetti\",\"status.noEngine\":\"Il motore non risponde\",\"status.project\":\"Progetto {name}\",\"status.single\":\"Uno schema da solo\",\"status.schema\":\"Blocchi {blocks} / {maxBlocks} · collegamenti {links} / {maxLinks} · {zoom}%\",\"status.map\":\"{schemas} schemi · {windows} finestre · {links} collegamenti tra schemi\",\"open.uiAlone\":\"Questa finestra non è in un progetto\",\"open.uiAloneText\":\"Una finestra (.lsui) si apre con il suo progetto: nella sua cartella e in quelle sopra non c'è un .lsproj.\",\"open.failed\":\"Non si è potuto aprire\",\"open.pick\":\"Apri un progetto o uno schema\",\"new.title\":\"Nuovo progetto\",\"new.text\":\"Il progetto è una cartella in «{folder}», con le cartelle schemi, ui e risorse.\",\"new.folder\":\"Logic Studio\",\"new.name\":\"Nome\",\"new.default\":\"Il mio progetto\",\"new.create\":\"Crea\",\"close.unsaved\":\"«{name}» ha modifiche non salvate\",\"close.unsavedText\":\"Se non le salvi, si perdono.\",\"close.discard\":\"Non salvare\",\"close.project\":\"Il progetto «{name}» ha modifiche non salvate\",\"close.saveAll\":\"Salva tutto\",\"save.failed\":\"Salvataggio non riuscito\",\"ws.gone\":\"Il file non c'è più\",\"ws.notLogic\":\"Non è un progetto (.lsproj) o uno schema (.lsch) di Logic Studio\",\"ws.noName\":\"Il progetto ha bisogno di un nome\",\"ws.missingFile\":\"Manca il file {path}\",\"ws.nameTaken\":\"Il progetto ha già un elemento che si chiama «{name}»\",\"ws.newFolder\":\"Nuova cartella\",\"explorer.none\":\"Apri o crea un progetto dalla Home.\",\"group.schemas\":\"Schemi\",\"group.windows\":\"Finestre\",\"group.resources\":\"Risorse\",\"explorer.new.schemas\":\"Nuovo schema\",\"explorer.new.windows\":\"Nuova finestra\",\"explorer.new.resources\":\"Aggiungi una risorsa\",\"explorer.newFolder\":\"Nuova cartella\",\"explorer.open\":\"Apri\",\"explorer.rename\":\"Rinomina\",\"explorer.remove\":\"Elimina\",\"explorer.makeMain\":\"Rendila la finestra main\",\"explorer.main\":\"Finestra main: si apre dal menu applicazioni\",\"explorer.unsaved\":\"Non salvato\",\"explorer.name\":\"Nome\",\"explorer.badName\":\"Un nome senza / \\\\ : * ? \\\" < > |\",\"explorer.failed\":\"Non si è potuto fare\",\"explorer.removeItem\":\"Eliminare «{name}»?\",\"explorer.removeItemText\":\"Va nel cestino. I suoi collegamenti nel progetto vengono tolti.\",\"explorer.removeFolder\":\"Eliminare la cartella «{name}»?\",\"explorer.removeFolderText\":\"Va nel cestino con tutto quello che contiene.\",\"entry.none\":\"Si apre solo da altre finestre dell'app\",\"entry.file\":\"Apre un tipo di file\",\"entry.action\":\"Voce nel menu dei file\",\"entry.call\":\"Chiamata da altre app\",\"entry.login\":\"All'ingresso dell'utente\",\"entry.main\":\"Menu applicazioni (finestra main)\",\"entry.extPlaceholder\":\"Estensioni: csv, txt\",\"entry.label\":\"Etichetta\",\"cat.blocks.value\":\"Valori\",\"cat.blocks.constMath\":\"Costanti matematiche\",\"cat.blocks.constPhysics\":\"Costanti fisiche\",\"cat.blocks.constAstro\":\"Costanti astronomiche\",\"cat.blocks.logic\":\"Logica\",\"cat.blocks.math\":\"Matematica\",\"cat.blocks.text\":\"Testo\",\"cat.blocks.object\":\"Oggetti\",\"cat.blocks.list\":\"Liste\",\"cat.blocks.matrix\":\"Matrici\",\"cat.blocks.units\":\"Conversioni unità di misura\",\"cat.blocks.signal\":\"Segnali\",\"cat.blocks.geometry\":\"Geometria\",\"cat.blocks.trig\":\"Trigonometria\",\"cat.blocks.functions\":\"Funzioni\",\"cat.blocks.integrals\":\"Integrali\",\"cat.blocks.analysis\":\"Analisi numerica\",\"cat.blocks.hardware\":\"Hardware\",\"cat.blocks.time\":\"Tempo\",\"cat.blocks.console\":\"Console\",\"cat.blocks.schema\":\"Porte di schema\",\"cat.blocks.ui\":\"Componenti UI\",\"cat.blocks.lilos\":\"lilOS\",\"cat.blocks.net\":\"Rete\",\"cat.blocks.db\":\"Database\",\"cat.blocks.exception\":\"Eccezioni\",\"cat.blocks.other\":\"Altro\",\"cat.components.text\":\"Testo\",\"cat.components.values\":\"Testo e valori\",\"cat.components.commands\":\"Comandi\",\"cat.components.containers\":\"Contenitori\",\"cat.components.charts\":\"Grafici\",\"cat.components.other\":\"Altro\",\"cat.blocks.draw\":\"Disegno\",\"cat.components.draw\":\"Disegno\",\"menu.editText\":\"Scrivi il testo\",\"inspector.drawingHint\":\"Un disegno sullo schema: non ha porte e il programma non lo esegue. Trascina il suo angolo per ridimensionarlo; doppio clic per scriverne il testo.\",\"field.themeColor\":\"colore del tema\",\"field.pickColor\":\"Scegli un colore\",\"palette.search\":\"Cerca…\",\"palette.empty\":\"Nessun pacchetto installato\",\"palette.noMatch\":\"Non c'è niente\",\"palette.noEngine\":\"Il motore di Logic Studio non risponde\",\"palette.collapse\":\"Comprimi\",\"palette.expand\":\"Espandi\",\"palette.collapseAll\":\"Comprimi tutte\",\"palette.expandAll\":\"Espandi tutte\",\"palette.collapseSubs\":\"Comprimi i gruppi di questa categoria\",\"palette.expandSubs\":\"Espandi i gruppi di questa categoria\",\"palette.otherSub\":\"Altri\",\"port.error\":\"Exception\",\"block.missing\":\"Manca il pacchetto\",\"block.missingText\":\"Questo blocco ({type}) viene da un pacchetto che non è installato. Installalo dall'AppStore, o togli il blocco.\",\"limit.blocks\":\"Al massimo {n} blocchi per schema\",\"menu.duplicate\":\"Duplica\",\"menu.mirror\":\"Specchia\",\"menu.label\":\"Etichetta…\",\"menu.labelText\":\"Un nome per questo blocco, che si vede al posto del suo tipo.\",\"menu.openWindow\":\"Apri la sua finestra\",\"menu.removeBlock\":\"Elimina il blocco\",\"menu.removeBlocks\":{\"one\":\"Elimina il blocco\",\"other\":\"Elimina {n} blocchi\"},\"menu.removeLink\":\"Elimina il collegamento\",\"menu.addHere\":\"Aggiungi un blocco qui\",\"menu.selectAll\":\"Seleziona tutto\",\"inspector.title\":\"Proprietà\",\"inspector.nothing\":\"Niente di selezionato\",\"inspector.many\":{\"one\":\"1 blocco selezionato\",\"other\":\"{n} blocchi selezionati\"},\"inspector.links\":{\"one\":\"1 collegamento selezionato\",\"other\":\"{n} collegamenti selezionati\"},\"inspector.schema\":\"Schema\",\"inspector.name\":\"Nome\",\"inspector.blocks\":\"Blocchi\",\"inspector.schemaPorts\":\"Porte di schema\",\"inspector.noSchemaPorts\":\"Nessuna porta: aggiungi un blocco Parametro (ingresso di schema) o Return (uscita di schema) per collegare questo schema agli altri del progetto.\",\"inspector.schemaHint\":\"Gli schemi di un progetto si collegano solo con le loro porte di schema, nella mappa.\",\"inspector.label\":\"Etichetta\",\"inspector.settings\":\"Impostazioni\",\"inspector.ports\":\"Porte\",\"inspector.block\":\"Blocco\",\"inspector.inputs\":\"Ingressi\",\"inspector.outputs\":\"Uscite\",\"inspector.addInput\":\"Aggiungi ingresso\",\"inspector.addOutput\":\"Aggiungi uscita\",\"inspector.addedCount\":\"Aggiunte: {n} di {max}\",\"inspector.basePort\":\"Porta di base: non si toglie\",\"inspector.ofComponent\":\"della componente\",\"inspector.up\":\"Sposta su\",\"inspector.down\":\"Sposta giù\",\"inspector.removePort\":\"Togli\",\"inspector.hidePort\":\"Nascondi nel disegno\",\"inspector.showPort\":\"Mostra nel disegno\",\"inspector.linkedPort\":\"Collegata: non si può nascondere\",\"inspector.starts\":\"lo avvia\",\"inspector.startValue\":\"iniziale\",\"inspector.removeQ\":\"Togliere la porta «{name}»?\",\"inspector.removeLinks\":{\"one\":\"Ha 1 collegamento, che viene tolto. Ctrl+Z li rimette.\",\"other\":\"Ha {n} collegamenti, che vengono tolti. Ctrl+Z li rimette.\"},\"inspector.componentRemoveLinks\":{\"one\":\"Ha 1 collegamento negli schemi, che viene tolto.\",\"other\":\"Ha {n} collegamenti negli schemi, che vengono tolti.\"},\"inspector.componentPortsHint\":\"Le porte aggiunte sono della componente nella sua finestra: le ha ogni suo oggetto negli schemi.\",\"inspector.aloneHint\":\"In un progetto, questa porta si collega agli altri schemi nella mappa.\",\"inspector.projectLinks\":\"Collegamenti nel progetto\",\"inspector.noProjectLinks\":\"Non ancora collegata: collegala nella mappa.\",\"inspector.unlink\":\"Scollega\",\"inspector.linkSetting\":\"Collega: diventa un ingresso del blocco\",\"inspector.unlinkSetting\":\"Scollega: torna un'impostazione fissa\",\"inspector.notLinkable\":\"Questa impostazione non si collega (una password, del codice, una console, un'impostazione letta solo all'avvio, o il blocco non lo permette)\",\"inspector.settingLinked\":\"Il valore scritto qui è quello di partenza: mentre il programma gira lo cambia l'ingresso «{name}»\",\"inspector.settingInput\":\"Mentre il programma gira la imposta l'ingresso «{name}» del blocco\",\"inspector.unlinkSettingQ\":\"Scollegare «{name}»?\",\"inspector.unlinkShort\":\"Scollega\",\"inspector.secretSaved\":\"Salvata, cifrata: scrivi per cambiarla\",\"inspector.secretEmpty\":\"Non impostata\",\"inspector.secretClear\":\"Cancella\",\"inspector.secretFailed\":\"La password non è stata salvata: {message}\",\"inspector.inMap\":\"Nella mappa\",\"inspector.component\":\"Componente UI\",\"inspector.componentAlone\":\"Uno schema da solo non ha finestre.\",\"inspector.window\":\"Finestra\",\"inspector.componentName\":\"Componente\",\"type.number\":\"numero\",\"opt.type.number\":\"numero\",\"type.bool\":\"sì/no\",\"opt.type.bool\":\"sì/no\",\"type.text\":\"testo\",\"opt.type.text\":\"testo\",\"type.object\":\"oggetto\",\"opt.type.object\":\"oggetto\",\"type.list\":\"lista\",\"opt.type.list\":\"lista\",\"type.matrix\":\"matrice\",\"opt.type.matrix\":\"matrice\",\"type.any\":\"qualsiasi\",\"opt.type.any\":\"qualsiasi\",\"type.pulse\":\"impulso\",\"opt.type.pulse\":\"impulso\",\"opt.op.eq\":\"a = b\",\"opt.op.ne\":\"a ≠ b\",\"opt.op.gt\":\"a > b\",\"opt.op.ge\":\"a ≥ b\",\"opt.op.lt\":\"a < b\",\"opt.op.le\":\"a ≤ b\",\"opt.op.min\":\"minimo\",\"opt.op.max\":\"massimo\",\"opt.op.avg\":\"media\",\"opt.op.abs\":\"valore assoluto\",\"opt.op.round\":\"arrotonda\",\"opt.op.floor\":\"arrotonda per difetto\",\"opt.op.ceil\":\"arrotonda per eccesso\",\"opt.op.sqrt\":\"radice quadrata\",\"opt.op.neg\":\"cambia segno\",\"opt.op.sin\":\"seno\",\"opt.op.cos\":\"coseno\",\"opt.op.log\":\"logaritmo naturale\",\"opt.op.exp\":\"esponenziale\",\"opt.op.upper\":\"MAIUSCOLO\",\"opt.op.lower\":\"minuscolo\",\"opt.op.trim\":\"togli gli spazi ai lati\",\"opt.op.length\":\"lunghezza\",\"opt.op.contains\":\"contiene\",\"opt.op.replace\":\"sostituisci\",\"opt.op.sum\":\"somma\",\"opt.level.normal\":\"normale\",\"opt.level.info\":\"informazione\",\"opt.level.warning\":\"avviso\",\"opt.level.error\":\"errore\",\"opt.format.text\":\"testo\",\"opt.format.json\":\"JSON leggibile\",\"opt.kind.number\":\"numero\",\"opt.kind.text\":\"testo\",\"opt.kind.bool\":\"sì/no\",\"opt.kind.json\":\"JSON\",\"opt.kind.key\":\"un tasto\",\"opt.to.number\":\"numero\",\"opt.to.text\":\"testo\",\"opt.to.bool\":\"sì/no\",\"opt.to.json\":\"testo JSON\",\"opt.to.parse\":\"da testo JSON\",\"opt.order.asc\":\"crescente\",\"opt.order.desc\":\"decrescente\",\"opt.where.append\":\"in fondo\",\"opt.where.prepend\":\"all'inizio\",\"kind.text\":\"testo\",\"kind.number\":\"numero\",\"kind.bool\":\"sì/no\",\"kind.key\":\"un tasto\",\"kind.test\":\"Prova\",\"kind.active\":\"Attivo\",\"state.starting\":\"Si avvia\",\"state.running\":\"In esecuzione\",\"state.stopped\":\"Fermo\",\"state.failed\":\"Fermo per un errore\",\"state.waiting\":\"Aspetta un pacchetto\",\"console.main\":\"Principale\",\"console.mainHint\":\"La console principale: c'è sempre e riceve le eccezioni che nessun blocco gestisce\",\"console.asking\":\"Aspetta una risposta\",\"console.detach\":\"Stacca\",\"console.expand\":\"Mostra il pannello\",\"console.collapse\":\"Nascondi il pannello\",\"console.add\":\"Nuova console\",\"console.idle\":\"Prova il progetto per vedere qui le sue console.\",\"console.hint\":\"Invio manda · Esc annulla\",\"console.windowTitle\":\"Console {name}\",\"problems.title\":\"Problemi\",\"problems.none\":\"Nessun problema\",\"problems.missingBlock\":\"Il blocco {block} ({type}) viene da un pacchetto che non è installato\",\"problems.noWindow\":\"Il blocco {block} rappresenta una componente della finestra «{window}», che non c'è\",\"problems.noComponent\":\"Il blocco {block} rappresenta la componente «{component}», che non c'è\",\"problems.noPortName\":\"Una porta di schema non ha nome\",\"problems.noMain\":\"Il progetto ha finestre ma nessuna finestra main\",\"run.testing\":\"Prova in corso {time}\",\"run.saveFirst\":\"Salvare prima di attivare?\",\"run.saveFirstText\":\"Un programma attivo fa girare il progetto salvato.\",\"run.alreadyActive\":\"«{name}» è già attivo\",\"run.alreadyActiveText\":\"Il programma attivo si ferma e riparte con il progetto com'è adesso.\",\"run.replace\":\"Sostituisci\",\"run.activated\":\"«{name}» è attivo\",\"run.activatedText\":\"Gira in lilOS anche con questa finestra e lilOS chiusi, finché non lo fermi dalla Home.\",\"cat.blocks.program\":\"Programma\",\"tb.args\":\"Argomenti\",\"tb.argsHint\":\"La riga di comando delle prove (la leggono i blocchi Argomenti e Opzione)\",\"args.title\":\"Argomenti delle prove\",\"args.text\":\"Come se il programma partisse con lilos logic run FILE seguito da questi. Gli spazi li separano; uno con degli spazi va tra virgolette.\",\"args.label\":\"Argomenti\",\"args.placeholder\":\"per esempio report.csv --verbose --port=8080 -o \\\"Il mio file.txt\\\"\",\"args.save\":\"Tieni\",\"run.closed\":\"Chiuso dal programma con il valore {value}\",\"home.intro\":\"Blocchi logici collegati tra loro: i dati passano sui collegamenti e ogni blocco ci fa qualcosa. Un progetto riunisce schemi e finestre; il motore lo fa girare in lilOS.\",\"home.new\":\"Nuovo progetto\",\"home.open\":\"Apri…\",\"home.recent\":\"Recenti\",\"home.noRecent\":\"Nessun progetto aperto finora\",\"home.programs\":\"I miei programmi\",\"home.noPrograms\":\"Niente in esecuzione: prova un progetto, o attivalo\",\"home.noEngine\":\"Il motore di Logic Studio (modulo logicstudio-engine) non è installato o non risponde.\",\"home.appstore\":\"Apri l'AppStore\",\"home.colName\":\"Programma\",\"home.colKind\":\"Tipo\",\"home.colState\":\"Stato\",\"home.colSince\":\"Da\",\"home.openProject\":\"Apri il progetto\",\"home.stop\":\"Ferma\",\"home.forget\":\"Togli\",\"home.stopQ\":\"Fermare «{name}»?\",\"home.stopText\":\"Non riparte con lilOS finché non lo attivi di nuovo.\",\"home.usage\":\"Quello che uso\",\"usage.active\":\"Programmi attivi\",\"usage.tests\":\"Prove\",\"usage.net\":\"Richieste di rete in questo minuto\",\"usage.log\":\"Registro\",\"usage.cpuMem\":\"Al massimo il {cpu}% della CPU e {mem} MB di memoria per tutti i miei programmi.\",\"map.objectsIn\":\"{n} componenti · oggetti in {list}\",\"map.noObjects\":\"{n} componenti · nessun oggetto negli schemi\",\"map.project\":\"Progetto\",\"map.main\":\"Finestra main\",\"map.links\":\"Collegamenti tra schemi\",\"map.noLinks\":\"Nessun collegamento\",\"map.hint\":\"Trascina da un'uscita di uno schema a un ingresso di un altro per collegarli. Le finestre si raggiungono con gli oggetti delle loro componenti negli schemi.\",\"options.title\":\"Opzioni del progetto\",\"options.general\":\"Generale\",\"options.windows\":\"Finestre\",\"options.consoles\":\"Console\",\"options.app\":\"L'app e le sue finestre\",\"options.name\":\"Nome\",\"options.version\":\"Versione\",\"options.versionHint\":\"Tre numeri: 1.0.0\",\"options.description\":\"Descrizione\",\"options.windowsHint\":\"Le finestre del progetto le apre lilOS. La finestra main è obbligatoria: si apre dal menu applicazioni.\",\"options.noWindows\":\"Il progetto non ha ancora finestre.\",\"options.main\":\"Finestra main\",\"options.mainHint\":\"Si cambia, non si toglie.\",\"options.window\":\"Finestra\",\"options.opensFrom\":\"Si apre da\",\"options.unlinkedHint\":\"Una finestra senza punto d'ingresso si apre solo da un'altra finestra dell'app (un pulsante con «Apri una finestra»).\",\"options.consoleList\":\"Console del progetto\",\"options.consoleName\":\"Nome\",\"options.color\":\"Colore\",\"options.keep\":\"Righe tenute\",\"options.mainConsole\":\"fissa: si rinomina, non si toglie\",\"options.remove\":\"Togli\",\"options.removeHint\":\"Togliendo una console, i suoi blocchi passano alla principale.\",\"options.newConsole\":\"Console {n}\",\"options.removeConsoleQ\":\"Togliere la console «{name}»?\",\"options.outside\":\"Fuori dall'IDE\",\"outside.all\":\"Mostrale tutte\",\"outside.all.hint\":\"ogni console si apre in una finestra quando parte il progetto\",\"outside.onInput\":\"Solo quando chiedono un dato\",\"outside.onInput.hint\":\"una console si apre quando un blocco Input (readline) aspetta\",\"outside.hidden\":\"Non mostrarle\",\"outside.hidden.hint\":\"niente sullo schermo: le righe vanno nel registro come dice «Copia nel registro», le domande prendono il valore predefinito\",\"outside.main\":\"Tutte nella console principale\",\"outside.main.hint\":\"una finestra, ogni riga con il nome della sua console\",\"options.details\":\"Dettagli\",\"options.closeAfter\":\"Chiudi la console dopo la risposta\",\"options.notify\":\"Una notifica quando una console chiede un dato e il progetto non ha finestre aperte\",\"options.copyToLog\":\"Copia nel registro del progetto\",\"log.none\":\"niente\",\"log.warnings\":\"avvisi ed errori\",\"log.all\":\"tutte le righe\",\"options.mainOpens\":\"Con «Tutte nella principale», la principale si apre\",\"mainOpens.start\":\"all'avvio\",\"mainOpens.onInput\":\"quando chiede un dato\",\"options.consoleQuota\":\"Le righe tenute in memoria contano nella tua quota di memoria; quelle copiate nel registro nella quota del registro.\",\"options.appHint\":\"Cosa condividono le finestre del progetto mentre gira: anche nell'app fatta da questo progetto.\",\"options.keepValues\":\"Una finestra riaperta mostra subito gli ultimi valori\",\"options.keepValuesHint\":\"Il motore tiene l'ultimo valore mandato a ogni componente.\",\"options.syncCopies\":\"Le copie della stessa finestra restano allineate\",\"options.syncCopiesHint\":\"La stessa finestra aperta su due dispositivi mostra gli stessi valori; un cambiamento su una si vede sull'altra.\",\"options.commandsHint\":\"Pulsanti, interruttori e cursori mandano qualcosa solo quando qualcuno li usa in una finestra aperta: quando una finestra si apre non viene «ripremuto» niente.\",\"status.window\":\"{n} componenti / {max} · {w} × {h}\",\"window.design\":\"Progetta\",\"window.preview\":\"Anteprima\",\"window.previewOf\":\"Anteprima\",\"window.window\":\"Finestra\",\"window.title\":\"Titolo\",\"window.width\":\"Larghezza (px)\",\"window.height\":\"Altezza (px)\",\"window.resizable\":\"L'utente può ridimensionarla\",\"window.resize\":\"Trascina per ridimensionare la finestra\",\"window.resizeHint\":\"Oppure trascina il bordo destro, il bordo in basso o l'angolo della finestra. La dimensione è quella del contenuto, senza la barra del titolo.\",\"window.opening\":\"All'apertura\",\"window.state\":\"Stato\",\"window.state.normal\":\"Normale\",\"window.state.maximized\":\"Estesa\",\"window.modal\":\"Finestra di dialogo\",\"window.modalHint\":\"Finché è aperta, le altre finestre dell'app aperte prima non si possono usare: un clic su di loro porta avanti questa.\",\"window.onTop\":\"Sempre in primo piano\",\"window.flag.modal\":\"Dialogo\",\"window.flag.onTop\":\"In primo piano\",\"window.opens\":\"Si apre da\",\"window.hint\":\"Aggiungi le componenti dalla tavolozza a sinistra: un clic la mette nel contenitore selezionato, trascinandola va dove mostra la linea blu.\",\"window.missing\":\"Questa componente ({type}) viene da un pacchetto che non è installato.\",\"window.portsHint\":\"← quello che imposta uno schema, → quello che fa l'utente. Gli schemi raggiungono la componente con il suo oggetto.\",\"window.object\":\"Oggetti negli schemi\",\"window.openObject\":\"Aprilo nello schema\",\"window.noObject\":\"Nessuno schema ha ancora il suo oggetto: senza, la componente si vede ma non fa niente.\",\"window.inSchema\":\"Nello schema\",\"window.makeObject\":\"Crea il suo oggetto\",\"window.inOtherSchema\":\"Anche nello schema\",\"window.makeObjectToo\":\"Mettilo anche in questo schema\",\"window.askTitle\":\"In quale schema va il blocco logico di «{name}»?\",\"window.askText\":\"Ogni componente UI ha il suo oggetto in uno schema: gli altri blocchi di quello schema si collegano a lui. Puoi crearlo anche dopo, in Proprietà.\",\"window.newSchema\":\"Nuovo schema…\",\"window.later\":\"Dopo\",\"window.remove\":\"Elimina la componente\",\"window.removeQ\":\"Eliminare la componente?\",\"window.removeLinked\":\"Si eliminano anche i suoi oggetti negli schemi, e sono collegati ad altri blocchi: {list}. Quei collegamenti verranno tolti.\",\"window.linkedOne\":\"«{schema}» (1 collegamento)\",\"window.linkedMany\":\"«{schema}» ({n} collegamenti)\",\"limit.components\":\"Al massimo {n} componenti per finestra\",\"action.none\":\"Niente\",\"action.open\":\"Apri una finestra\",\"action.close\":\"Chiudi questa finestra\",\"action.hint\":\"Manda anche «premuto» al suo oggetto nello schema.\",\"opt.size.small\":\"piccolo\",\"opt.size.normal\":\"normale\",\"opt.size.title\":\"titolo\",\"opt.align.start\":\"inizio\",\"opt.align.center\":\"centro\",\"opt.align.end\":\"fine\",\"opt.align.stretch\":\"tutta la larghezza\",\"opt.variant.primary\":\"principale\",\"opt.variant.normal\":\"normale\",\"opt.variant.danger\":\"pericolo\",\"opt.color.green\":\"verde\",\"opt.color.red\":\"rosso\",\"opt.color.yellow\":\"giallo\",\"opt.color.blue\":\"blu\",\"opt.fit.contain\":\"tutta l'immagine\",\"opt.fit.cover\":\"riempi lo spazio\",\"opt.kind.date\":\"data\",\"opt.kind.time\":\"ora\",\"opt.kind.datetime-local\":\"data e ora\",\"opt.kind.file\":\"un file\",\"opt.kind.folder\":\"una cartella\",\"opt.kind.line\":\"linea\",\"opt.kind.space\":\"spazio\",\"home.openWindow\":\"Apri la finestra\",\"tb.createApp\":\"Crea app…\",\"tb.createAppHint\":\"Fa un'app di lilOS dal progetto, e la esegue\",\"app.title\":\"Crea un'app da «{name}»\",\"app.text\":\"L'app ha le finestre del progetto e usa il motore di questo lilOS. Per ora non si installa: gira dalla sua cartella, solo per te, mentre le sue finestre sono aperte.\",\"app.where\":\"Il pacchetto va in {folder}<id>: apri il suo file .lsapp per eseguirla di nuovo.\",\"app.folder\":\"App create\",\"app.id\":\"Id\",\"app.badId\":\"Lettere minuscole, cifre e -, iniziando con una lettera\",\"app.version\":\"Versione\",\"app.description\":\"Descrizione\",\"app.icon\":\"Icona\",\"app.color\":\"Colore\",\"app.color.green\":\"verde\",\"app.color.blue\":\"blu\",\"app.color.violet\":\"viola\",\"app.color.teal\":\"verde acqua\",\"app.color.orange\":\"arancione\",\"app.color.red\":\"rosso\",\"app.create\":\"Crea\",\"app.createRun\":\"Crea ed esegui\",\"app.needsLilos\":\"Eseguire le app fatte dai progetti richiede lilOS 1.37.0 o successivo\",\"app.done\":\"«{name}» è pronta\",\"app.doneText\":\"Il pacchetto è in {path}. Apri il suo file .lsapp per eseguirla.\",\"app.failed\":\"Non si è potuta creare l'app\",\"app.appName\":\"Nome dell'app\",\"kind.app\":\"App (non installata)\",\"kind.cli\":\"Riga di comando\",\"tb.docs\":\"Documentazione\",\"menu.docs\":\"Documentazione\",\"menu.docsSchema\":\"Documentazione dell'editor degli schemi\",\"menu.docsWindow\":\"Documentazione dell'editor delle finestre\",\"menu.openObject\":\"Mostra il suo oggetto nello schema\",\"palette.add\":\"Aggiungi\",\"docs.title\":\"Documentazione di Logic Studio\",\"docs.back\":\"Indietro (Alt+←)\",\"docs.forward\":\"Avanti (Alt+→)\",\"docs.home\":\"Pagina iniziale\",\"docs.search\":\"Cerca nella documentazione\",\"docs.contents\":\"Indice\",\"docs.loading\":\"Caricamento…\",\"docs.failed\":\"Non è stato possibile leggere la pagina: {error}\",\"docs.missingTitle\":\"Pagina non trovata\",\"docs.missingType\":\"«{name}» ({type}) non ha ancora una pagina di documentazione.\",\"docs.missing\":\"Non c'è nessuna pagina all'indirizzo «{address}».\",\"docs.packIndex\":\"Vai alla pagina del pacchetto\",\"docs.ide\":\"Guida dell'IDE\",\"docs.overview\":\"Panoramica\",\"docs.noResults\":\"Nessun risultato.\",\"group.run\":\"Run\",\"group.name\":\"Gruppo\",\"group.blocks\":\"{n} blocchi\",\"group.thread\":\"Thread\",\"group.collapse\":\"Comprimi\",\"group.expand\":\"Espandi\",\"group.runOff\":\"Run non è collegata: i blocchi del gruppo non partono\",\"group.runOn\":\"Run è collegata ({n}): a ogni impulso il gruppo riparte, dai blocchi che partono da soli (come Valore)\",\"group.runInside\":\"Dentro il gruppo, Run manda il suo impulso a {n} porte\",\"group.make\":\"Raggruppa\",\"group.addTo\":\"Aggiungi al gruppo\",\"group.takeOut\":\"Togli dal gruppo\",\"group.rename\":\"Rinomina il gruppo\",\"group.threadToggle\":\"Esegui in un thread a parte\",\"group.ungroup\":\"Sciogli il gruppo\",\"group.remove\":\"Elimina il gruppo e i suoi blocchi\",\"group.manySel\":\"{blocks} blocchi e {groups} gruppi selezionati\",\"group.collapsedField\":\"Compresso in un blocco\",\"group.threadField\":\"Esegui in un thread a parte\",\"group.threadHint\":\"I blocchi del gruppo girano a parte dal resto del programma: un blocco lento non rallenta gli altri. Ogni thread ha metà della tua quota di memoria.\",\"group.threadNo\":\"Ingressi e Uscite di schema e oggetti della UI non possono stare in un gruppo con un thread a parte: il motore rifiuta lo schema.\",\"group.exposed\":\"Porte esposte\",\"group.noExposed\":\"Nessuna porta esposta: niente fuori dal gruppo raggiunge i suoi blocchi.\",\"group.exposeHint\":\"Per esporre una porta collegala da fuori del gruppo, oppure usa il pulsante accanto al suo occhio nelle proprietà del blocco.\",\"group.expose\":\"Esponi fuori dal gruppo\",\"group.unexpose\":\"Non esporre\",\"group.unexposeQ\":\"Non esporre più «{name}»?\",\"group.inGroup\":\"Nel gruppo «{name}»\",\"group.show\":\"Mostra il gruppo\",\"settings.loading\":\"Lettura…\",\"settings.noEngine\":\"Il motore di Logic Studio (modulo logicstudio-engine) non è installato o non risponde.\",\"settings.mine.label\":\"Il mio uso\",\"settings.mine.usage\":\"Quello che usano i miei programmi\",\"settings.mine.programs\":\"I miei programmi\",\"settings.admin.title\":\"Amministrazione\",\"settings.admin.where\":\"Limiti, quote, programmi di tutti e hardware\",\"settings.admin.whereHint\":\"Quello che gli amministratori decidono per tutti gli utenti di Logic Studio è in Pannello di controllo → Logic Studio.\",\"settings.admin.open\":\"Apri il Pannello di controllo\",\"settings.active\":\"Programmi attivi\",\"settings.activeHint\":\"Girano anche a lilOS chiuso.\",\"settings.tests\":\"Prove in corso\",\"settings.testsHint\":\"Una prova si ferma da sola dopo {min} minuti.\",\"settings.net\":\"Richieste di rete in questo minuto\",\"settings.log\":\"Registro\",\"settings.cpuMem\":\"CPU e memoria\",\"settings.cpuMemValue\":\"al massimo {cpu}% · {mem} MB\",\"settings.noPrograms\":\"Nessun programma\",\"settings.program\":\"Programma\",\"settings.kind\":\"Tipo\",\"settings.state\":\"Stato\",\"settings.since\":\"Da\",\"settings.kind.test\":\"Prova\",\"settings.kind.active\":\"Attivo\",\"settings.state.starting\":\"Si avvia\",\"settings.state.running\":\"In esecuzione\",\"settings.state.stopped\":\"Fermo\",\"settings.state.failed\":\"Fermo per un errore\",\"settings.state.waiting\":\"Aspetta un pacchetto\",\"settings.stop\":\"Ferma\",\"settings.stopConfirm\":\"Fermalo\",\"settings.forget\":\"Togli\",\"settings.packages.label\":\"Pacchetti\",\"settings.packages.title\":\"Pacchetti di blocchi e componenti\",\"settings.packages.counts\":\"{blocks} blocchi · {components} componenti\",\"settings.packages.more\":\"Altri pacchetti\",\"settings.packages.moreHint\":\"Blocchi e componenti nuovi arrivano con i moduli del kernel: installali dall'AppStore.\",\"settings.kind.app\":\"App (non installata)\",\"settings.kind.cli\":\"Riga di comando\",\"settings.title\":\"Impostazioni di Logic Studio\",\"settings.mine.description\":\"Quanto usano i tuoi programmi della tua quota, e i tuoi programmi.\",\"settings.packages.description\":\"I pacchetti di blocchi e componenti installati in questo lilOS.\",\"tb.settings\":\"Impostazioni di Logic Studio\",\"home.settings\":\"Impostazioni\",\"pw.foot\":\"Clic: aggiungi · Trascina nell'editor · F1: guida\",\"pw.searchIn\":\"Cerca in {group}…\",\"pw.searchAllBlocks\":\"Cerca in tutti i blocchi…\",\"pw.searchAllComponents\":\"Cerca in tutti i componenti…\",\"pw.scopeGroup\":\"Cerca solo in {group}\",\"pw.scopeAll\":\"Cerca ovunque\",\"pw.groups\":\"Gruppi\",\"pw.count\":\"{groups} gruppi · {items}\",\"pw.open\":\"Apri ›\",\"pw.noMatch\":\"Nessun risultato per «{q}»\",\"pw.noMatchIn\":\"Nessun risultato per «{q}» in {group}\",\"pw.alsoElsewhere\":\"Anche in altri gruppi: {n}\",\"pw.searchEverywhere\":\"Cerca ovunque\",\"settings.palette.label\":\"Blocchi e componenti\",\"settings.palette.description\":\"Dove scegli i blocchi degli schemi e i componenti delle finestre, e come li vedi.\",\"settings.palette.where\":\"Dove sono\",\"settings.palette.show\":\"Mostra blocchi e componenti\",\"settings.palette.panel\":\"Nel pannello a sinistra\",\"settings.palette.window\":\"In una finestra, come icone\",\"settings.palette.panelHint\":\"Un elenco per categorie, accanto al progetto.\",\"settings.palette.windowHint\":\"Gruppi e icone in una finestra a parte; il pannello a sinistra tiene solo il progetto. Ctrl+B la apre e la chiude.\",\"settings.palette.windowTitle\":\"La finestra\",\"settings.palette.iconSize\":\"Dimensione delle icone\",\"settings.palette.size.s\":\"Piccole\",\"settings.palette.size.m\":\"Medie\",\"settings.palette.size.l\":\"Grandi\",\"settings.palette.names\":\"Nome sotto l'icona\",\"settings.palette.namesHint\":\"Molti blocchi hanno la stessa icona: senza il nome si confondono\",\"settings.palette.onTop\":\"Sempre in primo piano\",\"settings.palette.onTopHint\":\"La finestra non finisce dietro l'editor\",\"settings.palette.autoOpen\":\"Apri da sola\",\"settings.palette.autoOpenHint\":\"Quando apri uno schema o una finestra del progetto\",\"settings.panels.label\":\"Pannelli\",\"settings.panels.description\":\"Quando il pannello Proprietà e le console si aprono da soli.\",\"settings.panels.title\":\"Pannelli che si aprono da soli\",\"settings.panels.auto\":\"Apri i pannelli quando servono\",\"settings.panels.autoHint\":\"Proprietà e le console partono chiusi: Proprietà si apre quando selezioni un blocco, un collegamento, una componente o un elemento della mappa; le console si aprono quando arriva una riga. Domande e problemi aprono sempre le console. Se lo spegni, i pannelli restano come li lasci.\",\"settings.schemas.label\":\"Schemi\",\"settings.schemas.description\":\"Come gli schemi mostrano i valori, i collegamenti e i colori dei tipi.\",\"settings.schemas.values\":\"Valori durante la prova\",\"settings.schemas.portValues\":\"Valori sulle porte\",\"settings.schemas.portValuesHint\":\"L'ultimo valore arrivato a un ingresso, accanto al suo nome.\",\"settings.schemas.linkValues\":\"Valori sui collegamenti\",\"settings.schemas.linkValuesHint\":\"Un'etichetta a metà di ogni collegamento con l'ultimo valore passato. Con i valori sulle porte o sui collegamenti, il valore compare anche passando il mouse su un collegamento.\",\"settings.schemas.hidden\":\"Valori nascosti\",\"settings.schemas.hiddenHint\":\"Con tutti e due spenti i valori non si vedono da nessuna parte, nemmeno passando il mouse su un collegamento: il motore non li manda nemmeno, e la prova lavora meno.\",\"settings.schemas.links\":\"Collegamenti\",\"settings.schemas.arrows\":\"Direzione dei collegamenti\",\"settings.schemas.arrowsHint\":\"Piccole frecce indicano in che verso passa il valore: a 20 px dai blocchi visibili, a 50 px dal bordo della vista dal lato di un blocco fuori vista.\",\"settings.schemas.colors\":\"Colori dei tipi\",\"settings.schemas.type.number\":\"Numero\",\"settings.schemas.type.bool\":\"Sì/No\",\"settings.schemas.type.text\":\"Testo\",\"settings.schemas.type.object\":\"Oggetto\",\"settings.schemas.type.list\":\"Lista\",\"settings.schemas.type.matrix\":\"Matrice\",\"settings.schemas.type.any\":\"Qualsiasi\",\"settings.schemas.type.pulse\":\"Impulso\",\"settings.schemas.type.error\":\"Errore\",\"settings.schemas.reset\":\"Colori di partenza\",\"settings.schemas.resetHint\":\"I colori di tutti i tipi tornano quelli di partenza.\",\"settings.schemas.resetButton\":\"Ripristina i colori\",\"settings.palette.openNow\":\"La finestra dei blocchi\",\"settings.palette.openButton\":\"Apri\",\"cmd.save\":\"Salva tutto\",\"cmd.test\":\"Prova o ferma\",\"cmd.docs\":\"Documentazione\",\"cmd.palette\":\"Blocchi in una finestra\",\"bar.file\":\"File\",\"bar.home\":\"Home\",\"bar.undo\":\"Annulla\",\"bar.run\":\"Esegui\",\"bar.view\":\"Visualizza\",\"bar.help\":\"Aiuto\",\"bar.new\":\"Nuovo\",\"bar.open\":\"Apri\",\"bar.save\":\"Salva\",\"bar.tab\":\"Scheda\",\"bar.newProject\":\"Nuovo progetto…\",\"bar.openProject\":\"Apri progetto…\",\"bar.recent\":\"Apri recenti\",\"bar.saveAll\":\"Salva tutto\",\"bar.closeTab\":\"Chiudi scheda\",\"bar.test\":\"Prova\",\"bar.service\":\"Servizio\",\"bar.zoom\":\"Zoom\",\"bar.leftPanel\":\"Progetto e blocchi\",\"bar.rightPanel\":\"Proprietà\",\"bar.consoles\":\"Console\",\"bar.blocksWindow\":\"Blocchi in una finestra\",\"bar.componentsWindow\":\"Componenti in una finestra\",\"bar.panels\":\"Pannelli\",\"bar.links\":\"Collegamenti\",\"bar.portValues\":\"Valori sulle porte\",\"bar.portValuesHint\":\"Durante la prova, l'ultimo valore di ogni ingresso accanto al suo nome\",\"bar.linkValues\":\"Valori sui collegamenti\",\"bar.linkValuesHint\":\"Durante la prova, l'ultimo valore su ogni collegamento. Tutti e due spenti: nascosti, il motore non li manda\",\"bar.linkArrows\":\"Direzione\",\"bar.linkArrowsHint\":\"Piccole frecce con la direzione dei collegamenti\",\"bar.goTo\":\"Vai a\",\"bar.guide.schema\":\"Guida degli schemi\",\"bar.guide.window\":\"Guida delle finestre\",\"bar.guide.map\":\"Guida dei progetti\",\"bar.guideIde\":\"Guida di Logic Studio\",\"bar.shortcuts\":\"Scorciatoie da tastiera\",\"bar.selection\":\"Selezione\",\"bar.remove\":\"Elimina\",\"bar.blocks\":\"Blocchi\",\"bar.addBlock\":\"Aggiungi blocco\",\"bar.components\":\"Componenti\",\"bar.addComponent\":\"Aggiungi componente\",\"bar.arrange\":\"Disponi\",\"bar.mode\":\"Modalità\",\"bar.project\":\"Progetto\",\"bar.ctx.block\":\"Blocco\",\"bar.ctx.link\":\"Collegamento\",\"bar.ctx.component\":\"Componente\",\"bar.ctx.element\":\"Elemento\",\"bar.group\":\"Gruppo\",\"bar.blockDocs\":\"Documentazione del blocco\",\"bar.removeBlocks\":\"Elimina\",\"bar.groupCollapsed\":\"Ridotto\",\"bar.groupDocs\":\"Documentazione dei gruppi\",\"bar.linkDocs\":\"Documentazione dei collegamenti\",\"bar.componentDocs\":\"Documentazione del componente\",\"clip.group\":\"Appunti\",\"clip.cut\":\"Taglia\",\"clip.copy\":\"Copia\",\"clip.paste\":\"Incolla\",\"clip.pasteHere\":\"Incolla qui\",\"cat.blocks.templates\":\"Template\",\"cat.components.templates\":\"Template\",\"tpl.group\":\"Template\",\"tpl.pack\":\"Template\",\"tpl.saveAs\":\"Salva come template…\",\"tpl.saveAsHint\":\"Lo schema o la finestra mostrati (nella mappa, tutto il progetto) come template, da usare di nuovo\",\"tpl.saveWindow\":\"Salva la finestra come template…\",\"tpl.saveSelection\":\"Salva la selezione come template…\",\"tpl.saveSelectionShort\":\"Salva come template\",\"tpl.saveProject\":\"Salva il progetto come template…\",\"tpl.manager\":\"I miei template\",\"tpl.saveTitle\":\"Salva come template\",\"tpl.name\":\"Nome\",\"tpl.description\":\"Descrizione\",\"tpl.category\":\"Categoria\",\"tpl.noCategory\":\"— nessuna —\",\"tpl.replaceQ\":\"Sostituire il template «{name}»?\",\"tpl.replaceText\":\"In questa categoria c'è già un template con questo nome: viene sostituito da quello nuovo.\",\"tpl.replace\":\"Sostituisci\",\"tpl.saved\":\"Template «{name}» salvato.\",\"tpl.saveFailed\":\"Non si è potuto salvare il template\",\"tpl.useFailed\":\"Non si è potuto usare il template\",\"tpl.openFailed\":\"Non si è potuto aprire il template\",\"tpl.notTemplate\":\"Non è un template di Logic Studio (.lstpl)\",\"tpl.gone\":\"Il file del template non c'è più\",\"tpl.tooBig\":\"Il file del template è troppo grande\",\"tpl.warn.secrets\":{\"one\":\"La password di 1 blocco non viene salvata: la si scrive di nuovo dove si usa il template.\",\"other\":\"Le password di {n} blocchi non vengono salvate: le si scrive di nuovo dove si usa il template.\"},\"tpl.warn.linkOne\":\"1 collegamento verso blocchi fuori dalla selezione non viene salvato.\",\"tpl.warn.links\":\"{n} collegamenti verso blocchi fuori dalla selezione non vengono salvati.\",\"tpl.warn.objects\":\"Gli oggetti delle componenti UI, dove non vanno bene, avranno Finestra e Componente da scegliere di nuovo.\",\"tpl.warn.resources\":\"Troppo grandi per il template (oltre 10 MB in tutto), lasciati fuori: {list}\",\"tpl.warn.opens\":\"I pulsanti che aprono un'altra finestra non fanno niente dove il progetto non ha una finestra con quel nome.\",\"tpl.note.components\":{\"one\":\"1 oggetto di una componente UI ha la componente da scegliere di nuovo (Proprietà).\",\"other\":\"{n} oggetti di componenti UI hanno la componente da scegliere di nuovo (Proprietà).\"},\"tpl.note.consoles\":\"Console che questo progetto non ha, al loro posto c'è la principale: {list}.\",\"tpl.note.missing\":\"Pacchetti non installati (i loro blocchi sono tratteggiati): {list}.\",\"tpl.note.actions\":{\"one\":\"1 pulsante apriva una finestra che questo progetto non ha: ora non fa niente.\",\"other\":\"{n} pulsanti aprivano una finestra che questo progetto non ha: ora non fanno niente.\"},\"tpl.note.noResources\":\"Uno schema da solo non ha la cartella risorse/: le immagini del template non sono state copiate.\",\"tpl.sum.blocks\":{\"one\":\"1 blocco\",\"other\":\"{n} blocchi\"},\"tpl.sum.groups\":{\"one\":\"1 gruppo\",\"other\":\"{n} gruppi\"},\"tpl.sum.links\":{\"one\":\"1 collegamento\",\"other\":\"{n} collegamenti\"},\"tpl.sum.components\":{\"one\":\"1 componente\",\"other\":\"{n} componenti\"},\"tpl.sum.schemas\":{\"one\":\"1 schema\",\"other\":\"{n} schemi\"},\"tpl.sum.windows\":{\"one\":\"1 finestra\",\"other\":\"{n} finestre\"},\"tpl.sum.files\":{\"one\":\"1 file di risorse/\",\"other\":\"{n} file di risorse/\"},\"tpl.addQ\":\"Aggiungere il template «{name}» ai tuoi?\",\"tpl.add\":\"Aggiungi\",\"tpl.filters\":\"Mostra\",\"tpl.import\":\"Importa…\",\"tpl.showFolder\":\"Apri la cartella\",\"tpl.all\":\"Tutti\",\"tpl.categories\":\"Categorie\",\"tpl.none\":\"Nessun template per ora. Salvane uno con «Salva come template…» da uno schema, una finestra o il progetto.\",\"tpl.noneHere\":\"Nessuno qui.\",\"tpl.broken\":\"File non leggibile\",\"tpl.use\":\"Usa\",\"tpl.editDescription\":\"Descrizione…\",\"tpl.moveTo\":\"Categoria…\",\"tpl.showFile\":\"Mostra nel File Manager\",\"tpl.pick\":\"Scegli un template.\",\"tpl.kindLabel\":\"Tipo\",\"tpl.uses\":\"Usa\",\"tpl.savedAt\":\"Salvato\",\"tpl.file\":\"File\",\"tpl.useHint.fragment\":\"Apri uno schema per metterlo lì.\",\"tpl.useHint.schema\":\"Apri uno schema per metterlo lì, o sceglilo in Nuovo schema.\",\"tpl.useHint.window\":\"Apri una finestra in Progetta per metterci le sue componenti, o sceglilo in Nuova finestra.\",\"tpl.useHint.windowPart\":\"Apri una finestra in Progetta per metterlo lì.\",\"tpl.nameTaken\":\"In questa categoria c'è già un template con questo nome\",\"tpl.removeQ\":\"Eliminare il template «{name}»?\",\"tpl.removeText\":\"Il suo file va nel cestino.\",\"tpl.startFrom\":\"Parti da\",\"tpl.startEmptyProject\":\"Progetto vuoto\",\"tpl.startEmptySchema\":\"Schema vuoto\",\"tpl.startEmptyWindow\":\"Finestra vuota\",\"tpl.kind.fragment\":\"Parte di schema\",\"tpl.kinds.fragment\":\"Parti di schema\",\"tpl.kind.schema\":\"Schema\",\"tpl.kinds.schema\":\"Schemi\",\"tpl.kind.window\":\"Finestra\",\"tpl.kinds.window\":\"Finestre\",\"tpl.kind.windowPart\":\"Parte di finestra\",\"tpl.kinds.windowPart\":\"Parti di finestra\",\"tpl.kind.project\":\"Progetto\",\"tpl.kinds.project\":\"Progetti\"}}")
+}), { t: A } = k, ge = Object.freeze([
 	{
 		key: "schemas",
 		folder: "schemi",
@@ -212,7 +212,7 @@ var A = pe("logicstudio", {
 		folder: "risorse",
 		ext: null
 	}
-]), he = (e) => e.includes(".") ? e.slice(e.lastIndexOf(".") + 1).toLowerCase() : "", ge = (e) => e.includes(".") ? e.slice(0, e.lastIndexOf(".")) : e, _e = class e extends t {
+]), _e = (e) => e.includes(".") ? e.slice(e.lastIndexOf(".") + 1).toLowerCase() : "", ve = (e) => e.includes(".") ? e.slice(0, e.lastIndexOf(".")) : e, ye = class e extends t {
 	project = null;
 	projectFile = null;
 	folder = null;
@@ -221,31 +221,31 @@ var A = pe("logicstudio", {
 	#t = /* @__PURE__ */ new Map();
 	static async open(t) {
 		let r = v.get(t);
-		if (!r) throw Error(j("ws.gone"));
-		let i = new e(), a = he(r.name);
+		if (!r) throw Error(A("ws.gone"));
+		let i = new e(), a = _e(r.name);
 		if (a === n.project) i.project = c.parse(await v.read(t)), i.projectFile = t, i.folder = r.parent, i.#n(i.project, t), await i.#r();
 		else if (a === n.schema) {
 			i.single = t, i.folder = r.parent;
 			let e = l.parse(await v.read(t));
 			i.#e.set(r.name, e), i.#n(e, t);
-		} else throw Error(j("ws.notLogic"));
+		} else throw Error(A("ws.notLogic"));
 		return i;
 	}
 	static async create(e, t) {
 		let n = v.cleanName(String(t ?? ""));
-		if (!n) throw Error(j("ws.noName"));
+		if (!n) throw Error(A("ws.noName"));
 		let r = v.uniqueName(e, n), i = v.create(e, {
 			type: "folder",
 			name: r
 		});
-		for (let e of me) v.create(i.id, {
+		for (let e of ge) v.create(i.id, {
 			type: "folder",
 			name: e.folder
 		});
-		let a = c.create(r), o = l.create("main"), s = d.create(r), u = v.create(M(i.id, "schemi").id, {
+		let a = c.create(r), o = l.create("main"), s = d.create(r), u = v.create(j(i.id, "schemi").id, {
 			type: "file",
 			name: "main.lsch"
-		}), f = v.create(M(i.id, "ui").id, {
+		}), f = v.create(j(i.id, "ui").id, {
 			type: "file",
 			name: "Principale.lsui"
 		});
@@ -259,12 +259,12 @@ var A = pe("logicstudio", {
 		return await v.write(p.id, a.toText()), p.id;
 	}
 	get name() {
-		return this.project?.data.name ?? ge(v.get(this.single)?.name ?? "");
+		return this.project?.data.name ?? ve(v.get(this.single)?.name ?? "");
 	}
 	get groups() {
-		return me.map((e) => ({
+		return ge.map((e) => ({
 			...e,
-			folder: this.project ? M(this.folder, e.folder)?.id ?? null : null
+			folder: this.project ? j(this.folder, e.folder)?.id ?? null : null
 		}));
 	}
 	get dirty() {
@@ -276,11 +276,11 @@ var A = pe("logicstudio", {
 	}
 	nodeAt(e) {
 		let t = this.folder;
-		for (let n of String(e).split("/").filter(Boolean)) if (t = M(t, n)?.id, !t) return null;
+		for (let n of String(e).split("/").filter(Boolean)) if (t = j(t, n)?.id, !t) return null;
 		return v.get(t);
 	}
 	kindOf(e) {
-		let t = he(e);
+		let t = _e(e);
 		return t === n.schema ? "schemas" : t === n.window ? "windows" : null;
 	}
 	nameOf(e, t) {
@@ -289,7 +289,7 @@ var A = pe("logicstudio", {
 	async doc(e) {
 		if (this.#e.has(e)) return this.#e.get(e);
 		let t = this.single ? v.get(this.single) : this.nodeAt(e);
-		if (!t) throw Error(j("ws.missingFile", { path: e }));
+		if (!t) throw Error(A("ws.missingFile", { path: e }));
 		let n = await v.read(t.id), r = this.kindOf(t.name) === "windows" ? d.parse(n) : l.parse(n);
 		return this.#e.set(e, r), this.#n(r, t.id), r;
 	}
@@ -304,7 +304,7 @@ var A = pe("logicstudio", {
 	}
 	async save(e) {
 		let t = this.#t.get(e);
-		if (!t || !v.exists(t)) throw Error(j("ws.gone"));
+		if (!t || !v.exists(t)) throw Error(A("ws.gone"));
 		await v.write(t, e.toText()), e.markSaved();
 	}
 	async saveAll() {
@@ -349,8 +349,8 @@ var A = pe("logicstudio", {
 				let i = new Set(Object.values(t[n]));
 				for (let [r, a] of e[n]) {
 					if (i.has(r)) continue;
-					let e = ge(a.name);
-					for (let r = 2; e in t[n]; r++) e = `${ge(a.name)} ${r}`;
+					let e = ve(a.name);
+					for (let r = 2; e in t[n]; r++) e = `${ve(a.name)} ${r}`;
 					t[n][e] = r;
 				}
 			}
@@ -358,8 +358,8 @@ var A = pe("logicstudio", {
 		}, { record: !1 });
 	}
 	async createElement(e, t, n) {
-		let r = me.find((t) => t.key === e), i = String(n).trim() || (e === "schemas" ? "schema" : "finestra");
-		if (i in this.project.data[e]) throw Error(j("ws.nameTaken", { name: i }));
+		let r = ge.find((t) => t.key === e), i = String(n).trim() || (e === "schemas" ? "schema" : "finestra");
+		if (i in this.project.data[e]) throw Error(A("ws.nameTaken", { name: i }));
 		let a = v.uniqueName(t, `${i}.${r.ext}`), o = v.create(t, {
 			type: "file",
 			name: a
@@ -371,7 +371,7 @@ var A = pe("logicstudio", {
 	createFolder(e, t) {
 		let n = v.create(e, {
 			type: "folder",
-			name: v.uniqueName(e, String(t).trim() || j("ws.newFolder"))
+			name: v.uniqueName(e, String(t).trim() || A("ws.newFolder"))
 		});
 		return this.emit("change"), n.id;
 	}
@@ -385,8 +385,8 @@ var A = pe("logicstudio", {
 				let r = this.kindOf(n.name), i = this.relative(e), a = String(t).trim();
 				if (r) {
 					let t = this.nameOf(r, i);
-					if (a !== t && a in this.project.data[r]) throw Error(j("ws.nameTaken", { name: a }));
-					v.rename(e, `${a}.${he(n.name)}`);
+					if (a !== t && a in this.project.data[r]) throw Error(A("ws.nameTaken", { name: a }));
+					v.rename(e, `${a}.${_e(n.name)}`);
 					let o = this.#e.get(i);
 					o && (this.#e.delete(i), this.#e.set(this.relative(e), o)), this.project.renameElement(r, t, a, this.relative(e)), await this.save(this.project);
 				} else v.rename(e, a);
@@ -417,11 +417,1037 @@ var A = pe("logicstudio", {
 		await this.#r(), await this.save(this.project), this.emit("change");
 	}
 };
-function M(e, t) {
+function j(e, t) {
 	return v.children(e).find((e) => e.name.toLowerCase() === String(t).toLowerCase()) ?? null;
 }
-// src/logicstudio/explorer.js
-var ve = class {
+var be = Object.freeze([
+	"fragment",
+	"schema",
+	"window",
+	"windowPart",
+	"project"
+]), xe = 10485760, Se = 67108864, M = (e) => !!e && typeof e == "object" && !Array.isArray(e), Ce = (e) => JSON.parse(JSON.stringify(e)), we = /^[^/\\:*?"<>|\u0000-\u001f]{1,120}$/, Te = Math.ceil(xe / 3) * 4, Ee = /* @__PURE__ */ new Set([
+	"__proto__",
+	"constructor",
+	"prototype"
+]), N = (e) => typeof e == "string" && !Ee.has(e), De = (e, t) => Object.fromEntries(Object.entries(e).filter(([e, n]) => N(e) && t(e, n))), Oe = /^ls\d+:/;
+function ke(e) {
+	let t = typeof e == "string" ? JSON.parse(e) : e;
+	if (!M(t) || t.format !== r.template || !be.includes(t.kind)) throw Error(A("tpl.notTemplate"));
+	let n = String(t.name ?? "").trim().slice(0, 80);
+	if (!n) throw Error(A("tpl.notTemplate"));
+	let i = {
+		format: r.template,
+		kind: t.kind,
+		name: n,
+		description: typeof t.description == "string" ? t.description.slice(0, 500) : "",
+		saved: typeof t.saved == "string" ? t.saved : null,
+		uses: M(t.uses) ? De(t.uses, (e, t) => typeof t == "string") : {},
+		preview: typeof t.preview == "string" && t.preview.startsWith("data:image/svg+xml") ? t.preview : null,
+		content: M(t.content) ? t.content : {},
+		consoles: Array.isArray(t.consoles) ? t.consoles.filter((e) => M(e) && typeof e.id == "string").map((e) => ({
+			id: e.id,
+			name: String(e.name ?? e.id).slice(0, 60),
+			...typeof e.color == "string" && { color: e.color }
+		})) : [],
+		resources: M(t.resources) ? De(t.resources, (e, t) => P(e) && typeof t == "string") : {},
+		texts: M(t.texts) ? De(t.texts, (e, t) => M(t)) : {}
+	};
+	for (let [e, t] of Object.entries(i.texts)) i.texts[e] = De(t, (e, t) => typeof t == "string");
+	if (Object.values(i.resources).reduce((e, t) => e + t.length, 0) > Te) throw Error(A("tpl.tooBig"));
+	return i;
+}
+function P(e) {
+	let t = String(e).split("/");
+	return t.length >= 2 && t[0] === "risorse" && t.slice(1).every((e) => e !== "." && e !== ".." && we.test(e));
+}
+function Ae(e, t) {
+	let [r, i] = t === "schemas" ? ["schemi", n.schema] : ["ui", n.window], a = String(e).split("/");
+	return a.length >= 2 && a[0] === r && a.slice(1).every((e) => e !== "." && e !== ".." && we.test(e)) && a.at(-1).toLowerCase().endsWith(`.${i}`);
+}
+var je = (e) => `${JSON.stringify(e, null, 2)}\n`;
+async function Me(e) {
+	let t = v.get(e);
+	if (!t) throw Error(A("tpl.gone"));
+	if ((t.size ?? 0) > Se) throw Error(A("tpl.tooBig"));
+	return ke(await v.read(e));
+}
+var F = new class extends t {
+	#e = [];
+	#t = /* @__PURE__ */ new Map();
+	#n = null;
+	#r = null;
+	#i = !1;
+	get items() {
+		return this.#e;
+	}
+	folder(e = !1) {
+		let t = I(v.root, A("new.folder")) ?? (e ? v.create(v.root, {
+			type: "folder",
+			name: A("new.folder")
+		}) : null);
+		return t ? (I(t.id, "Template") ?? (e ? v.create(t.id, {
+			type: "folder",
+			name: "Template"
+		}) : null))?.id ?? null : null;
+	}
+	categories() {
+		let e = this.folder();
+		return e ? v.children(e).filter((e) => e.type === "folder").map((e) => e.name).sort((e, t) => e.localeCompare(t)) : [];
+	}
+	refresh() {
+		return this.#s(), this.#n ??= this.#a().finally(() => {
+			this.#n = null;
+		}), this.#n;
+	}
+	async #a() {
+		let e = this.folder(), t = [], r = (e, i) => {
+			for (let a of v.children(e)) a.type === "folder" && !i ? r(a.id, a.name) : a.type === "file" && a.name.toLowerCase().endsWith(`.${n.template}`) && t.push({
+				node: a,
+				category: i
+			});
+		};
+		e && r(e, null);
+		let i = [];
+		for (let { node: e, category: n } of t) {
+			let t = `${e.modified ?? ""}:${e.size ?? ""}`, r = this.#t.get(e.id)?.stamp === t ? this.#t.get(e.id).meta : null;
+			if (!r) {
+				try {
+					if ((e.size ?? 0) > Se) throw Error("too big");
+					let t = ke(await v.read(e.id));
+					r = {
+						kind: t.kind,
+						name: t.name,
+						description: t.description,
+						saved: t.saved,
+						uses: t.uses,
+						preview: t.preview
+					};
+				} catch {
+					r = {
+						broken: !0,
+						kind: null,
+						name: e.name.replace(/\.lstpl$/i, ""),
+						description: "",
+						saved: null,
+						uses: {},
+						preview: null
+					};
+				}
+				this.#t.set(e.id, {
+					stamp: t,
+					meta: r
+				});
+			}
+			i.push({
+				id: e.id,
+				category: n,
+				file: e.name,
+				...r
+			});
+		}
+		return i.sort((e, t) => e.name.localeCompare(t.name)), this.#e = i, this.emit("change"), i;
+	}
+	list(e = be) {
+		return this.#e.filter((t) => !t.broken && e.includes(t.kind));
+	}
+	get(e) {
+		return this.#e.find((t) => t.id === e) ?? null;
+	}
+	async read(e) {
+		return Me(e);
+	}
+	find(e, t = null) {
+		let n = String(e).trim().toLowerCase();
+		return this.#e.find((e) => (e.category ?? "") === (t ?? "") && e.name.toLowerCase() === n) ?? null;
+	}
+	async save(e, t = null, { replace: r = null } = {}) {
+		let i = this.#o(t, !0), a = r && v.get(r) ? r : null;
+		return a && v.get(a).parent !== i && (v.trash([a]), a = null), a ? v.get(a).name !== `${Ne(e.name)}.${n.template}` && v.rename(a, v.uniqueName(i, `${Ne(e.name)}.${n.template}`, a)) : a = v.create(i, {
+			type: "file",
+			name: v.uniqueName(i, `${Ne(e.name)}.${n.template}`)
+		}).id, await v.write(a, je(e)), await this.refresh(), a;
+	}
+	async update(e, { name: t, description: r }) {
+		let i = await this.read(e);
+		typeof t == "string" && t.trim() && (i.name = t.trim().slice(0, 80)), typeof r == "string" && (i.description = r.slice(0, 500));
+		let a = v.get(e), o = `${Ne(i.name)}.${n.template}`;
+		a.name !== o && v.rename(e, v.uniqueName(a.parent, o, e)), await v.write(e, je(i)), await this.refresh();
+	}
+	async move(e, t) {
+		let n = this.#o(t, !0), r = v.get(e);
+		if (!r || r.parent === n) return;
+		let i = v.uniqueName(n, r.name);
+		v.move(e, n), v.get(e).name !== i && v.rename(e, i), await this.refresh();
+	}
+	async remove(e) {
+		v.trash([e]), await this.refresh();
+	}
+	async import(e) {
+		let t = await Me(e);
+		return this.save(t, null);
+	}
+	isInside(e) {
+		let t = this.folder();
+		return !!t && v.isInside(e, t);
+	}
+	#o(e, t) {
+		let n = this.folder(t), r = v.cleanName(String(e ?? "").trim()).slice(0, 60);
+		return r ? (I(n, r) ?? (t ? v.create(n, {
+			type: "folder",
+			name: r
+		}) : null))?.id ?? n : n;
+	}
+	#s() {
+		this.#i || (this.#i = !0, v.on("change", (e) => {
+			let t = this.folder(), n = e?.node?.id ?? null;
+			(t ? n && (n === t || v.isInside(n, t) || this.#e.some((e) => e.id === n)) || e?.parent && (e.parent === t || v.isInside(e.parent, t)) : e?.node?.name === "Template") && (clearTimeout(this.#r), this.#r = setTimeout(() => this.refresh(), 250));
+		}));
+	}
+}();
+function I(e, t) {
+	return e ? v.children(e).find((e) => e.name.toLowerCase() === String(t).toLowerCase()) ?? null : null;
+}
+var Ne = (e) => v.cleanName(String(e)).slice(0, 80) || "template";
+function Pe(e, t) {
+	let n = {};
+	for (let r of new Set(t)) {
+		let t = (e.catalog?.packages ?? []).find((e) => e.blocks.some((e) => e.type === r) || e.components.some((e) => e.type === r));
+		t ? n[t.name] = t.version : n[r.split(".")[0]] = "";
+	}
+	return n;
+}
+var Fe = (e, t, n) => (e.blockDef(t.type)?.config ?? []).filter((e) => e.type === n), L = (e, t, n) => (e.componentDef(t.type)?.props ?? []).filter((e) => e.type === n);
+function Ie(e, t) {
+	let n = new Set(Fe(e, t, "secret").filter((e) => t.config?.[e.key]).map((e) => e.key));
+	for (let [e, r] of Object.entries(t.config ?? {})) typeof r == "string" && Oe.test(r) && n.add(e);
+	return [...n];
+}
+function Le(e, t) {
+	let n = 0;
+	for (let r of t ?? []) {
+		let t = Ie(e, r);
+		for (let e of t) delete r.config[e];
+		t.length && n++;
+	}
+	return n;
+}
+function Re(e, t = null) {
+	return e.ws?.project?.data.consoles.list ?? t?.data.consoles?.list ?? [{
+		id: "main",
+		name: A("console.main")
+	}];
+}
+function ze(e, t = [], n = [], r = null) {
+	let i = /* @__PURE__ */ new Set();
+	for (let n of t) for (let t of Fe(e, n, "console")) i.add(n.config?.[t.key] ?? t.default ?? "main");
+	for (let t of n) for (let n of L(e, t, "console")) i.add(t.props?.[n.key] ?? n.default ?? "main");
+	let a = Re(e, r);
+	return [...i].filter(Boolean).map((e) => a.find((t) => t.id === e) ?? {
+		id: e,
+		name: e
+	});
+}
+var Be = (e, t) => {
+	t(e), (e.children ?? []).forEach((e) => Be(e, t));
+}, Ve = (e) => {
+	let t = [];
+	return Be(e, (e) => t.push(e)), t;
+};
+async function He(e, t) {
+	let n = e.ws, r = /* @__PURE__ */ new Set();
+	for (let n of t) for (let t of L(e, n, "resource")) {
+		let e = n.props?.[t.key];
+		typeof e == "string" && e && r.add(e.replace(/^\/+/, ""));
+	}
+	return Ue(n, [...r]);
+}
+async function Ue(e, t) {
+	let n = {}, r = [], i = 0;
+	for (let a of t) {
+		let t = e?.nodeAt?.(a);
+		if (!t || t.type !== "file" || !P(a)) continue;
+		let o = await v.readBlob(t.id);
+		i + o.size > xe ? r.push(a) : (i += o.size, n[a] = await st(o));
+	}
+	return {
+		resources: n,
+		left: r
+	};
+}
+function We(e, t) {
+	let n = e.ws?.project?.data.texts ?? {}, r = /* @__PURE__ */ new Set();
+	for (let e of t) for (let t of Object.values(e.props ?? {})) typeof t == "string" && t && r.add(t);
+	let i = {};
+	for (let [e, t] of Object.entries(n)) {
+		let n = Object.fromEntries(Object.entries(t ?? {}).filter(([e]) => r.has(e)));
+		Object.keys(n).length && (i[e] = n);
+	}
+	return i;
+}
+function Ge(e, t, n, i, a = {}) {
+	return {
+		format: r.template,
+		kind: e,
+		name: String(t).trim().slice(0, 80),
+		description: String(n ?? "").slice(0, 500),
+		saved: (/* @__PURE__ */ new Date()).toISOString(),
+		uses: {},
+		preview: null,
+		content: i,
+		consoles: [],
+		resources: {},
+		texts: {},
+		...a
+	};
+}
+function Ke(e, t, { kind: n = "fragment", name: r = "", description: i = "", schemaDoc: a = null, secrets: o = !1 } = {}) {
+	let s = Ce(t), c = o ? 0 : Le(e, s.blocks);
+	return {
+		tpl: Ge(n, r, i, s, {
+			uses: Pe(e, s.blocks.map((e) => e.type)),
+			consoles: ze(e, s.blocks, [], a),
+			preview: Xe(s)
+		}),
+		removed: c
+	};
+}
+async function qe(e, t, { kind: n = "windowPart", name: r = "", description: i = "" } = {}) {
+	let a = Ce(t), o = Ve(n === "window" ? a.root : a), { resources: s, left: c } = await He(e, o);
+	return {
+		tpl: Ge(n, r, i, a, {
+			uses: Pe(e, o.map((e) => e.type)),
+			consoles: ze(e, [], o),
+			resources: s,
+			texts: We(e, o),
+			preview: Ze(n === "window" ? a.root : a)
+		}),
+		left: c
+	};
+}
+async function Je(e, { name: t = "", description: n = "" } = {}) {
+	let r = e.ws, i = r.project.toJSON();
+	i.app = {
+		id: null,
+		glyph: null,
+		color: null,
+		runs: "open"
+	};
+	let a = {}, o = {}, s = [], c = 0;
+	for (let t of Object.values(i.schemas)) {
+		let n = (await r.doc(t)).toJSON();
+		c += Le(e, n.blocks), s.push(...n.blocks.map((e) => e.type)), a[t] = n;
+	}
+	let l = [];
+	for (let e of Object.values(i.windows)) {
+		let t = (await r.doc(e)).toJSON();
+		l.push(...Ve(t.root)), o[e] = t;
+	}
+	s.push(...l.map((e) => e.type));
+	let u = r.groups.find((e) => e.key === "resources")?.folder, d = [], f = (e) => {
+		for (let t of v.children(e)) t.type === "folder" ? f(t.id) : d.push(r.relative(t.id));
+	};
+	u && f(u);
+	let { resources: p, left: m } = await Ue(r, d);
+	return {
+		tpl: Ge("project", t, n, {
+			project: i,
+			schemas: a,
+			windows: o
+		}, {
+			uses: Pe(e, s),
+			resources: p,
+			preview: Qe(i)
+		}),
+		removed: c,
+		left: m
+	};
+}
+var Ye = (e) => `data:image/svg+xml;utf8,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 100">${e}</svg>`)}`;
+function Xe(e) {
+	let t = e?.blocks ?? [];
+	if (!t.length) return Ye("");
+	let n = Math.min(...t.map((e) => e.x)), r = Math.min(...t.map((e) => e.y)), i = Math.max(...t.map((e) => e.x + 150)), a = Math.max(...t.map((e) => e.y + 60)), o = Math.min(150 / Math.max(1, i - n), 90 / Math.max(1, a - r), .5), s = (160 - (i - n) * o) / 2, c = (100 - (a - r) * o) / 2, l = new Map(t.map((e) => [e.id, [s + (e.x - n) * o, c + (e.y - r) * o]])), u = 130 * o, d = 40 * o, f = (e.links ?? []).filter((e) => l.has(e.from[0]) && l.has(e.to[0])).map((e) => {
+		let [t, n] = l.get(e.from[0]), [r, i] = l.get(e.to[0]);
+		return `<path d="M${(t + u).toFixed(1)} ${(n + d / 2).toFixed(1)}L${r.toFixed(1)} ${(i + d / 2).toFixed(1)}" stroke="#7aa2f7" stroke-width="1"/>`;
+	}), p = t.map((e) => {
+		let [t, n] = l.get(e.id);
+		return `<rect x="${t.toFixed(1)}" y="${n.toFixed(1)}" width="${u.toFixed(1)}" height="${d.toFixed(1)}" rx="2" fill="#fff" stroke="#9aa1ad"/>`;
+	});
+	return Ye(f.join("") + p.join(""));
+}
+function Ze(e) {
+	let t = [], n = (e, r, i, a, o, s) => {
+		let c = e.children ?? [], l = Array.isArray(e.children);
+		if (t.push(`<rect x="${r.toFixed(1)}" y="${i.toFixed(1)}" width="${a.toFixed(1)}" height="${o.toFixed(1)}" rx="2" fill="${l ? "none" : e.type === "ui.button" ? "#3b6ef5" : "#fff"}" stroke="${l ? "#c3cad4" : "#9aa1ad"}"${l ? " stroke-dasharray=\"2 1.5\"" : ""}/>`), !c.length || s > 6) return;
+		let u = e.type === "ui.row", d = c.length, f = u ? (a - 3 * (d + 1)) / d : a - 6, p = u ? o - 6 : Math.min(18, (o - 3 * (d + 1)) / d);
+		c.forEach((e, t) => n(e, u ? r + 3 + t * (f + 3) : r + 3, u ? i + 3 : i + 3 + t * (p + 3), Math.max(2, f), Math.max(2, p), s + 1));
+	};
+	return n(e, 4, 4, 152, 92, 0), Ye(t.join(""));
+}
+function Qe(e) {
+	let t = Object.keys(e.schemas ?? {}).slice(0, 6), n = Object.keys(e.windows ?? {}).slice(0, 6), r = (e, t, n, r) => {
+		let i = Math.min(40, (150 - 6 * (t - 1)) / Math.max(1, t));
+		return `<rect x="${(5 + e * (i + 6)).toFixed(1)}" y="${n}" width="${i.toFixed(1)}" height="30" rx="3" fill="${r}" stroke="#9aa1ad"/>`;
+	};
+	return Ye([...t.map((e, n) => r(n, t.length, 14, "#fff")), ...n.map((e, t) => r(t, n.length, 56, "#e8eefe"))].join(""));
+}
+function $e(e, t, n, r = []) {
+	let i = [], a = e.ws, o = a?.project?.data ?? null, s = /* @__PURE__ */ new Set();
+	for (let n of t?.data.blocks ?? []) e.blockDef(n.type)?.role === "component" && n.config?.component && s.add(`${n.config.window}\u0000${n.config.component}`);
+	let c = 0;
+	for (let t of n.blocks) {
+		if (e.blockDef(t.type)?.role !== "component") continue;
+		t.config ??= {};
+		let n = t.config.window, r = o && N(n) && Object.hasOwn(o.windows, n) ? o.windows[n] : null, i = r ? a.loaded(r) : null, l = `${n}\u0000${t.config.component}`;
+		r ? t.config.component && (s.has(l) || i && !i.find(t.config.component)) ? (t.config.component = "", c++) : t.config.component && s.add(l) : ((n || t.config.component) && c++, t.config.window = "", t.config.component = "");
+	}
+	c && i.push(A("tpl.note.components", { n: c }));
+	let l = et(e, n.blocks, r, t, (e, t) => e.config?.[t.key] ?? t.default, (e, t, n) => {
+		(e.config ??= {})[t.key] = n;
+	}, Fe);
+	l.length && i.push(A("tpl.note.consoles", { list: l.join(", ") }));
+	let u = [...new Set(n.blocks.filter((t) => !e.blockDef(t.type)).map((e) => e.type.split(".")[0]))];
+	return u.length && i.push(A("tpl.note.missing", { list: u.join(", ") })), i;
+}
+function et(e, t, n, r, i, a, o) {
+	let s = Re(e, r), c = /* @__PURE__ */ new Set();
+	for (let r of t) for (let t of o(e, r, "console")) {
+		let e = i(r, t);
+		if (!e || s.some((t) => t.id === e && t.name === (n.find((t) => t.id === e)?.name ?? t.name))) continue;
+		let o = n.find((t) => t.id === e)?.name ?? e, l = s.find((e) => e.name === o);
+		a(r, t, l?.id ?? "main"), l || c.add(o);
+	}
+	return [...c];
+}
+async function tt(e, t, n, { windowName: r = null } = {}) {
+	let i = [], a = e.ws, o = Ve(t), s = a?.project?.data.windows ?? {}, c = 0;
+	for (let t of o) for (let n of L(e, t, "action")) {
+		let e = t.props?.[n.key];
+		e?.kind !== "open" || N(e.window) && Object.hasOwn(s, e.window) && e.window !== r || (t.props[n.key] = { kind: "none" }, c++);
+	}
+	c && i.push(A("tpl.note.actions", { n: c }));
+	let l = et(e, o, n.consoles ?? [], null, (e, t) => e.props?.[t.key] ?? t.default, (e, t, n) => {
+		(e.props ??= {})[t.key] = n;
+	}, L);
+	l.length && i.push(A("tpl.note.consoles", { list: l.join(", ") }));
+	let u = await nt(a, n.resources ?? {});
+	for (let t of o) for (let n of L(e, t, "resource")) {
+		let e = t.props?.[n.key];
+		typeof e == "string" && u.has(e.replace(/^\/+/, "")) && (t.props[n.key] = u.get(e.replace(/^\/+/, "")));
+	}
+	!a?.project && Object.keys(n.resources ?? {}).length && i.push(A("tpl.note.noResources")), rt(a, n.texts);
+	let d = [...new Set(o.filter((t) => t.id !== "root" && !e.componentDef(t.type)).map((e) => e.type.split(".")[0]))];
+	return d.length && i.push(A("tpl.note.missing", { list: d.join(", ") })), i;
+}
+async function nt(e, t) {
+	let n = /* @__PURE__ */ new Map();
+	if (!e?.project) return n;
+	for (let [r, i] of Object.entries(t)) {
+		if (!P(r)) continue;
+		let t = ct(i), a = r.split("/"), o = e.folder;
+		for (let e of a.slice(0, -1)) o = (I(o, e) ?? v.create(o, {
+			type: "folder",
+			name: e
+		})).id;
+		let s = a.at(-1), c = I(o, s);
+		if (c?.type === "file" && await v.readBlob(c.id).then((e) => e.arrayBuffer()).then((e) => lt(new Uint8Array(e), t)).catch(() => !1)) continue;
+		let l = c ? v.uniqueName(o, s) : s, u = v.create(o, {
+			type: "file",
+			name: l
+		});
+		await v.write(u.id, t), l !== s && n.set(r, [...a.slice(0, -1), l].join("/"));
+	}
+	return n;
+}
+function rt(e, t) {
+	let n = e?.project;
+	if (!n || !M(t) || !Object.keys(t).length) return;
+	let r = Ce(n.data.texts ?? {}), i = !1;
+	for (let [e, n] of Object.entries(t)) if (N(e) && M(n)) {
+		Object.hasOwn(r, e) && M(r[e]) || (r[e] = {});
+		for (let [t, a] of Object.entries(n)) N(t) && typeof a == "string" && !Object.hasOwn(r[e], t) && (r[e][t] = a, i = !0);
+	}
+	i && (n.setTexts(r), e.save(n).catch(() => {}));
+}
+function it(e, t = "warning") {
+	let n = (e ?? []).filter(Boolean);
+	n.length && ie.send({
+		app: "logicstudio",
+		text: n.join(" "),
+		level: t
+	}).catch(() => {});
+}
+async function at(e, t, i) {
+	let a = v.cleanName(String(t ?? ""));
+	if (!a) throw Error(A("ws.noName"));
+	let o = v.uniqueName(e, a), s = v.create(e, {
+		type: "folder",
+		name: o
+	});
+	for (let e of [
+		"schemi",
+		"ui",
+		"risorse"
+	]) v.create(s.id, {
+		type: "folder",
+		name: e
+	});
+	let l = i.content ?? {}, u = c.parse({
+		...M(l.project) ? l.project : {},
+		format: r.project
+	}), d = async (e, t) => {
+		let n = e.split("/"), r = s.id;
+		for (let e of n.slice(0, -1)) r = (I(r, e) ?? v.create(r, {
+			type: "folder",
+			name: e
+		})).id;
+		let i = v.create(r, {
+			type: "file",
+			name: n.at(-1)
+		});
+		await v.write(i.id, t);
+	}, f = {
+		schemas: {},
+		windows: {}
+	};
+	for (let [e, t] of [["schemas", "schemas"], ["windows", "windows"]]) {
+		let n = M(l[t]) ? l[t] : {};
+		for (let [t, r] of Object.entries(u.data[e])) Ae(r, e) && M(n[r]) && (await d(r, `${JSON.stringify(n[r], null, 2)}\n`), f[e][t] = r);
+	}
+	for (let [e, t] of Object.entries(i.resources ?? {})) P(e) && await d(e, ct(t));
+	u.edit("init", (e) => {
+		e.name = o, e.schemas = f.schemas, e.windows = f.windows, e.main in e.windows || (e.main = Object.keys(e.windows)[0] ?? null), e.app = {
+			id: null,
+			glyph: null,
+			color: null,
+			runs: "open"
+		};
+	}, { record: !1 });
+	let p = v.create(s.id, {
+		type: "file",
+		name: `${o}.${n.project}`
+	});
+	return await v.write(p.id, u.toText()), p.id;
+}
+var ot = (e) => l.fragment(e.content);
+async function st(e) {
+	let t = new Uint8Array(await e.arrayBuffer()), n = "";
+	for (let e = 0; e < t.length; e += 32768) n += String.fromCharCode(...t.subarray(e, e + 32768));
+	return btoa(n);
+}
+function ct(e) {
+	try {
+		let t = atob(String(e)), n = new Uint8Array(t.length);
+		for (let e = 0; e < t.length; e++) n[e] = t.charCodeAt(e);
+		return n;
+	} catch {
+		return /* @__PURE__ */ new Uint8Array();
+	}
+}
+function lt(e, t) {
+	if (e.length !== t.length) return !1;
+	for (let n = 0; n < e.length; n++) if (e[n] !== t[n]) return !1;
+	return !0;
+}
+// src/logicstudio/templateUi.js
+var ut = Object.freeze({
+	blocks: ["fragment", "schema"],
+	components: ["windowPart", "window"]
+});
+function dt(e) {
+	return {
+		type: `tpl:${e.id}`,
+		category: "templates",
+		icon: "template",
+		version: 1,
+		label: {
+			en: e.name,
+			[k.lang]: e.name
+		},
+		...e.category && { subcategory: {
+			id: `c-${e.category}`,
+			label: {
+				en: e.category,
+				[k.lang]: e.category
+			},
+			order: 0
+		} },
+		template: e
+	};
+}
+var ft = (e) => ({
+	name: A("tpl.pack"),
+	version: A(`tpl.kind.${e.kind}`)
+});
+function pt(e, t) {
+	let n = F.list(e);
+	return [{
+		value: "",
+		label: t
+	}, ...n.map((e) => ({
+		value: e.id,
+		label: e.category ? `${e.category} › ${e.name}` : e.name
+	}))];
+}
+async function R(e, t) {
+	let n, r = [], i = "";
+	try {
+		if (t.kind === "fragment") {
+			let i = t.editor.canvas.selectionFragment();
+			if (!i?.blocks.length) return;
+			({tpl: n} = Ke(e, i, { schemaDoc: t.editor.doc }));
+			let a = mt(e, i.blocks);
+			a && r.push(A("tpl.warn.secrets", { n: a }));
+			let o = /* @__PURE__ */ new Set([...i.blocks.map((e) => e.id), ...i.groups.map((e) => e.id)]), s = t.editor.doc.data.links.filter((e) => o.has(e.from[0]) !== o.has(e.to[0])).length;
+			s && r.push(A(s === 1 ? "tpl.warn.linkOne" : "tpl.warn.links", { n: s })), i.blocks.some((t) => e.blockDef(t.type)?.role === "component") && r.push(A("tpl.warn.objects"));
+		} else if (t.kind === "schema") {
+			let a = t.doc, o = a.extract(a.data.blocks.map((e) => e.id), a.groups.map((e) => e.id));
+			({tpl: n} = Ke(e, o, {
+				kind: "schema",
+				schemaDoc: a
+			}));
+			let s = mt(e, o.blocks);
+			s && r.push(A("tpl.warn.secrets", { n: s })), o.blocks.some((t) => e.blockDef(t.type)?.role === "component") && r.push(A("tpl.warn.objects")), i = t.name;
+		} else if (t.kind === "window" || t.kind === "windowPart") {
+			let a = t.kind === "window" ? t.doc.toJSON() : t.doc.extractNode(t.id);
+			if (!a) return;
+			let o = await qe(e, a, { kind: t.kind });
+			n = o.tpl, o.left.length && r.push(A("tpl.warn.resources", { list: o.left.join(", ") })), ht(e, t.kind === "window" ? a.root : a) && r.push(A("tpl.warn.opens")), i = t.kind === "window" ? t.name : e.label(e.componentDef(a.type)) || a.id;
+		} else if (t.kind === "project") {
+			if (!e.ws?.project) return;
+			let t = await Je(e);
+			n = t.tpl, t.removed && r.push(A("tpl.warn.secrets", { n: t.removed })), t.left.length && r.push(A("tpl.warn.resources", { list: t.left.join(", ") })), i = e.ws.name;
+		} else return;
+	} catch (t) {
+		await S(e.win, {
+			icon: "error",
+			title: A("tpl.saveFailed"),
+			text: t.message
+		});
+		return;
+	}
+	await F.refresh();
+	let a = {
+		name: i,
+		description: "",
+		category: ""
+	};
+	for (;;) {
+		let t = await S(e.win, {
+			icon: "template",
+			title: A("tpl.saveTitle"),
+			text: gt(n),
+			content: y("div", { class: "ls-tpl-save" }, n.preview ? y("img", {
+				class: "ls-tpl-prev",
+				src: n.preview,
+				alt: ""
+			}) : null, ...r.map((e) => y("p", { class: "ls-notice small" }, b("warning"), y("span", {}, e)))),
+			fields: [
+				{
+					name: "name",
+					label: A("tpl.name"),
+					value: a.name,
+					required: !0,
+					maxLength: 80
+				},
+				{
+					name: "description",
+					type: "textarea",
+					label: A("tpl.description"),
+					value: a.description,
+					maxLength: 500,
+					rows: 3
+				},
+				{
+					name: "category",
+					label: A("tpl.category"),
+					value: a.category,
+					maxLength: 60,
+					placeholder: A("tpl.noCategory"),
+					suggestions: F.categories(),
+					pattern: /^[^/\\:*?"<>|]*$/,
+					invalid: A("explorer.badName")
+				}
+			],
+			buttons: ["cancel", {
+				value: "ok",
+				label: A("common.save"),
+				primary: !0
+			}],
+			width: 440
+		});
+		if (t?.button !== "ok") return;
+		a = t.values;
+		let i = String(a.name).trim(), o = String(a.category ?? "").trim() || null, s = F.find(i, o);
+		if (!(s && await S(e.win, {
+			icon: "warning",
+			title: A("tpl.replaceQ", { name: i }),
+			text: A("tpl.replaceText"),
+			buttons: ["cancel", {
+				value: "replace",
+				label: A("tpl.replace"),
+				danger: !0
+			}]
+		}) !== "replace")) {
+			try {
+				await F.save({
+					...n,
+					name: i,
+					description: String(a.description ?? "")
+				}, o, { replace: s?.id ?? null }), it([A("tpl.saved", { name: i })], "success");
+			} catch (t) {
+				await S(e.win, {
+					icon: "error",
+					title: A("tpl.saveFailed"),
+					text: t.message
+				});
+			}
+			return;
+		}
+	}
+}
+function mt(e, t) {
+	return t.filter((t) => Ie(e, t).length).length;
+}
+function ht(e, t) {
+	let n = 0, r = (t) => {
+		for (let r of e.componentDef(t.type)?.props ?? []) r.type === "action" && t.props?.[r.key]?.kind === "open" && n++;
+		(t.children ?? []).forEach(r);
+	};
+	return r(t), n;
+}
+function gt(e) {
+	let t = e.content ?? {}, n = [A(`tpl.kind.${e.kind}`)];
+	if (e.kind === "fragment" || e.kind === "schema") n.push(A("tpl.sum.blocks", { n: t.blocks?.length ?? 0 })), t.groups?.length && n.push(A("tpl.sum.groups", { n: t.groups.length })), t.links?.length && n.push(A("tpl.sum.links", { n: t.links.length }));
+	else if (e.kind === "window" || e.kind === "windowPart") {
+		let r = 0, i = (e) => {
+			r++, (e.children ?? []).forEach(i);
+		};
+		e.kind === "window" && t.root ? (t.root.children ?? []).forEach(i) : t.type && i(t), n.push(A("tpl.sum.components", { n: r }));
+	} else e.kind === "project" && n.push(A("tpl.sum.schemas", { n: Object.keys(t.schemas ?? {}).length }), A("tpl.sum.windows", { n: Object.keys(t.windows ?? {}).length }));
+	let r = Object.keys(e.resources ?? {}).length;
+	return r && n.push(A("tpl.sum.files", { n: r })), n.join(" · ");
+}
+async function _t(e, t) {
+	if (await F.refresh(), F.isInside(t)) {
+		B(e, t);
+		return;
+	}
+	let n;
+	try {
+		n = await Me(t);
+	} catch (t) {
+		await S(e.win, {
+			icon: "error",
+			title: A("tpl.openFailed"),
+			text: t.message
+		});
+		return;
+	}
+	if (await S(e.win, {
+		icon: "template",
+		title: A("tpl.addQ", { name: n.name }),
+		text: `${gt(n)}${n.description ? `\n\n${n.description}` : ""}`,
+		content: n.preview ? y("div", { class: "ls-tpl-save" }, y("img", {
+			class: "ls-tpl-prev",
+			src: n.preview,
+			alt: ""
+		})) : null,
+		buttons: ["cancel", {
+			value: "ok",
+			label: A("tpl.add"),
+			primary: !0
+		}]
+	}) === "ok") try {
+		B(e, await F.import(t));
+	} catch (t) {
+		await S(e.win, {
+			icon: "error",
+			title: A("tpl.openFailed"),
+			text: t.message
+		});
+	}
+}
+var z = null;
+function B(e, t = null) {
+	return z && z.win.el.isConnected ? (t && z.select(t), e.openWindow(z.win, "logicstudio-templates"), z) : (z = new vt(e, t), e.openWindow(z.win, "logicstudio-templates"), z);
+}
+var vt = class {
+	win;
+	#e;
+	#t;
+	#n;
+	#r;
+	#i = "all";
+	#a = null;
+	#o;
+	constructor(e, t) {
+		this.#e = e, this.#a = t, this.win = new h({
+			title: A("tpl.manager"),
+			subtitle: A("app.name"),
+			icon: "template",
+			width: 860,
+			height: 480,
+			minWidth: 560,
+			minHeight: 320
+		}), this.#t = y("div", {
+			class: "ls-tm-side",
+			role: "listbox",
+			"aria-label": A("tpl.filters")
+		}), this.#n = y("div", { class: "ls-tm-list" }), this.#r = y("div", { class: "ls-tm-det" });
+		let n = y("div", { class: "ls-tm-top" }, g({
+			label: A("tpl.import"),
+			icon: b("download"),
+			onClick: () => this.#g()
+		}), g({
+			label: A("tpl.showFolder"),
+			icon: b("folderOpen"),
+			onClick: () => de("files", { folder: F.folder(!0) })
+		}), y("span", { class: "sp" }), g({
+			label: A("menu.docs"),
+			icon: b("help"),
+			onClick: () => e.showDoc("ide/templates")
+		}));
+		this.win.body.append(y("div", { class: "ls ls-tm" }, n, y("div", { class: "ls-tm-main" }, this.#t, this.#n, this.#r)));
+		let r = () => this.render();
+		F.on("change", r), this.#o = () => F.off("change", r), this.win.on("destroy", () => {
+			this.#o(), z === this && (z = null);
+		}), this.win.el.addEventListener("keydown", (e) => {
+			e.key === "Delete" && this.#a && !/^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName) && (e.preventDefault(), this.#h(F.get(this.#a)));
+		}), this.render(), F.refresh();
+	}
+	select(e) {
+		this.#a = e, this.#i = "all", this.render();
+	}
+	render() {
+		let e = F.items, t = (t) => e.filter((e) => e.kind === t).length, n = F.categories(), r = (e, t, n) => y("button", {
+			type: "button",
+			role: "option",
+			class: this.#i === e ? "on" : "",
+			"aria-selected": String(this.#i === e),
+			onclick: () => {
+				this.#i = e, this.render();
+			}
+		}, y("span", {}, t), y("small", {}, String(n)));
+		this.#t.replaceChildren(r("all", A("tpl.all"), e.length), ...be.filter((e) => t(e)).map((e) => r(e, A(`tpl.kinds.${e}`), t(e))), n.length ? y("div", { class: "ls-tm-h" }, A("tpl.categories")) : null, ...n.map((t) => r(`cat:${t}`, t, e.filter((e) => e.category === t).length)));
+		let i = e.filter((e) => this.#i === "all" || e.kind === this.#i || this.#i === `cat:${e.category}`);
+		i.some((e) => e.id === this.#a) || (this.#a = i[0]?.id ?? null), this.#n.replaceChildren(...i.length ? i.map((e) => this.#s(e)) : [y("p", { class: "ls-empty" }, e.length ? A("tpl.noneHere") : A("tpl.none"))]), this.#l(F.get(this.#a));
+	}
+	#s(e) {
+		let t = y("button", {
+			type: "button",
+			class: `ls-tm-card${e.id === this.#a ? " on" : ""}${e.broken ? " broken" : ""}`,
+			onclick: () => {
+				this.#a = e.id, this.render();
+			},
+			ondblclick: () => this.#d(e)
+		}, e.preview ? y("img", {
+			class: "ls-tpl-prev",
+			src: e.preview,
+			alt: ""
+		}) : y("span", { class: "ls-tpl-prev none" }, b("template")), y("b", {}, e.name), y("small", {}, e.broken ? A("tpl.broken") : [A(`tpl.kind.${e.kind}`), e.category].filter(Boolean).join(" · ")));
+		return t.addEventListener("contextmenu", (t) => {
+			t.preventDefault(), this.#a = e.id, this.render(), C(t.clientX, t.clientY, this.#c(e));
+		}), t;
+	}
+	#c(e) {
+		return [
+			{
+				label: A("tpl.use"),
+				icon: "plus",
+				disabled: e.broken || !this.#u(e),
+				action: () => this.#d(e)
+			},
+			"-",
+			{
+				label: A("explorer.rename"),
+				icon: "pencil",
+				disabled: e.broken,
+				action: () => this.#f(e)
+			},
+			{
+				label: A("tpl.editDescription"),
+				icon: "note",
+				disabled: e.broken,
+				action: () => this.#p(e)
+			},
+			{
+				label: A("tpl.moveTo"),
+				icon: "folder",
+				action: () => this.#m(e)
+			},
+			{
+				label: A("tpl.showFile"),
+				icon: "folderOpen",
+				action: () => de("files", { folder: v.get(e.id)?.parent })
+			},
+			"-",
+			{
+				label: A("explorer.remove"),
+				icon: "trash",
+				danger: !0,
+				shortcut: "Canc",
+				action: () => this.#h(e)
+			}
+		];
+	}
+	#l(e) {
+		if (!e) {
+			this.#r.replaceChildren(y("p", { class: "ls-empty" }, A("tpl.pick")));
+			return;
+		}
+		let t = this.#e, n = (e) => {
+			let n = (t.catalog?.packages ?? []).find((t) => t.name === e);
+			return n && t.label(n) || e;
+		}, r = Object.entries(e.uses ?? {}).map(([e, t]) => `${n(e)}${t ? ` ${t}` : ""}`).join(", "), i = (e, t) => [y("span", {}, e), y("span", {}, t)];
+		this.#r.replaceChildren(e.preview ? y("img", {
+			class: "ls-tpl-prev big",
+			src: e.preview,
+			alt: ""
+		}) : null, y("h4", {}, e.name), e.description ? y("p", { class: "ls-hint" }, e.description) : null, y("div", { class: "ls-tm-kv" }, ...i(A("tpl.kindLabel"), e.broken ? A("tpl.broken") : A(`tpl.kind.${e.kind}`)), ...i(A("tpl.category"), e.category ?? A("tpl.noCategory")), ...r ? i(A("tpl.uses"), r) : [], ...e.saved ? i(A("tpl.savedAt"), k.date(e.saved, {
+			dateStyle: "short",
+			timeStyle: "short"
+		})) : [], ...i(A("tpl.file"), v.tildePath?.(e.id) ?? v.path(e.id))), y("div", { class: "ls-tm-acts" }, g({
+			label: A("tpl.use"),
+			icon: b("plus"),
+			primary: !0,
+			disabled: e.broken || !this.#u(e),
+			onClick: () => this.#d(e)
+		}), g({
+			label: A("explorer.rename"),
+			icon: b("pencil"),
+			disabled: e.broken,
+			onClick: () => this.#f(e)
+		}), g({
+			label: A("tpl.editDescription"),
+			icon: b("note"),
+			disabled: e.broken,
+			onClick: () => this.#p(e)
+		}), g({
+			label: A("tpl.moveTo"),
+			icon: b("folder"),
+			onClick: () => this.#m(e)
+		}), g({
+			label: A("explorer.remove"),
+			icon: b("trash"),
+			danger: !0,
+			onClick: () => this.#h(e)
+		})), !this.#u(e) && !e.broken ? y("p", { class: "ls-hint" }, A(`tpl.useHint.${e.kind}`)) : null);
+	}
+	#u(e) {
+		let t = this.#e.current?.kind;
+		return e.kind === "project" ? !0 : e.kind === "fragment" || e.kind === "schema" ? t === "schema" : t === "window" && this.#e.current?.view?.mode === "design";
+	}
+	async #d(e) {
+		if (!e || e.broken) return;
+		let t = this.#e;
+		if (e.kind === "project") {
+			await t.newProject(e.id);
+			return;
+		}
+		let n = t.current?.view;
+		this.#u(e) && n?.insertTemplate && await n.insertTemplate(e);
+	}
+	async #f(e) {
+		let t = await S(this.win, {
+			icon: "pencil",
+			title: A("explorer.rename"),
+			fields: [{
+				name: "name",
+				label: A("tpl.name"),
+				value: e.name,
+				required: !0,
+				maxLength: 80
+			}],
+			buttons: ["cancel", {
+				value: "ok",
+				label: A("explorer.rename"),
+				primary: !0
+			}],
+			validate: (t) => {
+				let n = F.find(String(t.name).trim(), e.category);
+				return n && n.id !== e.id ? A("tpl.nameTaken") : !0;
+			}
+		});
+		t?.button === "ok" && await this.#_(() => F.update(e.id, { name: String(t.values.name) }));
+	}
+	async #p(e) {
+		let t = await S(this.win, {
+			icon: "note",
+			title: A("tpl.editDescription"),
+			fields: [{
+				name: "description",
+				type: "textarea",
+				label: A("tpl.description"),
+				value: e.description ?? "",
+				maxLength: 500,
+				rows: 4
+			}],
+			buttons: ["cancel", {
+				value: "ok",
+				label: A("common.save"),
+				primary: !0
+			}]
+		});
+		t?.button === "ok" && await this.#_(() => F.update(e.id, { description: String(t.values.description ?? "") }));
+	}
+	async #m(e) {
+		let t = await S(this.win, {
+			icon: "folder",
+			title: A("tpl.moveTo"),
+			fields: [{
+				name: "category",
+				label: A("tpl.category"),
+				value: e.category ?? "",
+				maxLength: 60,
+				placeholder: A("tpl.noCategory"),
+				suggestions: F.categories(),
+				pattern: /^[^/\\:*?"<>|]*$/,
+				invalid: A("explorer.badName")
+			}],
+			buttons: ["cancel", {
+				value: "ok",
+				label: A("common.ok"),
+				primary: !0
+			}]
+		});
+		t?.button === "ok" && await this.#_(() => F.move(e.id, String(t.values.category ?? "").trim() || null));
+	}
+	async #h(e) {
+		e && await S(this.win, {
+			icon: "warning",
+			title: A("tpl.removeQ", { name: e.name }),
+			text: A("tpl.removeText"),
+			buttons: ["cancel", {
+				value: "ok",
+				label: A("explorer.remove"),
+				danger: !0
+			}]
+		}) === "ok" && await this.#_(() => F.remove(e.id));
+	}
+	async #g() {
+		let e = await pe(this.#e.openWindow, {
+			title: A("tpl.import"),
+			exts: ["lstpl"]
+		});
+		e && await this.#_(async () => {
+			this.#a = await F.import(e.id ?? e);
+		});
+	}
+	async #_(e) {
+		try {
+			await e();
+		} catch (e) {
+			await S(this.win, {
+				icon: "error",
+				title: A("explorer.failed"),
+				text: e.message
+			});
+		}
+		this.render();
+	}
+}, yt = class {
 	el;
 	#e;
 	#t = /* @__PURE__ */ new Set();
@@ -430,19 +1456,19 @@ var ve = class {
 		this.#e = e, this.el = y("div", {
 			class: "ls-tree",
 			role: "tree",
-			"aria-label": j("left.project")
+			"aria-label": A("left.project")
 		}), this.el.addEventListener("contextmenu", (e) => e.preventDefault());
 	}
 	render() {
 		let e = this.#e.ws;
 		if (!e) {
-			this.el.replaceChildren(y("p", { class: "ls-empty" }, j("explorer.none")));
+			this.el.replaceChildren(y("p", { class: "ls-empty" }, A("explorer.none")));
 			return;
 		}
 		let t = y("div", { class: "ls-tree-h" }, y("span", { class: "ls-fico" }, b("blocks")), y("b", {}, e.name), e.project ? y("button", {
 			type: "button",
 			class: "ls-icon-btn",
-			title: j("tb.map"),
+			title: A("tb.map"),
 			onclick: () => this.#e.openMap()
 		}, b("grid")) : null);
 		if (!e.project) {
@@ -481,12 +1507,12 @@ var ve = class {
 						});
 					}
 				}
-			}, y("span", {}, j(`group.${t.key}`)), y("span", { class: "n" }, String(e)), y("button", {
+			}, y("span", {}, A(`group.${t.key}`)), y("span", { class: "n" }, String(e)), y("button", {
 				type: "button",
 				class: "ls-icon-btn",
-				title: j(`explorer.new.${t.key}`),
+				title: A(`explorer.new.${t.key}`),
 				onclick: () => this.create(t.key, t.folder)
-			}, b("plus")))), this.#m(n.at(-1), t.folder, t.key), n.push(...this.#a(t.folder, t.key, 1));
+			}, b("plus")))), this.#h(n.at(-1), t.folder, t.key), n.push(...this.#a(t.folder, t.key, 1));
 		}
 		this.el.replaceChildren(...n);
 	}
@@ -524,7 +1550,7 @@ var ve = class {
 					node: e
 				})
 			}, y("span", { class: "chev" }, i ? "▾" : "▸"), b(i ? "folderOpen" : "folder"), y("span", { class: "nm" }, e.name));
-			this.#p(a, e), this.#m(a, e.id, t), r.push(a), i && r.push(...this.#a(e.id, t, n + 1));
+			this.#m(a, e), this.#h(a, e.id, t), r.push(a), i && r.push(...this.#a(e.id, t, n + 1));
 		} else this.#i(e, t) && r.push(this.#o(e, t, n));
 		return r;
 	}
@@ -554,23 +1580,23 @@ var ve = class {
 			})
 		}, b(l), y("span", { class: "nm" }, a), c?.dirty ? y("span", {
 			class: "dot",
-			title: j("explorer.unsaved")
+			title: A("explorer.unsaved")
 		}) : null, o ? y("span", {
 			class: "star",
-			title: j("explorer.main")
+			title: A("explorer.main")
 		}, "★") : null, s ? y("span", {
 			class: "ep",
-			title: j(`entry.${s.kind}`)
+			title: A(`entry.${s.kind}`)
 		}, b("link")) : null);
-		return r.single || this.#p(u, e), u;
+		return r.single || this.#m(u, e), u;
 	}
 	#s(e, t, n) {
-		e === "resources" ? ue(n) : this.#e.openElement(e, t);
+		e === "resources" ? fe(n) : this.#e.openElement(e, t);
 	}
 	#c(e, t) {
 		if (e.key === "Enter") e.preventDefault(), t.node.type === "folder" ? e.target.click() : this.#s(t.group, t.path, t.node);
-		else if (e.key === "F2") e.preventDefault(), this.#d(t.node, t.name);
-		else if (e.key === "Delete") e.preventDefault(), this.#f(t.node, t.name);
+		else if (e.key === "F2") e.preventDefault(), this.#f(t.node, t.name);
+		else if (e.key === "Delete") e.preventDefault(), this.#p(t.node, t.name);
 		else if (e.key === "ContextMenu" || e.shiftKey && e.key === "F10") {
 			e.preventDefault();
 			let n = e.target.getBoundingClientRect();
@@ -591,36 +1617,40 @@ var ve = class {
 		if (!s?.project) return;
 		let c = [], l = n ?? (r ? r.parent : null);
 		(n || o) && (t !== "resources" && c.push({
-			label: j(`explorer.new.${t}`),
+			label: A(`explorer.new.${t}`),
 			icon: t === "schemas" ? "blocks" : "window",
 			action: () => this.create(t, l)
 		}), c.push({
-			label: j("explorer.newFolder"),
+			label: A("explorer.newFolder"),
 			icon: "folderPlus",
-			action: () => this.#u(l)
+			action: () => this.#d(l)
 		})), r?.type === "file" && (c.push({
-			label: j("explorer.open"),
+			label: A("explorer.open"),
 			icon: "open",
 			action: () => this.#s(t, i, r)
 		}), t === "windows" && s.project.data.main !== a && c.push({
-			label: j("explorer.makeMain"),
+			label: A("explorer.makeMain"),
 			icon: "star",
 			action: () => {
 				s.project.setMain(a), s.save(s.project), this.render();
 			}
+		}), t !== "resources" && c.push({
+			label: A("tpl.saveAs"),
+			icon: "template",
+			action: () => this.saveAsTemplate(t, i, a)
 		})), r && !o && (c.length && c.push("-"), c.push({
-			label: j("explorer.rename"),
+			label: A("explorer.rename"),
 			icon: "pencil",
 			shortcut: "F2",
-			action: () => this.#d(r, a)
+			action: () => this.#f(r, a)
 		}), c.push({
-			label: j("explorer.remove"),
+			label: A("explorer.remove"),
 			icon: "trash",
 			danger: !0,
 			shortcut: "Canc",
-			action: () => this.#f(r, a)
+			action: () => this.#p(r, a)
 		})), c.length && c.push("-"), c.push({
-			label: j("menu.docs"),
+			label: A("menu.docs"),
 			icon: "help",
 			action: () => this.#e.showDoc({
 				schemas: "ide/schemas",
@@ -628,54 +1658,100 @@ var ve = class {
 			}[t] ?? "ide/projects")
 		}), C(e.clientX, e.clientY, c);
 	}
-	async create(e, t = null) {
-		t ??= this.#e.ws?.groups.find((t) => t.key === e)?.folder ?? null;
-		let n = this.#e.ws, r = await S(this.#e.win, {
-			icon: e === "schemas" ? "blocks" : "window",
-			title: j(`explorer.new.${e}`),
-			fields: [{
-				name: "name",
-				label: j("explorer.name"),
-				value: "",
-				required: !0,
-				maxLength: 60,
-				pattern: /^[^/\\:*?"<>|]+$/,
-				invalid: j("explorer.badName")
-			}],
-			buttons: ["cancel", {
-				value: "ok",
-				label: j("common.create"),
-				primary: !0
-			}],
-			validate: (t) => String(t.name).trim() in n.project.data[e] ? j("ws.nameTaken", { name: String(t.name).trim() }) : !0
-		});
-		if (r?.button === "ok") try {
-			let i = await n.createElement(e, t, r.values.name);
-			this.#t.add(t), this.render(), this.#e.openElement(e, i);
+	async saveAsTemplate(e, t, n) {
+		try {
+			let r = await this.#e.ws.doc(t);
+			await R(this.#e, {
+				kind: e === "schemas" ? "schema" : "window",
+				doc: r,
+				name: n
+			});
 		} catch (e) {
 			S(this.#e.win, {
 				icon: "error",
-				title: j("explorer.failed"),
+				title: A("explorer.failed"),
 				text: e.message
 			});
 		}
 	}
-	async #u(e) {
+	async create(e, t = null) {
+		t ??= this.#e.ws?.groups.find((t) => t.key === e)?.folder ?? null;
+		let n = this.#e.ws;
+		await F.refresh();
+		let r = pt(e === "schemas" ? ["schema", "fragment"] : ["window"], A(e === "schemas" ? "tpl.startEmptySchema" : "tpl.startEmptyWindow")), i = [{
+			name: "name",
+			label: A("explorer.name"),
+			value: "",
+			required: !0,
+			maxLength: 60,
+			pattern: /^[^/\\:*?"<>|]+$/,
+			invalid: A("explorer.badName")
+		}];
+		r.length > 1 && i.push({
+			name: "from",
+			type: "select",
+			label: A("tpl.startFrom"),
+			value: "",
+			options: r
+		});
+		let a = await S(this.#e.win, {
+			icon: e === "schemas" ? "blocks" : "window",
+			title: A(`explorer.new.${e}`),
+			fields: i,
+			buttons: ["cancel", {
+				value: "ok",
+				label: A("common.create"),
+				primary: !0
+			}],
+			validate: (t) => String(t.name).trim() in n.project.data[e] ? A("ws.nameTaken", { name: String(t.name).trim() }) : !0
+		});
+		if (a?.button === "ok") try {
+			let r = await n.createElement(e, t, a.values.name);
+			a.values.from && await this.#u(e, r, String(a.values.name).trim(), a.values.from), this.#t.add(t), this.render(), this.#e.openElement(e, r);
+		} catch (e) {
+			S(this.#e.win, {
+				icon: "error",
+				title: A("explorer.failed"),
+				text: e.message
+			});
+		}
+	}
+	async #u(e, t, n, r) {
+		let i = this.#e, a = i.ws, o = await F.read(r), s = await a.doc(t), c = [];
+		if (e === "schemas") {
+			for (let e of Object.values(a.project.data.windows)) await a.doc(e).catch(() => null);
+			let e = ot(o), t = i.limits?.maxBlocks ?? 200;
+			if (e.blocks.length > t) throw Error(A("limit.blocks", { n: t }));
+			c = $e(i, s, e, o.consoles), s.insert(e);
+		} else {
+			let e = d.parse({
+				...o.content ?? {},
+				format: s.data.format
+			}), t = i.limits?.maxComponents ?? 200;
+			if (e.nodes().length > t + 1) throw Error(A("limit.components", { n: t }));
+			c = await tt(i, e.data.root, o, { windowName: n }), s.replace({
+				...e.data,
+				title: n
+			});
+		}
+		s.history.clear(), await a.save(s), it(c);
+	}
+	async #d(e) {
 		let t = await S(this.#e.win, {
 			icon: "folderPlus",
-			title: j("explorer.newFolder"),
+			title: A("explorer.newFolder"),
 			fields: [{
 				name: "name",
-				label: j("explorer.name"),
-				value: j("ws.newFolder"),
+				label: A("explorer.name"),
+				value: A("ws.newFolder"),
 				required: !0,
 				maxLength: 60,
 				pattern: /^[^/\\:*?"<>|]+$/,
-				invalid: j("explorer.badName")
+				invalid: A("explorer.badName")
 			}],
 			buttons: ["cancel", {
 				value: "ok",
-				label: j("common.create"),
+				label: A("common.create"),
 				primary: !0
 			}]
 		});
@@ -683,22 +1759,22 @@ var ve = class {
 		let n = this.#e.ws.createFolder(e, t.values.name);
 		this.#t.add(e), this.#n = n, this.render();
 	}
-	async #d(e, t) {
+	async #f(e, t) {
 		let n = await S(this.#e.win, {
 			icon: "pencil",
-			title: j("explorer.rename"),
+			title: A("explorer.rename"),
 			fields: [{
 				name: "name",
-				label: j("explorer.name"),
+				label: A("explorer.name"),
 				value: t ?? e.name,
 				required: !0,
 				maxLength: 60,
 				pattern: /^[^/\\:*?"<>|]+$/,
-				invalid: j("explorer.badName")
+				invalid: A("explorer.badName")
 			}],
 			buttons: ["cancel", {
 				value: "ok",
-				label: j("explorer.rename"),
+				label: A("explorer.rename"),
 				primary: !0
 			}]
 		});
@@ -709,19 +1785,19 @@ var ve = class {
 		} catch (e) {
 			S(this.#e.win, {
 				icon: "error",
-				title: j("explorer.failed"),
+				title: A("explorer.failed"),
 				text: e.message
 			});
 		}
 	}
-	async #f(e, t) {
+	async #p(e, t) {
 		if (await S(this.#e.win, {
 			icon: "warning",
-			title: j(e.type === "folder" ? "explorer.removeFolder" : "explorer.removeItem", { name: t ?? e.name }),
-			text: j(e.type === "folder" ? "explorer.removeFolderText" : "explorer.removeItemText"),
+			title: A(e.type === "folder" ? "explorer.removeFolder" : "explorer.removeItem", { name: t ?? e.name }),
+			text: A(e.type === "folder" ? "explorer.removeFolderText" : "explorer.removeItemText"),
 			buttons: ["cancel", {
 				value: "ok",
-				label: j("explorer.remove"),
+				label: A("explorer.remove"),
 				danger: !0
 			}]
 		}) !== "ok") return;
@@ -729,12 +1805,12 @@ var ve = class {
 		for (let e of [...this.#e.tabs]) e.path && (e.path === n || e.path.startsWith(`${n}/`)) && (e.view.destroy?.(), this.#e.tabs.splice(this.#e.tabs.indexOf(e), 1));
 		await this.#e.ws.remove(e.id), this.#e.tabs.some((e) => e.key === this.#e.active) || this.#e.show("home"), this.#e.renderTabs();
 	}
-	#p(e, t) {
+	#m(e, t) {
 		e.addEventListener("dragstart", (e) => {
 			e.dataTransfer.setData("application/x-logicstudio-node", t.id), e.dataTransfer.effectAllowed = "move";
 		});
 	}
-	#m(e, t, n) {
+	#h(e, t, n) {
 		e.addEventListener("dragover", (t) => {
 			t.dataTransfer.types.includes("application/x-logicstudio-node") && (t.preventDefault(), e.classList.add("drop"));
 		}), e.addEventListener("dragleave", () => e.classList.remove("drop")), e.addEventListener("drop", async (r) => {
@@ -752,13 +1828,14 @@ var ve = class {
 			} catch (e) {
 				S(this.#e.win, {
 					icon: "error",
-					title: j("explorer.failed"),
+					title: A("explorer.failed"),
 					text: e.message
 				});
 			}
 		});
 	}
-}, ye = /* @__PURE__ */ "value.constMath.constPhysics.constAstro.logic.math.text.object.list.matrix.units.signal.geometry.trig.functions.integrals.analysis.time.console.schema.ui.lilos.net.hardware.db.exception.program.draw.other".split("."), be = [
+}, bt = /* @__PURE__ */ "templates.value.constMath.constPhysics.constAstro.logic.math.text.object.list.matrix.units.signal.geometry.trig.functions.integrals.analysis.time.console.schema.ui.lilos.net.hardware.db.exception.program.draw.other".split("."), xt = [
+	"templates",
 	"text",
 	"values",
 	"commands",
@@ -766,8 +1843,9 @@ var ve = class {
 	"charts",
 	"draw",
 	"other"
-], N = "application/x-logicstudio-item", xe = {
+], St = "application/x-logicstudio-item", Ct = {
 	blocks: {
+		templates: "template",
 		value: "hash",
 		constMath: "calculator",
 		constPhysics: "bolt",
@@ -799,6 +1877,7 @@ var ve = class {
 		other: "more"
 	},
 	components: {
+		templates: "template",
 		text: "text",
 		values: "slider",
 		commands: "press",
@@ -808,68 +1887,82 @@ var ve = class {
 		other: "more"
 	}
 };
-function Se(e, t) {
+function wt(e, t) {
 	let n = [];
 	for (let r of e.catalog?.packages ?? []) for (let e of t === "blocks" ? r.blocks : r.components) e.role !== "component" && (e.obsolete || n.push({
 		def: e,
 		pack: r
 	}));
+	for (let e of F.list(ut[t])) n.push({
+		def: dt(e),
+		pack: ft(e)
+	});
 	return n;
 }
-function P(e, t, n) {
-	return !n || e.label(t).toLowerCase().includes(n) || t.type.toLowerCase().includes(n) || (t.glyph ?? "").toLowerCase() === n;
+function V(e, t, n) {
+	return !n || e.label(t).toLowerCase().includes(n) || t.type.toLowerCase().includes(n) || (t.glyph ?? "").toLowerCase() === n || (t.template?.description ?? "").toLowerCase().includes(n);
 }
-var Ce = (e, t) => (t === "blocks" ? ye : be).includes(e.category) ? e.category : "other";
-function we(e, t) {
+var Tt = (e, t) => (t === "blocks" ? bt : xt).includes(e.category) ? e.category : "other";
+function Et(e, t) {
 	let n = /* @__PURE__ */ new Map();
 	for (let r of e) {
-		let e = Ce(r.def, t);
+		let e = Tt(r.def, t);
 		(n.get(e) ?? n.set(e, []).get(e)).push(r);
 	}
-	return (t === "blocks" ? ye : be).filter((e) => n.has(e)).map((e) => ({
+	return (t === "blocks" ? bt : xt).filter((e) => n.has(e)).map((e) => ({
 		cat: e,
 		items: n.get(e)
 	}));
 }
-function Te(e, t) {
+function Dt(e, t) {
 	if (!t.some((e) => e.def.subcategory)) return null;
 	let n = /* @__PURE__ */ new Map();
 	return t.forEach((t, r) => {
 		let i = t.def.subcategory, a = i?.id ?? "~other";
 		n.has(a) || n.set(a, {
 			id: a,
-			label: i ? e.label(i) : j("palette.otherSub"),
+			label: i ? e.label(i) : A("palette.otherSub"),
 			order: i ? i.order ?? Infinity : Infinity,
 			first: i ? r : Infinity,
 			items: []
 		}), n.get(a).items.push(t);
 	}), [...n.values()].sort((e, t) => e.order - t.order || e.first - t.first);
 }
-var Ee = (e) => (t, n) => e.label(t.def).localeCompare(e.label(n.def)), F = (e, t) => j(`cat.${e}.${t}`);
-function De(e, t, n) {
+var Ot = (e) => (t, n) => e.label(t.def).localeCompare(e.label(n.def)), H = (e, t) => A(`cat.${e}.${t}`);
+function kt(e, t, n) {
 	let r = () => e.current?.view;
-	return t.addEventListener("click", () => r()?.place?.(n)), t.addEventListener("dragstart", (e) => {
-		e.dataTransfer.setData(N, n.type), e.dataTransfer.effectAllowed = "copy";
-	}), t.addEventListener("contextmenu", (i) => {
-		i.preventDefault();
-		let a = t.getBoundingClientRect();
-		C(i.clientX || a.left + 24, i.clientY || a.bottom, [{
-			label: j("palette.add"),
-			icon: "plus",
-			disabled: !r()?.place,
-			action: () => r()?.place?.(n)
-		}, {
-			label: j("menu.docs"),
-			icon: "help",
-			shortcut: "F1",
-			action: () => e.showDoc(n.type)
-		}]);
+	t.addEventListener("click", () => r()?.place?.(n)), t.addEventListener("dragstart", (e) => {
+		e.dataTransfer.setData(St, n.type), e.dataTransfer.effectAllowed = "copy";
+	});
+	let i = () => n.template ? "ide/templates" : n.type;
+	return t.addEventListener("contextmenu", (a) => {
+		a.preventDefault();
+		let o = t.getBoundingClientRect();
+		C(a.clientX || o.left + 24, a.clientY || o.bottom, [
+			{
+				label: A("palette.add"),
+				icon: "plus",
+				disabled: !r()?.place,
+				action: () => r()?.place?.(n)
+			},
+			n.template ? {
+				label: A("tpl.manager"),
+				icon: "template",
+				action: () => B(e, n.template.id)
+			} : null,
+			{
+				label: A("menu.docs"),
+				icon: "help",
+				shortcut: "F1",
+				action: () => e.showDoc(i())
+			}
+		].filter(Boolean));
 	}), t.addEventListener("keydown", (t) => {
-		t.key === "F1" && (t.preventDefault(), t.stopPropagation(), e.showDoc(n.type));
-	}), t;
+		t.key === "F1" && (t.preventDefault(), t.stopPropagation(), e.showDoc(i()));
+	}), n.template?.description && (t.title = `${t.title}\n${n.template.description}`), t;
 }
 // src/logicstudio/palette.js
-var Oe = "logicstudio.palette", ke = class {
+var At = "logicstudio.palette", jt = class {
 	el;
 	#e;
 	#t;
@@ -884,12 +1977,12 @@ var Oe = "logicstudio.palette", ke = class {
 		this.#n = e, this.#t = y("input", {
 			type: "search",
 			class: "ls-search",
-			placeholder: j("palette.search"),
-			"aria-label": j("palette.search")
+			placeholder: A("palette.search"),
+			"aria-label": A("palette.search")
 		}), this.#t.addEventListener("input", () => {
 			this.#r = this.#t.value.trim().toLowerCase(), this.#a.clear(), this.render();
 		});
-		let t = D.get(Oe, {}) ?? {};
+		let t = E.get(At, {}) ?? {};
 		for (let e of ["blocks", "components"]) Array.isArray(t[e]) && t[e].filter((e) => typeof e == "string").forEach((t) => this.#i[e].add(t));
 		this.#e = y("div", { class: "ls-pal-list" }), this.el = y("div", { class: "ls-pal" }, this.#t, this.#e);
 	}
@@ -903,7 +1996,7 @@ var Oe = "logicstudio.palette", ke = class {
 		let n = this.#o();
 		for (let r of e) t ? n.add(r) : n.delete(r);
 		if (!this.#r) try {
-			D.set(Oe, {
+			E.set(At, {
 				blocks: [...this.#i.blocks],
 				components: [...this.#i.components]
 			});
@@ -912,49 +2005,49 @@ var Oe = "logicstudio.palette", ke = class {
 	}
 	#c(e, t, n) {
 		let r = this.#n;
-		return De(r, y("button", {
+		return kt(r, y("button", {
 			type: "button",
 			class: `ls-pal-it cat-${e.category}${n ? " nested" : ""}`,
 			draggable: !0,
-			title: `${e.type} · ${t.name} ${t.version}`,
+			title: e.template ? `${t.name} · ${t.version}` : `${e.type} · ${t.name} ${t.version}`,
 			disabled: !r.current?.view?.place
 		}, b(e.icon ?? "blocks"), y("span", {}, r.label(e))), e);
 	}
 	render() {
-		let e = this.#n, t = this.kind, n = this.#r, r = we(Se(e, t).filter(({ def: t }) => P(e, t, n)), t), i = [], a = this.#o(), o = r.map((e) => e.cat), s = Ee(e);
+		let e = this.#n, t = this.kind, n = this.#r, r = Et(wt(e, t).filter(({ def: t }) => V(e, t, n)), t), i = [], a = this.#o(), o = r.map((e) => e.cat), s = Ot(e);
 		for (let { cat: n, items: c } of r) {
 			let r = a.has(n), l = y("button", {
 				type: "button",
 				class: `ls-pal-cat cat-${n}${r ? " folded" : ""}`,
 				"aria-expanded": String(!r),
-				title: j(r ? "palette.expand" : "palette.collapse"),
+				title: A(r ? "palette.expand" : "palette.collapse"),
 				onclick: () => this.#s([n], !r)
 			}, y("span", {
 				class: "tw",
 				"aria-hidden": "true"
-			}, r ? "▸" : "▾"), y("i", { class: "sw" }), y("span", { class: "nm" }, F(t, n)), y("span", { class: "n" }, String(c.length)));
+			}, r ? "▸" : "▾"), y("i", { class: "sw" }), y("span", { class: "nm" }, H(t, n)), y("span", { class: "n" }, String(c.length)));
 			if (l.addEventListener("contextmenu", (e) => {
 				e.preventDefault();
 				let t = l.getBoundingClientRect();
 				C(e.clientX || t.left + 24, e.clientY || t.bottom, [
 					{
-						label: j(r ? "palette.expand" : "palette.collapse"),
+						label: A(r ? "palette.expand" : "palette.collapse"),
 						icon: r ? "plus" : "minus",
 						action: () => this.#s([n], !r)
 					},
 					{
-						label: j("palette.collapseAll"),
+						label: A("palette.collapseAll"),
 						disabled: o.every((e) => a.has(e)),
 						action: () => this.#s(o, !0)
 					},
 					{
-						label: j("palette.expandAll"),
+						label: A("palette.expandAll"),
 						disabled: !o.some((e) => a.has(e)),
 						action: () => this.#s(o, !1)
 					}
 				]);
 			}), i.push(l), r) continue;
-			let u = Te(e, c);
+			let u = Dt(e, c);
 			if (!u) {
 				for (let { def: e, pack: t } of c.sort(s)) i.push(this.#c(e, t, !1));
 				continue;
@@ -965,7 +2058,7 @@ var Oe = "logicstudio.palette", ke = class {
 					type: "button",
 					class: `ls-pal-sub cat-${n}${r ? " folded" : ""}`,
 					"aria-expanded": String(!r),
-					title: j(r ? "palette.expand" : "palette.collapse"),
+					title: A(r ? "palette.expand" : "palette.collapse"),
 					onclick: () => this.#s([t], !r)
 				}, y("span", {
 					class: "tw",
@@ -976,17 +2069,17 @@ var Oe = "logicstudio.palette", ke = class {
 					let n = o.getBoundingClientRect();
 					C(e.clientX || n.left + 24, e.clientY || n.bottom, [
 						{
-							label: j(r ? "palette.expand" : "palette.collapse"),
+							label: A(r ? "palette.expand" : "palette.collapse"),
 							icon: r ? "plus" : "minus",
 							action: () => this.#s([t], !r)
 						},
 						{
-							label: j("palette.collapseSubs"),
+							label: A("palette.collapseSubs"),
 							disabled: d.every((e) => a.has(e)),
 							action: () => this.#s(d, !0)
 						},
 						{
-							label: j("palette.expandSubs"),
+							label: A("palette.expandSubs"),
 							disabled: !d.some((e) => a.has(e)),
 							action: () => this.#s(d, !1)
 						}
@@ -994,9 +2087,9 @@ var Oe = "logicstudio.palette", ke = class {
 				}), i.push(o), !r) for (let { def: t, pack: n } of e.items.sort(s)) i.push(this.#c(t, n, !0));
 			}
 		}
-		i.length || i.push(y("p", { class: "ls-empty" }, e.engineError ? j("palette.noEngine") : j(n ? "palette.noMatch" : "palette.empty"))), this.#e.replaceChildren(...i);
+		i.length || i.push(y("p", { class: "ls-empty" }, e.engineError ? A("palette.noEngine") : A(n ? "palette.noMatch" : "palette.empty"))), this.#e.replaceChildren(...i);
 	}
-}, Ae = "logicstudio.prefs", je = {
+}, Mt = "logicstudio.prefs", Nt = {
 	palette: "window",
 	iconSize: "m",
 	names: !0,
@@ -1007,7 +2100,7 @@ var Oe = "logicstudio.palette", ke = class {
 	linkValues: !0,
 	linkArrows: !0,
 	typeColors: {}
-}, Me = {
+}, Pt = {
 	palette: (e) => e === "panel" || e === "window",
 	iconSize: (e) => e === "s" || e === "m" || e === "l",
 	names: (e) => typeof e == "boolean",
@@ -1018,38 +2111,38 @@ var Oe = "logicstudio.palette", ke = class {
 	linkValues: (e) => typeof e == "boolean",
 	linkArrows: (e) => typeof e == "boolean",
 	typeColors: (e) => !!e && typeof e == "object" && !Array.isArray(e) && Object.entries(e).every(([e, t]) => e in i && typeof t == "string" && /^#[0-9a-f]{6}$/i.test(t))
-}, I = {
+}, U = {
 	get() {
-		let e = D.get(Ae, {}) ?? {}, t = { ...je };
-		for (let [n, r] of Object.entries(Me)) r(e[n]) && (t[n] = e[n]);
+		let e = E.get(Mt, {}) ?? {}, t = { ...Nt };
+		for (let [n, r] of Object.entries(Pt)) r(e[n]) && (t[n] = e[n]);
 		return t;
 	},
 	set(e) {
 		let t = { ...this.get() };
-		for (let [n, r] of Object.entries(e)) Me[n]?.(r) && (t[n] = r);
+		for (let [n, r] of Object.entries(e)) Pt[n]?.(r) && (t[n] = r);
 		try {
-			D.set(Ae, t);
+			E.set(Mt, t);
 		} catch {}
 		return t;
 	}
-}, L = "logicstudio.paletteWindow", Ne = /^[a-zA-Z]{1,40}$/;
-function Pe() {
-	let e = D.get(L, {}) ?? {}, t = (e, t, n) => Number.isFinite(e) && e >= t && e <= n ? e : null;
+}, W = "logicstudio.paletteWindow", Ft = /^[a-zA-Z]{1,40}$/;
+function It() {
+	let e = E.get(W, {}) ?? {}, t = (e, t, n) => Number.isFinite(e) && e >= t && e <= n ? e : null;
 	return {
 		x: t(e.x, -1e4, 1e5),
 		y: t(e.y, -1e4, 1e5),
 		w: t(e.w, 240, 2e3),
 		h: t(e.h, 260, 2e3),
 		page: {
-			blocks: Ne.test(e.page?.blocks ?? "") ? e.page.blocks : null,
-			components: Ne.test(e.page?.components ?? "") ? e.page.components : null
+			blocks: Ft.test(e.page?.blocks ?? "") ? e.page.blocks : null,
+			components: Ft.test(e.page?.components ?? "") ? e.page.components : null
 		}
 	};
 }
-var Fe = (e) => {
+var Lt = (e) => {
 	let t = [...e].length;
 	return t > 3 ? "gl long" : t === 1 ? "gl one" : "gl";
-}, Ie = class {
+}, Rt = class {
 	win;
 	#e;
 	#t;
@@ -1062,27 +2155,27 @@ var Fe = (e) => {
 	#c = "blocks";
 	constructor(e) {
 		this.#e = e;
-		let t = Pe();
+		let t = It();
 		this.#o = t.page, this.saved = t, this.win = new h({
-			title: j("left.blocks"),
-			subtitle: j("app.name"),
+			title: A("left.blocks"),
+			subtitle: A("app.name"),
 			icon: "blocks",
 			width: t.w ?? 340,
 			height: t.h ?? 560,
 			minWidth: 240,
 			minHeight: 260,
 			maximizable: !1,
-			onTop: I.get().onTop
+			onTop: U.get().onTop
 		}), this.#n = y("input", {
 			type: "search",
 			class: "ls-pw-q",
-			"aria-label": j("palette.search")
+			"aria-label": A("palette.search")
 		}), this.#n.addEventListener("input", () => {
 			this.#s = this.#n.value, this.#f();
 		}), this.#n.addEventListener("keydown", (e) => this.#u(e)), this.#r = y("div", {
 			class: "ls-pw-scope",
 			"aria-live": "polite"
-		}), this.#i = y("div", { class: "ls-pw-nav" }), this.#a = y("div", { class: "ls-pw-body" }), this.#a.addEventListener("keydown", (e) => this.#d(e)), this.#t = y("div", { class: "ls lgc-scope ls-pw" }, y("label", { class: "ls-pw-search" }, b("search"), this.#n), this.#r, this.#i, this.#a, y("div", { class: "ls-pw-foot" }, j("pw.foot"))), this.win.body.append(this.#t), this.win.el.addEventListener("keydown", (e) => {
+		}), this.#i = y("div", { class: "ls-pw-nav" }), this.#a = y("div", { class: "ls-pw-body" }), this.#a.addEventListener("keydown", (e) => this.#d(e)), this.#t = y("div", { class: "ls lgc-scope ls-pw" }, y("label", { class: "ls-pw-search" }, b("search"), this.#n), this.#r, this.#i, this.#a, y("div", { class: "ls-pw-foot" }, A("pw.foot"))), this.win.body.append(this.#t), this.win.el.addEventListener("keydown", (e) => {
 			e.altKey && e.key === "ArrowLeft" && this.#o[this.#c] ? (e.preventDefault(), this.#l(null)) : (e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "f" ? (e.preventDefault(), this.#n.focus(), this.#n.select()) : (e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "b" && (e.preventDefault(), this.win.emit("close"));
 		}), this.win.on("dismiss", () => this.remember()), this.applyPrefs(), this.render();
 	}
@@ -1110,22 +2203,22 @@ var Fe = (e) => {
 			...t
 		};
 		try {
-			D.set(L, t);
+			E.set(W, t);
 		} catch {}
 	}
 	applyPrefs() {
-		let e = I.get();
-		E(this.#t, e.typeColors), this.#t.classList.remove("s", "m", "l"), this.#t.classList.add(e.iconSize), this.#t.classList.toggle("no-names", !e.names), this.win.onTop = e.onTop;
+		let e = U.get();
+		se(this.#t, e.typeColors), this.#t.classList.remove("s", "m", "l"), this.#t.classList.add(e.iconSize), this.#t.classList.toggle("no-names", !e.names), this.win.onTop = e.onTop;
 	}
 	render() {
 		let e = this.#e.current?.kind === "window" ? "components" : "blocks";
-		e !== this.#c && (this.#c = e, this.#s = ""), this.win.setTitle(j(e === "blocks" ? "left.blocks" : "left.components"), j("app.name")), this.#f();
+		e !== this.#c && (this.#c = e, this.#s = ""), this.win.setTitle(A(e === "blocks" ? "left.blocks" : "left.components"), A("app.name")), this.#f();
 	}
 	#l(e, t = !1) {
 		this.#o[this.#c] = e, t || (this.#s = ""), this.#f(), this.#n.focus({ preventScroll: !0 });
 		try {
-			D.set(L, {
-				...D.get(L, {}),
+			E.set(W, {
+				...E.get(W, {}),
 				page: this.#o
 			});
 		} catch {}
@@ -1167,73 +2260,73 @@ var Fe = (e) => {
 		o ? o.focus() : a || this.#n.focus();
 	}
 	#f() {
-		let e = this.#e, t = this.#c, n = Se(e, t), r = we(n, t), i = this.#o[t];
+		let e = this.#e, t = this.#c, n = wt(e, t), r = Et(n, t), i = this.#o[t];
 		i && !r.some((e) => e.cat === i) && (i = null);
-		let a = i ? r.find((e) => e.cat === i) : null, o = this.#s.trim().toLowerCase(), s = a ? F(t, a.cat) : "";
-		this.#n.value !== this.#s && (this.#n.value = this.#s), this.#n.placeholder = a ? j("pw.searchIn", { group: s }) : j(t === "blocks" ? "pw.searchAllBlocks" : "pw.searchAllComponents"), this.#r.replaceChildren(a ? j("pw.scopeGroup", { group: s }) : j("pw.scopeAll")), a ? this.#i.replaceChildren(y("button", {
+		let a = i ? r.find((e) => e.cat === i) : null, o = this.#s.trim().toLowerCase(), s = a ? H(t, a.cat) : "";
+		this.#n.value !== this.#s && (this.#n.value = this.#s), this.#n.placeholder = a ? A("pw.searchIn", { group: s }) : A(t === "blocks" ? "pw.searchAllBlocks" : "pw.searchAllComponents"), this.#r.replaceChildren(a ? A("pw.scopeGroup", { group: s }) : A("pw.scopeAll")), a ? this.#i.replaceChildren(y("button", {
 			type: "button",
 			class: "ls-pw-back",
-			title: `${j("pw.groups")} (Alt+←)`,
+			title: `${A("pw.groups")} (Alt+←)`,
 			onclick: () => this.#l(null)
-		}, b("arrowLeft"), y("span", {}, j("pw.groups"))), y("span", {
+		}, b("arrowLeft"), y("span", {}, A("pw.groups"))), y("span", {
 			class: "ls-pw-crumb",
 			"aria-hidden": "true"
-		}, "/"), y("i", { class: `ls-pw-sw cat-${a.cat}` }), y("b", {}, s), y("span", { class: "n" }, String(a.items.length))) : this.#i.replaceChildren(y("b", {}, j(t === "blocks" ? "left.blocks" : "left.components")), y("span", { class: "n" }, j("pw.count", {
+		}, "/"), y("i", { class: `ls-pw-sw cat-${a.cat}` }), y("b", {}, s), y("span", { class: "n" }, String(a.items.length))) : this.#i.replaceChildren(y("b", {}, A(t === "blocks" ? "left.blocks" : "left.components")), y("span", { class: "n" }, A("pw.count", {
 			groups: r.length,
 			items: n.length
 		})));
-		let c = [], l = Ee(e), u = (e) => y("div", { class: "ls-pw-tiles" }, ...e.sort(l).map(({ def: e, pack: t }) => this.#p(e, t)));
-		if (!n.length) c.push(y("p", { class: "ls-empty" }, e.engineError ? j("palette.noEngine") : j("palette.empty")));
+		let c = [], l = Ot(e), u = (e) => y("div", { class: "ls-pw-tiles" }, ...e.sort(l).map(({ def: e, pack: t }) => this.#p(e, t)));
+		if (!n.length) c.push(y("p", { class: "ls-empty" }, e.engineError ? A("palette.noEngine") : A("palette.empty")));
 		else if (!a && !o) c.push(y("div", { class: "ls-pw-groups" }, ...r.map(({ cat: e, items: n }) => y("button", {
 			type: "button",
 			class: `ls-pw-grp cat-${e}`,
 			onclick: () => this.#l(e)
-		}, y("span", { class: "gi" }, b(xe[t][e] ?? "more")), y("span", { class: "nm" }, F(t, e)), y("span", { class: "n" }, String(n.length))))));
+		}, y("span", { class: "gi" }, b(Ct[t][e] ?? "more")), y("span", { class: "nm" }, H(t, e)), y("span", { class: "n" }, String(n.length))))));
 		else if (a) {
-			let t = a.items.filter(({ def: t }) => P(e, t, o)), n = Te(e, t);
+			let t = a.items.filter(({ def: t }) => V(e, t, o)), n = Dt(e, t);
 			if (n) for (let e of n) c.push(y("div", { class: "ls-pw-sec sub" }, y("span", { class: "nm" }, e.label), y("span", { class: "n" }, String(e.items.length)))), c.push(u(e.items));
 			else t.length && c.push(u(t));
-			if (o && !t.length && c.push(y("p", { class: "ls-empty" }, j("pw.noMatchIn", {
+			if (o && !t.length && c.push(y("p", { class: "ls-empty" }, A("pw.noMatchIn", {
 				q: this.#s.trim(),
 				group: s
 			}))), o) {
-				let t = r.filter((e) => e !== a).reduce((t, n) => t + n.items.filter(({ def: t }) => P(e, t, o)).length, 0);
-				t && c.push(y("div", { class: "ls-pw-more" }, y("span", {}, j("pw.alsoElsewhere", { n: t })), y("button", {
+				let t = r.filter((e) => e !== a).reduce((t, n) => t + n.items.filter(({ def: t }) => V(e, t, o)).length, 0);
+				t && c.push(y("div", { class: "ls-pw-more" }, y("span", {}, A("pw.alsoElsewhere", { n: t })), y("button", {
 					type: "button",
 					onclick: () => this.#l(null, !0)
-				}, b("search"), j("pw.searchEverywhere"))));
+				}, b("search"), A("pw.searchEverywhere"))));
 			}
 		} else {
 			for (let { cat: n, items: i } of r) {
-				let r = i.filter(({ def: t }) => P(e, t, o));
-				r.length && (c.push(y("div", { class: `ls-pw-sec cat-${n}` }, y("i", { class: "ls-pw-sw" }), y("span", { class: "nm" }, F(t, n)), y("span", { class: "n" }, String(r.length)), y("button", {
+				let r = i.filter(({ def: t }) => V(e, t, o));
+				r.length && (c.push(y("div", { class: `ls-pw-sec cat-${n}` }, y("i", { class: "ls-pw-sw" }), y("span", { class: "nm" }, H(t, n)), y("span", { class: "n" }, String(r.length)), y("button", {
 					type: "button",
 					class: "ls-pw-open",
 					onclick: () => this.#l(n, !0)
-				}, j("pw.open")))), c.push(u(r)));
+				}, A("pw.open")))), c.push(u(r)));
 			}
-			c.length || c.push(y("p", { class: "ls-empty" }, j("pw.noMatch", { q: this.#s.trim() })));
+			c.length || c.push(y("p", { class: "ls-empty" }, A("pw.noMatch", { q: this.#s.trim() })));
 		}
 		this.#a.replaceChildren(...c);
 	}
 	#p(e, t) {
 		let n = this.#e, r = n.label(e);
-		return De(n, y("button", {
+		return kt(n, y("button", {
 			type: "button",
 			class: `ls-pw-tile cat-${e.category}`,
 			draggable: !0,
-			title: `${r}\n${e.type} · ${t.name} ${t.version}`,
+			title: e.template ? `${r}\n${t.name} · ${t.version}` : `${r}\n${e.type} · ${t.name} ${t.version}`,
 			"aria-label": r,
 			disabled: !n.current?.view?.place
 		}, y("span", {
 			class: "ic",
 			"aria-hidden": "true"
-		}, e.glyph ? y("span", { class: Fe(e.glyph) }, e.glyph) : b(e.icon ?? "blocks")), y("span", {
+		}, e.glyph ? y("span", { class: Lt(e.glyph) }, e.glyph) : b(e.icon ?? "blocks")), y("span", {
 			class: "nm",
 			"aria-hidden": "true"
 		}, r)), e);
 	}
-}, Le = [
+}, zt = [
 	"index",
 	"projects",
 	"schemas",
@@ -1246,10 +2339,11 @@ var Fe = (e) => {
 	"consoles",
 	"run",
 	"create-app",
+	"templates",
 	"formats",
 	"shortcuts",
 	"docs"
-], Re = [
+], Bt = [
 	"logicstudio-core",
 	"logicstudio-collections",
 	"logicstudio-constants",
@@ -1272,56 +2366,58 @@ var Fe = (e) => {
 	"logicstudio-ui",
 	"logicstudio-charts",
 	"logicstudio-engine"
-], R = /^[a-z][a-z0-9]*\.[a-zA-Z][a-zA-Z0-9]{0,40}$/, ze = /^[a-z][a-z0-9-]{0,40}$/, Be = /^[a-z][a-z0-9-]{0,40}$/, Ve = /* #__PURE__ */ Object.assign({
+], G = /^[a-z][a-z0-9]*\.[a-zA-Z][a-zA-Z0-9]{0,40}$/, Vt = /^[a-z][a-z0-9-]{0,40}$/, Ht = /^[a-z][a-z0-9-]{0,40}$/, Ut = /* #__PURE__ */ Object.assign({
 	"./docs/en/blocks.md": () => import("./blocks-G-ZBrG7Z.js").then((e) => e.default),
 	"./docs/en/components.md": () => import("./components-BrZ2cHdl.js").then((e) => e.default),
 	"./docs/en/consoles.md": () => import("./consoles-OPrYi-E5.js").then((e) => e.default),
 	"./docs/en/create-app.md": () => import("./create-app-CRbWsQo-.js").then((e) => e.default),
 	"./docs/en/docs.md": () => import("./docs-DxNpu0lL.js").then((e) => e.default),
-	"./docs/en/formats.md": () => import("./formats-3cPRBr1H.js").then((e) => e.default),
-	"./docs/en/groups.md": () => import("./groups-zQ66OCC9.js").then((e) => e.default),
-	"./docs/en/index.md": () => import("./en-DiyyoCu0.js").then((e) => e.default),
+	"./docs/en/formats.md": () => import("./formats-BIkxLWUI.js").then((e) => e.default),
+	"./docs/en/groups.md": () => import("./groups-QhFEzefD.js").then((e) => e.default),
+	"./docs/en/index.md": () => import("./en-BZIIvhcn.js").then((e) => e.default),
 	"./docs/en/linked-settings.md": () => import("./linked-settings-BoL3MfII.js").then((e) => e.default),
 	"./docs/en/links.md": () => import("./links-C8NayyXY.js").then((e) => e.default),
-	"./docs/en/projects.md": () => import("./projects-vuf7yBz0.js").then((e) => e.default),
+	"./docs/en/projects.md": () => import("./projects-BxVcMhzA.js").then((e) => e.default),
 	"./docs/en/run.md": () => import("./run-ChR9S4VC.js").then((e) => e.default),
-	"./docs/en/schemas.md": () => import("./schemas-D_9U8rEO.js").then((e) => e.default),
-	"./docs/en/shortcuts.md": () => import("./shortcuts-bqKTyhMt.js").then((e) => e.default),
-	"./docs/en/windows.md": () => import("./windows-BC1tD0ex.js").then((e) => e.default),
+	"./docs/en/schemas.md": () => import("./schemas-H0A5MIDF.js").then((e) => e.default),
+	"./docs/en/shortcuts.md": () => import("./shortcuts-bNR-JfHV.js").then((e) => e.default),
+	"./docs/en/templates.md": () => import("./templates-BiBhIsBI.js").then((e) => e.default),
+	"./docs/en/windows.md": () => import("./windows-D_Jaznta.js").then((e) => e.default),
 	"./docs/it/blocks.md": () => import("./blocks-CFe1x01l.js").then((e) => e.default),
 	"./docs/it/components.md": () => import("./components-Djrd_QM7.js").then((e) => e.default),
 	"./docs/it/consoles.md": () => import("./consoles-nt7YbHJi.js").then((e) => e.default),
 	"./docs/it/create-app.md": () => import("./create-app-WhRNiOCx.js").then((e) => e.default),
 	"./docs/it/docs.md": () => import("./docs-BoJfU0Cq.js").then((e) => e.default),
-	"./docs/it/formats.md": () => import("./formats-DUJWkTNI.js").then((e) => e.default),
-	"./docs/it/groups.md": () => import("./groups-CADH66vy.js").then((e) => e.default),
-	"./docs/it/index.md": () => import("./it-DBNjeUkW.js").then((e) => e.default),
+	"./docs/it/formats.md": () => import("./formats-BfD_pJOR.js").then((e) => e.default),
+	"./docs/it/groups.md": () => import("./groups-mvEGv653.js").then((e) => e.default),
+	"./docs/it/index.md": () => import("./it-CXkKfvqg.js").then((e) => e.default),
 	"./docs/it/linked-settings.md": () => import("./linked-settings-bsCcCzKh.js").then((e) => e.default),
 	"./docs/it/links.md": () => import("./links-5aQTGIp0.js").then((e) => e.default),
-	"./docs/it/projects.md": () => import("./projects-BUlR2Iqi.js").then((e) => e.default),
+	"./docs/it/projects.md": () => import("./projects-CN7UltZz.js").then((e) => e.default),
 	"./docs/it/run.md": () => import("./run-B8BejV-O.js").then((e) => e.default),
-	"./docs/it/schemas.md": () => import("./schemas-IAjVKA-_.js").then((e) => e.default),
-	"./docs/it/shortcuts.md": () => import("./shortcuts-CDPEpYlR.js").then((e) => e.default),
-	"./docs/it/windows.md": () => import("./windows-CbWUK-u2.js").then((e) => e.default)
-}), He = /* @__PURE__ */ new Map(), Ue = null;
-function We() {
-	return Ue ??= Promise.all(Le.map(async (e) => {
+	"./docs/it/schemas.md": () => import("./schemas-CQNxIapK.js").then((e) => e.default),
+	"./docs/it/shortcuts.md": () => import("./shortcuts-CXHDrEZ4.js").then((e) => e.default),
+	"./docs/it/templates.md": () => import("./templates-CZr3aILy.js").then((e) => e.default),
+	"./docs/it/windows.md": () => import("./windows-Bq7B34wl.js").then((e) => e.default)
+}), Wt = /* @__PURE__ */ new Map(), Gt = null;
+function Kt() {
+	return Gt ??= Promise.all(zt.map(async (e) => {
 		for (let t of [
-			A.lang,
+			k.lang,
 			"en",
 			"it"
 		]) {
-			let n = Ve[`./docs/${t}/${e}.md`];
+			let n = Ut[`./docs/${t}/${e}.md`];
 			if (n) try {
-				He.set(e, await n());
+				Wt.set(e, await n());
 				return;
 			} catch {}
 		}
 	})).catch(() => {
-		Ue = null;
-	}), Ue;
+		Gt = null;
+	}), Gt;
 }
-var Ge = (e) => He.get(e) ?? null, Ke = (e) => /^#\s+(.+)$/m.exec(e ?? "")?.[1]?.trim() ?? null, qe = class {
+var qt = (e) => Wt.get(e) ?? null, Jt = (e) => /^#\s+(.+)$/m.exec(e ?? "")?.[1]?.trim() ?? null, Yt = class {
 	win;
 	#e;
 	#t;
@@ -1336,7 +2432,7 @@ var Ge = (e) => He.get(e) ?? null, Ke = (e) => /^#\s+(.+)$/m.exec(e ?? "")?.[1]?
 	#u = null;
 	constructor(e) {
 		this.#e = e, this.win = new h({
-			title: j("docs.title"),
+			title: A("docs.title"),
 			icon: "help",
 			width: 980,
 			height: 680,
@@ -1345,35 +2441,35 @@ var Ge = (e) => He.get(e) ?? null, Ke = (e) => /^#\s+(.+)$/m.exec(e ?? "")?.[1]?
 		}), this.#i = y("button", {
 			type: "button",
 			class: "ls-doc-nav",
-			title: j("docs.back"),
-			"aria-label": j("docs.back"),
+			title: A("docs.back"),
+			"aria-label": A("docs.back"),
 			onclick: () => this.#g(-1)
 		}, b("arrowLeft")), this.#a = y("button", {
 			type: "button",
 			class: "ls-doc-nav",
-			title: j("docs.forward"),
-			"aria-label": j("docs.forward"),
+			title: A("docs.forward"),
+			"aria-label": A("docs.forward"),
 			onclick: () => this.#g(1)
 		}, b("arrowRight"));
 		let t = y("button", {
 			type: "button",
 			class: "ls-doc-nav",
-			title: j("docs.home"),
-			"aria-label": j("docs.home"),
+			title: A("docs.home"),
+			"aria-label": A("docs.home"),
 			onclick: () => this.go("ide/index")
 		}, b("home"));
 		this.#r = y("input", {
 			type: "search",
 			class: "ls-search",
-			placeholder: j("docs.search"),
-			"aria-label": j("docs.search")
+			placeholder: A("docs.search"),
+			"aria-label": A("docs.search")
 		}), this.#r.addEventListener("input", () => {
 			this.#l = this.#r.value.trim().toLowerCase(), this.#_();
 		}), this.#r.addEventListener("keydown", (e) => {
 			e.key === "Enter" && this.#t.querySelector("button.ls-doc-it")?.click();
 		}), this.#t = y("nav", {
 			class: "ls-doc-tree",
-			"aria-label": j("docs.contents")
+			"aria-label": A("docs.contents")
 		}), this.#n = y("article", {
 			class: "ls-doc-page lilos-md",
 			tabIndex: 0
@@ -1389,9 +2485,9 @@ var Ge = (e) => He.get(e) ?? null, Ke = (e) => /^#\s+(.+)$/m.exec(e ?? "")?.[1]?
 		t && (this.#s.splice(this.#c + 1), this.#s.push(e), this.#c = this.#s.length - 1), this.#m(n, e);
 	}
 	async #d() {
-		await We();
+		await Kt();
 		try {
-			this.#o = await x.docIndex(A.lang);
+			this.#o = await x.docIndex(k.lang);
 		} catch {
 			this.#o = [];
 		}
@@ -1399,11 +2495,11 @@ var Ge = (e) => He.get(e) ?? null, Ke = (e) => /^#\s+(.+)$/m.exec(e ?? "")?.[1]?
 	}
 	#f(e) {
 		let t = String(e ?? "").trim();
-		if (t.startsWith("ide/")) return ze.test(t.slice(4)) ? {
+		if (t.startsWith("ide/")) return Vt.test(t.slice(4)) ? {
 			pack: "ide",
 			page: t.slice(4)
 		} : null;
-		if (R.test(t)) {
+		if (G.test(t)) {
 			let e = (this.#e.catalog?.packages ?? []).find((e) => e.blocks.some((e) => e.type === t) || e.components.some((e) => e.type === t));
 			return e ? {
 				pack: e.name,
@@ -1414,7 +2510,7 @@ var Ge = (e) => He.get(e) ?? null, Ke = (e) => /^#\s+(.+)$/m.exec(e ?? "")?.[1]?
 			};
 		}
 		let [n, r = "index", i] = t.split("/");
-		return i !== void 0 || !Be.test(n) || !(r === "index" || ze.test(r) || R.test(r)) ? null : {
+		return i !== void 0 || !Ht.test(n) || !(r === "index" || Vt.test(r) || G.test(r)) ? null : {
 			pack: n,
 			page: r
 		};
@@ -1424,65 +2520,65 @@ var Ge = (e) => He.get(e) ?? null, Ke = (e) => /^#\s+(.+)$/m.exec(e ?? "")?.[1]?
 		this.#u = e, this.#i.disabled = this.#c <= 0, this.#a.disabled = this.#c >= this.#s.length - 1, this.#_();
 		let n = null;
 		if (e?.pack === "ide") {
-			if (await We(), this.#u !== e) return;
-			n = Ge(e.page);
+			if (await Kt(), this.#u !== e) return;
+			n = qt(e.page);
 		} else if (e?.pack) {
-			this.#n.replaceChildren(y("p", { class: "ls-hint" }, j("docs.loading")));
+			this.#n.replaceChildren(y("p", { class: "ls-hint" }, A("docs.loading")));
 			try {
-				n = (await x.doc(e.pack, e.page, A.lang))?.markdown ?? null;
+				n = (await x.doc(e.pack, e.page, k.lang))?.markdown ?? null;
 			} catch (t) {
 				if (this.#u !== e) return;
-				this.#n.replaceChildren(y("h1", {}, j("docs.title")), y("p", {}, j("docs.failed", { error: t.message })));
+				this.#n.replaceChildren(y("h1", {}, A("docs.title")), y("p", {}, A("docs.failed", { error: t.message })));
 				return;
 			}
 		}
-		this.#u === e && (n ? this.#n.replaceChildren(...re(n, { link: this.#p })) : this.#n.replaceChildren(...this.#h(e, t)), this.#n.parentElement.scrollTop = 0, this.win.setTitle(j("docs.title"), Ke(n) ?? t), this.#t.querySelector(".on")?.scrollIntoView?.({ block: "nearest" }));
+		this.#u === e && (n ? this.#n.replaceChildren(...re(n, { link: this.#p })) : this.#n.replaceChildren(...this.#h(e, t)), this.#n.parentElement.scrollTop = 0, this.win.setTitle(A("docs.title"), Jt(n) ?? t), this.#t.querySelector(".on")?.scrollIntoView?.({ block: "nearest" }));
 	}
 	#h(e, t) {
-		let n = [y("h1", {}, j("docs.missingTitle"))], r = e?.page && (this.#e.blockDef(e.page) ?? this.#e.componentDef(e.page));
-		return r ? (n.push(y("p", {}, j("docs.missingType", {
+		let n = [y("h1", {}, A("docs.missingTitle"))], r = e?.page && (this.#e.blockDef(e.page) ?? this.#e.componentDef(e.page));
+		return r ? (n.push(y("p", {}, A("docs.missingType", {
 			name: this.#e.label(r),
 			type: r.type
-		}))), r.description && n.push(y("p", {}, this.#e.label({ label: r.description })))) : n.push(y("p", {}, j("docs.missing", { address: t }))), e?.pack && e.pack !== "ide" && e.page !== "index" && n.push(y("p", {}, y("a", {
+		}))), r.description && n.push(y("p", {}, this.#e.label({ label: r.description })))) : n.push(y("p", {}, A("docs.missing", { address: t }))), e?.pack && e.pack !== "ide" && e.page !== "index" && n.push(y("p", {}, y("a", {
 			href: "#",
 			onclick: (t) => {
 				t.preventDefault(), this.go(e.pack);
 			}
-		}, j("docs.packIndex")))), n;
+		}, A("docs.packIndex")))), n;
 	}
 	#g(e) {
 		let t = this.#c + e;
 		t < 0 || t >= this.#s.length || (this.#c = t, this.go(this.#s[t], { push: !1 }));
 	}
 	#_() {
-		let e = this.#l, t = (...t) => !e || t.some((t) => String(t ?? "").toLowerCase().includes(e)), n = [], r = Le.filter((e) => Ge(e)).map((e) => ({
+		let e = this.#l, t = (...t) => !e || t.some((t) => String(t ?? "").toLowerCase().includes(e)), n = [], r = zt.filter((e) => qt(e)).map((e) => ({
 			address: `ide/${e}`,
-			title: Ke(Ge(e)) ?? e,
+			title: Jt(qt(e)) ?? e,
 			pack: "ide",
 			page: e
 		}));
 		n.push({
-			label: j("docs.ide"),
+			label: A("docs.ide"),
 			items: r.filter((e) => t(e.title, e.page))
 		});
-		let i = [...this.#o ?? []].sort((e, t) => Je(e.pack) - Je(t.pack) || e.pack.localeCompare(t.pack));
+		let i = [...this.#o ?? []].sort((e, t) => Xt(e.pack) - Xt(t.pack) || e.pack.localeCompare(t.pack));
 		for (let e of i) {
 			let r = [];
 			e.pages.find((e) => e.page === "index") && r.push({
 				address: e.pack,
-				title: j("docs.overview"),
+				title: A("docs.overview"),
 				pack: e.pack,
 				page: "index",
 				strong: !0
 			});
-			let i = e.pages.filter((e) => e.page !== "index" && !R.test(e.page)).sort((e, t) => e.title.localeCompare(t.title));
+			let i = e.pages.filter((e) => e.page !== "index" && !G.test(e.page)).sort((e, t) => e.title.localeCompare(t.title));
 			for (let t of i) r.push({
 				address: `${e.pack}/${t.page}`,
 				title: t.title,
 				pack: e.pack,
 				page: t.page
 			});
-			let a = e.pages.filter((e) => R.test(e.page)).map((e) => ({
+			let a = e.pages.filter((e) => G.test(e.page)).map((e) => ({
 				...e,
 				def: this.#e.blockDef(e.page) ?? this.#e.componentDef(e.page)
 			})), o = /* @__PURE__ */ new Map();
@@ -1500,7 +2596,7 @@ var Ge = (e) => He.get(e) ?? null, Ke = (e) => /^#\s+(.+)$/m.exec(e ?? "")?.[1]?
 			for (let [e, t] of o) {
 				let n = t[0].def && this.#e.componentDef(t[0].page) ? "components" : "blocks";
 				if (r.push({
-					heading: j(`cat.${n}.${e}`) ?? e,
+					heading: A(`cat.${n}.${e}`) ?? e,
 					level: 1
 				}), !t.some((e) => e.def?.subcategory)) {
 					for (let e of t.sort(s)) r.push(c(e));
@@ -1510,7 +2606,7 @@ var Ge = (e) => He.get(e) ?? null, Ke = (e) => /^#\s+(.+)$/m.exec(e ?? "")?.[1]?
 				t.forEach((e, t) => {
 					let n = e.def?.subcategory, r = n?.id ?? "~other";
 					i.has(r) || i.set(r, {
-						label: n ? this.#e.label(n) : j("palette.otherSub"),
+						label: n ? this.#e.label(n) : A("palette.otherSub"),
 						order: n?.order ?? Infinity,
 						first: n ? t : Infinity,
 						list: []
@@ -1549,32 +2645,54 @@ var Ge = (e) => He.get(e) ?? null, Ke = (e) => /^#\s+(.+)$/m.exec(e ?? "")?.[1]?
 				}, t.title));
 			}
 		}
-		this.#o === null ? o.push(y("p", { class: "ls-hint" }, j("docs.loading"))) : o.length || o.push(y("p", { class: "ls-hint" }, j("docs.noResults"))), this.#t.replaceChildren(...o);
+		this.#o === null ? o.push(y("p", { class: "ls-hint" }, A("docs.loading"))) : o.length || o.push(y("p", { class: "ls-hint" }, A("docs.noResults"))), this.#t.replaceChildren(...o);
 	}
-}, Je = (e) => {
-	let t = Re.indexOf(e);
-	return t < 0 ? Re.length : t;
+}, Xt = (e) => {
+	let t = Bt.indexOf(e);
+	return t < 0 ? Bt.length : t;
 };
-function Ye(e, t = "ide/index") {
+function Zt(e, t = "ide/index") {
 	let n = e.docsViewer;
-	return (!n || n.closed) && (n = e.docsViewer = new qe(e), n.win.on("destroy", () => {
+	return (!n || n.closed) && (n = e.docsViewer = new Yt(e), n.win.on("destroy", () => {
 		e.docsViewer === n && (e.docsViewer = null);
 	})), n.go(t), e.openWindow(n.win, "docs"), n;
 }
-function z(e, t, n) {
+function Qt(e, t, n) {
 	return e.blockDef(t?.type)?.role === "component" ? (n?.(t))?.def?.type ?? t.type : t?.type ?? "ide/blocks";
 }
-function Xe(e, t) {
+function $t(e, t) {
 	return y("button", {
 		type: "button",
 		class: "ls-doc-q",
-		title: `${j("menu.docs")} (F1)`,
-		"aria-label": j("menu.docs"),
+		title: `${A("menu.docs")} (F1)`,
+		"aria-label": A("menu.docs"),
 		onclick: () => e.showDoc(t)
 	}, b("help"));
 }
-// src/logicstudio/schemaEditor.js
-var Ze = class {
+// src/logicstudio/clipboard.js
+var en = 10485760, tn = null, K = new class extends t {
+	get kind() {
+		return tn?.kind ?? null;
+	}
+	get() {
+		return tn ? JSON.parse(JSON.stringify(tn)) : null;
+	}
+	set(e, t = e) {
+		tn = JSON.parse(JSON.stringify(e)), this.emit("change");
+		try {
+			let { kind: e, content: n, uses: i, consoles: a, resources: o, texts: s } = t, c = `${JSON.stringify({
+				format: r.clipboard,
+				kind: e,
+				content: n,
+				uses: i,
+				consoles: a,
+				resources: o,
+				texts: s
+			}, null, 2)}\n`;
+			c.length <= en && navigator.clipboard?.writeText(c).catch(() => {});
+		} catch {}
+	}
+}(), nn = class {
 	el;
 	canvas;
 	doc;
@@ -1584,41 +2702,47 @@ var Ze = class {
 		maxBlocks: 200,
 		maxLinks: 600
 	};
+	#n = null;
 	constructor(e, t, n) {
-		this.#e = e, this.doc = t, this.name = n, this.canvas = new a({
+		this.#e = e, this.doc = t, this.name = n, this.#n = Promise.all(Object.values(e.ws?.project?.data.windows ?? {}).map((t) => e.ws.doc(t).catch(() => null))).catch(() => null), this.canvas = new a({
 			schema: t,
 			catalog: e.catalog,
-			lang: A.lang,
+			lang: k.lang,
 			componentOf: (e) => this.componentOf(e),
 			labels: {
-				error: j("port.error"),
-				missing: j("block.missing"),
-				run: j("group.run"),
-				group: j("group.name"),
-				blocks: j("group.blocks"),
-				thread: j("group.thread"),
-				collapse: j("group.collapse"),
-				runOff: j("group.runOff")
+				error: A("port.error"),
+				missing: A("block.missing"),
+				run: A("group.run"),
+				group: A("group.name"),
+				blocks: A("group.blocks"),
+				thread: A("group.thread"),
+				collapse: A("group.collapse"),
+				runOff: A("group.runOff")
 			},
-			...e.linkDisplay
+			...e.linkDisplay,
+			clipboard: {
+				write: (e) => this.#i(e),
+				read: () => this.#a(),
+				has: () => K.kind === "fragment"
+			}
 		}), this.el = y("div", { class: "ls-editor ls-schema" }, this.canvas.el), this.canvas.on("select", () => {
 			let t = this.canvas.selection;
 			t.blocks.length + t.links.length + t.groups.length && e.reveal("right"), e.inspector.render(), e.refreshBar();
-		}), this.canvas.on("open", ({ id: e }) => this.open(e)), this.canvas.on("contextmenu", (e) => this.#r(e)), this.canvas.on("linkDrop", (e) => this.#o(e)), this.canvas.on("view", () => e.renderStatus()), t.on("change", () => {
+		}), this.canvas.on("open", ({ id: e }) => this.open(e)), this.canvas.on("contextmenu", (e) => this.#c(e)), this.canvas.on("linkDrop", (e) => this.#d(e)), this.canvas.on("view", () => e.renderStatus()), t.on("change", () => {
 			e.inspector.render(), e.renderStatus();
 		}), this.el.addEventListener("dragover", (e) => {
 			e.dataTransfer.types.includes("application/x-logicstudio-item") && (e.preventDefault(), e.dataTransfer.dropEffect = "copy");
 		}), this.el.addEventListener("drop", (t) => {
-			let n = t.dataTransfer.getData(N), r = n && e.blockDef(n);
+			let n = t.dataTransfer.getData(St), r = n && e.itemDef(n, "blocks");
 			r && (t.preventDefault(), this.place(r, this.canvas.toWorld(t.clientX, t.clientY)));
-		}), this.#n(), requestAnimationFrame(() => {
+		}), this.#r(), requestAnimationFrame(() => {
 			t.data.blocks.length && t.data.view?.zoom || this.canvas.fit();
 		});
 	}
 	get selection() {
 		return this.canvas.selection;
 	}
-	async #n() {
+	async #r() {
 		let e = this.#e.ws;
 		if (e?.project) {
 			for (let t of Object.values(e.project.data.windows)) await e.doc(t).catch(() => null);
@@ -1645,9 +2769,9 @@ var Ze = class {
 		this.canvas.destroy();
 	}
 	place(e, t = null) {
-		return this.doc.data.blocks.length >= this.#t.maxBlocks ? (S(this.#e.win, {
+		return e?.template ? (this.insertTemplate(e.template, t), null) : this.doc.data.blocks.length >= this.#t.maxBlocks ? (S(this.#e.win, {
 			icon: "warning",
-			title: j("limit.blocks", { n: this.#t.maxBlocks })
+			title: A("limit.blocks", { n: this.#t.maxBlocks })
 		}), null) : this.canvas.place(e, t);
 	}
 	setLimits(e) {
@@ -1656,8 +2780,92 @@ var Ze = class {
 			...e
 		};
 	}
+	#i(e) {
+		let t = this.#e, { tpl: n } = Ke(t, e, {
+			schemaDoc: this.doc,
+			secrets: !0
+		}), { tpl: r } = Ke(t, e, { schemaDoc: this.doc });
+		K.set(n, r);
+	}
+	#a() {
+		let e = K.kind === "fragment" ? K.get() : null;
+		return e ? this.#o(ot(e), e.consoles) : null;
+	}
+	#o(e, t = []) {
+		return this.doc.data.blocks.length + e.blocks.length > this.#t.maxBlocks ? (S(this.#e.win, {
+			icon: "warning",
+			title: A("limit.blocks", { n: this.#t.maxBlocks })
+		}), null) : (it($e(this.#e, this.doc, e, t)), e);
+	}
+	async insertTemplate(e, t = null) {
+		if (!this.canvas.readOnly) try {
+			let n = await F.read(e.id);
+			if (n.kind !== "fragment" && n.kind !== "schema") return;
+			await this.#n;
+			let r = this.#o(ot(n), n.consoles);
+			r && this.canvas.paste(r, t);
+		} catch (e) {
+			S(this.#e.win, {
+				icon: "error",
+				title: A("tpl.useFailed"),
+				text: e.message
+			});
+		}
+	}
+	get hasSelection() {
+		let e = this.canvas.selection;
+		return e.blocks.length + e.groups.length > 0;
+	}
+	copy() {
+		this.canvas.copySelection(), this.#e.refreshBar();
+	}
+	cut() {
+		this.canvas.cutSelection(), this.#e.refreshBar();
+	}
+	paste(e = null) {
+		this.canvas.paste(null, e);
+	}
+	saveSelectionAsTemplate() {
+		this.hasSelection && R(this.#e, {
+			kind: "fragment",
+			editor: this
+		});
+	}
+	saveAsTemplate() {
+		R(this.#e, {
+			kind: "schema",
+			doc: this.doc,
+			name: this.name
+		});
+	}
+	#s(e = null) {
+		let t = this.canvas.readOnly, n = this.hasSelection;
+		return [
+			{
+				label: A("clip.cut"),
+				icon: "cut",
+				shortcut: "Ctrl+X",
+				disabled: t || !n,
+				action: () => this.cut()
+			},
+			{
+				label: A("clip.copy"),
+				icon: "copy",
+				shortcut: "Ctrl+C",
+				disabled: !n,
+				action: () => this.copy()
+			},
+			{
+				label: A("clip.paste"),
+				icon: "paste",
+				shortcut: "Ctrl+V",
+				disabled: !this.canvas.canPaste,
+				action: () => this.paste(e)
+			}
+		];
+	}
 	statusText() {
-		return j("status.schema", {
+		return A("status.schema", {
 			blocks: this.doc.data.blocks.length,
 			maxBlocks: this.#t.maxBlocks,
 			links: this.doc.data.links.length,
@@ -1677,7 +2885,7 @@ var Ze = class {
 	}
 	alignItems() {
 		let e = this.canvas.selection.blocks.length, t = (e, t = !1) => ({
-			label: j(`align.${e}`),
+			label: A(`align.${e}`),
 			disabled: t,
 			action: () => this.align(e)
 		});
@@ -1725,77 +2933,87 @@ var Ze = class {
 			e && this.#e.openElement("windows", e);
 		}
 	}
-	#r(e) {
+	#c(e) {
 		let t = [], n = this.canvas.selection;
 		if (e.kind === "block") {
 			let r = this.doc.block(e.id), i = this.#e.blockDef(r?.type);
-			t.push({
-				label: j("menu.duplicate"),
+			t.push(...this.#s()), t.push({
+				label: A("menu.duplicate"),
 				icon: "copy",
 				shortcut: "Ctrl+D",
 				action: () => this.canvas.duplicateSelection()
 			}), i?.role === "drawing" ? t.push({
-				label: j("menu.editText"),
+				label: A("menu.editText"),
 				icon: "pencil",
 				disabled: this.canvas.readOnly,
 				action: () => this.canvas.editText(e.id)
 			}) : t.push({
-				label: j("menu.label"),
+				label: A("menu.label"),
 				icon: "pencil",
 				action: () => this.rename(e.id)
 			}), i?.role !== "drawing" && t.push({
-				label: j("menu.mirror"),
+				label: A("menu.mirror"),
 				icon: "mirror",
 				disabled: this.canvas.readOnly,
 				action: () => this.mirror()
-			}), t.push(...this.#i(n.blocks)), n.blocks.length > 1 && !this.canvas.readOnly && t.push({
-				label: j("tb.align"),
+			}), t.push(...this.#l(n.blocks)), n.blocks.length > 1 && !this.canvas.readOnly && t.push({
+				label: A("tb.align"),
 				icon: "cols",
 				items: this.alignItems()
 			}), i?.role === "component" && t.push({
-				label: j("menu.openWindow"),
+				label: A("menu.openWindow"),
 				icon: "window",
 				action: () => this.open(e.id)
 			}), t.push({
-				label: j("menu.docs"),
+				label: A("tpl.saveSelection"),
+				icon: "template",
+				action: () => this.saveSelectionAsTemplate()
+			}), t.push({
+				label: A("menu.docs"),
 				icon: "help",
 				shortcut: "F1",
-				action: () => this.#e.showDoc(z(this.#e, r, (e) => this.componentOf(e)))
+				action: () => this.#e.showDoc(Qt(this.#e, r, (e) => this.componentOf(e)))
 			}), t.push("-"), t.push({
-				label: j(n.blocks.length > 1 ? "menu.removeBlocks" : "menu.removeBlock", { n: n.blocks.length }),
+				label: A(n.blocks.length > 1 ? "menu.removeBlocks" : "menu.removeBlock", { n: n.blocks.length }),
 				icon: "trash",
 				danger: !0,
 				shortcut: "Canc",
 				action: () => this.canvas.removeSelection()
 			});
-		} else e.kind === "group" ? t.push(...this.#a(e.id)) : e.kind === "link" ? (t.push({
-			label: j("menu.docs"),
+		} else e.kind === "group" ? (t.push(...this.#s()), t.push("-"), t.push(...this.#u(e.id))) : e.kind === "link" ? (t.push({
+			label: A("menu.docs"),
 			icon: "help",
 			action: () => this.#e.showDoc("ide/links")
 		}), t.push("-"), t.push({
-			label: j("menu.removeLink"),
+			label: A("menu.removeLink"),
 			icon: "trash",
 			danger: !0,
 			shortcut: "Canc",
 			action: () => this.canvas.removeSelection()
 		})) : (t.push({
-			label: j("menu.addHere"),
+			label: A("menu.addHere"),
 			icon: "plus",
-			action: () => this.#o({
+			action: () => this.#d({
 				world: e.world,
 				clientX: e.clientX,
 				clientY: e.clientY
 			})
 		}), t.push({
-			label: j("menu.selectAll"),
+			label: A("clip.pasteHere"),
+			icon: "paste",
+			shortcut: "Ctrl+V",
+			disabled: !this.canvas.canPaste,
+			action: () => this.paste(e.world)
+		}), t.push({
+			label: A("menu.selectAll"),
 			shortcut: "Ctrl+A",
 			action: () => this.canvas.selectAll()
 		}), t.push({
-			label: j("tb.fit"),
+			label: A("tb.fit"),
 			icon: "fit",
 			action: () => this.canvas.fit()
 		}), t.push("-"), t.push({
-			label: j("menu.docsSchema"),
+			label: A("menu.docsSchema"),
 			icon: "help",
 			shortcut: "F1",
 			action: () => this.#e.showDoc("ide/schemas")
@@ -1809,19 +3027,19 @@ var Ze = class {
 	freeSelected() {
 		return this.canvas.selection.blocks.filter((e) => !this.doc.groupOf(e));
 	}
-	#i(e) {
+	#l(e) {
 		if (this.canvas.readOnly) return [];
 		let t = e.filter((e) => !this.doc.groupOf(e)), n = [];
 		if (t.length) {
 			n.push({
-				label: j("group.make"),
+				label: A("group.make"),
 				icon: "group",
 				shortcut: "Ctrl+G",
 				action: () => this.canvas.groupSelection()
 			});
 			let e = this.doc.groups;
 			e.length && n.push({
-				label: j("group.addTo"),
+				label: A("group.addTo"),
 				icon: "group",
 				items: e.map((e) => ({
 					label: e.name,
@@ -1830,57 +3048,62 @@ var Ze = class {
 			});
 		}
 		return t.length < e.length && n.push({
-			label: j("group.takeOut"),
+			label: A("group.takeOut"),
 			icon: "arrowLeft",
 			action: () => this.doc.removeFromGroup(e)
 		}), n;
 	}
-	#a(e) {
+	#u(e) {
 		let t = this.doc.group(e);
 		if (!t) return [];
 		let n = this.canvas.readOnly;
 		return [
 			{
-				label: j(t.collapsed ? "group.expand" : "group.collapse"),
+				label: A(t.collapsed ? "group.expand" : "group.collapse"),
 				icon: t.collapsed ? "plus" : "minus",
 				disabled: n,
 				action: () => this.doc.setGroup(e, { collapsed: !t.collapsed })
 			},
 			{
-				label: j("group.rename"),
+				label: A("group.rename"),
 				icon: "pencil",
 				disabled: n,
 				action: () => this.renameGroup(e)
 			},
 			{
-				label: j("group.threadToggle"),
+				label: A("group.threadToggle"),
 				icon: t.thread ? "check" : "chip",
 				disabled: n,
 				action: () => this.doc.setGroup(e, { thread: !t.thread })
 			},
 			{
-				label: j("menu.duplicate"),
+				label: A("menu.duplicate"),
 				icon: "copy",
 				shortcut: "Ctrl+D",
 				disabled: n,
 				action: () => this.canvas.duplicateSelection()
 			},
 			{
-				label: j("group.ungroup"),
+				label: A("group.ungroup"),
 				icon: "group",
 				shortcut: "Ctrl+Shift+G",
 				disabled: n,
 				action: () => this.canvas.ungroupSelection()
 			},
 			{
-				label: j("menu.docs"),
+				label: A("tpl.saveSelection"),
+				icon: "template",
+				action: () => this.saveSelectionAsTemplate()
+			},
+			{
+				label: A("menu.docs"),
 				icon: "help",
 				shortcut: "F1",
 				action: () => this.#e.showDoc("ide/groups")
 			},
 			"-",
 			{
-				label: j("group.remove"),
+				label: A("group.remove"),
 				icon: "trash",
 				danger: !0,
 				shortcut: "Canc",
@@ -1892,16 +3115,16 @@ var Ze = class {
 	async renameGroup(e) {
 		let t = this.doc.group(e), n = await S(this.#e.win, {
 			icon: "pencil",
-			title: j("group.rename"),
+			title: A("group.rename"),
 			fields: [{
 				name: "name",
-				label: j("inspector.name"),
+				label: A("inspector.name"),
 				value: t?.name ?? "",
 				maxLength: 80
 			}],
 			buttons: ["cancel", {
 				value: "ok",
-				label: j("common.ok"),
+				label: A("common.ok"),
 				primary: !0
 			}]
 		});
@@ -1910,46 +3133,46 @@ var Ze = class {
 	async rename(e) {
 		let t = this.doc.block(e), n = await S(this.#e.win, {
 			icon: "pencil",
-			title: j("menu.label"),
-			text: j("menu.labelText"),
+			title: A("menu.label"),
+			text: A("menu.labelText"),
 			fields: [{
 				name: "label",
-				label: j("inspector.label"),
+				label: A("inspector.label"),
 				value: t?.label ?? "",
 				maxLength: 80
 			}],
 			buttons: ["cancel", {
 				value: "ok",
-				label: j("common.ok"),
+				label: A("common.ok"),
 				primary: !0
 			}]
 		});
 		n?.button === "ok" && this.doc.setLabel(e, String(n.values.label ?? "").trim());
 	}
-	#o({ from: e = null, world: t, clientX: n, clientY: r }) {
+	#d({ from: e = null, world: t, clientX: n, clientY: r }) {
 		let i = this.#e, a = null;
 		if (e) {
 			let t = this.doc.block(e[0]), n = i.blockDef(t?.type);
 			a = n ? w(t, n).outputs.find((t) => t.name === e[1])?.type ?? "any" : "any";
 		}
-		let o = this.#s(t, e && {
+		let o = this.#f(t, e && {
 			from: e,
 			fromType: a
 		});
 		o.length && C(n, r, o);
 	}
-	#s(e, t) {
-		let n = this.#e, { from: r = null, fromType: i = null } = t ?? {}, a = (n.catalog?.packages ?? []).flatMap((e) => e.blocks).filter((e) => !e.role || e.role === "schemaOut").filter((e) => !r || e.inputs.some((e) => ce(i, e.type ?? "any"))), o = /* @__PURE__ */ new Map();
+	#f(e, t) {
+		let n = this.#e, { from: r = null, fromType: i = null } = t ?? {}, a = (n.catalog?.packages ?? []).flatMap((e) => e.blocks).filter((e) => !e.role || e.role === "schemaOut").filter((e) => !r || e.inputs.some((e) => ue(i, e.type ?? "any"))), o = /* @__PURE__ */ new Map();
 		for (let e of a) (o.get(e.category) ?? o.set(e.category, []).get(e.category)).push(e);
 		return [...o].map(([t, a]) => ({
-			label: j(`cat.blocks.${t}`) ?? t,
+			label: A(`cat.blocks.${t}`) ?? t,
 			items: a.sort((e, t) => n.label(e).localeCompare(n.label(t))).map((t) => ({
 				label: n.label(t),
 				icon: t.icon,
 				action: () => {
 					let n = this.place(t, e);
 					if (!n || !r) return;
-					let a = t.inputs.find((e) => ce(i, e.type ?? "any"));
+					let a = t.inputs.find((e) => ue(i, e.type ?? "any"));
 					a && this.doc.connect(r, [n, a.name]);
 				}
 			}))
@@ -1961,7 +3184,7 @@ var Ze = class {
 	}
 };
 // src/logicstudio/fields.js
-function Qe({ value: e = "", onChange: t, rows: n = 3, maxLength: r = 2e3, mono: i = !1, className: a = "", label: o } = {}) {
+function rn({ value: e = "", onChange: t, rows: n = 3, maxLength: r = 2e3, mono: i = !1, className: a = "", label: o } = {}) {
 	let s = y("textarea", {
 		class: [
 			"ctl-text",
@@ -1975,17 +3198,17 @@ function Qe({ value: e = "", onChange: t, rows: n = 3, maxLength: r = 2e3, mono:
 	});
 	return s.value = String(e ?? ""), s.addEventListener("change", () => t?.(s.value)), s;
 }
-function $e({ value: e = "", onChange: t } = {}) {
+function an({ value: e = "", onChange: t } = {}) {
 	let n = String(e ?? ""), r = /^#[0-9a-f]{6}$/i.test(n) ? n : /^#[0-9a-f]{3}$/i.test(n) ? `#${[...n.slice(1)].map((e) => e + e).join("")}` : "#808080", i = y("input", {
 		type: "color",
 		class: "ls-color-pick",
-		title: j("field.pickColor"),
-		"aria-label": j("field.pickColor")
+		title: A("field.pickColor"),
+		"aria-label": A("field.pickColor")
 	});
 	i.value = r;
-	let a = O({
+	let a = D({
 		value: n,
-		placeholder: j("field.themeColor"),
+		placeholder: A("field.themeColor"),
 		maxLength: 60,
 		onChange: (e) => t?.(e.trim())
 	});
@@ -1994,24 +3217,24 @@ function $e({ value: e = "", onChange: t } = {}) {
 	}), y("div", { class: "ls-color" }, i, a);
 }
 // src/logicstudio/componentPorts.js
-function et(e, t, n) {
+function on(e, t, n) {
 	return Math.min(t?.grow?.[n]?.max ?? 0, e.limits?.maxAddedPorts ?? 32);
 }
-function tt(e, t) {
+function sn(e, t) {
 	let n = e.ws, r = n?.project?.data.windows[t];
 	return r ? n.loaded(r) : null;
 }
-function B(e) {
+function cn(e) {
 	for (let t of e.tabs ?? []) t.kind === "schema" && t.view?.canvas?.refresh(!0);
 	e.inspector.render();
 }
-function nt(e, t, n, r, { disabled: i = !1 } = {}) {
+function ln(e, t, n, r, { disabled: i = !1 } = {}) {
 	let a = [];
 	for (let o of ["inputs", "outputs"]) {
 		if (!r?.grow?.[o]) continue;
-		let s = n.added?.[o]?.length ?? 0, c = et(e, r, o);
+		let s = n.added?.[o]?.length ?? 0, c = on(e, r, o);
 		a.push(g({
-			label: j(o === "inputs" ? "inspector.addInput" : "inspector.addOutput"),
+			label: A(o === "inputs" ? "inspector.addInput" : "inspector.addOutput"),
 			icon: b("plus"),
 			primary: !0,
 			disabled: i || s >= c,
@@ -2019,7 +3242,7 @@ function nt(e, t, n, r, { disabled: i = !1 } = {}) {
 				try {
 					t.addPort(n.id, r, o, {
 						limit: c,
-						lang: A.lang
+						lang: k.lang
 					});
 				} catch (t) {
 					S(e.win, {
@@ -2028,35 +3251,35 @@ function nt(e, t, n, r, { disabled: i = !1 } = {}) {
 					});
 					return;
 				}
-				B(e);
+				cn(e);
 			}
-		})), a.push(y("span", { class: "ls-hint" }, j("inspector.addedCount", {
+		})), a.push(y("span", { class: "ls-hint" }, A("inspector.addedCount", {
 			n: s,
 			max: c
 		})));
 	}
-	return a.length ? [y("div", { class: "ls-insp-acts col" }, ...a), y("p", { class: "ls-hint" }, j("inspector.componentPortsHint"))] : [];
+	return a.length ? [y("div", { class: "ls-insp-acts col" }, ...a), y("p", { class: "ls-hint" }, A("inspector.componentPortsHint"))] : [];
 }
-function rt(e, t, n, r, i, a, { disabled: o = !1 } = {}) {
-	return r?.grow?.[i]?.name === "user" ? O({
+function un(e, t, n, r, i, a, { disabled: o = !1 } = {}) {
+	return r?.grow?.[i]?.name === "user" ? D({
 		value: a.label,
 		maxLength: 60,
 		className: "ls-port-name",
 		disabled: o,
 		onChange: (r) => {
-			t.renamePort(n.id, i, a.name, r), B(e);
+			t.renamePort(n.id, i, a.name, r), cn(e);
 		}
 	}) : y("span", { class: "added" }, a.label);
 }
-function it(e, t, n, r, i, a, { disabled: o = !1 } = {}) {
+function dn(e, t, n, r, i, a, { disabled: o = !1 } = {}) {
 	return y("button", {
 		type: "button",
 		class: "ls-link-btn danger",
 		disabled: o,
-		onclick: () => at(e, t, n, r, i, a)
-	}, j("inspector.removePort"));
+		onclick: () => fn(e, t, n, r, i, a)
+	}, A("inspector.removePort"));
 }
-async function at(e, t, n, r, i, a) {
+async function fn(e, t, n, r, i, a) {
 	let o = e.ws, s = [];
 	if (o?.project) {
 		for (let e of Object.values(o.project.data.schemas)) o.loaded(e) || await o.doc(e).catch(() => null);
@@ -2072,11 +3295,11 @@ async function at(e, t, n, r, i, a) {
 	let c = s.reduce((e, t) => e + t.links.length, 0);
 	if (c && await S(e.win, {
 		icon: "warning",
-		title: j("inspector.removeQ", { name: a.label }),
-		text: j("inspector.componentRemoveLinks", { n: c }),
+		title: A("inspector.removeQ", { name: a.label }),
+		text: A("inspector.componentRemoveLinks", { n: c }),
 		buttons: ["cancel", {
 			value: "ok",
-			label: j("inspector.removePort"),
+			label: A("inspector.removePort"),
 			danger: !0
 		}]
 	}) !== "ok") return;
@@ -2086,17 +3309,17 @@ async function at(e, t, n, r, i, a) {
 		let r = e.groupOf?.(t);
 		r?.expose.some((e) => e.block === t && e.side === l && e.port === a.name) && e.setExposed(r.id, t, l, a.name, !1);
 	}
-	t.removePort(r.id, i, a.name), B(e);
+	t.removePort(r.id, i, a.name), cn(e);
 }
 // src/logicstudio/windowEditor.js
-var V = 30, H = {
+var pn = 30, q = {
 	w: 160,
 	h: 120
-}, U = 4e3, ot = [
+}, J = 4e3, mn = [
 	"e",
 	"s",
 	"se"
-], st = [
+], hn = [
 	"",
 	"drop",
 	"play",
@@ -2116,7 +3339,7 @@ var V = 30, H = {
 	"home",
 	"window",
 	"link"
-], ct = class {
+], gn = class {
 	el;
 	doc;
 	name;
@@ -2137,7 +3360,7 @@ var V = 30, H = {
 			tabIndex: 0
 		}, this.#n), this.el = y("div", { class: "ls-editor ls-window" }, this.#t), t.on("change", () => {
 			this.render(), e.inspector.render(), e.renderStatus();
-		}), this.#h(), this.render(), this.#y();
+		}), this.#g(), this.render(), this.#x();
 	}
 	get selected() {
 		return this.#a;
@@ -2153,7 +3376,7 @@ var V = 30, H = {
 	}
 	statusText() {
 		let e = this.doc.components((e) => this.#e.componentDef(e)).length;
-		return j("status.window", {
+		return A("status.window", {
 			n: e,
 			max: this.#e.limits?.maxComponents ?? 200,
 			w: this.doc.data.size.w,
@@ -2173,36 +3396,36 @@ var V = 30, H = {
 		this.#o = null, this.#s && (this.#i = "design", this.#s = !1, this.#e.refreshBar()), this.render();
 	}
 	#d() {
-		return (this.#e.ws?.project?.data.texts ?? {})[A.lang] ?? {};
+		return (this.#e.ws?.project?.data.texts ?? {})[k.lang] ?? {};
 	}
 	render() {
 		let e = this.#e, t = this.doc.data, n = this.#i === "design" ? "design" : this.#o ? "live" : "preview";
 		this.#r?.destroy(), this.#l.splice(0).forEach((e) => URL.revokeObjectURL(e)), this.#r = new u({
 			window: t,
 			components: e.components ?? /* @__PURE__ */ new Map(),
-			lang: A.lang,
+			lang: k.lang,
 			texts: this.#d(),
 			host: this.#f(),
 			mode: n
-		}), n === "live" && this.#r.attach(this.#o, this.name), this.#r.on("action", ({ action: e }) => this.#p(e)), this.#n.style.width = `${t.size.w}px`, this.#n.style.height = `${t.size.h + V}px`;
+		}), n === "live" && this.#r.attach(this.#o, this.name), this.#r.on("action", ({ action: e }) => this.#p(e)), this.#n.style.width = `${t.size.w}px`, this.#n.style.height = `${t.size.h + pn}px`;
 		let r = [
 			t.state === "maximized" && y("span", {
 				class: "ls-wflag",
-				title: j("window.state")
-			}, b("max"), j("window.state.maximized")),
+				title: A("window.state")
+			}, b("max"), A("window.state.maximized")),
 			t.modal && y("span", {
 				class: "ls-wflag",
-				title: j("window.modalHint")
-			}, b("lock"), j("window.flag.modal")),
+				title: A("window.modalHint")
+			}, b("lock"), A("window.flag.modal")),
 			t.onTop && y("span", {
 				class: "ls-wflag",
-				title: j("window.onTop")
-			}, b("star"), j("window.flag.onTop"))
+				title: A("window.onTop")
+			}, b("star"), A("window.flag.onTop"))
 		].filter(Boolean);
-		this.#n.replaceChildren(y("div", { class: "ls-wtitle" }, b("window"), y("span", {}, t.title || this.name), ...r, y("span", { class: "sp" }), y("i"), y("i"), y("i")), y("div", { class: "ls-wbody" }, this.#r.el), ...ot.map((e) => y("div", {
+		this.#n.replaceChildren(y("div", { class: "ls-wtitle" }, b("window"), y("span", {}, t.title || this.name), ...r, y("span", { class: "sp" }), y("i"), y("i"), y("i")), y("div", { class: "ls-wbody" }, this.#r.el), ...mn.map((e) => y("div", {
 			class: `ls-wresize ${e}`,
 			dataset: { edge: e },
-			title: j("window.resize")
+			title: A("window.resize")
 		}))), this.#a && this.#r.elementOf(this.#a)?.classList.add("lui-sel");
 	}
 	#f() {
@@ -2217,7 +3440,7 @@ var V = 30, H = {
 				return this.#l.push(r), r;
 			},
 			pickFile: async ({ kind: t, exts: n }) => {
-				let r = await de(e.openWindow, {
+				let r = await pe(e.openWindow, {
 					kind: t,
 					exts: n
 				});
@@ -2236,19 +3459,19 @@ var V = 30, H = {
 		if (!n) return;
 		let r = await t.ws.doc(n), i = r.data, a = new h({
 			title: i.title || e.window,
-			subtitle: j("window.previewOf"),
+			subtitle: A("window.previewOf"),
 			icon: "window",
 			width: i.size.w,
-			height: i.size.h + V,
+			height: i.size.h + pn,
 			minWidth: Math.min(320, i.size.w),
-			minHeight: Math.min(200, i.size.h + V),
+			minHeight: Math.min(200, i.size.h + pn),
 			resizable: i.size.resizable !== !1,
 			modal: i.modal === !0,
 			onTop: i.onTop === !0
 		}), o = new u({
 			window: r.data,
 			components: t.components,
-			lang: A.lang,
+			lang: k.lang,
 			texts: this.#d(),
 			host: this.#f(),
 			mode: this.#o ? "live" : "preview"
@@ -2263,23 +3486,29 @@ var V = 30, H = {
 	#m(e) {
 		return !!this.#e.componentDef(e)?.container;
 	}
+	#h() {
+		let e = "root", t = Infinity;
+		if (this.#a) {
+			let n = this.doc.find(this.#a);
+			n && this.#m(n.node.type) && n.node.children ? e = n.node.id : n?.parent && (e = n.parent.id, t = n.index + 1);
+		}
+		return {
+			parent: e,
+			index: t
+		};
+	}
 	place(e, t = null) {
+		if (e?.template) return this.insertTemplate(e.template, t), null;
 		this.#i !== "design" && this.setMode("design");
 		let n = this.#e.limits?.maxComponents ?? 200;
 		if (this.doc.nodes().length > n) return S(this.#e.win, {
 			icon: "warning",
-			title: j("limit.components", { n })
+			title: A("limit.components", { n })
 		}), null;
-		let r = "root", i = Infinity;
-		if (t) ({parent: r, index: i} = t);
-		else if (this.#a) {
-			let e = this.doc.find(this.#a);
-			e && this.#m(e.node.type) && e.node.children ? r = e.node.id : e?.parent && (r = e.parent.id, i = e.index + 1);
-		}
-		let a = (e.type, {});
+		let { parent: r, index: i } = t ?? this.#h(), a = (e.type, {});
 		try {
 			let n = this.doc.add(e, r, i, a);
-			return t?.layout && this.doc.setLayout(n, t.layout), this.select(n), e.container || this.#x(n, e), n;
+			return t?.layout && this.doc.setLayout(n, t.layout), this.select(n), e.container || this.#C(n, e), n;
 		} catch (e) {
 			return S(this.#e.win, {
 				icon: "warning",
@@ -2287,11 +3516,11 @@ var V = 30, H = {
 			}), null;
 		}
 	}
-	#h() {
+	#g() {
 		let e = this.#t;
 		e.addEventListener("pointerdown", (e) => {
 			let t = e.button === 0 && e.target.closest?.(".ls-wresize")?.dataset.edge;
-			t && this.#g(e, t);
+			t && this.#_(e, t);
 		}, !0), e.addEventListener("click", (e) => {
 			if (this.#i !== "design" || e.target.closest(".ls-wresize")) return;
 			let t = e.target.closest(".lui-c");
@@ -2308,30 +3537,60 @@ var V = 30, H = {
 			if (i) {
 				let e = this.objectsOf(r);
 				e.length === 1 ? a.push({
-					label: j("menu.openObject"),
+					label: A("menu.openObject"),
 					icon: "blocks",
 					action: () => this.openObject(r)
 				}) : e.length && a.push({
-					label: j("menu.openObject"),
+					label: A("menu.openObject"),
 					icon: "blocks",
 					items: e.map((e) => ({
 						label: e.schema,
 						action: () => this.openObject(r, e.schema)
 					}))
+				}), a.push("-"), a.push({
+					label: A("clip.cut"),
+					icon: "cut",
+					shortcut: "Ctrl+X",
+					action: () => this.cut()
 				}), a.push({
-					label: j("menu.docs"),
+					label: A("clip.copy"),
+					icon: "copy",
+					shortcut: "Ctrl+C",
+					action: () => this.copy()
+				}), a.push({
+					label: A("clip.paste"),
+					icon: "paste",
+					shortcut: "Ctrl+V",
+					disabled: !this.canPaste,
+					action: () => this.paste()
+				}), a.push("-"), a.push({
+					label: A("tpl.saveAs"),
+					icon: "template",
+					action: () => this.saveComponentAsTemplate(r)
+				}), a.push({
+					label: A("menu.docs"),
 					icon: "help",
 					shortcut: "F1",
 					action: () => this.#e.showDoc(i.type)
 				}), a.push("-"), a.push({
-					label: j("window.remove"),
+					label: A("window.remove"),
 					icon: "trash",
 					danger: !0,
 					shortcut: "Canc",
 					action: () => this.remove(r)
 				});
 			} else a.push({
-				label: j("menu.docsWindow"),
+				label: A("clip.paste"),
+				icon: "paste",
+				shortcut: "Ctrl+V",
+				disabled: !this.canPaste,
+				action: () => this.paste()
+			}), a.push({
+				label: A("tpl.saveWindow"),
+				icon: "template",
+				action: () => this.saveAsTemplate()
+			}), a.push("-"), a.push({
+				label: A("menu.docsWindow"),
 				icon: "help",
 				shortcut: "F1",
 				action: () => this.#e.showDoc("ide/windows")
@@ -2339,34 +3598,40 @@ var V = 30, H = {
 			let o = (n ?? e).getBoundingClientRect();
 			C(t.clientX || o.left + 20, t.clientY || o.top + 20, a);
 		}), e.addEventListener("keydown", (e) => {
-			this.#i === "design" && this.#a && !/^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName) && ((e.key === "Delete" || e.key === "Backspace") && (e.preventDefault(), this.remove(this.#a)), e.key === "Escape" && this.select(null));
+			if (this.#i !== "design" || /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) return;
+			let t = (e.ctrlKey || e.metaKey) && !e.shiftKey && !e.altKey, n = e.key.toLowerCase(), r = (e) => e.catch((e) => S(this.#e.win, {
+				icon: "error",
+				title: A("tpl.useFailed"),
+				text: e.message
+			}));
+			t && n === "v" ? (e.preventDefault(), r(this.paste())) : this.#a && (t && n === "c" ? (e.preventDefault(), r(this.copy())) : t && n === "x" ? (e.preventDefault(), r(this.cut())) : e.key === "Delete" || e.key === "Backspace" ? (e.preventDefault(), this.remove(this.#a)) : e.key === "Escape" && this.select(null));
 		}), e.addEventListener("dragover", (e) => {
-			e.dataTransfer.types.includes("application/x-logicstudio-item") && this.#i === "design" && (e.preventDefault(), e.dataTransfer.dropEffect = "copy", this.#_(e.clientX, e.clientY, null));
+			e.dataTransfer.types.includes("application/x-logicstudio-item") && this.#i === "design" && (e.preventDefault(), e.dataTransfer.dropEffect = "copy", this.#v(e.clientX, e.clientY, null));
 		}), e.addEventListener("dragleave", (t) => {
-			e.contains(t.relatedTarget) || this.#v();
+			e.contains(t.relatedTarget) || this.#y();
 		}), e.addEventListener("drop", (e) => {
-			let t = e.dataTransfer.getData(N), n = t && this.#e.componentDef(t), r = this.#c;
-			this.#v(), n && r && (e.preventDefault(), this.place(n, r));
+			let t = e.dataTransfer.getData(St), n = t && this.#e.itemDef(t, "components"), r = this.#c;
+			this.#y(), n && r && (e.preventDefault(), this.place(n, r));
 		}), e.addEventListener("pointerdown", (e) => {
 			if (this.#i !== "design" || e.button !== 0) return;
 			let t = e.target.closest(".lui-c");
 			if (!t || t.dataset.id === "root") return;
 			let n = t.dataset.id, r = e.clientX, i = e.clientY, a = !1, o = (e) => {
-				!a && Math.hypot(e.clientX - r, e.clientY - i) < 5 || (a = !0, t.classList.add("lui-moving"), this.#_(e.clientX, e.clientY, n));
+				!a && Math.hypot(e.clientX - r, e.clientY - i) < 5 || (a = !0, t.classList.add("lui-moving"), this.#v(e.clientX, e.clientY, n));
 			}, s = () => {
 				removeEventListener("pointermove", o), removeEventListener("pointerup", s), t.classList.remove("lui-moving");
 				let e = this.#c;
-				this.#v(), a && e && (e.layout ? (e.parent === this.doc.find(n)?.parent?.id || this.doc.move(n, e.parent, e.index), this.doc.setLayout(n, e.layout)) : this.doc.move(n, e.parent, e.index), this.select(n));
+				this.#y(), a && e && (e.layout ? (e.parent === this.doc.find(n)?.parent?.id || this.doc.move(n, e.parent, e.index), this.doc.setLayout(n, e.layout)) : this.doc.move(n, e.parent, e.index), this.select(n));
 			};
 			addEventListener("pointermove", o), addEventListener("pointerup", s);
 		});
 	}
-	#g(e, t) {
+	#_(e, t) {
 		e.preventDefault(), e.stopPropagation();
 		let n = this.#n, r = n.getBoundingClientRect().width / n.offsetWidth || 1, { w: i, h: a } = this.doc.data.size, o = e.clientX, s = e.clientY, c = i, l = a, u = e.target.closest(".ls-wresize"), d = y("div", { class: "ls-wsize" }, `${i} × ${a}`);
 		n.append(d), n.classList.add("resizing"), u.classList.add("on");
-		let f = (e, t) => Math.max(t, Math.min(U, Math.round(e))), p = (e) => {
-			t.includes("e") && (c = f(i + (e.clientX - o) / r, H.w)), t.includes("s") && (l = f(a + (e.clientY - s) / r, H.h)), n.style.width = `${c}px`, n.style.height = `${l + V}px`, d.textContent = `${c} × ${l}`;
+		let f = (e, t) => Math.max(t, Math.min(J, Math.round(e))), p = (e) => {
+			t.includes("e") && (c = f(i + (e.clientX - o) / r, q.w)), t.includes("s") && (l = f(a + (e.clientY - s) / r, q.h)), n.style.width = `${c}px`, n.style.height = `${l + pn}px`, d.textContent = `${c} × ${l}`;
 		}, m = () => {
 			removeEventListener("pointermove", p), removeEventListener("pointerup", m), removeEventListener("pointercancel", m), d.remove(), n.classList.remove("resizing"), u.classList.remove("on"), (c !== i || l !== a) && this.doc.setSize({
 				w: c,
@@ -2375,8 +3640,8 @@ var V = 30, H = {
 		};
 		addEventListener("pointermove", p), addEventListener("pointerup", m), addEventListener("pointercancel", m);
 	}
-	#_(e, t, n) {
-		this.#v(!1);
+	#v(e, t, n) {
+		this.#y(!1);
 		let r = document.elementFromPoint(e, t)?.closest(".lui-c");
 		for (; r && n && (r.dataset.id === n || r.closest(`[data-id="${n}"]`));) r = r.parentElement?.closest(".lui-c");
 		let i = r;
@@ -2435,7 +3700,7 @@ var V = 30, H = {
 		});
 		this.#n.append(m), i.classList.add("lui-drop-in");
 	}
-	#v(e = !0) {
+	#y(e = !0) {
 		for (let e of this.#n.querySelectorAll(".lui-drop-line")) e.remove();
 		for (let e of this.#n.querySelectorAll(".lui-drop-in")) e.classList.remove("lui-drop-in");
 		e && (this.#c = null);
@@ -2443,7 +3708,7 @@ var V = 30, H = {
 	async remove(e) {
 		let t = this.doc.find(e);
 		if (!t) return;
-		await this.#y();
+		await this.#x();
 		let n = [], r = (e) => {
 			n.push(e.id), (e.children ?? []).forEach(r);
 		};
@@ -2451,14 +3716,14 @@ var V = 30, H = {
 		let i = n.flatMap((e) => this.objectsOf(e)), a = i.filter((e) => e.links);
 		if (a.length && (await S(this.#e.win, {
 			icon: "warning",
-			title: j("window.removeQ"),
-			text: j("window.removeLinked", { list: a.map((e) => j(e.links === 1 ? "window.linkedOne" : "window.linkedMany", {
+			title: A("window.removeQ"),
+			text: A("window.removeLinked", { list: a.map((e) => A(e.links === 1 ? "window.linkedOne" : "window.linkedMany", {
 				schema: e.schema,
 				n: e.links
 			})).join(", ") }),
 			buttons: ["cancel", {
 				value: "ok",
-				label: j("explorer.remove"),
+				label: A("explorer.remove"),
 				danger: !0
 			}]
 		}) !== "ok" || !this.doc.find(e))) return;
@@ -2467,7 +3732,107 @@ var V = 30, H = {
 		for (let [e, t] of o) e.removeBlocks(t);
 		this.doc.remove([e]), this.select(null);
 	}
-	async #y() {
+	async copy() {
+		let e = this.#a ? this.doc.extractNode(this.#a) : null;
+		if (!e || this.#i !== "design") return null;
+		let { tpl: t } = await qe(this.#e, e, { kind: "windowPart" });
+		return t.from = {
+			window: this.name,
+			project: this.#e.ws?.folder ?? null
+		}, K.set(t), this.#e.refreshBar(), t;
+	}
+	async cut() {
+		let e = this.#a;
+		await this.copy() && (this.doc.remove([e]), this.select(null));
+	}
+	get canPaste() {
+		return this.#i === "design" && K.kind === "windowPart";
+	}
+	async paste(e = null) {
+		this.canPaste && await this.#b(K.get(), e ?? this.#h());
+	}
+	async insertTemplate(e, t = null) {
+		this.#i !== "design" && this.setMode("design");
+		try {
+			let n = await F.read(e.id);
+			if (n.kind !== "window" && n.kind !== "windowPart") return;
+			await this.#b(n, t ?? this.#h());
+		} catch (e) {
+			S(this.#e.win, {
+				icon: "error",
+				title: A("tpl.useFailed"),
+				text: e.message
+			});
+		}
+	}
+	async #b(e, t) {
+		let n = this.#e, r = e.kind === "window" ? e.content?.root : e.content;
+		if (!r || typeof r != "object") return;
+		let i = 0, a = (e) => {
+			i++, (e.children ?? []).forEach(a);
+		};
+		a(r);
+		let o = n.limits?.maxComponents ?? 200;
+		if (this.doc.nodes().length + i > o + 1) {
+			S(n.win, {
+				icon: "warning",
+				title: A("limit.components", { n: o })
+			});
+			return;
+		}
+		if (!d.parse({
+			format: this.doc.data.format,
+			root: {
+				id: "root",
+				type: "ui.column",
+				children: [r]
+			}
+		}).data.root.children?.length) return;
+		let s = await tt(n, r, e, { windowName: this.name }), c = this.doc.find(t.parent)?.node;
+		if (c?.type === "ui.free") {
+			if (t.layout) r.layout = {
+				...r.layout ?? {},
+				...t.layout
+			};
+			else {
+				let e = {
+					x: r.layout?.x ?? 20,
+					y: r.layout?.y ?? 20
+				};
+				for (; (c.children ?? []).some((t) => Math.abs((t.layout?.x ?? 0) - e.x) < 8 && Math.abs((t.layout?.y ?? 0) - e.y) < 8);) e.x += 20, e.y += 20;
+				r.layout = {
+					...r.layout ?? {},
+					...e
+				};
+			}
+		}
+		try {
+			let e = this.doc.insertNode(r, t.parent, t.index);
+			e && this.select(e);
+		} catch (e) {
+			S(n.win, {
+				icon: "warning",
+				title: e.message
+			});
+			return;
+		}
+		it(s);
+	}
+	saveAsTemplate() {
+		R(this.#e, {
+			kind: "window",
+			doc: this.doc,
+			name: this.name
+		});
+	}
+	saveComponentAsTemplate(e = this.#a) {
+		e && R(this.#e, {
+			kind: "windowPart",
+			doc: this.doc,
+			id: e
+		});
+	}
+	async #x() {
 		let e = this.#e.ws;
 		if (!e?.project) return;
 		let t = Object.values(e.project.data.schemas).filter((t) => !e.loaded(t));
@@ -2499,7 +3864,7 @@ var V = 30, H = {
 		let i = this.#e.current?.view;
 		i?.canvas.select([r.block]), i?.canvas.fit([r.block]);
 	}
-	async #b(e, t, { show: n = !0 } = {}) {
+	async #S(e, t, { show: n = !0 } = {}) {
 		let r = this.#e.ws, i = r.project.data.schemas[t], a = (this.#e.catalog?.packages ?? []).flatMap((e) => e.blocks).find((e) => e.role === "component");
 		if (!i || !a) return;
 		let o = await r.doc(i);
@@ -2521,66 +3886,66 @@ var V = 30, H = {
 		});
 		(s?.props?.label || s?.props?.text) && o.setLabel(u, String(s.props.label || s.props.text).slice(0, 80)), n ? await this.openObject(e, t) : (this.#e.inspector.render(), this.#e.refreshBar());
 	}
-	async #x(e, t) {
+	async #C(e, t) {
 		let n = this.#e, r = n.ws, i = (n.catalog?.packages ?? []).some((e) => e.blocks.some((e) => e.role === "component"));
 		if (!r?.project || !i) return;
 		let a = Object.keys(r.project.data.schemas), o = "/new", s = await S(n.win, {
 			icon: "blocks",
-			title: j("window.askTitle", { name: n.label(t) }),
-			text: j("window.askText"),
+			title: A("window.askTitle", { name: n.label(t) }),
+			text: A("window.askText"),
 			fields: [{
 				name: "schema",
 				type: "select",
-				label: j("window.inSchema"),
+				label: A("window.inSchema"),
 				value: a.includes(this.#u) ? this.#u : a[0] ?? o,
 				options: [...a, {
 					value: o,
-					label: j("window.newSchema")
+					label: A("window.newSchema")
 				}]
 			}],
 			buttons: [{
 				value: "cancel",
-				label: j("window.later")
+				label: A("window.later")
 			}, {
 				value: "ok",
-				label: j("window.makeObject"),
+				label: A("window.makeObject"),
 				primary: !0
 			}]
 		});
 		if (s?.button !== "ok" || !this.doc.find(e)) return;
 		let c = s.values.schema;
-		if (!(c === o && (c = await this.#S(), !c))) {
+		if (!(c === o && (c = await this.#w(), !c))) {
 			this.#u = c;
 			try {
-				await this.#b(e, c, { show: !1 });
+				await this.#S(e, c, { show: !1 });
 			} catch (e) {
 				S(n.win, {
 					icon: "error",
-					title: j("explorer.failed"),
+					title: A("explorer.failed"),
 					text: e.message
 				});
 			}
 		}
 	}
-	async #S() {
+	async #w() {
 		let e = this.#e, t = e.ws, n = t.groups.find((e) => e.key === "schemas")?.folder, r = await S(e.win, {
 			icon: "blocks",
-			title: j("explorer.new.schemas"),
+			title: A("explorer.new.schemas"),
 			fields: [{
 				name: "name",
-				label: j("explorer.name"),
+				label: A("explorer.name"),
 				value: this.name,
 				required: !0,
 				maxLength: 60,
 				pattern: /^[^/\\:*?"<>|]+$/,
-				invalid: j("explorer.badName")
+				invalid: A("explorer.badName")
 			}],
 			buttons: ["cancel", {
 				value: "ok",
-				label: j("common.create"),
+				label: A("common.create"),
 				primary: !0
 			}],
-			validate: (e) => String(e.name).trim() in t.project.data.schemas ? j("ws.nameTaken", { name: String(e.name).trim() }) : !0
+			validate: (e) => String(e.name).trim() in t.project.data.schemas ? A("ws.nameTaken", { name: String(e.name).trim() }) : !0
 		});
 		if (r?.button !== "ok" || !n) return null;
 		try {
@@ -2589,7 +3954,7 @@ var V = 30, H = {
 		} catch (t) {
 			return S(e.win, {
 				icon: "error",
-				title: j("explorer.failed"),
+				title: A("explorer.failed"),
 				text: t.message
 			}), null;
 		}
@@ -2599,70 +3964,70 @@ var V = 30, H = {
 		if (!this.#a) {
 			let e = this.doc.data;
 			return [
-				t(j("window.window")),
-				n(j("window.title"), O({
+				t(A("window.window")),
+				n(A("window.title"), D({
 					value: e.title,
 					maxLength: 120,
 					onChange: (e) => this.doc.setTitle(e)
 				})),
-				n(j("window.width"), O({
+				n(A("window.width"), D({
 					type: "number",
 					value: e.size.w,
-					min: H.w,
-					max: U,
-					onChange: (e) => this.doc.setSize({ w: Math.min(U, Math.max(H.w, Number(e) || 480)) })
+					min: q.w,
+					max: J,
+					onChange: (e) => this.doc.setSize({ w: Math.min(J, Math.max(q.w, Number(e) || 480)) })
 				})),
-				n(j("window.height"), O({
+				n(A("window.height"), D({
 					type: "number",
 					value: e.size.h,
-					min: H.h,
-					max: U,
-					onChange: (e) => this.doc.setSize({ h: Math.min(U, Math.max(H.h, Number(e) || 360)) })
+					min: q.h,
+					max: J,
+					onChange: (e) => this.doc.setSize({ h: Math.min(J, Math.max(q.h, Number(e) || 360)) })
 				})),
-				y("p", { class: "ls-hint" }, j("window.resizeHint")),
+				y("p", { class: "ls-hint" }, A("window.resizeHint")),
 				y("div", { class: "ls-field" }, _({
 					value: e.size.resizable !== !1,
-					label: j("window.resizable"),
+					label: A("window.resizable"),
 					onChange: (e) => this.doc.setSize({ resizable: e })
 				})),
-				t(j("window.opening")),
-				n(j("window.state"), T({
+				t(A("window.opening")),
+				n(A("window.state"), T({
 					value: e.state ?? "normal",
 					options: ["normal", "maximized"].map((e) => ({
 						value: e,
-						label: j(`window.state.${e}`)
+						label: A(`window.state.${e}`)
 					})),
 					onChange: (e) => this.doc.setOptions({ state: e })
 				})),
 				y("div", { class: "ls-field" }, _({
 					value: e.modal === !0,
-					label: j("window.modal"),
+					label: A("window.modal"),
 					onChange: (e) => this.doc.setOptions({ modal: e })
 				})),
-				y("p", { class: "ls-hint" }, j("window.modalHint")),
+				y("p", { class: "ls-hint" }, A("window.modalHint")),
 				y("div", { class: "ls-field" }, _({
 					value: e.onTop === !0,
-					label: j("window.onTop"),
+					label: A("window.onTop"),
 					onChange: (e) => this.doc.setOptions({ onTop: e })
 				})),
-				t(j("window.opens")),
-				y("p", { class: "ls-hint" }, this.#C()),
-				y("p", { class: "ls-hint" }, j("window.hint"))
+				t(A("window.opens")),
+				y("p", { class: "ls-hint" }, this.#T()),
+				y("p", { class: "ls-hint" }, A("window.hint"))
 			];
 		}
 		let r = this.doc.find(this.#a);
 		if (!r) return [];
 		let i = r.node, a = e.componentDef(i.type);
-		if (!a) return [y("p", { class: "ls-insp-note warn" }, j("window.missing", { type: i.type }))];
+		if (!a) return [y("p", { class: "ls-insp-note warn" }, A("window.missing", { type: i.type }))];
 		let o = [y("div", { class: "ls-insp-h cat-ui" }, b(a.icon ?? "window"), y("b", {}, e.label(a)), y("span", {
 			class: "ls-hint mono",
 			style: "margin-left:auto"
-		}, i.id), Xe(e, a.type))];
-		(a.props ?? []).length && o.push(t(j("inspector.settings")));
-		for (let e of a.props ?? []) o.push(this.#w(i, e));
+		}, i.id), $t(e, a.type))];
+		(a.props ?? []).length && o.push(t(A("inspector.settings")));
+		for (let e of a.props ?? []) o.push(this.#E(i, e));
 		if (!a.container) {
 			let r = w(i, a, {
-				lang: A.lang,
+				lang: k.lang,
 				component: {
 					def: a,
 					added: i.added ?? {
@@ -2671,53 +4036,53 @@ var V = 30, H = {
 					}
 				}
 			});
-			o.push(t(j("inspector.ports")));
-			let s = (t, n) => y("tr", {}, y("td", { class: "nm" }, y("i", { class: `ls-dotc t-${n.type}` }), n.added ? rt(e, this.doc, i, a, t, n) : n.label), y("td", { class: "ty" }, `${t === "inputs" ? "←" : "→"} ${j(`type.${n.type}`)}`), y("td", { class: "acts" }, n.added ? it(e, this.doc, this.name, i, t, n) : null));
-			o.push(y("table", { class: "ls-ports" }, ...r.inputs.map((e) => s("inputs", e)), ...r.outputs.filter((e) => !e.error).map((e) => s("outputs", e)))), o.push(...nt(e, this.doc, i, a)), o.push(y("p", { class: "ls-hint" }, j("window.portsHint"))), o.push(t(j("window.object")));
+			o.push(t(A("inspector.ports")));
+			let s = (t, n) => y("tr", {}, y("td", { class: "nm" }, y("i", { class: `ls-dotc t-${n.type}` }), n.added ? un(e, this.doc, i, a, t, n) : n.label), y("td", { class: "ty" }, `${t === "inputs" ? "←" : "→"} ${A(`type.${n.type}`)}`), y("td", { class: "acts" }, n.added ? dn(e, this.doc, this.name, i, t, n) : null));
+			o.push(y("table", { class: "ls-ports" }, ...r.inputs.map((e) => s("inputs", e)), ...r.outputs.filter((e) => !e.error).map((e) => s("outputs", e)))), o.push(...ln(e, this.doc, i, a)), o.push(y("p", { class: "ls-hint" }, A("window.portsHint"))), o.push(t(A("window.object")));
 			let c = this.objectsOf(i.id), l = e.ws;
 			for (let e of c) o.push(y("div", { class: "ls-port-line" }, b("blocks"), y("span", {}, `${e.schema} › ${e.block}`), y("button", {
 				type: "button",
 				class: "ls-obj-open",
-				title: j("window.openObject"),
-				"aria-label": j("window.openObject"),
+				title: A("window.openObject"),
+				"aria-label": A("window.openObject"),
 				onclick: () => this.openObject(i.id, e.schema)
 			}, b("open"))));
 			if (l?.project) {
 				let e = Object.keys(l.project.data.schemas).filter((e) => !c.some((t) => t.schema === e));
-				if (c.length || o.push(y("p", { class: "ls-hint" }, j("window.noObject"))), e.length) {
+				if (c.length || o.push(y("p", { class: "ls-hint" }, A("window.noObject"))), e.length) {
 					let t = e.includes(this.#u) ? this.#u : e[0];
-					o.push(n(j(c.length ? "window.inOtherSchema" : "window.inSchema"), T({
+					o.push(n(A(c.length ? "window.inOtherSchema" : "window.inSchema"), T({
 						value: t,
 						options: e,
 						onChange: (e) => {
 							t = e;
 						}
 					}))), o.push(y("div", { class: "ls-insp-acts" }, g({
-						label: j(c.length ? "window.makeObjectToo" : "window.makeObject"),
+						label: A(c.length ? "window.makeObjectToo" : "window.makeObject"),
 						icon: b("plus"),
 						primary: !c.length,
 						onClick: () => {
-							this.#u = t, this.#b(i.id, t);
+							this.#u = t, this.#S(i.id, t);
 						}
 					})));
 				}
 			}
 		}
 		return o.push(y("div", { class: "ls-insp-acts" }, g({
-			label: j("window.remove"),
+			label: A("window.remove"),
 			icon: b("trash"),
 			danger: !0,
 			onClick: () => this.remove(i.id)
 		}))), o;
 	}
-	#C() {
+	#T() {
 		let e = this.#e.ws?.project?.data;
 		if (!e) return "";
-		if (e.main === this.name) return j("entry.main");
+		if (e.main === this.name) return A("entry.main");
 		let t = e.entrypoints?.[this.name];
-		return j(t ? `entry.${t.kind}` : "entry.none");
+		return A(t ? `entry.${t.kind}` : "entry.none");
 	}
-	#w(e, t) {
+	#E(e, t) {
 		let n = this.#e, r = e.props?.[t.key] ?? t.default, i = (n) => this.doc.setProp(e.id, t.key, n), a = n.label(t), o = (e) => y("label", { class: "ls-field" }, y("span", {}, a), e);
 		switch (t.type) {
 			case "checkbox": return y("div", { class: "ls-field" }, _({
@@ -2725,7 +4090,7 @@ var V = 30, H = {
 				label: a,
 				onChange: i
 			}));
-			case "number": return o(O({
+			case "number": return o(D({
 				type: "number",
 				value: r ?? "",
 				min: t.min,
@@ -2740,21 +4105,21 @@ var V = 30, H = {
 					label: n.label(e)
 				} : {
 					value: e,
-					label: lt(t.key, e)
+					label: _n(t.key, e)
 				}),
 				onChange: i
 			}));
-			case "textarea": return o(Qe({
+			case "textarea": return o(rn({
 				value: r ?? "",
 				onChange: i
 			}));
-			case "color": return o($e({
+			case "color": return o(an({
 				value: r ?? "",
 				onChange: i
 			}));
 			case "icon": return o(T({
 				value: r ?? "",
-				options: st.map((e) => ({
+				options: hn.map((e) => ({
 					value: e,
 					label: e || "—"
 				})),
@@ -2763,7 +4128,7 @@ var V = 30, H = {
 			case "console": {
 				let e = n.ws?.project?.data.consoles.list ?? [{
 					id: "main",
-					name: j("console.main")
+					name: A("console.main")
 				}];
 				return o(T({
 					value: r ?? "main",
@@ -2775,7 +4140,7 @@ var V = 30, H = {
 				}));
 			}
 			case "resource": {
-				let e = this.#T();
+				let e = this.#D();
 				return o(T({
 					value: r ?? "",
 					options: [{
@@ -2798,7 +4163,7 @@ var V = 30, H = {
 						"close"
 					].map((e) => ({
 						value: e,
-						label: j(`action.${e}`)
+						label: A(`action.${e}`)
 					})),
 					onChange: (e) => i(e === "open" ? {
 						kind: e,
@@ -2811,28 +4176,28 @@ var V = 30, H = {
 						...e,
 						window: t
 					})
-				}) : null, y("small", { class: "ls-hint" }, j("action.hint")));
+				}) : null, y("small", { class: "ls-hint" }, A("action.hint")));
 			}
-			default: return o(O({
+			default: return o(D({
 				value: r ?? "",
 				maxLength: 2e3,
 				onChange: i
 			}));
 		}
 	}
-	#T() {
+	#D() {
 		let e = this.#e.ws, t = e?.groups.find((e) => e.key === "resources")?.folder, n = [], r = (t) => {
 			for (let i of v.children(t)) i.type === "folder" ? r(i.id) : n.push(e.relative(i.id));
 		};
 		return t && r(t), n;
 	}
 };
-function lt(e, t) {
-	let n = `opt.${e}.${t}`, r = j(n);
+function _n(e, t) {
+	let n = `opt.${e}.${t}`, r = A(n);
 	return r === n ? String(t) : r;
 }
 // src/logicstudio/projectMap.js
-var ut = class extends l {
+var vn = class extends l {
 	constructor(e) {
 		super({
 			format: r.schema,
@@ -2867,13 +4232,22 @@ var ut = class extends l {
 	duplicate() {
 		return [];
 	}
+	duplicateGroups() {
+		return [];
+	}
+	insert() {
+		return {
+			blocks: [],
+			groups: []
+		};
+	}
 	setView(e) {
 		this.map.view = e;
 	}
 	addBlock() {
 		return null;
 	}
-}, dt = class {
+}, yn = class {
 	el;
 	canvas;
 	view = null;
@@ -2882,12 +4256,13 @@ var ut = class extends l {
 	#n = [];
 	#r = /* @__PURE__ */ new Map();
 	constructor(e) {
-		this.#e = e, this.#t = new ut(this), this.canvas = new a({
+		this.#e = e, this.#t = new vn(this), this.canvas = new a({
 			schema: this.#t,
 			catalog: { packages: [] },
-			lang: A.lang,
-			labels: { error: j("port.error") },
-			...e.linkDisplay
+			lang: k.lang,
+			labels: { error: A("port.error") },
+			...e.linkDisplay,
+			clipboard: !1
 		}), this.el = y("div", { class: "ls-editor ls-map" }, this.canvas.el), this.canvas.on("select", () => {
 			this.selectedElement() && e.reveal("right"), e.inspector.render(), e.refreshBar();
 		}), this.canvas.on("open", ({ id: t }) => {
@@ -2981,10 +4356,10 @@ var ut = class extends l {
 				v: 1,
 				x: f,
 				y: p,
-				config: { info: u.size ? j("map.objectsIn", {
+				config: { info: u.size ? A("map.objectsIn", {
 					list: [...u].join(", "),
 					n: m
-				}) : j("map.noObjects", { n: m }) },
+				}) : A("map.noObjects", { n: m }) },
 				ports: {}
 			});
 		}
@@ -3015,7 +4390,7 @@ var ut = class extends l {
 		this.canvas.destroy();
 	}
 	statusText() {
-		return j("status.map", {
+		return A("status.map", {
 			schemas: Object.keys(this.project.data.schemas).length,
 			windows: Object.keys(this.project.data.windows).length,
 			links: this.project.data.links.length
@@ -3036,20 +4411,20 @@ var ut = class extends l {
 		if (t.length === 1) {
 			let r = this.#i(t[0]), i = t[0].startsWith("s__") ? "schemas" : "windows";
 			return n.push(y("div", { class: "ls-insp-h" }, b(i === "schemas" ? "blocks" : "window"), y("b", {}, r))), n.push(y("p", { class: "ls-hint" }, e[i][r])), n.push(y("div", { class: "ls-insp-acts" }, g({
-				label: j("explorer.open"),
+				label: A("explorer.open"),
 				icon: b("open"),
 				onClick: () => this.#e.openElement(i, e[i][r])
 			}))), n;
 		}
-		n.push(y("h5", { class: "ls-sec" }, j("map.project"))), n.push(y("div", { class: "ls-field ro" }, y("span", {}, j("inspector.name")), y("b", {}, e.name))), n.push(y("div", { class: "ls-field ro" }, y("span", {}, j("map.main")), y("b", {}, e.main ?? "—"))), n.push(y("h5", { class: "ls-sec" }, j("map.links"))), e.links.length || n.push(y("p", { class: "ls-hint" }, j("map.noLinks")));
+		n.push(y("h5", { class: "ls-sec" }, A("map.project"))), n.push(y("div", { class: "ls-field ro" }, y("span", {}, A("inspector.name")), y("b", {}, e.name))), n.push(y("div", { class: "ls-field ro" }, y("span", {}, A("map.main")), y("b", {}, e.main ?? "—"))), n.push(y("h5", { class: "ls-sec" }, A("map.links"))), e.links.length || n.push(y("p", { class: "ls-hint" }, A("map.noLinks")));
 		for (let t of e.links) n.push(y("div", { class: "ls-port-line" }, y("span", {}, `${t.from.replace(":", " › ")}  →  ${t.to.replace(":", " › ")}`), y("button", {
 			type: "button",
 			class: "ls-link-btn danger",
 			onclick: () => this.project.unlink(t.from, t.to)
-		}, j("inspector.unlink"))));
-		return n.push(y("p", { class: "ls-hint" }, j("map.hint"))), n;
+		}, A("inspector.unlink"))));
+		return n.push(y("p", { class: "ls-hint" }, A("map.hint"))), n;
 	}
-}, ft = class {
+}, bn = class {
 	el;
 	#e;
 	constructor(e) {
@@ -3062,25 +4437,25 @@ var ut = class extends l {
 			this.el.replaceChildren(y("div", { class: "ls-insp-tabs" }, y("button", {
 				type: "button",
 				class: "ls-fold",
-				title: j("side.expand"),
+				title: A("side.expand"),
 				"aria-expanded": "false",
 				onclick: t
 			}, b("arrowLeft"))), y("div", { class: "ls-vtabs" }, y("button", {
 				type: "button",
 				class: "ls-vtab on",
-				title: j("inspector.title"),
+				title: A("inspector.title"),
 				onclick: t
-			}, y("span", {}, j("inspector.title")))));
+			}, y("span", {}, A("inspector.title")))));
 			return;
 		}
-		let n = y("div", { class: "ls-insp-tabs" }, y("span", { class: "on" }, j("inspector.title")), y("i", { class: "sp" }), y("button", {
+		let n = y("div", { class: "ls-insp-tabs" }, y("span", { class: "on" }, A("inspector.title")), y("i", { class: "sp" }), y("button", {
 			type: "button",
 			class: "ls-fold",
-			title: j("side.collapse"),
+			title: A("side.collapse"),
 			"aria-expanded": "true",
 			onclick: () => e.setCollapsed("right", !0)
 		}, b("arrowRight"))), r;
-		r = t?.kind === "schema" ? this.#t(t.view) : t?.kind === "window" || t?.kind === "map" ? t.view.inspector?.() ?? [] : [y("p", { class: "ls-empty" }, j("inspector.nothing"))], this.el.replaceChildren(n, y("div", { class: "ls-insp-body" }, ...[r].flat()));
+		r = t?.kind === "schema" ? this.#t(t.view) : t?.kind === "window" || t?.kind === "map" ? t.view.inspector?.() ?? [] : [y("p", { class: "ls-empty" }, A("inspector.nothing"))], this.el.replaceChildren(n, y("div", { class: "ls-insp-body" }, ...[r].flat()));
 	}
 	#t(e) {
 		let { blocks: t, links: n, groups: r = [] } = e.selection, i = e.doc;
@@ -3088,69 +4463,69 @@ var ut = class extends l {
 		if (t.length === 1 && !r.length) return this.#a(e, i.block(t[0]));
 		if (t.length || r.length) {
 			let n = t.filter((e) => !i.groupOf(e)).length;
-			return [y("p", { class: "ls-insp-note" }, r.length ? j("group.manySel", {
+			return [y("p", { class: "ls-insp-note" }, r.length ? A("group.manySel", {
 				blocks: t.length,
 				groups: r.length
-			}) : j("inspector.many", { n: t.length })), y("div", { class: "ls-insp-acts col" }, n && !e.canvas.readOnly ? g({
-				label: j("group.make"),
+			}) : A("inspector.many", { n: t.length })), y("div", { class: "ls-insp-acts col" }, n && !e.canvas.readOnly ? g({
+				label: A("group.make"),
 				icon: b("group"),
 				primary: !0,
 				onClick: () => e.canvas.groupSelection()
 			}) : null, g({
-				label: j("menu.removeBlocks", { n: t.length + r.length }),
+				label: A("menu.removeBlocks", { n: t.length + r.length }),
 				danger: !0,
 				icon: "trash",
 				onClick: () => e.canvas.removeSelection()
 			}))];
 		}
-		if (n.length) return [y("p", { class: "ls-insp-note" }, j("inspector.links", { n: n.length })), y("div", { class: "ls-insp-acts" }, g({
-			label: j("menu.removeLink"),
+		if (n.length) return [y("p", { class: "ls-insp-note" }, A("inspector.links", { n: n.length })), y("div", { class: "ls-insp-acts" }, g({
+			label: A("menu.removeLink"),
 			danger: !0,
 			icon: b("trash"),
 			onClick: () => e.canvas.removeSelection()
 		}))];
-		let a = i.schemaPorts((e) => this.#e.blockDef(e)), o = [this.#b(j("inspector.schema"))];
-		o.push(this.#x(j("inspector.name"), y("span", { class: "ls-ro" }, e.name))), o.push(this.#x(j("inspector.blocks"), y("span", { class: "ls-ro" }, String(i.data.blocks.length)))), o.push(this.#b(j("inspector.schemaPorts"))), !a.inputs.length && !a.outputs.length && o.push(y("p", { class: "ls-hint" }, j("inspector.noSchemaPorts")));
-		for (let e of a.inputs) o.push(y("div", { class: "ls-port-line" }, b("portIn"), y("span", {}, e.name), y("em", {}, j(`type.${e.type}`))));
-		for (let e of a.outputs) o.push(y("div", { class: "ls-port-line" }, b("portOut"), y("span", {}, e.name), y("em", {}, j(`type.${e.type}`))));
-		return o.push(y("p", { class: "ls-hint" }, j("inspector.schemaHint"))), o;
+		let a = i.schemaPorts((e) => this.#e.blockDef(e)), o = [this.#b(A("inspector.schema"))];
+		o.push(this.#x(A("inspector.name"), y("span", { class: "ls-ro" }, e.name))), o.push(this.#x(A("inspector.blocks"), y("span", { class: "ls-ro" }, String(i.data.blocks.length)))), o.push(this.#b(A("inspector.schemaPorts"))), !a.inputs.length && !a.outputs.length && o.push(y("p", { class: "ls-hint" }, A("inspector.noSchemaPorts")));
+		for (let e of a.inputs) o.push(y("div", { class: "ls-port-line" }, b("portIn"), y("span", {}, e.name), y("em", {}, A(`type.${e.type}`))));
+		for (let e of a.outputs) o.push(y("div", { class: "ls-port-line" }, b("portOut"), y("span", {}, e.name), y("em", {}, A(`type.${e.type}`))));
+		return o.push(y("p", { class: "ls-hint" }, A("inspector.schemaHint"))), o;
 	}
 	#n(e, t) {
 		if (!t) return [];
 		let n = this.#e, r = e.doc, i = e.canvas.readOnly, a = [];
-		a.push(y("div", { class: "ls-insp-h cat-group" }, b("group"), y("b", {}, t.name), Xe(n, "ide/groups"))), a.push(this.#x(j("inspector.name"), O({
+		a.push(y("div", { class: "ls-insp-h cat-group" }, b("group"), y("b", {}, t.name), $t(n, "ide/groups"))), a.push(this.#x(A("inspector.name"), D({
 			value: t.name,
 			maxLength: 80,
 			disabled: i,
 			onChange: (e) => r.setGroup(t.id, { name: e })
 		}))), a.push(y("div", { class: "ls-field" }, _({
 			value: t.collapsed,
-			label: j("group.collapsedField"),
+			label: A("group.collapsedField"),
 			disabled: i,
 			onChange: (e) => r.setGroup(t.id, { collapsed: e })
 		}))), a.push(y("div", { class: "ls-field" }, _({
 			value: t.thread,
-			label: j("group.threadField"),
+			label: A("group.threadField"),
 			disabled: i,
 			onChange: (e) => r.setGroup(t.id, { thread: e })
-		}))), a.push(y("p", { class: "ls-hint" }, j("group.threadHint"))), t.thread && t.blocks.some((e) => [
+		}))), a.push(y("p", { class: "ls-hint" }, A("group.threadHint"))), t.thread && t.blocks.some((e) => [
 			"schemaIn",
 			"schemaOut",
 			"component"
-		].includes(n.blockDef(r.block(e)?.type)?.role)) && a.push(y("p", { class: "ls-insp-note warn" }, j("group.threadNo"))), a.push(this.#b(j("group.run")));
+		].includes(n.blockDef(r.block(e)?.type)?.role)) && a.push(y("p", { class: "ls-insp-note warn" }, A("group.threadNo"))), a.push(this.#b(A("group.run")));
 		let o = r.data.links.filter((e) => e.to[0] === t.id), s = r.data.links.filter((e) => e.from[0] === t.id);
-		if (a.push(y("p", { class: `ls-insp-note${o.length ? "" : " warn"}` }, o.length ? j("group.runOn", { n: o.length }) : j("group.runOff"))), a.push(y("p", { class: "ls-hint" }, j("group.runInside", { n: s.length }))), a.push(this.#b(j("group.exposed"))), !t.expose.length) a.push(y("p", { class: "ls-hint" }, j("group.noExposed")));
+		if (a.push(y("p", { class: `ls-insp-note${o.length ? "" : " warn"}` }, o.length ? A("group.runOn", { n: o.length }) : A("group.runOff"))), a.push(y("p", { class: "ls-hint" }, A("group.runInside", { n: s.length }))), a.push(this.#b(A("group.exposed"))), !t.expose.length) a.push(y("p", { class: "ls-hint" }, A("group.noExposed")));
 		else {
 			let o = [];
 			t.expose.forEach((a, s) => {
 				let c = r.block(a.block), l = c && n.blockDef(c.type), u = l?.role === "component" ? e.componentOf(c) : null, d = l && w(c, l, {
-					lang: A.lang,
+					lang: k.lang,
 					component: u,
-					errorLabel: j("port.error")
+					errorLabel: A("port.error")
 				})[a.side === "in" ? "inputs" : "outputs"].find((e) => e.name === a.port);
 				if (!d) return;
 				let f = `${c.label || n.label(l)} › ${d.label}`;
-				o.push(y("tr", {}, y("td", { class: "vis" }, y("span", { title: j(a.side === "in" ? "inspector.inputs" : "inspector.outputs") }, b(a.side === "in" ? "portIn" : "portOut"))), y("td", { class: "nm" }, y("i", { class: `ls-dotc t-${d.type}` }), O({
+				o.push(y("tr", {}, y("td", { class: "vis" }, y("span", { title: A(a.side === "in" ? "inspector.inputs" : "inspector.outputs") }, b(a.side === "in" ? "portIn" : "portOut"))), y("td", { class: "nm" }, y("i", { class: `ls-dotc t-${d.type}` }), D({
 					value: a.name ?? "",
 					placeholder: d.label,
 					maxLength: 60,
@@ -3160,13 +4535,13 @@ var ut = class extends l {
 				})), y("td", { class: "acts" }, y("span", { class: "ls-port-acts" }, y("button", {
 					type: "button",
 					class: "ls-icon-btn",
-					title: j("inspector.up"),
+					title: A("inspector.up"),
 					disabled: i || s === 0,
 					onclick: () => r.moveExposed(t.id, s, s - 1)
 				}, b("arrowUp")), y("button", {
 					type: "button",
 					class: "ls-icon-btn",
-					title: j("inspector.down"),
+					title: A("inspector.down"),
 					disabled: i || s === t.expose.length - 1,
 					onclick: () => r.moveExposed(t.id, s, s + 1)
 				}, b("arrowDown")), y("button", {
@@ -3174,16 +4549,16 @@ var ut = class extends l {
 					class: "ls-link-btn danger",
 					disabled: i,
 					onclick: () => this.#r(e, t, a, d.label)
-				}, j("inspector.removePort")))))), o.push(y("tr", { class: "opts" }, y("td", { colspan: 3 }, y("span", { class: "ls-hint" }, f))));
+				}, A("inspector.removePort")))))), o.push(y("tr", { class: "opts" }, y("td", { colspan: 3 }, y("span", { class: "ls-hint" }, f))));
 			}), a.push(y("table", { class: "ls-ports" }, ...o));
 		}
-		return a.push(y("p", { class: "ls-hint" }, j("group.exposeHint"))), a.push(this.#b(j("inspector.blocks"))), a.push(y("p", { class: "ls-hint" }, j("group.blocks", { n: t.blocks.length }))), a.push(y("div", { class: "ls-insp-acts col" }, g({
-			label: j("group.ungroup"),
+		return a.push(y("p", { class: "ls-hint" }, A("group.exposeHint"))), a.push(this.#b(A("inspector.blocks"))), a.push(y("p", { class: "ls-hint" }, A("group.blocks", { n: t.blocks.length }))), a.push(y("div", { class: "ls-insp-acts col" }, g({
+			label: A("group.ungroup"),
 			icon: b("group"),
 			disabled: i,
 			onClick: () => e.canvas.ungroupSelection()
 		}), g({
-			label: j("group.remove"),
+			label: A("group.remove"),
 			icon: b("trash"),
 			danger: !0,
 			disabled: i,
@@ -3194,11 +4569,11 @@ var ut = class extends l {
 		let i = e.doc, a = (e) => t.blocks.includes(e) || e === t.id, o = i.data.links.filter((e) => n.side === "out" ? e.from[0] === n.block && e.from[1] === n.port && !a(e.to[0]) : e.to[0] === n.block && e.to[1] === n.port && !a(e.from[0]));
 		o.length && await S(this.#e.win, {
 			icon: "warning",
-			title: j("group.unexposeQ", { name: r }),
-			text: j("inspector.removeLinks", { n: o.length }),
+			title: A("group.unexposeQ", { name: r }),
+			text: A("inspector.removeLinks", { n: o.length }),
 			buttons: ["cancel", {
 				value: "ok",
-				label: j("group.unexpose"),
+				label: A("group.unexpose"),
 				danger: !0
 			}]
 		}) !== "ok" || i.setExposed(t.id, n.block, n.side, n.port, !1);
@@ -3206,7 +4581,7 @@ var ut = class extends l {
 	#i(e, t, n, r) {
 		let i = e.doc.groupOf(t.id);
 		if (!i) return null;
-		let a = n === "inputs" ? "in" : "out", o = i.expose.some((e) => e.block === t.id && e.side === a && e.port === r.name), s = j(o ? "group.unexpose" : "group.expose");
+		let a = n === "inputs" ? "in" : "out", o = i.expose.some((e) => e.block === t.id && e.side === a && e.port === r.name), s = A(o ? "group.unexpose" : "group.expose");
 		return y("button", {
 			type: "button",
 			class: `ls-icon-btn ls-expose${o ? " on" : ""}`,
@@ -3224,27 +4599,27 @@ var ut = class extends l {
 	#a(e, t) {
 		if (!t) return [];
 		let n = this.#e, r = e.doc, i = n.blockDef(t.type), a = [];
-		if (!i) return [y("p", { class: "ls-insp-note warn" }, j("block.missingText", { type: t.type })), y("div", { class: "ls-insp-acts" }, g({
-			label: j("menu.removeBlock"),
+		if (!i) return [y("p", { class: "ls-insp-note warn" }, A("block.missingText", { type: t.type })), y("div", { class: "ls-insp-acts" }, g({
+			label: A("menu.removeBlock"),
 			danger: !0,
 			icon: b("trash"),
 			onClick: () => e.canvas.removeSelection()
 		}))];
-		a.push(y("div", { class: `ls-insp-h cat-${i.category}` }, b(i.icon ?? "blocks"), y("b", {}, n.label(i)), Xe(n, z(n, t, (t) => e.componentOf(t))))), i.description && a.push(y("p", { class: "ls-hint" }, n.label({ label: i.description }))), i.obsolete && a.push(y("p", { class: "ls-insp-note warn" }, [j("block.obsolete"), n.label({ label: i.obsolete })].filter(Boolean).join(" "))), i.role || a.push(this.#x(j("inspector.label"), O({
+		a.push(y("div", { class: `ls-insp-h cat-${i.category}` }, b(i.icon ?? "blocks"), y("b", {}, n.label(i)), $t(n, Qt(n, t, (t) => e.componentOf(t))))), i.description && a.push(y("p", { class: "ls-hint" }, n.label({ label: i.description }))), i.obsolete && a.push(y("p", { class: "ls-insp-note warn" }, [A("block.obsolete"), n.label({ label: i.obsolete })].filter(Boolean).join(" "))), i.role || a.push(this.#x(A("inspector.label"), D({
 			value: t.label ?? "",
 			placeholder: n.label(i),
 			maxLength: 80,
 			onChange: (e) => r.setLabel(t.id, e.trim())
 		})));
 		let o = r.groupOf(t.id);
-		o && a.push(y("div", { class: "ls-port-line" }, b("group"), y("span", {}, j("group.inGroup", { name: o.name })), y("button", {
+		o && a.push(y("div", { class: "ls-port-line" }, b("group"), y("span", {}, A("group.inGroup", { name: o.name })), y("button", {
 			type: "button",
 			class: "ls-link-btn",
 			onclick: () => e.canvas.select([], [], { groups: [o.id] })
-		}, j("group.show")))), i.role === "component" && a.push(...this.#v(e, t));
+		}, A("group.show")))), i.role === "component" && a.push(...this.#v(e, t));
 		let s = (i.config ?? []).filter((e) => i.role !== "component");
 		if (s.length) {
-			a.push(this.#b(j("inspector.settings")));
+			a.push(this.#b(A("inspector.settings")));
 			let o = new Set(s.filter((e) => this.#c(r, t, i, e)).map((e) => e.key));
 			for (let r of s) {
 				if (r.when && !Object.entries(r.when).every(([e, n]) => o.has(e) || (Array.isArray(n) ? n.includes(t.config[e]) : t.config[e] === n))) continue;
@@ -3254,35 +4629,35 @@ var ut = class extends l {
 					onChange: (n) => e.doc.setConfig(t.id, r.key, n)
 				})) : this.#x(n.label(r), this.#m(e, t, i, r));
 				if (a.push(y("div", { class: `ls-set${o.has(r.key) ? " linked" : ""}` }, s, this.#l(e, t, i, r, o.has(r.key)))), o.has(r.key)) {
-					let e = r.link === "port" ? oe(r, A.lang) : w(t, i, { lang: A.lang }).inputs.find((e) => e.name === r.link)?.label ?? r.link;
-					a.push(y("p", { class: "ls-hint ls-set-hint" }, j(r.link === "port" ? "inspector.settingLinked" : "inspector.settingInput", { name: e })));
+					let e = r.link === "port" ? ce(r, k.lang) : w(t, i, { lang: k.lang }).inputs.find((e) => e.name === r.link)?.label ?? r.link;
+					a.push(y("p", { class: "ls-hint ls-set-hint" }, A(r.link === "port" ? "inspector.settingLinked" : "inspector.settingInput", { name: e })));
 				}
 			}
 			(i.role === "schemaIn" || i.role === "schemaOut") && a.push(...this.#_(e, t, i));
 		}
-		if (i.role === "drawing") return a.push(y("p", { class: "ls-hint" }, j("inspector.drawingHint"))), a.push(this.#b(j("inspector.block"))), a.push(y("p", { class: "ls-hint mono" }, `${i.type} v${i.version}`)), a;
+		if (i.role === "drawing") return a.push(y("p", { class: "ls-hint" }, A("inspector.drawingHint"))), a.push(this.#b(A("inspector.block"))), a.push(y("p", { class: "ls-hint mono" }, `${i.type} v${i.version}`)), a;
 		let c = i.role === "component" ? e.canvas && this.#y(e, t) : null, l = w(t, i, {
-			lang: A.lang,
+			lang: k.lang,
 			component: c,
-			errorLabel: j("port.error")
+			errorLabel: A("port.error")
 		});
-		a.push(this.#b(j("inspector.ports"))), a.push(this.#o(e, t, i, l, c));
-		let u = c?.def?.grow ? tt(n, t.config.window) : null;
-		if (u && a.push(...nt(n, u, u.find(t.config.component).node, c.def, { disabled: e.canvas?.readOnly })), i.grow && !c) {
+		a.push(this.#b(A("inspector.ports"))), a.push(this.#o(e, t, i, l, c));
+		let u = c?.def?.grow ? sn(n, t.config.window) : null;
+		if (u && a.push(...ln(n, u, u.find(t.config.component).node, c.def, { disabled: e.canvas?.readOnly })), i.grow && !c) {
 			let e = [];
 			for (let a of ["inputs", "outputs"]) {
 				let o = i.grow[a];
 				if (!o) continue;
 				let s = t.added?.[a]?.length ?? 0, c = Math.min(o.max, n.limits?.maxAddedPorts ?? 32);
 				e.push(g({
-					label: j(a === "inputs" ? "inspector.addInput" : "inspector.addOutput"),
+					label: A(a === "inputs" ? "inspector.addInput" : "inspector.addOutput"),
 					icon: b("plus"),
 					primary: !0,
 					onClick: () => {
 						try {
 							r.addPort(t.id, i, a, {
 								limit: c,
-								lang: A.lang
+								lang: k.lang
 							});
 						} catch (e) {
 							S(n.win, {
@@ -3291,26 +4666,26 @@ var ut = class extends l {
 							});
 						}
 					}
-				})), s >= c && (e.at(-1).disabled = !0), e.push(y("span", { class: "ls-hint" }, j("inspector.addedCount", {
+				})), s >= c && (e.at(-1).disabled = !0), e.push(y("span", { class: "ls-hint" }, A("inspector.addedCount", {
 					n: s,
 					max: c
 				})));
 			}
 			a.push(y("div", { class: "ls-insp-acts col" }, ...e));
 		}
-		a.push(this.#b(j("inspector.block")));
+		a.push(this.#b(A("inspector.block")));
 		let d = (n.catalog?.packages ?? []).find((e) => e.blocks.some((e) => e.type === i.type));
 		return a.push(y("p", { class: "ls-hint mono" }, `${i.type} v${i.version}${d ? ` · ${d.name} ${d.version}` : ""}`)), a;
 	}
 	#o(e, t, n, r, i) {
-		let a = e.doc, o = [], s = i ? tt(this.#e, t.config.window) : null, c = s?.find(t.config.component)?.node, l = !!e.canvas?.readOnly;
+		let a = e.doc, o = [], s = i ? sn(this.#e, t.config.window) : null, c = s?.find(t.config.component)?.node, l = !!e.canvas?.readOnly;
 		for (let u of ["inputs", "outputs"]) {
 			let d = r[u];
 			if (!d.length) continue;
-			o.push(y("tr", { class: "side" }, y("th", { colspan: 4 }, j(u === "inputs" ? "inspector.inputs" : "inspector.outputs"))));
+			o.push(y("tr", { class: "side" }, y("th", { colspan: 4 }, A(u === "inputs" ? "inspector.inputs" : "inspector.outputs"))));
 			let f = d.filter((e) => e.added);
 			for (let r of d) {
-				let d = r.added && i && c ? rt(this.#e, s, c, i.def, u, r, { disabled: l }) : r.added && n.grow?.[u]?.name === "user" && !i ? O({
+				let d = r.added && i && c ? un(this.#e, s, c, i.def, u, r, { disabled: l }) : r.added && n.grow?.[u]?.name === "user" && !i ? D({
 					value: r.label,
 					maxLength: 60,
 					className: "ls-port-name",
@@ -3323,34 +4698,34 @@ var ut = class extends l {
 						class: "ls-link-btn danger",
 						disabled: e.canvas?.readOnly,
 						onclick: () => i && this.#u(e, t, n, i, !1)
-					}, j("inspector.unlinkShort"));
+					}, A("inspector.unlinkShort"));
 				} else if (!r.added) p = y("span", {
 					class: "ls-lock",
-					title: j("inspector.basePort")
+					title: A("inspector.basePort")
 				}, b("lock"));
-				else if (i && c) p = it(this.#e, s, t.config.window, c, u, r, { disabled: l });
-				else if (i) p = y("span", { class: "ls-hint" }, j("inspector.ofComponent"));
+				else if (i && c) p = dn(this.#e, s, t.config.window, c, u, r, { disabled: l });
+				else if (i) p = y("span", { class: "ls-hint" }, A("inspector.ofComponent"));
 				else {
 					let n = f.indexOf(r);
 					p = y("span", { class: "ls-port-acts" }, y("button", {
 						type: "button",
 						class: "ls-icon-btn",
-						title: j("inspector.up"),
+						title: A("inspector.up"),
 						disabled: n === 0,
 						onclick: () => a.movePort(t.id, u, n, n - 1)
 					}, b("arrowUp")), y("button", {
 						type: "button",
 						class: "ls-icon-btn",
-						title: j("inspector.down"),
+						title: A("inspector.down"),
 						disabled: n === f.length - 1,
 						onclick: () => a.movePort(t.id, u, n, n + 1)
 					}, b("arrowDown")), y("button", {
 						type: "button",
 						class: "ls-link-btn danger",
 						onclick: () => this.#p(e, t, u, r)
-					}, j("inspector.removePort")));
+					}, A("inspector.removePort")));
 				}
-				o.push(y("tr", { class: `${r.error ? "err" : ""}${r.hidden && !this.#s(a, t, u, r) ? " hid" : ""}` }, y("td", { class: `vis${a.groupOf(t.id) ? " two" : ""}` }, this.#d(e, t, u, r), this.#i(e, t, u, r)), y("td", { class: "nm" }, y("i", { class: `ls-dotc t-${r.type}` }), d), y("td", { class: "ty" }, j(`type.${r.type}`)), y("td", { class: "acts" }, p))), u === "inputs" && !r.error && !i && o.push(y("tr", { class: "opts" }, y("td", { colspan: 4 }, this.#f(a, t, r))));
+				o.push(y("tr", { class: `${r.error ? "err" : ""}${r.hidden && !this.#s(a, t, u, r) ? " hid" : ""}` }, y("td", { class: `vis${a.groupOf(t.id) ? " two" : ""}` }, this.#d(e, t, u, r), this.#i(e, t, u, r)), y("td", { class: "nm" }, y("i", { class: `ls-dotc t-${r.type}` }), d), y("td", { class: "ty" }, A(`type.${r.type}`)), y("td", { class: "acts" }, p))), u === "inputs" && !r.error && !i && o.push(y("tr", { class: "opts" }, y("td", { colspan: 4 }, this.#f(a, t, r))));
 			}
 		}
 		return y("table", { class: "ls-ports" }, ...o);
@@ -3361,11 +4736,11 @@ var ut = class extends l {
 	#c(e, t, n, r) {
 		if (!r.link) return !1;
 		if (r.link === "port") return (t.settings ?? []).includes(r.key);
-		let i = w(t, n, { lang: A.lang }).inputs.find((e) => e.name === r.link);
+		let i = w(t, n, { lang: k.lang }).inputs.find((e) => e.name === r.link);
 		return !!i && (!i.hidden || e.linksOf(t.id, i.name, "inputs").length > 0);
 	}
 	#l(e, t, n, r, i) {
-		let a = !!r.link, o = j(a ? i ? "inspector.unlinkSetting" : "inspector.linkSetting" : "inspector.notLinkable");
+		let a = !!r.link, o = A(a ? i ? "inspector.unlinkSetting" : "inspector.linkSetting" : "inspector.notLinkable");
 		return y("button", {
 			type: "button",
 			class: `ls-icon-btn ls-set-link${i ? " on" : ""}`,
@@ -3383,11 +4758,11 @@ var ut = class extends l {
 		let a = e.doc, o = r.link === "port" ? p + r.key : r.link, s = i ? [] : a.linksOf(t.id, o, "inputs");
 		if (s.length && await S(this.#e.win, {
 			icon: "warning",
-			title: j("inspector.unlinkSettingQ", { name: this.#e.label(r) }),
-			text: j("inspector.removeLinks", { n: s.length }),
+			title: A("inspector.unlinkSettingQ", { name: this.#e.label(r) }),
+			text: A("inspector.removeLinks", { n: s.length }),
 			buttons: ["cancel", {
 				value: "ok",
-				label: j("inspector.unlinkShort"),
+				label: A("inspector.unlinkShort"),
 				danger: !0
 			}]
 		}) !== "ok") return;
@@ -3395,7 +4770,7 @@ var ut = class extends l {
 			a.setSettingLinked(t.id, r.key, i);
 			return;
 		}
-		let c = w(t, n, { lang: A.lang }).inputs.find((e) => e.name === o);
+		let c = w(t, n, { lang: k.lang }).inputs.find((e) => e.name === o);
 		s.length && a.disconnect(s), a.setPortHidden(t.id, "inputs", o, !i, c?.hiddenByDefault ?? null);
 	}
 	#d(e, t, n, r) {
@@ -3403,8 +4778,8 @@ var ut = class extends l {
 		return y("button", {
 			type: "button",
 			class: `ls-icon-btn ls-eye${a ? " off" : ""}`,
-			title: j(i ? "inspector.linkedPort" : a ? "inspector.showPort" : "inspector.hidePort"),
-			"aria-label": `${j(i ? "inspector.linkedPort" : a ? "inspector.showPort" : "inspector.hidePort")}: ${r.label}`,
+			title: A(i ? "inspector.linkedPort" : a ? "inspector.showPort" : "inspector.hidePort"),
+			"aria-label": `${A(i ? "inspector.linkedPort" : a ? "inspector.showPort" : "inspector.hidePort")}: ${r.label}`,
 			"aria-disabled": i ? "true" : null,
 			disabled: e.canvas?.readOnly,
 			dataset: { eye: o },
@@ -3417,11 +4792,11 @@ var ut = class extends l {
 		let r = t.ports?.[n.name] ?? {};
 		return y("span", { class: "ls-in-opts" }, _({
 			value: n.setting ? r.trigger === !0 : r.trigger !== !1,
-			label: j("inspector.starts"),
+			label: A("inspector.starts"),
 			onChange: (r) => e.setPort(t.id, n.name, { trigger: r })
-		}), n.type === "pulse" ? null : O({
+		}), n.type === "pulse" ? null : D({
 			value: r.start === void 0 ? "" : JSON.stringify(r.start),
-			placeholder: j("inspector.startValue"),
+			placeholder: A("inspector.startValue"),
 			className: "ls-start",
 			mono: !0,
 			onChange: (r) => {
@@ -3438,11 +4813,11 @@ var ut = class extends l {
 		let i = e.doc, a = i.linksOf(t.id, r.name, n);
 		a.length && await S(this.#e.win, {
 			icon: "warning",
-			title: j("inspector.removeQ", { name: r.label }),
-			text: j("inspector.removeLinks", { n: a.length }),
+			title: A("inspector.removeQ", { name: r.label }),
+			text: A("inspector.removeLinks", { n: a.length }),
 			buttons: ["cancel", {
 				value: "ok",
-				label: j("inspector.removePort"),
+				label: A("inspector.removePort"),
 				danger: !0
 			}]
 		}) !== "ok" || i.removePort(t.id, n, r.name);
@@ -3463,11 +4838,11 @@ var ut = class extends l {
 					label: a.label(e)
 				} : {
 					value: e,
-					label: pt(r.key, e)
+					label: xn(r.key, e)
 				}),
 				onChange: s
 			});
-			case "number": return O({
+			case "number": return D({
 				type: "number",
 				value: o ?? "",
 				min: r.min,
@@ -3484,7 +4859,7 @@ var ut = class extends l {
 				onChange: s
 			});
 			case "secret": return this.#h(o, s);
-			case "code": return Qe({
+			case "code": return rn({
 				value: o ?? "",
 				onChange: s,
 				rows: 6,
@@ -3493,7 +4868,7 @@ var ut = class extends l {
 				className: "ls-code",
 				label: a.label(r)
 			});
-			case "json": return O({
+			case "json": return D({
 				value: o === void 0 ? "" : JSON.stringify(o),
 				mono: !0,
 				onChange: (e) => {
@@ -3504,15 +4879,15 @@ var ut = class extends l {
 					}
 				}
 			});
-			case "textarea": return Qe({
+			case "textarea": return rn({
 				value: o ?? "",
 				onChange: s
 			});
-			case "color": return $e({
+			case "color": return an({
 				value: o ?? "",
 				onChange: s
 			});
-			default: return O({
+			default: return D({
 				value: o ?? "",
 				maxLength: 2e3,
 				onChange: s
@@ -3520,7 +4895,7 @@ var ut = class extends l {
 		}
 	}
 	#h(e, t) {
-		let n = typeof e == "string" && e !== "", r = y("div", { class: "ls-secret-status" }, j(n ? "inspector.secretSaved" : "inspector.secretEmpty")), i = O({
+		let n = typeof e == "string" && e !== "", r = y("div", { class: "ls-secret-status" }, A(n ? "inspector.secretSaved" : "inspector.secretEmpty")), i = D({
 			type: "password",
 			value: "",
 			placeholder: n ? "••••••••" : "",
@@ -3528,11 +4903,11 @@ var ut = class extends l {
 				if (e !== "") try {
 					t(await x.seal(e));
 				} catch (e) {
-					r.textContent = j("inspector.secretFailed", { message: e?.message ?? String(e) });
+					r.textContent = A("inspector.secretFailed", { message: e?.message ?? String(e) });
 				}
 			}
 		}), a = n ? g({
-			label: j("inspector.secretClear"),
+			label: A("inspector.secretClear"),
 			onClick: () => t("")
 		}) : null;
 		return y("div", { class: "ls-secret" }, i, r, a);
@@ -3540,36 +4915,36 @@ var ut = class extends l {
 	#g() {
 		return (this.#e.ws?.project?.data.consoles.list ?? this.#e.current?.doc?.data.consoles?.list ?? [{
 			id: "main",
-			name: j("console.main")
+			name: A("console.main")
 		}]).map((e) => ({
 			id: e.id,
-			name: e.id === "main" ? `${e.name || j("console.main")} ★` : e.name
+			name: e.id === "main" ? `${e.name || A("console.main")} ★` : e.name
 		}));
 	}
 	#_(e, t, n) {
 		let r = this.#e.ws?.project;
-		if (!r) return [y("p", { class: "ls-hint" }, j("inspector.aloneHint"))];
-		let i = `${e.name}:${t.config.port}`, a = r.data.links.filter((e) => n.role === "schemaOut" ? e.from === i : e.to === i), o = [this.#b(j("inspector.projectLinks"))];
-		a.length || o.push(y("p", { class: "ls-hint" }, j("inspector.noProjectLinks")));
+		if (!r) return [y("p", { class: "ls-hint" }, A("inspector.aloneHint"))];
+		let i = `${e.name}:${t.config.port}`, a = r.data.links.filter((e) => n.role === "schemaOut" ? e.from === i : e.to === i), o = [this.#b(A("inspector.projectLinks"))];
+		a.length || o.push(y("p", { class: "ls-hint" }, A("inspector.noProjectLinks")));
 		for (let e of a) {
 			let t = n.role === "schemaOut" ? e.to : e.from;
 			o.push(y("div", { class: "ls-port-line" }, b(n.role === "schemaOut" ? "arrowRight" : "arrowLeft"), y("span", {}, t.replace(":", " › ")), y("button", {
 				type: "button",
 				class: "ls-link-btn danger",
 				onclick: () => r.unlink(e.from, e.to)
-			}, j("inspector.unlink"))));
+			}, A("inspector.unlink"))));
 		}
 		return o.push(y("div", { class: "ls-insp-acts" }, g({
-			label: j("inspector.inMap"),
+			label: A("inspector.inMap"),
 			icon: b("grid"),
 			onClick: () => this.#e.openMap()
 		}))), o;
 	}
 	#v(e, t) {
-		let n = this.#e.ws, r = [this.#b(j("inspector.component"))];
-		if (!n?.project) return [...r, y("p", { class: "ls-hint" }, j("inspector.componentAlone"))];
+		let n = this.#e.ws, r = [this.#b(A("inspector.component"))];
+		if (!n?.project) return [...r, y("p", { class: "ls-hint" }, A("inspector.componentAlone"))];
 		let i = Object.keys(n.project.data.windows);
-		r.push(this.#x(j("inspector.window"), T({
+		r.push(this.#x(A("inspector.window"), T({
 			value: t.config.window,
 			options: i,
 			onChange: (n) => {
@@ -3580,7 +4955,7 @@ var ut = class extends l {
 			value: e.id,
 			label: `${e.props?.label || e.props?.text || e.id} · ${this.#e.label(this.#e.componentDef(e.type)) || e.type}`
 		})) : [];
-		return r.push(this.#x(j("inspector.componentName"), T({
+		return r.push(this.#x(A("inspector.componentName"), T({
 			value: t.config.component,
 			options: [{
 				value: "",
@@ -3606,12 +4981,12 @@ var ut = class extends l {
 		return y("label", { class: "ls-field" }, y("span", {}, e), t);
 	}
 };
-function pt(e, t) {
-	let n = `opt.${e}.${t}`, r = j(n);
+function xn(e, t) {
+	let n = `opt.${e}.${t}`, r = A(n);
 	return r === n ? String(t) : r;
 }
 // src/logicstudio/bottom.js
-var mt = class {
+var Sn = class {
 	el;
 	#e;
 	#t;
@@ -3619,7 +4994,7 @@ var mt = class {
 	#r = "main";
 	#i = /* @__PURE__ */ new Map();
 	#a = [];
-	#o = D.get("logicstudio.panels", {})?.bottomCollapsed !== !1;
+	#o = E.get("logicstudio.panels", {})?.bottomCollapsed !== !1;
 	constructor(e) {
 		this.#n = e, this.#e = y("div", {
 			class: "ls-btabs",
@@ -3636,10 +5011,10 @@ var mt = class {
 			ask: !!e.ask
 		})) : (this.#n.ws?.project?.data.consoles.list ?? [{
 			id: "main",
-			name: j("console.main")
+			name: A("console.main")
 		}]).map((e) => ({
 			id: e.id,
-			name: e.id === "main" ? e.name || j("console.main") : e.name,
+			name: e.id === "main" ? e.name || A("console.main") : e.name,
 			color: e.color ?? null,
 			main: e.id === "main",
 			ask: !1
@@ -3648,7 +5023,7 @@ var mt = class {
 	attach(e) {
 		for (let e of this.#i.values()) e.destroy();
 		this.#i.clear(), e && (e.on("change", ({ console: t }) => {
-			if (this.#o && I.get().autoPanels) {
+			if (this.#o && U.get().autoPanels) {
 				let n = t ? e.get(t) : e.list().find((e) => e.lines.length);
 				n?.lines.length && (this.#r = n.id, this.#n.reveal("bottom"));
 			}
@@ -3662,8 +5037,8 @@ var mt = class {
 	}
 	setCollapsed(e, { remember: t = !0 } = {}) {
 		if (this.#o = !!e, t) try {
-			D.set("logicstudio.panels", {
-				...D.get("logicstudio.panels", {}),
+			E.set("logicstudio.panels", {
+				...E.get("logicstudio.panels", {}),
 				bottomCollapsed: this.#o
 			});
 		} catch {}
@@ -3688,21 +5063,21 @@ var mt = class {
 			style: `background:${e.color || "#6b7280"}`
 		}), ...e.main ? [y("b", {
 			class: "star",
-			title: j("console.mainHint")
+			title: A("console.mainHint")
 		}, "★")] : []]));
 		for (let [t, r] of e.entries()) r.ask && n[t].append(y("b", {
 			class: "kb",
-			title: j("console.asking")
+			title: A("console.asking")
 		}, "⌨"));
 		let r = this.#n.ws, i = [y("span", { class: "sp" })];
 		if (this.#r !== "problems" && this.#n.runner.consoles && i.push(y("button", {
 			type: "button",
 			class: "act",
 			onclick: () => this.#d(this.#r)
-		}, j("console.detach"))), i.push(y("button", {
+		}, A("console.detach"))), i.push(y("button", {
 			type: "button",
 			class: "act",
-			title: j(this.#o ? "console.expand" : "console.collapse"),
+			title: A(this.#o ? "console.expand" : "console.collapse"),
 			onclick: () => {
 				this.setCollapsed(!this.#o), this.#n.refreshBar();
 			}
@@ -3711,11 +5086,11 @@ var mt = class {
 			r?.project ? y("button", {
 				type: "button",
 				class: "add",
-				title: j("console.add"),
+				title: A("console.add"),
 				onclick: () => this.#u()
 			}, "+") : null,
 			y("span", { class: "bsep" }),
-			t("problems", j("problems.title"), this.#a.length ? [y("span", { class: "n" }, String(this.#a.length))] : []),
+			t("problems", A("problems.title"), this.#a.length ? [y("span", { class: "n" }, String(this.#a.length))] : []),
 			...i
 		].filter(Boolean)), this.el.classList.toggle("collapsed", this.#o), this.#o) {
 			this.#t.replaceChildren();
@@ -3727,19 +5102,19 @@ var mt = class {
 		}
 		let a = this.#n.runner.consoles;
 		if (!a) {
-			this.#t.replaceChildren(y("p", { class: "ls-empty" }, j("console.idle")));
+			this.#t.replaceChildren(y("p", { class: "ls-empty" }, A("console.idle")));
 			return;
 		}
 		let s = this.#i.get(this.#r);
 		s || (s = new o(a, {
 			console: this.#r,
 			labels: {
-				hint: j("console.hint"),
+				hint: A("console.hint"),
 				kinds: {
-					text: j("kind.text"),
-					number: j("kind.number"),
-					bool: j("kind.bool"),
-					key: j("kind.key")
+					text: A("kind.text"),
+					number: A("kind.number"),
+					bool: A("kind.bool"),
+					key: A("kind.key")
 				}
 			}
 		}), this.#i.set(this.#r, s)), (this.#t.childNodes.length !== 1 || this.#t.firstChild !== s.el) && this.#t.replaceChildren(s.el);
@@ -3752,7 +5127,7 @@ var mt = class {
 			onkeydown: (t) => {
 				t.key === "Enter" && this.#l(e.where);
 			}
-		}, b(e.level === "warning" ? "warning" : "error"), y("span", {}, e.message), e.where?.schema ? y("em", {}, e.where.schema) : e.where?.window ? y("em", {}, e.where.window) : null))) : y("p", { class: "ls-empty" }, j("problems.none"));
+		}, b(e.level === "warning" ? "warning" : "error"), y("span", {}, e.message), e.where?.schema ? y("em", {}, e.where.schema) : e.where?.window ? y("em", {}, e.where.window) : null))) : y("p", { class: "ls-empty" }, A("problems.none"));
 	}
 	async #l(e) {
 		let t = this.#n;
@@ -3772,17 +5147,17 @@ var mt = class {
 		if (!e) return;
 		let t = await S(this.#n.win, {
 			icon: "terminal",
-			title: j("console.add"),
+			title: A("console.add"),
 			fields: [{
 				name: "name",
-				label: j("explorer.name"),
+				label: A("explorer.name"),
 				value: "",
 				required: !0,
 				maxLength: 60
 			}],
 			buttons: ["cancel", {
 				value: "ok",
-				label: j("common.create"),
+				label: A("common.create"),
 				primary: !0
 			}]
 		});
@@ -3792,19 +5167,19 @@ var mt = class {
 		let t = this.#n.runner.consoles, n = t?.get(e);
 		if (!n) return;
 		let r = new h({
-			title: j("console.windowTitle", { name: n.name }),
+			title: A("console.windowTitle", { name: n.name }),
 			subtitle: this.#n.ws?.name ?? "",
 			icon: "terminal",
 			width: 560,
 			height: 340
 		}), i = new o(t, {
 			console: e,
-			labels: { hint: j("console.hint") }
+			labels: { hint: A("console.hint") }
 		});
 		r.body.append(i.el), r.on("destroy", () => i.destroy()), this.#n.openWindow(r, `console-${e}`);
 	}
-}, ht = "logicstudio.args";
-function gt(e) {
+}, Cn = "logicstudio.args";
+function wn(e) {
 	let t = [], n = "", r = !1, i = null, a = String(e ?? "");
 	for (let e = 0; e < a.length; e++) {
 		let o = a[e];
@@ -3812,7 +5187,7 @@ function gt(e) {
 	}
 	return r && t.push(n), t;
 }
-var _t = class {
+var Tn = class {
 	program = null;
 	live = null;
 	result = "";
@@ -3826,7 +5201,7 @@ var _t = class {
 	statusText() {
 		if (!this.program) return "";
 		let e = Math.floor((Date.now() - (this.program.started ?? Date.now())) / 1e3);
-		return j("run.testing", { time: `${String(Math.floor(e / 60)).padStart(2, "0")}:${String(e % 60).padStart(2, "0")}` });
+		return A("run.testing", { time: `${String(Math.floor(e / 60)).padStart(2, "0")}:${String(e % 60).padStart(2, "0")}` });
 	}
 	async test() {
 		let e = this.#e;
@@ -3848,12 +5223,12 @@ var _t = class {
 		try {
 			let n = await x.status().catch(() => null);
 			this.#n = n?.limits?.testMinutes ?? 5;
-			let r = gt(this.argsText());
+			let r = wn(this.argsText());
 			this.program = await x.start({
 				kind: "test",
 				name: e.ws.name,
 				documents: t,
-				lang: A.lang,
+				lang: k.lang,
 				watch: !0,
 				...r.length && { args: r }
 			});
@@ -3870,11 +5245,11 @@ var _t = class {
 			t !== "running" && (t === "failed" && n && e.bottom.setProblems([{ message: n }]), this.#i());
 		}), this.live.on("finished", ({ value: e }) => {
 			let t = JSON.stringify(e) ?? "null";
-			this.result = j("run.closed", { value: t.length > 60 ? `${t.slice(0, 59)}…` : t });
+			this.result = A("run.closed", { value: t.length > 60 ? `${t.slice(0, 59)}…` : t });
 		}), this.live.on("gone", () => this.#i()), this.live.on("error", ({ message: t }) => e.bottom.setProblems([{ message: t }])), e.bottom.attach(this.consoles), this.attachAll(), this.#t = setInterval(() => e.renderStatus(), 1e3), e.refreshBar(), e.renderStatus();
 	}
 	argsText() {
-		let e = this.#r(), t = D.get(ht, {}) ?? {};
+		let e = this.#r(), t = E.get(Cn, {}) ?? {};
 		return e && typeof t[e] == "string" ? t[e] : "";
 	}
 	#r() {
@@ -3890,29 +5265,29 @@ var _t = class {
 		if (!t) return;
 		let n = await S(e.win, {
 			icon: "info",
-			title: j("args.title"),
-			text: j("args.text"),
+			title: A("args.title"),
+			text: A("args.text"),
 			fields: [{
 				name: "args",
-				label: j("args.label"),
+				label: A("args.label"),
 				value: this.argsText(),
-				placeholder: j("args.placeholder"),
+				placeholder: A("args.placeholder"),
 				maxLength: 4e3
 			}],
 			buttons: ["cancel", {
 				value: "ok",
-				label: j("args.save"),
+				label: A("args.save"),
 				primary: !0
 			}],
 			width: 520
 		});
 		if (n?.button !== "ok") return;
-		let r = { ...D.get(ht, {}) ?? {} }, i = String(n.values.args ?? "").trim();
+		let r = { ...E.get(Cn, {}) ?? {} }, i = String(n.values.args ?? "").trim();
 		i ? r[t] = i : delete r[t];
 		let a = Object.keys(r);
 		for (let e of a.slice(0, Math.max(0, a.length - 50))) delete r[e];
 		try {
-			D.set(ht, r);
+			E.set(Cn, r);
 		} catch {}
 		e.refreshBar();
 	}
@@ -3940,11 +5315,11 @@ var _t = class {
 		if (t.dirty) {
 			if (await S(e.win, {
 				icon: "warning",
-				title: j("run.saveFirst"),
-				text: j("run.saveFirstText"),
+				title: A("run.saveFirst"),
+				text: A("run.saveFirstText"),
 				buttons: ["cancel", {
 					value: "save",
-					label: j("close.saveAll"),
+					label: A("close.saveAll"),
 					primary: !0
 				}]
 			}) !== "save") return;
@@ -3956,11 +5331,11 @@ var _t = class {
 			if (n.length) {
 				if (await S(e.win, {
 					icon: "power",
-					title: j("run.alreadyActive", { name: t.name }),
-					text: j("run.alreadyActiveText"),
+					title: A("run.alreadyActive", { name: t.name }),
+					text: A("run.alreadyActiveText"),
 					buttons: ["cancel", {
 						value: "replace",
-						label: j("run.replace"),
+						label: A("run.replace"),
 						primary: !0
 					}]
 				}) !== "replace") return;
@@ -3971,12 +5346,12 @@ var _t = class {
 				name: t.name,
 				documents: i,
 				source: { path: r },
-				lang: A.lang
+				lang: k.lang
 			});
 			await S(e.win, {
 				icon: "power",
-				title: j("run.activated", { name: a.name }),
-				text: j("run.activatedText")
+				title: A("run.activated", { name: a.name }),
+				text: A("run.activatedText")
 			}), e.home.refresh();
 		} catch (t) {
 			e.bottom.setProblems([{
@@ -3990,7 +5365,7 @@ var _t = class {
 		for (let [r, i] of Object.entries(e.schemas)) for (let a of i.blocks ?? []) {
 			let i = t.blockDef(a.type);
 			if (!i) n.push({
-				message: j("problems.missingBlock", {
+				message: A("problems.missingBlock", {
 					block: a.label ?? a.id,
 					type: a.type
 				}),
@@ -4003,7 +5378,7 @@ var _t = class {
 				if (i.role === "component") {
 					let t = e.windows[a.config?.window];
 					t ? JSON.stringify(t.root).includes(`"id":"${a.config.component}"`) || n.push({
-						message: j("problems.noComponent", {
+						message: A("problems.noComponent", {
 							block: a.id,
 							component: a.config?.component ?? ""
 						}),
@@ -4012,7 +5387,7 @@ var _t = class {
 							block: a.id
 						}
 					}) : n.push({
-						message: j("problems.noWindow", {
+						message: A("problems.noWindow", {
 							block: a.id,
 							window: a.config?.window ?? ""
 						}),
@@ -4023,7 +5398,7 @@ var _t = class {
 					});
 				}
 				i.role !== "schemaIn" && i.role !== "schemaOut" || String(a.config?.port ?? "").trim() || n.push({
-					message: j("problems.noPortName"),
+					message: A("problems.noPortName"),
 					where: {
 						schema: r,
 						block: a.id
@@ -4033,95 +5408,95 @@ var _t = class {
 		}
 		return e.project && Object.keys(e.windows).length && !e.project.main && n.push({
 			level: "warning",
-			message: j("problems.noMain")
+			message: A("problems.noMain")
 		}), n;
 	}
-}, W = {
+}, Y = {
 	status: null,
 	programs: null,
 	catalog: null,
 	error: "",
 	loading: !1
-}, vt = () => te.user?.role === "admin", G = () => e.logic;
-function K() {
-	Object.assign(W, {
+}, En = () => te.user?.role === "admin", X = () => e.logic;
+function Dn() {
+	Object.assign(Y, {
 		status: null,
 		programs: null,
 		catalog: null,
 		error: ""
 	});
 }
-function yt(e) {
-	W.loading || (W.loading = !0, Promise.all([
-		G().status(),
-		G().programs(),
-		G().catalog({ fresh: !0 })
+function On(e) {
+	Y.loading || (Y.loading = !0, Promise.all([
+		X().status(),
+		X().programs(),
+		X().catalog({ fresh: !0 })
 	]).then(([e, t, n]) => {
-		Object.assign(W, {
+		Object.assign(Y, {
 			status: e,
 			programs: t,
 			catalog: n,
 			error: ""
 		});
 	}, (e) => {
-		W.error = e.message;
+		Y.error = e.message;
 	}).finally(() => {
-		W.loading = !1, e();
+		Y.loading = !1, e();
 	}));
 }
-var bt = (e) => (!W.status && !W.error && yt(e), !!W.status), xt = () => [{ rows: [{
-	label: W.error ? j("settings.noEngine") : j("settings.loading"),
-	description: W.error || void 0
+var kn = (e) => (!Y.status && !Y.error && On(e), !!Y.status), An = () => [{ rows: [{
+	label: Y.error ? A("settings.noEngine") : A("settings.loading"),
+	description: Y.error || void 0
 }] }];
-function q(e, t, n = `${e} / ${t}`) {
+function jn(e, t, n = `${e} / ${t}`) {
 	return y("span", { class: "ls-set-bar" }, y("b", {}, n), y("i", {}, y("i", { style: `width:${t ? Math.min(100, e / t * 100) : 0}%` })));
 }
-function St(e, t) {
-	return e.length ? y("table", { class: "ls-set-table" }, y("tr", {}, y("th", {}, j("settings.program")), y("th", {}, j("settings.kind")), y("th", {}, j("settings.state")), y("th", {}, j("settings.since")), y("th", {})), ...e.map((e) => y("tr", {}, y("td", {}, y("b", {}, e.name), e.source?.path ? y("small", {}, e.source.path) : null, e.error ? y("small", { class: "err" }, e.error) : null), y("td", {}, j(`settings.kind.${e.kind}`)), y("td", {}, j(`settings.state.${e.status}`)), y("td", {}, e.started ? A.date(e.started, {
+function Mn(e, t) {
+	return e.length ? y("table", { class: "ls-set-table" }, y("tr", {}, y("th", {}, A("settings.program")), y("th", {}, A("settings.kind")), y("th", {}, A("settings.state")), y("th", {}, A("settings.since")), y("th", {})), ...e.map((e) => y("tr", {}, y("td", {}, y("b", {}, e.name), e.source?.path ? y("small", {}, e.source.path) : null, e.error ? y("small", { class: "err" }, e.error) : null), y("td", {}, A(`settings.kind.${e.kind}`)), y("td", {}, A(`settings.state.${e.status}`)), y("td", {}, e.started ? k.date(e.started, {
 		dateStyle: "short",
 		timeStyle: "short"
 	}) : "—"), y("td", {}, e.status === "running" || e.status === "starting" ? g({
-		label: j("settings.stop"),
+		label: A("settings.stop"),
 		danger: !0,
-		confirm: j("settings.stopConfirm"),
-		onClick: () => G().stop(e.id).then(() => {
-			K(), t();
+		confirm: A("settings.stopConfirm"),
+		onClick: () => X().stop(e.id).then(() => {
+			Dn(), t();
 		})
 	}) : g({
-		label: j("settings.forget"),
-		onClick: () => G().forget(e.id).then(() => {
-			K(), t();
+		label: A("settings.forget"),
+		onClick: () => X().forget(e.id).then(() => {
+			Dn(), t();
 		})
-	}))))) : y("p", { class: "ls-set-empty" }, j("settings.noPrograms"));
+	}))))) : y("p", { class: "ls-set-empty" }, A("settings.noPrograms"));
 }
-function Ct(e) {
-	if (!bt(e)) return xt();
-	let t = W.status, n = t.quota;
+function Nn(e) {
+	if (!kn(e)) return An();
+	let t = Y.status, n = t.quota;
 	return [
 		{
-			title: j("settings.mine.usage"),
+			title: A("settings.mine.usage"),
 			rows: [
 				{
-					label: j("settings.active"),
-					description: j("settings.activeHint"),
-					control: q(t.active, n.maxActive)
+					label: A("settings.active"),
+					description: A("settings.activeHint"),
+					control: jn(t.active, n.maxActive)
 				},
 				{
-					label: j("settings.tests"),
-					description: j("settings.testsHint", { min: t.limits.testMinutes }),
-					control: q(t.tests, n.maxTests)
+					label: A("settings.tests"),
+					description: A("settings.testsHint", { min: t.limits.testMinutes }),
+					control: jn(t.tests, n.maxTests)
 				},
 				{
-					label: j("settings.net"),
-					control: q(t.net, n.netPerMinute)
+					label: A("settings.net"),
+					control: jn(t.net, n.netPerMinute)
 				},
 				{
-					label: j("settings.log"),
-					control: q(t.log, n.logMb * 1024 * 1024, `${Math.round(t.log / 1024)} KB / ${n.logMb} MB`)
+					label: A("settings.log"),
+					control: jn(t.log, n.logMb * 1024 * 1024, `${Math.round(t.log / 1024)} KB / ${n.logMb} MB`)
 				},
 				{
-					label: j("settings.cpuMem"),
-					control: j("settings.cpuMemValue", {
+					label: A("settings.cpuMem"),
+					control: A("settings.cpuMemValue", {
 						cpu: n.cpuPercent,
 						mem: n.memoryMb
 					})
@@ -4129,147 +5504,147 @@ function Ct(e) {
 			]
 		},
 		{
-			title: j("settings.mine.programs"),
-			content: () => St(W.programs ?? [], e)
+			title: A("settings.mine.programs"),
+			content: () => Mn(Y.programs ?? [], e)
 		},
-		...vt() ? [{
-			title: j("settings.admin.title"),
+		...En() ? [{
+			title: A("settings.admin.title"),
 			rows: [{
-				label: j("settings.admin.where"),
-				description: j("settings.admin.whereHint"),
+				label: A("settings.admin.where"),
+				description: A("settings.admin.whereHint"),
 				control: () => g({
-					label: j("settings.admin.open"),
-					onClick: () => le("settings", { tab: "logicstudio" })
+					label: A("settings.admin.open"),
+					onClick: () => de("settings", { tab: "logicstudio" })
 				})
 			}]
 		}] : []
 	];
 }
-function wt(e) {
-	if (!bt(e)) return xt();
-	let t = A.lang, n = (e) => e && typeof e == "object" ? e[t] ?? e.en : String(e ?? "");
+function Pn(e) {
+	if (!kn(e)) return An();
+	let t = k.lang, n = (e) => e && typeof e == "object" ? e[t] ?? e.en : String(e ?? "");
 	return [{
-		title: j("settings.packages.title"),
-		rows: (W.catalog?.packages ?? []).map((e) => ({
+		title: A("settings.packages.title"),
+		rows: (Y.catalog?.packages ?? []).map((e) => ({
 			label: `${n(e.label)} · ${e.name} ${e.version}`,
-			description: j("settings.packages.counts", {
+			description: A("settings.packages.counts", {
 				blocks: e.blocks.length,
 				components: e.components.length
 			})
 		}))
 	}, { rows: [{
-		label: j("settings.packages.more"),
-		description: j("settings.packages.moreHint")
+		label: A("settings.packages.more"),
+		description: A("settings.packages.moreHint")
 	}] }];
 }
-function Tt(t, n) {
-	let r = I.get(), i = (e) => {
-		I.set(e), t.applyPrefs(), n();
+function Fn(t, n) {
+	let r = U.get(), i = (e) => {
+		U.set(e), t.applyPrefs(), n();
 	}, a = r.palette === "window", o = !a;
 	return [{
-		title: j("settings.palette.where"),
+		title: A("settings.palette.where"),
 		rows: [{
-			label: j("settings.palette.show"),
-			description: j(a ? "settings.palette.windowHint" : "settings.palette.panelHint"),
+			label: A("settings.palette.show"),
+			description: A(a ? "settings.palette.windowHint" : "settings.palette.panelHint"),
 			control: () => e.segmented({
 				value: r.palette,
-				label: j("settings.palette.show"),
+				label: A("settings.palette.show"),
 				options: [{
 					value: "panel",
-					label: j("settings.palette.panel")
+					label: A("settings.palette.panel")
 				}, {
 					value: "window",
-					label: j("settings.palette.window")
+					label: A("settings.palette.window")
 				}],
 				onChange: (e) => i({ palette: e })
 			})
 		}]
 	}, {
-		title: j("settings.palette.windowTitle"),
+		title: A("settings.palette.windowTitle"),
 		rows: [
 			{
-				label: j("settings.palette.iconSize"),
+				label: A("settings.palette.iconSize"),
 				control: () => e.segmented({
 					value: r.iconSize,
-					label: j("settings.palette.iconSize"),
+					label: A("settings.palette.iconSize"),
 					options: [
 						"s",
 						"m",
 						"l"
 					].map((e) => ({
 						value: e,
-						label: j(`settings.palette.size.${e}`),
+						label: A(`settings.palette.size.${e}`),
 						disabled: o
 					})),
 					onChange: (e) => i({ iconSize: e })
 				})
 			},
 			{
-				label: j("settings.palette.names"),
-				description: j("settings.palette.namesHint"),
+				label: A("settings.palette.names"),
+				description: A("settings.palette.namesHint"),
 				control: () => e.toggle({
 					value: r.names,
 					disabled: o,
-					label: j("settings.palette.names"),
+					label: A("settings.palette.names"),
 					onChange: (e) => i({ names: e })
 				})
 			},
 			{
-				label: j("settings.palette.onTop"),
-				description: j("settings.palette.onTopHint"),
+				label: A("settings.palette.onTop"),
+				description: A("settings.palette.onTopHint"),
 				control: () => e.toggle({
 					value: r.onTop,
 					disabled: o,
-					label: j("settings.palette.onTop"),
+					label: A("settings.palette.onTop"),
 					onChange: (e) => i({ onTop: e })
 				})
 			},
 			{
-				label: j("settings.palette.autoOpen"),
-				description: j("settings.palette.autoOpenHint"),
+				label: A("settings.palette.autoOpen"),
+				description: A("settings.palette.autoOpenHint"),
 				control: () => e.toggle({
 					value: r.autoOpen,
 					disabled: o,
-					label: j("settings.palette.autoOpen"),
+					label: A("settings.palette.autoOpen"),
 					onChange: (e) => i({ autoOpen: e })
 				})
 			},
 			...a ? [{
-				label: j("settings.palette.openNow"),
+				label: A("settings.palette.openNow"),
 				control: () => g({
-					label: j("settings.palette.openButton"),
+					label: A("settings.palette.openButton"),
 					onClick: () => t.openPalette()
 				})
 			}] : []
 		]
 	}];
 }
-function Et(t) {
-	let n = I.get();
+function In(t) {
+	let n = U.get();
 	return [{
-		title: j("settings.panels.title"),
+		title: A("settings.panels.title"),
 		rows: [{
-			label: j("settings.panels.auto"),
-			description: j("settings.panels.autoHint"),
+			label: A("settings.panels.auto"),
+			description: A("settings.panels.autoHint"),
 			control: () => e.toggle({
 				value: n.autoPanels,
-				label: j("settings.panels.auto"),
+				label: A("settings.panels.auto"),
 				onChange: (e) => {
-					I.set({ autoPanels: e }), t();
+					U.set({ autoPanels: e }), t();
 				}
 			})
 		}]
 	}];
 }
-function Dt(t, n) {
-	let r = I.get(), i = (e) => {
+function Ln(t, n) {
+	let r = U.get(), i = (e) => {
 		t.setLinkPrefs(e), n();
 	}, a = (t, n, a) => ({
-		label: j(n),
-		description: j(a),
+		label: A(n),
+		description: A(a),
 		control: () => e.toggle({
 			value: r[t],
-			label: j(n),
+			label: A(n),
 			onChange: (e) => i({ [t]: e })
 		})
 	}), o = {
@@ -4278,28 +5653,28 @@ function Dt(t, n) {
 	}, s = Object.keys(r.typeColors).length > 0;
 	return [
 		{
-			title: j("settings.schemas.values"),
+			title: A("settings.schemas.values"),
 			rows: [
 				a("portValues", "settings.schemas.portValues", "settings.schemas.portValuesHint"),
 				a("linkValues", "settings.schemas.linkValues", "settings.schemas.linkValuesHint"),
 				...!r.portValues && !r.linkValues ? [{
-					label: j("settings.schemas.hidden"),
-					description: j("settings.schemas.hiddenHint")
+					label: A("settings.schemas.hidden"),
+					description: A("settings.schemas.hiddenHint")
 				}] : []
 			]
 		},
 		{
-			title: j("settings.schemas.links"),
+			title: A("settings.schemas.links"),
 			rows: [a("linkArrows", "settings.schemas.arrows", "settings.schemas.arrowsHint")]
 		},
 		{
-			title: j("settings.schemas.colors"),
+			title: A("settings.schemas.colors"),
 			rows: [...Object.keys(e.LOGIC_TYPE_COLORS).map((t) => ({
-				label: j(`settings.schemas.type.${t}`),
+				label: A(`settings.schemas.type.${t}`),
 				control: () => e.textField({
 					type: "color",
 					value: o[t],
-					label: j(`settings.schemas.type.${t}`),
+					label: A(`settings.schemas.type.${t}`),
 					className: "ls-set-color",
 					onChange: (n) => {
 						let a = { ...r.typeColors };
@@ -4307,23 +5682,23 @@ function Dt(t, n) {
 					}
 				})
 			})), ...s ? [{
-				label: j("settings.schemas.reset"),
-				description: j("settings.schemas.resetHint"),
+				label: A("settings.schemas.reset"),
+				description: A("settings.schemas.resetHint"),
 				control: () => g({
-					label: j("settings.schemas.resetButton"),
+					label: A("settings.schemas.resetButton"),
 					onClick: () => i({ typeColors: {} })
 				})
 			}] : []]
 		}
 	];
 }
-function Ot(t, n) {
+function Rn(t, n) {
 	let r = t.settingsWindow;
 	if (!r) {
-		K();
+		Dn();
 		let n = () => r.view.render();
 		r = new m({
-			title: j("settings.title"),
+			title: A("settings.title"),
 			icon: "slider",
 			width: 900,
 			height: 580,
@@ -4332,63 +5707,63 @@ function Ot(t, n) {
 					id: "mine",
 					icon: "user",
 					get label() {
-						return j("settings.mine.label");
+						return A("settings.mine.label");
 					},
 					get description() {
-						return j("settings.mine.description");
+						return A("settings.mine.description");
 					},
-					sections: () => Ct(n)
+					sections: () => Nn(n)
 				},
 				{
 					id: "packages",
 					icon: "blocks",
 					get label() {
-						return j("settings.packages.label");
+						return A("settings.packages.label");
 					},
 					get description() {
-						return j("settings.packages.description");
+						return A("settings.packages.description");
 					},
-					sections: () => wt(n)
+					sections: () => Pn(n)
 				},
 				{
 					id: "palette",
 					icon: "grid",
 					get label() {
-						return j("settings.palette.label");
+						return A("settings.palette.label");
 					},
 					get description() {
-						return j("settings.palette.description");
+						return A("settings.palette.description");
 					},
-					sections: () => Tt(t, n)
+					sections: () => Fn(t, n)
 				},
 				{
 					id: "panels",
 					icon: "sidebar",
 					get label() {
-						return j("settings.panels.label");
+						return A("settings.panels.label");
 					},
 					get description() {
-						return j("settings.panels.description");
+						return A("settings.panels.description");
 					},
-					sections: () => Et(n)
+					sections: () => In(n)
 				},
 				{
 					id: "schemas",
 					icon: "link",
 					get label() {
-						return j("settings.schemas.label");
+						return A("settings.schemas.label");
 					},
 					get description() {
-						return j("settings.schemas.description");
+						return A("settings.schemas.description");
 					},
-					sections: () => Dt(t, n)
+					sections: () => Ln(t, n)
 				}
 			]
 		}), r.view.on("select", () => {
-			K(), r.view.render();
+			Dn(), r.view.render();
 		});
 		let i = e.locale?.on("change", () => {
-			r.view.render(), r.setTitle(j("settings.title"), r.view.tab?.label ?? "");
+			r.view.render(), r.setTitle(A("settings.title"), r.view.tab?.label ?? "");
 		});
 		r.on("destroy", () => {
 			i?.(), t.settingsWindow === r && (t.settingsWindow = null);
@@ -4397,7 +5772,7 @@ function Ot(t, n) {
 	return n && r.view.tab?.id !== n && r.view.select(n), t.openWindow(r, "settings"), r;
 }
 // src/logicstudio/home.js
-var kt = class {
+var zn = class {
 	el;
 	#e;
 	#t = y("div", { class: "ls-home-progs" });
@@ -4409,96 +5784,96 @@ var kt = class {
 		this.render(), this.refresh();
 	}
 	render() {
-		let e = this.#e, t = $.list().map((e) => v.get(e)).filter(Boolean);
-		this.el.replaceChildren(y("div", { class: "ls-home-main" }, y("h2", {}, b("blocks"), j("app.name")), y("p", { class: "ls-hint" }, j("home.intro")), y("div", { class: "ls-home-acts" }, g({
-			label: j("home.new"),
+		let e = this.#e, t = Mr.list().map((e) => v.get(e)).filter(Boolean);
+		this.el.replaceChildren(y("div", { class: "ls-home-main" }, y("h2", {}, b("blocks"), A("app.name")), y("p", { class: "ls-hint" }, A("home.intro")), y("div", { class: "ls-home-acts" }, g({
+			label: A("home.new"),
 			icon: b("plus"),
 			primary: !0,
 			onClick: () => e.newProject()
 		}), g({
-			label: j("home.open"),
+			label: A("home.open"),
 			icon: b("open"),
 			onClick: () => e.openProjectPicker()
-		})), y("h3", {}, j("home.recent")), t.length ? y("ul", { class: "ls-recent" }, ...t.map((t) => y("li", {}, y("button", {
+		})), y("h3", {}, A("home.recent")), t.length ? y("ul", { class: "ls-recent" }, ...t.map((t) => y("li", {}, y("button", {
 			type: "button",
 			onclick: () => e.open(t.id)
-		}, b(t.name.endsWith(".lsch") ? "blocks" : "grid"), y("b", {}, t.name.replace(/\.(lsproj|lsch)$/i, "")), y("small", {}, v.path(t.parent)))))) : y("p", { class: "ls-empty" }, j("home.noRecent")), y("h3", {}, j("home.programs")), this.#t), y("div", { class: "ls-home-side" }, y("h3", {}, j("home.usage")), this.#n));
+		}, b(t.name.endsWith(".lsch") ? "blocks" : "grid"), y("b", {}, t.name.replace(/\.(lsproj|lsch)$/i, "")), y("small", {}, v.path(t.parent)))))) : y("p", { class: "ls-empty" }, A("home.noRecent")), y("h3", {}, A("home.programs")), this.#t), y("div", { class: "ls-home-side" }, y("h3", {}, A("home.usage")), this.#n));
 	}
 	async refresh() {
 		let e = [], t = null;
 		try {
 			[e, t] = await Promise.all([x.programs(), x.status()]);
 		} catch {
-			this.#t.replaceChildren(y("div", { class: "ls-notice" }, b("warning"), y("span", {}, j("home.noEngine")), g({
-				label: j("home.appstore"),
-				onClick: () => le("appstore")
+			this.#t.replaceChildren(y("div", { class: "ls-notice" }, b("warning"), y("span", {}, A("home.noEngine")), g({
+				label: A("home.appstore"),
+				onClick: () => de("appstore")
 			}))), this.#n.replaceChildren();
 			return;
 		}
-		e.length ? this.#t.replaceChildren(y("table", { class: "ls-progs" }, y("tr", {}, y("th", {}, j("home.colName")), y("th", {}, j("home.colKind")), y("th", {}, j("home.colState")), y("th", {}, j("home.colSince")), y("th", {})), ...e.map((e) => y("tr", {}, y("td", {}, y("b", {}, e.name), e.source?.path ? y("small", {}, e.source.path) : null, e.error ? y("small", { class: "err" }, e.error) : null), y("td", {}, j(`kind.${e.kind}`)), y("td", {}, y("span", { class: `ls-st ${e.status}` }, j(`state.${e.status}`))), y("td", {}, e.started ? A.date(e.started, {
+		e.length ? this.#t.replaceChildren(y("table", { class: "ls-progs" }, y("tr", {}, y("th", {}, A("home.colName")), y("th", {}, A("home.colKind")), y("th", {}, A("home.colState")), y("th", {}, A("home.colSince")), y("th", {})), ...e.map((e) => y("tr", {}, y("td", {}, y("b", {}, e.name), e.source?.path ? y("small", {}, e.source.path) : null, e.error ? y("small", { class: "err" }, e.error) : null), y("td", {}, A(`kind.${e.kind}`)), y("td", {}, y("span", { class: `ls-st ${e.status}` }, A(`state.${e.status}`))), y("td", {}, e.started ? k.date(e.started, {
 			dateStyle: "short",
 			timeStyle: "short"
-		}) : "—"), y("td", { class: "acts" }, e.status === "running" && e.windows?.length && k.logicHost ? y("button", {
+		}) : "—"), y("td", { class: "acts" }, e.status === "running" && e.windows?.length && O.logicHost ? y("button", {
 			type: "button",
 			class: "ls-link-btn",
-			onclick: () => k.logicHost.openMain(e.id)
-		}, j("home.openWindow")) : null, e.source?.path && v.resolve(e.source.path) ? y("button", {
+			onclick: () => O.logicHost.openMain(e.id)
+		}, A("home.openWindow")) : null, e.source?.path && v.resolve(e.source.path) ? y("button", {
 			type: "button",
 			class: "ls-link-btn",
 			onclick: () => this.#e.open(v.resolve(e.source.path).id)
-		}, j("home.openProject")) : null, e.status === "running" || e.status === "starting" ? y("button", {
+		}, A("home.openProject")) : null, e.status === "running" || e.status === "starting" ? y("button", {
 			type: "button",
 			class: "ls-link-btn",
 			onclick: () => this.#r(e)
-		}, j("home.stop")) : y("button", {
+		}, A("home.stop")) : y("button", {
 			type: "button",
 			class: "ls-link-btn danger",
 			onclick: () => x.forget(e.id).then(() => this.refresh())
-		}, j("home.forget"))))))) : this.#t.replaceChildren(y("p", { class: "ls-empty" }, j("home.noPrograms")));
+		}, A("home.forget"))))))) : this.#t.replaceChildren(y("p", { class: "ls-empty" }, A("home.noPrograms")));
 		let n = t.quota, r = (e, t, n, r = `${t} / ${n}`) => y("div", { class: "ls-u" }, y("span", {}, e), y("b", {}, r), y("i", { class: "bar" }, y("i", { style: `width:${n ? Math.min(100, t / n * 100) : 0}%` })));
-		this.#n.replaceChildren(r(j("usage.active"), t.active, n.maxActive), r(j("usage.tests"), t.tests, n.maxTests), r(j("usage.net"), t.net, n.netPerMinute), r(j("usage.log"), t.log, n.logMb * 1024 * 1024, `${Math.round(t.log / 1024)} KB / ${n.logMb} MB`), y("p", { class: "ls-hint" }, j("usage.cpuMem", {
+		this.#n.replaceChildren(r(A("usage.active"), t.active, n.maxActive), r(A("usage.tests"), t.tests, n.maxTests), r(A("usage.net"), t.net, n.netPerMinute), r(A("usage.log"), t.log, n.logMb * 1024 * 1024, `${Math.round(t.log / 1024)} KB / ${n.logMb} MB`), y("p", { class: "ls-hint" }, A("usage.cpuMem", {
 			cpu: n.cpuPercent,
 			mem: n.memoryMb
 		})), g({
-			label: j("home.settings"),
+			label: A("home.settings"),
 			icon: b("slider"),
-			onClick: () => Ot(this.#e, "mine")
+			onClick: () => Rn(this.#e, "mine")
 		}));
 	}
 	async #r(e) {
 		(e.kind !== "active" || await S(this.#e.win, {
 			icon: "power",
-			title: j("home.stopQ", { name: e.name }),
-			text: j("home.stopText"),
+			title: A("home.stopQ", { name: e.name }),
+			text: A("home.stopText"),
 			buttons: ["cancel", {
 				value: "ok",
-				label: j("home.stop"),
+				label: A("home.stop"),
 				danger: !0
 			}]
 		}) === "ok") && (await x.stop(e.id).catch(() => {}), this.refresh());
 	}
-}, J = {
+}, Z = {
 	save: "logicstudio.save",
 	test: "logicstudio.test",
 	docs: "logicstudio.docs",
 	palette: "logicstudio.palette"
-}, Y = /* @__PURE__ */ new Set(), At = null, jt = () => [...Y].find((e) => e.win.active) ?? null;
-function Mt(e) {
-	return Y.add(e), At ??= Nt(), () => {
-		Y.delete(e), Y.size || (At?.(), At = null);
+}, Bn = /* @__PURE__ */ new Set(), Vn = null, Hn = () => [...Bn].find((e) => e.win.active) ?? null;
+function Un(e) {
+	return Bn.add(e), Vn ??= Wn(), () => {
+		Bn.delete(e), Bn.size || (Vn?.(), Vn = null);
 	};
 }
-function Nt() {
-	let e = () => j("app.name"), t = (t, n, r, i = () => !0, a = {}) => se.register({
-		id: J[t],
-		label: () => j(`cmd.${t}`),
+function Wn() {
+	let e = () => A("app.name"), t = (t, n, r, i = () => !0, a = {}) => le.register({
+		id: Z[t],
+		label: () => A(`cmd.${t}`),
 		group: e,
 		keys: n,
 		when: () => {
-			let e = jt();
+			let e = Hn();
 			return !!e && i(e);
 		},
-		run: (e) => r(jt(), e),
+		run: (e) => r(Hn(), e),
 		...a
 	}), n = [
 		t("save", ["Ctrl+S"], (e) => e.saveAll(), (e) => !!e.ws, { whenEditing: !0 }),
@@ -4509,13 +5884,13 @@ function Nt() {
 	return () => n.forEach((e) => e());
 }
 // src/logicstudio/options.js
-var Pt = [
+var Gn = [
 	"none",
 	"file",
 	"action",
 	"call",
 	"login"
-], Ft = [
+], Kn = [
 	"#6b7280",
 	"#0f9d9a",
 	"#d9822b",
@@ -4525,7 +5900,7 @@ var Pt = [
 	"#2da44e",
 	"#d9a514"
 ];
-function It(e, t = "general") {
+function qn(e, t = "general") {
 	let n = e.ws?.project;
 	if (!n) return;
 	let r = e.optionsWindow;
@@ -4534,7 +5909,7 @@ function It(e, t = "general") {
 		return;
 	}
 	let i = new h({
-		title: j("options.title"),
+		title: A("options.title"),
 		subtitle: n.data.name,
 		icon: "gear",
 		width: 820,
@@ -4560,11 +5935,11 @@ function It(e, t = "general") {
 			onclick: () => {
 				s = e, c();
 			}
-		}, j(`options.${e}`)))), o.replaceChildren(...{
-			general: Lt,
-			windows: Rt,
-			consoles: zt,
-			app: Vt
+		}, A(`options.${e}`)))), o.replaceChildren(...{
+			general: Jn,
+			windows: Yn,
+			consoles: Xn,
+			app: Qn
 		}[s](e, n, c));
 	}, l = () => c();
 	return n.on("change", l), i.on("destroy", () => {
@@ -4573,58 +5948,58 @@ function It(e, t = "general") {
 		s = e, c();
 	}, e.optionsWindow = i, c(), e.openWindow(i, "options"), i;
 }
-var X = (e, t, n = null) => y("label", { class: "ls-field" }, y("span", {}, e), t, n ? y("small", { class: "ls-hint" }, n) : null), Z = (e) => y("h4", { class: "ls-opt-h" }, e);
-function Lt(e, t) {
+var Q = (e, t, n = null) => y("label", { class: "ls-field" }, y("span", {}, e), t, n ? y("small", { class: "ls-hint" }, n) : null), $ = (e) => y("h4", { class: "ls-opt-h" }, e);
+function Jn(e, t) {
 	let n = t.data;
 	return [
-		Z(j("options.general")),
-		X(j("options.name"), O({
+		$(A("options.general")),
+		Q(A("options.name"), D({
 			value: n.name,
 			maxLength: 80,
 			onChange: (e) => e.trim() && t.setInfo({ name: e.trim() })
 		})),
-		X(j("options.version"), O({
+		Q(A("options.version"), D({
 			value: n.version,
 			maxLength: 20,
 			onChange: (e) => /^\d+\.\d+\.\d+$/.test(e.trim()) && t.setInfo({ version: e.trim() })
-		}), j("options.versionHint")),
-		X(j("options.description"), O({
+		}), A("options.versionHint")),
+		Q(A("options.description"), D({
 			value: n.description ?? "",
 			maxLength: 300,
 			onChange: (e) => t.setInfo({ description: e })
 		}))
 	];
 }
-function Rt(e, t) {
-	let n = t.data, r = Object.keys(n.windows), i = [Z(j("options.windows")), y("p", { class: "ls-hint" }, j("options.windowsHint"))];
-	if (!r.length) return [...i, y("p", { class: "ls-empty" }, j("options.noWindows"))];
-	i.push(X(j("options.main"), T({
+function Yn(e, t) {
+	let n = t.data, r = Object.keys(n.windows), i = [$(A("options.windows")), y("p", { class: "ls-hint" }, A("options.windowsHint"))];
+	if (!r.length) return [...i, y("p", { class: "ls-empty" }, A("options.noWindows"))];
+	i.push(Q(A("options.main"), T({
 		value: n.main,
 		options: r,
 		onChange: (e) => t.setMain(e)
-	}), j("options.mainHint")));
+	}), A("options.mainHint")));
 	let a = r.map((e) => {
-		let r = n.entrypoints[e] ?? null, i = e === n.main ? "main" : r?.kind ?? "none", a = e === n.main ? y("span", { class: "ls-hint" }, j("entry.main")) : y("span", { class: "ls-entry" }, T({
+		let r = n.entrypoints[e] ?? null, i = e === n.main ? "main" : r?.kind ?? "none", a = e === n.main ? y("span", { class: "ls-hint" }, A("entry.main")) : y("span", { class: "ls-entry" }, T({
 			value: i,
-			options: Pt.map((e) => ({
+			options: Gn.map((e) => ({
 				value: e,
-				label: j(`entry.${e}`)
+				label: A(`entry.${e}`)
 			})),
 			onChange: (n) => t.setEntrypoint(e, n === "none" ? null : {
 				kind: n,
 				...n === "file" && { ext: [] },
 				label: r?.label ?? e
 			})
-		}), i === "file" ? O({
+		}), i === "file" ? D({
 			value: (r.ext ?? []).join(", "),
-			placeholder: j("entry.extPlaceholder"),
+			placeholder: A("entry.extPlaceholder"),
 			onChange: (n) => t.setEntrypoint(e, {
 				...r,
 				ext: n.split(/[\s,;]+/).map((e) => e.replace(/^\./, "").toLowerCase()).filter((e) => /^[a-z0-9]{1,16}$/.test(e)).slice(0, 12)
 			})
-		}) : null, i === "none" ? null : O({
+		}) : null, i === "none" ? null : D({
 			value: r?.label ?? "",
-			placeholder: j("entry.label"),
+			placeholder: A("entry.label"),
 			maxLength: 60,
 			onChange: (n) => t.setEntrypoint(e, {
 				...r,
@@ -4633,39 +6008,39 @@ function Rt(e, t) {
 		}));
 		return y("tr", {}, y("td", {}, b("window"), y("b", {}, e), e === n.main ? y("span", { class: "pill" }, "main") : null), y("td", {}, a));
 	});
-	return i.push(y("table", { class: "ls-opt-table" }, y("tr", {}, y("th", {}, j("options.window")), y("th", {}, j("options.opensFrom"))), ...a)), i.push(y("p", { class: "ls-hint" }, j("options.unlinkedHint"))), i;
+	return i.push(y("table", { class: "ls-opt-table" }, y("tr", {}, y("th", {}, A("options.window")), y("th", {}, A("options.opensFrom"))), ...a)), i.push(y("p", { class: "ls-hint" }, A("options.unlinkedHint"))), i;
 }
-function zt(e, t) {
-	let n = t.data.consoles, r = [Z(j("options.consoleList"))], i = n.list.map((n) => y("tr", {}, y("td", {}, n.id === "main" ? y("b", {}, n.name || j("console.main"), " ★") : O({
+function Xn(e, t) {
+	let n = t.data.consoles, r = [$(A("options.consoleList"))], i = n.list.map((n) => y("tr", {}, y("td", {}, n.id === "main" ? y("b", {}, n.name || A("console.main"), " ★") : D({
 		value: n.name,
 		maxLength: 60,
 		onChange: (e) => e.trim() && t.updateConsole(n.id, { name: e.trim() })
-	})), y("td", {}, y("span", { class: "ls-swatches" }, ...Ft.map((e) => y("button", {
+	})), y("td", {}, y("span", { class: "ls-swatches" }, ...Kn.map((e) => y("button", {
 		type: "button",
 		class: `sw${(n.color ?? "#6b7280") === e ? " on" : ""}`,
 		style: `background:${e}`,
 		title: e,
 		"aria-label": e,
 		onclick: () => t.updateConsole(n.id, { color: e })
-	})))), y("td", {}, O({
+	})))), y("td", {}, D({
 		type: "number",
 		value: n.keep ?? 1e3,
 		min: 100,
 		max: 2e3,
 		step: 100,
 		onChange: (e) => t.updateConsole(n.id, { keep: Math.max(100, Math.min(2e3, Number(e) || 1e3)) })
-	})), y("td", {}, n.id === "main" ? y("span", { class: "ls-hint" }, j("options.mainConsole")) : y("button", {
+	})), y("td", {}, n.id === "main" ? y("span", { class: "ls-hint" }, A("options.mainConsole")) : y("button", {
 		type: "button",
 		class: "ls-link-btn danger",
-		onclick: () => Bt(e, t, n)
-	}, j("options.remove")))));
-	r.push(y("table", { class: "ls-opt-table" }, y("tr", {}, y("th", {}, j("options.consoleName")), y("th", {}, j("options.color")), y("th", {}, j("options.keep")), y("th", {})), ...i));
+		onclick: () => Zn(e, t, n)
+	}, A("options.remove")))));
+	r.push(y("table", { class: "ls-opt-table" }, y("tr", {}, y("th", {}, A("options.consoleName")), y("th", {}, A("options.color")), y("th", {}, A("options.keep")), y("th", {})), ...i));
 	let a = g({
-		label: j("console.add"),
+		label: A("console.add"),
 		icon: b("plus"),
-		onClick: () => t.addConsole(j("options.newConsole", { n: n.list.length }))
+		onClick: () => t.addConsole(A("options.newConsole", { n: n.list.length }))
 	});
-	return a.disabled = n.list.length >= (e.limits?.maxConsoles ?? 10), r.push(y("div", { class: "ls-insp-acts" }, a, y("span", { class: "ls-hint" }, j("options.removeHint")))), r.push(Z(j("options.outside"))), r.push(ie({
+	return a.disabled = n.list.length >= (e.limits?.maxConsoles ?? 10), r.push(y("div", { class: "ls-insp-acts" }, a, y("span", { class: "ls-hint" }, A("options.removeHint")))), r.push($(A("options.outside"))), r.push(ae({
 		value: n.outside,
 		onChange: (e) => t.setConsoles({ outside: e }),
 		options: [
@@ -4675,19 +6050,19 @@ function zt(e, t) {
 			"main"
 		].map((e) => ({
 			value: e,
-			label: `${j(`outside.${e}`)} — ${j(`outside.${e}.hint`)}`
+			label: `${A(`outside.${e}`)} — ${A(`outside.${e}.hint`)}`
 		}))
-	})), r.push(Z(j("options.details"))), r.push(_({
+	})), r.push($(A("options.details"))), r.push(_({
 		value: n.closeAfterAnswer !== !1,
-		label: j("options.closeAfter"),
+		label: A("options.closeAfter"),
 		disabled: n.outside !== "onInput",
 		onChange: (e) => t.setConsoles({ closeAfterAnswer: e })
 	})), r.push(_({
 		value: n.notify !== !1,
-		label: j("options.notify"),
+		label: A("options.notify"),
 		disabled: n.outside === "hidden",
 		onChange: (e) => t.setConsoles({ notify: e })
-	})), r.push(X(j("options.copyToLog"), T({
+	})), r.push(Q(A("options.copyToLog"), T({
 		value: n.copyToLog ?? "warnings",
 		options: [
 			"none",
@@ -4695,53 +6070,53 @@ function zt(e, t) {
 			"all"
 		].map((e) => ({
 			value: e,
-			label: j(`log.${e}`)
+			label: A(`log.${e}`)
 		})),
 		onChange: (e) => t.setConsoles({ copyToLog: e })
-	}))), r.push(X(j("options.mainOpens"), T({
+	}))), r.push(Q(A("options.mainOpens"), T({
 		value: n.mainOpens ?? "start",
 		disabled: n.outside !== "main",
 		options: ["start", "onInput"].map((e) => ({
 			value: e,
-			label: j(`mainOpens.${e}`)
+			label: A(`mainOpens.${e}`)
 		})),
 		onChange: (e) => t.setConsoles({ mainOpens: e })
-	}))), r.push(y("p", { class: "ls-hint" }, j("options.consoleQuota"))), r;
+	}))), r.push(y("p", { class: "ls-hint" }, A("options.consoleQuota"))), r;
 }
-async function Bt(e, t, n) {
+async function Zn(e, t, n) {
 	await S(e.win, {
 		icon: "warning",
-		title: j("options.removeConsoleQ", { name: n.name }),
-		text: j("options.removeHint"),
+		title: A("options.removeConsoleQ", { name: n.name }),
+		text: A("options.removeHint"),
 		buttons: ["cancel", {
 			value: "ok",
-			label: j("options.remove"),
+			label: A("options.remove"),
 			danger: !0
 		}]
 	}) === "ok" && t.removeConsole(n.id);
 }
-function Vt(e, t) {
+function Qn(e, t) {
 	let n = t.data.options;
 	return [
-		Z(j("options.app")),
-		y("p", { class: "ls-hint" }, j("options.appHint")),
+		$(A("options.app")),
+		y("p", { class: "ls-hint" }, A("options.appHint")),
 		_({
 			value: n.keepValues !== !1,
-			label: j("options.keepValues"),
+			label: A("options.keepValues"),
 			onChange: (e) => t.setOptions({ keepValues: e })
 		}),
-		y("p", { class: "ls-hint ind" }, j("options.keepValuesHint")),
+		y("p", { class: "ls-hint ind" }, A("options.keepValuesHint")),
 		_({
 			value: n.syncCopies !== !1,
-			label: j("options.syncCopies"),
+			label: A("options.syncCopies"),
 			onChange: (e) => t.setOptions({ syncCopies: e })
 		}),
-		y("p", { class: "ls-hint ind" }, j("options.syncCopiesHint")),
-		y("p", { class: "ls-hint" }, j("options.commandsHint"))
+		y("p", { class: "ls-hint ind" }, A("options.syncCopiesHint")),
+		y("p", { class: "ls-hint" }, A("options.commandsHint"))
 	];
 }
 // src/logicstudio/createApp.js
-var Ht = [
+var $n = [
 	"blocks",
 	"window",
 	"chart",
@@ -4754,20 +6129,20 @@ var Ht = [
 	"home",
 	"globe",
 	"terminal"
-], Ut = [
+], er = [
 	["#2da44e", "green"],
 	["#3b6ef5", "blue"],
 	["#6e56cf", "violet"],
 	["#0f7d74", "teal"],
 	["#d9822b", "orange"],
 	["#e5484d", "red"]
-], Wt = /^[a-z][a-z0-9-]{1,40}$/;
-async function Gt(e) {
+], tr = /^[a-z][a-z0-9-]{1,40}$/;
+async function nr(e) {
 	let t = e.ws;
 	if (!t?.project) return;
 	t.dirty && await e.saveAll();
 	let n = t.project.data, r = {
-		id: n.app?.id || Kt(n.name),
+		id: n.app?.id || rr(n.name),
 		glyph: n.app?.glyph || "blocks",
 		color: n.app?.color || "#2da44e"
 	}, i = y("span", { class: "ls-app-preview" });
@@ -4777,55 +6152,55 @@ async function Gt(e) {
 	})))(r.glyph, r.color);
 	let a = await S(e.win, {
 		icon: "blocks",
-		title: j("app.title", { name: n.name }),
-		text: j("app.text"),
+		title: A("app.title", { name: n.name }),
+		text: A("app.text"),
 		width: 520,
-		content: y("div", { class: "ls-app-head" }, i, y("small", { class: "ls-hint" }, j("app.where", { folder: `~/${j("app.folder")}/` }))),
+		content: y("div", { class: "ls-app-head" }, i, y("small", { class: "ls-hint" }, A("app.where", { folder: `~/${A("app.folder")}/` }))),
 		fields: [
 			{
 				name: "name",
-				label: j("app.appName"),
+				label: A("app.appName"),
 				value: n.name,
 				required: !0,
 				maxLength: 60
 			},
 			{
 				name: "id",
-				label: j("app.id"),
+				label: A("app.id"),
 				value: r.id,
 				required: !0,
-				pattern: Wt,
-				invalid: j("app.badId")
+				pattern: tr,
+				invalid: A("app.badId")
 			},
 			{
 				name: "version",
-				label: j("app.version"),
+				label: A("app.version"),
 				value: n.version || "1.0.0",
 				required: !0,
 				pattern: /^\d+\.\d+\.\d+$/,
-				invalid: j("options.versionHint")
+				invalid: A("options.versionHint")
 			},
 			{
 				name: "description",
-				label: j("app.description"),
+				label: A("app.description"),
 				value: n.description ?? "",
 				maxLength: 200
 			},
 			{
 				name: "glyph",
 				type: "select",
-				label: j("app.icon"),
+				label: A("app.icon"),
 				value: r.glyph,
-				options: Ht
+				options: $n
 			},
 			{
 				name: "color",
 				type: "select",
-				label: j("app.color"),
+				label: A("app.color"),
 				value: r.color,
-				options: Ut.map(([e, t]) => ({
+				options: er.map(([e, t]) => ({
 					value: e,
-					label: j(`app.color.${t}`)
+					label: A(`app.color.${t}`)
 				}))
 			}
 		],
@@ -4833,11 +6208,11 @@ async function Gt(e) {
 			"cancel",
 			{
 				value: "create",
-				label: j("app.create")
+				label: A("app.create")
 			},
 			{
 				value: "run",
-				label: j("app.createRun"),
+				label: A("app.createRun"),
 				primary: !0
 			}
 		]
@@ -4853,39 +6228,39 @@ async function Gt(e) {
 		description: o.description
 	}), await t.save(t.project);
 	try {
-		let t = await Xt(e, o);
+		let t = await sr(e, o);
 		if (a.button === "run") {
-			if (!k.logicHost?.runApp) throw Error(j("app.needsLilos"));
-			await k.logicHost.runApp(t);
+			if (!O.logicHost?.runApp) throw Error(A("app.needsLilos"));
+			await O.logicHost.runApp(t);
 		} else await S(e.win, {
 			icon: "blocks",
-			title: j("app.done", { name: o.name }),
-			text: j("app.doneText", { path: v.path(v.get(t).parent) })
+			title: A("app.done", { name: o.name }),
+			text: A("app.doneText", { path: v.path(v.get(t).parent) })
 		});
 	} catch (t) {
 		await S(e.win, {
 			icon: "error",
-			title: j("app.failed"),
+			title: A("app.failed"),
 			text: t.message
 		});
 	}
 }
-var Kt = (e) => String(e).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").replace(/^(\d)/, "app-$1").slice(0, 40) || "app";
-function qt(e, t) {
+var rr = (e) => String(e).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").replace(/^(\d)/, "app-$1").slice(0, 40) || "app";
+function ir(e, t) {
 	return v.children(e).find((e) => e.type === "folder" && e.name === t)?.id ?? v.create(e, {
 		type: "folder",
 		name: t
 	}).id;
 }
-async function Jt(e, t, n) {
+async function ar(e, t, n) {
 	let r = v.create(t, {
 		type: "folder",
 		name: n
 	});
-	for (let t of v.children(e)) t.type === "folder" ? await Jt(t.id, r.id, t.name) : t.type === "file" && await v.copy(t.id, r.id);
+	for (let t of v.children(e)) t.type === "folder" ? await ar(t.id, r.id, t.name) : t.type === "file" && await v.copy(t.id, r.id);
 	return r.id;
 }
-async function Yt(e, t) {
+async function or(e, t) {
 	let n = /* @__PURE__ */ new Set();
 	for (let e of Object.values(t.schemas)) for (let t of e.blocks ?? []) n.add(t.type);
 	let r = (e) => {
@@ -4903,8 +6278,8 @@ async function Yt(e, t) {
 	});
 	return i;
 }
-async function Xt(e, t) {
-	let n = e.ws, r = await n.documents(), i = n.project.data, a = qt(v.root, j("app.folder")), o = v.children(a).find((e) => e.type === "folder" && e.name === t.id);
+async function sr(e, t) {
+	let n = e.ws, r = await n.documents(), i = n.project.data, a = ir(v.root, A("app.folder")), o = v.children(a).find((e) => e.type === "folder" && e.name === t.id);
 	o && v.trash([o.id]);
 	let s = v.create(a, {
 		type: "folder",
@@ -4913,7 +6288,7 @@ async function Xt(e, t) {
 		type: "folder",
 		name: "project"
 	}).id, l = v.get(n.projectFile).name;
-	for (let e of n.groups) e.folder && await Jt(e.folder, c, v.get(e.folder).name);
+	for (let e of n.groups) e.folder && await ar(e.folder, c, v.get(e.folder).name);
 	await v.copy(n.projectFile, c, { name: l });
 	let u = { main: { kind: "window" } }, d = [];
 	for (let [e, t] of Object.entries(i.entrypoints ?? {})) e !== i.main && t?.kind && t.kind !== "none" && (u[`w${Object.keys(u).length}`] = {
@@ -4940,7 +6315,7 @@ async function Xt(e, t) {
 		sdk: "2",
 		lilos: ">=1.37.0",
 		entrypoints: u,
-		dependencies: await Yt(e, r),
+		dependencies: await or(e, r),
 		permissions: [],
 		...d.length && { contributes: { fileTypes: [...new Set(d)] } },
 		logicstudio: {
@@ -4954,13 +6329,13 @@ async function Xt(e, t) {
 		});
 		return await v.write(n.id, t), n.id;
 	};
-	return await p("lilos.json", `${JSON.stringify(f, null, 2)}\n`), await p("index.js", Qt), await p("locales.json", `${JSON.stringify(Zt(i, t), null, 2)}\n`), p(`${t.id}.lsapp`, `${JSON.stringify({
+	return await p("lilos.json", `${JSON.stringify(f, null, 2)}\n`), await p("index.js", lr), await p("locales.json", `${JSON.stringify(cr(i, t), null, 2)}\n`), p(`${t.id}.lsapp`, `${JSON.stringify({
 		format: "lilos-lsapp/1",
 		manifest: "lilos.json",
 		project: `project/${l}`
 	}, null, 2)}\n`);
 }
-function Zt(e, t) {
+function cr(e, t) {
 	let n = { en: { strings: {
 		"@name": t.name,
 		"@description": t.description || t.name
@@ -4968,9 +6343,9 @@ function Zt(e, t) {
 	for (let [t, r] of Object.entries(e.texts ?? {})) n[t] ??= { strings: {} }, Object.assign(n[t].strings, r);
 	return n;
 }
-var Qt = "/**\n * An app made with Logic Studio IDE from a project (folder project/). lilOS runs its project in\n * the Logic Studio engine and opens its windows: each entry point is one of its windows.\n * Made by «Crea app»: change the project in Logic Studio and make the app again.\n */\nexport default function main({ lilos, entry = 'main', args } = {}) {\n  return lilos?.logic?.runApp?.({ entry, args });\n}\n";
+var lr = "/**\n * An app made with Logic Studio IDE from a project (folder project/). lilOS runs its project in\n * the Logic Studio engine and opens its windows: each entry point is one of its windows.\n * Made by «Crea app»: change the project in Logic Studio and make the app again.\n */\nexport default function main({ lilos, entry = 'main', args } = {}) {\n  return lilos?.logic?.runApp?.({ entry, args });\n}\n";
 // src/logicstudio/ribbon.js
-function $t(e, t) {
+function ur(e, t) {
 	let n = new f({
 		id: `logicstudio.${t.kind}`,
 		quick: [
@@ -4980,43 +6355,43 @@ function $t(e, t) {
 			"run"
 		],
 		scope: e.win.el,
-		tabs: Q(e, t)
+		tabs: mr(e, t)
 	});
 	return n.select("home"), n.running = !!e.runner.program, n;
 }
-function en(e, t) {
-	t.bar.running = !!e.runner.program, t.bar.setTabs(Q(e, t));
+function dr(e, t) {
+	t.bar.running = !!e.runner.program, t.bar.setTabs(mr(e, t));
 }
-function tn(e, t) {
+function fr(e, t) {
 	let n = t?.bar;
 	if (!n) return;
 	let r = !!e.runner.program;
-	n.running !== r && (n.running = r, n.setTabs(Q(e, t)));
-	for (let [e, r] of Object.entries(fn(t))) n.context(e, r);
+	n.running !== r && (n.running = r, n.setTabs(mr(e, t)));
+	for (let [e, r] of Object.entries(wr(t))) n.context(e, r);
 	n.refresh();
 }
-var nn = (e) => String(e ?? "").replaceAll("&", "&&");
-function Q(e, t) {
+var pr = (e) => String(e ?? "").replaceAll("&", "&&");
+function mr(e, t) {
 	let n = () => e.currentDoc, r = {
-		schema: cn,
-		window: ln,
-		map: un
+		schema: br,
+		window: xr,
+		map: Sr
 	}[t.kind](e, t);
 	return [
 		{
 			id: "file",
-			label: j("bar.file"),
-			groups: rn(e)
+			label: A("bar.file"),
+			groups: hr(e)
 		},
 		{
 			id: "home",
-			label: j("bar.home"),
+			label: A("bar.home"),
 			groups: [{
-				label: j("bar.undo"),
+				label: A("bar.undo"),
 				icon: "undo",
 				items: [{
 					id: "undo",
-					label: j("tb.undo"),
+					label: A("tb.undo"),
 					icon: "undo",
 					tone: "blue",
 					shortcut: "Ctrl+Z",
@@ -5024,7 +6399,7 @@ function Q(e, t) {
 					action: () => n()?.history.undo()
 				}, {
 					id: "redo",
-					label: j("tb.redo"),
+					label: A("tb.redo"),
 					icon: "redo",
 					tone: "blue",
 					shortcut: "Ctrl+Y",
@@ -5035,48 +6410,48 @@ function Q(e, t) {
 		},
 		{
 			id: "run",
-			label: j("bar.run"),
-			groups: an(e)
+			label: A("bar.run"),
+			groups: _r(e)
 		},
 		{
 			id: "view",
-			label: j("bar.view"),
-			groups: on(e, t)
+			label: A("bar.view"),
+			groups: vr(e, t)
 		},
 		{
 			id: "help",
-			label: j("bar.help"),
-			groups: sn(e, t)
+			label: A("bar.help"),
+			groups: yr(e, t)
 		},
-		...dn(e, t)
+		...Cr(e, t)
 	];
 }
-function rn(e) {
+function hr(e) {
 	let t = () => !!e.ws?.project, n = () => e.recentFiles().map((t) => ({
-		label: nn(v.get(t)?.name ?? t),
+		label: pr(v.get(t)?.name ?? t),
 		action: () => e.open(t)
 	}));
 	return [
 		{
-			label: j("bar.new"),
+			label: A("bar.new"),
 			icon: "plus",
 			items: [
 				{
-					label: j("bar.newProject"),
+					label: A("bar.newProject"),
 					icon: "folderPlus",
 					tone: "green",
 					size: "large",
 					action: () => e.newProject()
 				},
 				{
-					label: j("explorer.new.schemas"),
+					label: A("explorer.new.schemas"),
 					icon: "blocks",
 					tone: "teal",
 					enabled: t,
 					action: () => e.explorer.create("schemas")
 				},
 				{
-					label: j("explorer.new.windows"),
+					label: A("explorer.new.windows"),
 					icon: "window",
 					tone: "blue",
 					enabled: t,
@@ -5085,16 +6460,16 @@ function rn(e) {
 			]
 		},
 		{
-			label: j("bar.open"),
+			label: A("bar.open"),
 			icon: "open",
 			items: [{
-				label: j("bar.openProject"),
+				label: A("bar.openProject"),
 				icon: "folderOpen",
 				tone: "orange",
 				size: "large",
 				action: () => e.openProjectPicker()
 			}, {
-				label: j("bar.recent"),
+				label: A("bar.recent"),
 				icon: "clock",
 				tone: "orange",
 				size: "large",
@@ -5103,51 +6478,77 @@ function rn(e) {
 			}]
 		},
 		{
-			label: j("bar.save"),
+			label: A("bar.save"),
 			icon: "save",
 			items: [{
 				id: "save",
-				label: j("bar.saveAll"),
+				label: A("bar.saveAll"),
 				icon: "save",
 				tone: "blue",
 				size: "large",
-				command: J.save,
+				command: Z.save,
 				enabled: () => !!e.ws?.dirty
 			}]
 		},
 		{
-			label: j("bar.project"),
+			label: A("tpl.group"),
+			icon: "template",
+			items: [
+				{
+					label: A("tpl.saveAs"),
+					icon: "template",
+					tone: "purple",
+					size: "large",
+					tip: A("tpl.saveAsHint"),
+					enabled: () => ["schema", "window"].includes(e.current?.kind) || e.current?.kind === "map" && t(),
+					action: () => gr(e)
+				},
+				{
+					label: A("tpl.saveProject"),
+					icon: "template",
+					enabled: t,
+					action: () => R(e, { kind: "project" })
+				},
+				{
+					label: A("tpl.manager"),
+					icon: "folderOpen",
+					action: () => B(e)
+				}
+			]
+		},
+		{
+			label: A("bar.project"),
 			icon: "grid",
 			items: [{
-				label: j("tb.options"),
+				label: A("tb.options"),
 				icon: "gear",
 				enabled: t,
-				action: () => It(e)
+				action: () => qn(e)
 			}, {
-				label: j("tb.createApp"),
+				label: A("tb.createApp"),
 				icon: "archive",
 				tone: "purple",
 				enabled: t,
-				tip: j("tb.createAppHint"),
-				action: () => Gt(e)
+				tip: A("tb.createAppHint"),
+				action: () => nr(e)
 			}]
 		},
 		{
-			label: j("app.name"),
+			label: A("app.name"),
 			icon: "slider",
 			items: [{
-				label: j("home.settings"),
+				label: A("home.settings"),
 				icon: "slider",
 				size: "large",
-				tip: j("tb.settings"),
-				action: () => Ot(e)
+				tip: A("tb.settings"),
+				action: () => Rn(e)
 			}]
 		},
 		{
-			label: j("bar.tab"),
+			label: A("bar.tab"),
 			icon: "tabs",
 			items: [{
-				label: j("bar.closeTab"),
+				label: A("bar.closeTab"),
 				icon: "x",
 				tone: "red",
 				size: "large",
@@ -5156,72 +6557,76 @@ function rn(e) {
 		}
 	];
 }
-function an(e) {
+function gr(e) {
+	let t = e.current;
+	t?.kind === "schema" || t?.kind === "window" ? t.view.saveAsTemplate() : t?.kind === "map" && R(e, { kind: "project" });
+}
+function _r(e) {
 	let t = e.runner, n = t.program ? {
 		id: "run",
-		label: j("tb.stop"),
+		label: A("tb.stop"),
 		icon: "stop",
 		size: "large",
 		danger: !0,
-		shortcut: se.label(J.test),
+		shortcut: le.label(Z.test),
 		action: () => t.stop()
 	} : {
 		id: "run",
-		label: j("tb.test"),
+		label: A("tb.test"),
 		icon: "play",
 		tone: "green",
 		size: "large",
-		command: J.test
+		command: Z.test
 	};
 	return [{
-		label: j("bar.test"),
+		label: A("bar.test"),
 		icon: "play",
 		items: [n, {
-			label: j("tb.args"),
+			label: A("tb.args"),
 			icon: "terminal",
 			checked: () => !!t.argsText(),
 			enabled: () => !t.program,
-			tip: () => t.argsText() ? `${j("tb.argsHint")}: ${t.argsText()}` : j("tb.argsHint"),
+			tip: () => t.argsText() ? `${A("tb.argsHint")}: ${t.argsText()}` : A("tb.argsHint"),
 			action: () => t.editArgs()
 		}]
 	}, {
-		label: j("bar.service"),
+		label: A("bar.service"),
 		icon: "power",
 		items: [{
-			label: j("tb.activate"),
+			label: A("tb.activate"),
 			icon: "power",
 			tone: "orange",
 			size: "large",
-			tip: j("tb.activateHint"),
+			tip: A("tb.activateHint"),
 			action: () => t.activate()
 		}]
 	}];
 }
-function on(e, t) {
+function vr(e, t) {
 	let n = [], r = t.view.canvas;
 	if (t.kind === "schema" ? n.push({
-		label: j("bar.zoom"),
+		label: A("bar.zoom"),
 		icon: "search",
 		items: [
 			{
-				label: j("tb.fit"),
+				label: A("tb.fit"),
 				icon: "fit",
 				tone: "teal",
 				size: "large",
 				action: () => r.fit()
 			},
 			{
-				label: j("tb.zoomIn"),
+				label: A("tb.zoomIn"),
 				icon: "plus",
 				action: () => r.zoomAt(1.2)
 			},
 			{
-				label: j("tb.zoomOut"),
+				label: A("tb.zoomOut"),
 				icon: "minus",
 				action: () => r.zoomAt(1 / 1.2)
 			},
 			{
-				label: j("tb.zoomReset"),
+				label: A("tb.zoomReset"),
 				icon: "search",
 				action: () => r.setView({
 					...r.view,
@@ -5230,42 +6635,42 @@ function on(e, t) {
 			}
 		]
 	}) : t.kind === "map" && n.push({
-		label: j("bar.zoom"),
+		label: A("bar.zoom"),
 		icon: "search",
 		items: [{
-			label: j("tb.fit"),
+			label: A("tb.fit"),
 			icon: "fit",
 			tone: "teal",
 			size: "large",
 			action: () => r.fit()
 		}]
 	}), t.kind === "schema") {
-		let t = () => I.get();
+		let t = () => U.get();
 		n.push({
-			label: j("bar.links"),
+			label: A("bar.links"),
 			icon: "link",
 			items: [
 				{
-					label: j("bar.portValues"),
+					label: A("bar.portValues"),
 					icon: "portIn",
 					tone: "teal",
-					tip: j("bar.portValuesHint"),
+					tip: A("bar.portValuesHint"),
 					checked: () => t().portValues,
 					action: () => e.setLinkPrefs({ portValues: !t().portValues })
 				},
 				{
-					label: j("bar.linkValues"),
+					label: A("bar.linkValues"),
 					icon: "tag",
 					tone: "teal",
-					tip: j("bar.linkValuesHint"),
+					tip: A("bar.linkValuesHint"),
 					checked: () => t().linkValues,
 					action: () => e.setLinkPrefs({ linkValues: !t().linkValues })
 				},
 				{
-					label: j("bar.linkArrows"),
+					label: A("bar.linkArrows"),
 					icon: "arrowRight",
 					tone: "blue",
-					tip: j("bar.linkArrowsHint"),
+					tip: A("bar.linkArrowsHint"),
 					checked: () => t().linkArrows,
 					action: () => e.setLinkPrefs({ linkArrows: !t().linkArrows })
 				}
@@ -5274,104 +6679,133 @@ function on(e, t) {
 	}
 	let i = [
 		{
-			label: j("bar.leftPanel"),
+			label: A("bar.leftPanel"),
 			icon: "sidebar",
 			checked: () => !e.collapsed.left,
 			action: () => e.setCollapsed("left", !e.collapsed.left)
 		},
 		{
-			label: j("bar.rightPanel"),
+			label: A("bar.rightPanel"),
 			icon: "sidebar",
 			checked: () => !e.collapsed.right,
 			action: () => e.setCollapsed("right", !e.collapsed.right)
 		},
 		{
-			label: j("bar.consoles"),
+			label: A("bar.consoles"),
 			icon: "terminal",
 			checked: () => !e.bottom.collapsed,
 			action: () => e.bottom.setCollapsed(!e.bottom.collapsed)
 		}
 	];
 	e.paletteInWindow && i.push({
-		label: j(t.kind === "window" ? "bar.componentsWindow" : "bar.blocksWindow"),
+		label: A(t.kind === "window" ? "bar.componentsWindow" : "bar.blocksWindow"),
 		icon: "blocks",
-		command: J.palette,
+		command: Z.palette,
 		checked: () => !!e.paletteWindow && !e.paletteWindow.closed
 	}), n.push({
-		label: j("bar.panels"),
+		label: A("bar.panels"),
 		icon: "sidebar",
 		items: i
 	});
 	let a = [];
 	return e.ws?.project && a.push({
-		label: j("tb.map"),
+		label: A("tb.map"),
 		icon: "grid",
 		tone: "teal",
 		size: "large",
 		disabled: t.kind === "map",
 		action: () => e.openMap()
 	}), a.push({
-		label: j("tb.home"),
+		label: A("tb.home"),
 		icon: "home",
 		tone: "blue",
 		size: "large",
 		action: () => e.openHome()
 	}), n.push({
-		label: j("bar.goTo"),
+		label: A("bar.goTo"),
 		icon: "home",
 		items: a
 	}), n;
 }
-function sn(e, t) {
+function yr(e, t) {
 	let n = {
 		schema: "ide/schemas",
 		window: "ide/windows",
 		map: "ide/projects"
 	}[t.kind];
 	return [{
-		label: j("bar.help"),
+		label: A("bar.help"),
 		icon: "help",
 		items: [
 			{
-				label: j("tb.docs"),
+				label: A("tb.docs"),
 				icon: "help",
 				tone: "blue",
 				size: "large",
-				command: J.docs
+				command: Z.docs
 			},
 			{
-				label: j(`bar.guide.${t.kind}`),
+				label: A(`bar.guide.${t.kind}`),
 				icon: "info",
 				action: () => e.showDoc(n)
 			},
 			{
-				label: j("bar.guideIde"),
+				label: A("bar.guideIde"),
 				icon: "info",
 				action: () => e.showDoc("ide/index")
 			},
 			{
-				label: j("bar.shortcuts"),
+				label: A("bar.shortcuts"),
 				icon: "keyboard",
 				action: () => e.showDoc("ide/shortcuts")
 			}
 		]
 	}];
 }
-function cn(e, t) {
+function br(e, t) {
 	let n = t.view, r = n.canvas, i = () => r.selection, a = () => r.readOnly, o = () => i().blocks.length + i().links.length + i().groups.length > 0;
 	return [
 		{
-			label: j("bar.selection"),
+			label: A("clip.group"),
+			icon: "paste",
+			items: [
+				{
+					label: A("clip.paste"),
+					icon: "paste",
+					tone: "blue",
+					size: "large",
+					shortcut: "Ctrl+V",
+					enabled: () => r.canPaste,
+					action: () => n.paste()
+				},
+				{
+					label: A("clip.cut"),
+					icon: "cut",
+					shortcut: "Ctrl+X",
+					enabled: () => !a() && n.hasSelection,
+					action: () => n.cut()
+				},
+				{
+					label: A("clip.copy"),
+					icon: "copy",
+					shortcut: "Ctrl+C",
+					enabled: () => n.hasSelection,
+					action: () => n.copy()
+				}
+			]
+		},
+		{
+			label: A("bar.selection"),
 			icon: "lasso",
 			items: [
 				{
-					label: j("menu.selectAll"),
+					label: A("menu.selectAll"),
 					icon: "lasso",
 					shortcut: "Ctrl+A",
 					action: () => r.selectAll()
 				},
 				{
-					label: j("menu.duplicate"),
+					label: A("menu.duplicate"),
 					icon: "copy",
 					tone: "blue",
 					shortcut: "Ctrl+D",
@@ -5379,21 +6813,30 @@ function cn(e, t) {
 					action: () => r.duplicateSelection()
 				},
 				{
-					label: j("bar.remove"),
+					label: A("bar.remove"),
 					icon: "trash",
 					shortcut: "Canc",
 					danger: !0,
 					enabled: () => !a() && o(),
 					action: () => r.removeSelection()
+				},
+				{
+					label: A("tpl.saveSelectionShort"),
+					icon: "template",
+					tone: "purple",
+					size: "large",
+					tip: A("tpl.saveSelection"),
+					enabled: () => n.hasSelection,
+					action: () => n.saveSelectionAsTemplate()
 				}
 			]
 		},
 		{
-			label: j("bar.blocks"),
+			label: A("bar.blocks"),
 			icon: "blocks",
 			items: [
 				{
-					label: j("bar.addBlock"),
+					label: A("bar.addBlock"),
 					icon: "plus",
 					tone: "green",
 					size: "large",
@@ -5401,14 +6844,14 @@ function cn(e, t) {
 					action: () => e.showPalette()
 				},
 				{
-					label: j("menu.label"),
+					label: A("menu.label"),
 					icon: "pencil",
 					tone: "yellow",
 					enabled: () => !!n.labelTarget(),
 					action: () => n.rename(n.labelTarget())
 				},
 				{
-					label: j("menu.mirror"),
+					label: A("menu.mirror"),
 					icon: "mirror",
 					tone: "purple",
 					enabled: () => !a() && n.mirrorable().length > 0,
@@ -5417,20 +6860,20 @@ function cn(e, t) {
 			]
 		},
 		{
-			label: j("bar.arrange"),
+			label: A("bar.arrange"),
 			icon: "cols",
 			items: [
 				{
-					label: j("tb.align"),
+					label: A("tb.align"),
 					icon: "cols",
 					tone: "teal",
 					size: "large",
-					tip: j("tb.alignHint"),
+					tip: A("tb.alignHint"),
 					enabled: () => !a() && i().blocks.length >= 2,
 					items: () => n.alignItems()
 				},
 				{
-					label: j("group.make"),
+					label: A("group.make"),
 					icon: "group",
 					tone: "orange",
 					shortcut: "Ctrl+G",
@@ -5438,7 +6881,7 @@ function cn(e, t) {
 					action: () => r.groupSelection()
 				},
 				{
-					label: j("group.ungroup"),
+					label: A("group.ungroup"),
 					icon: "group",
 					shortcut: "Ctrl+Shift+G",
 					enabled: () => !a() && i().groups.length > 0,
@@ -5448,51 +6891,83 @@ function cn(e, t) {
 		}
 	];
 }
-function ln(e, t) {
-	let n = t.view;
-	return [{
-		label: j("bar.components"),
-		icon: "window",
-		items: [{
-			label: j("bar.addComponent"),
-			icon: "plus",
-			tone: "green",
-			size: "large",
-			enabled: () => n.mode === "design",
-			action: () => e.showPalette()
-		}]
-	}, {
-		label: j("bar.mode"),
-		icon: "pencil",
-		items: [{
-			label: j("window.design"),
+function xr(e, t) {
+	let n = t.view, r = () => n.mode === "design";
+	return [
+		{
+			label: A("clip.group"),
+			icon: "paste",
+			items: [
+				{
+					label: A("clip.paste"),
+					icon: "paste",
+					tone: "blue",
+					size: "large",
+					shortcut: "Ctrl+V",
+					enabled: () => n.canPaste,
+					action: () => n.paste()
+				},
+				{
+					label: A("clip.cut"),
+					icon: "cut",
+					shortcut: "Ctrl+X",
+					enabled: () => r() && !!n.selected,
+					action: () => n.cut()
+				},
+				{
+					label: A("clip.copy"),
+					icon: "copy",
+					shortcut: "Ctrl+C",
+					enabled: () => r() && !!n.selected,
+					action: () => n.copy()
+				}
+			]
+		},
+		{
+			label: A("bar.components"),
+			icon: "window",
+			items: [{
+				label: A("bar.addComponent"),
+				icon: "plus",
+				tone: "green",
+				size: "large",
+				enabled: () => n.mode === "design",
+				action: () => e.showPalette()
+			}]
+		},
+		{
+			label: A("bar.mode"),
 			icon: "pencil",
-			tone: "orange",
-			size: "large",
-			checked: () => n.mode === "design",
-			action: () => n.setMode("design")
-		}, {
-			label: j("window.preview"),
-			icon: "eye",
-			tone: "teal",
-			size: "large",
-			checked: () => n.mode !== "design",
-			action: () => n.setMode("preview")
-		}]
-	}];
+			items: [{
+				label: A("window.design"),
+				icon: "pencil",
+				tone: "orange",
+				size: "large",
+				checked: () => n.mode === "design",
+				action: () => n.setMode("design")
+			}, {
+				label: A("window.preview"),
+				icon: "eye",
+				tone: "teal",
+				size: "large",
+				checked: () => n.mode !== "design",
+				action: () => n.setMode("preview")
+			}]
+		}
+	];
 }
-function un(e) {
+function Sr(e) {
 	return [{
-		label: j("bar.project"),
+		label: A("bar.project"),
 		icon: "grid",
 		items: [{
-			label: j("explorer.new.schemas"),
+			label: A("explorer.new.schemas"),
 			icon: "blocks",
 			tone: "teal",
 			size: "large",
 			action: () => e.explorer.create("schemas")
 		}, {
-			label: j("explorer.new.windows"),
+			label: A("explorer.new.windows"),
 			icon: "window",
 			tone: "blue",
 			size: "large",
@@ -5500,41 +6975,41 @@ function un(e) {
 		}]
 	}];
 }
-function dn(e, t) {
+function Cr(e, t) {
 	if (t.kind === "schema") {
 		let n = t.view, r = n.canvas, i = () => r.selection, a = () => r.readOnly, o = () => i().blocks.length === 1 ? n.doc.block(i().blocks[0]) : null, s = () => e.blockDef(o()?.type), c = () => i().groups.length === 1 ? n.doc.group(i().groups[0]) : null;
 		return [
 			{
 				id: "block",
-				label: j("bar.ctx.block"),
+				label: A("bar.ctx.block"),
 				context: !0,
 				groups: [
 					{
-						label: j("bar.ctx.block"),
+						label: A("bar.ctx.block"),
 						icon: "blocks",
 						items: [
 							{
-								label: j("menu.label"),
+								label: A("menu.label"),
 								icon: "pencil",
 								tone: "yellow",
 								enabled: () => !!n.labelTarget(),
 								action: () => n.rename(n.labelTarget())
 							},
 							{
-								label: j("menu.editText"),
+								label: A("menu.editText"),
 								icon: "pencil",
 								enabled: () => !a() && s()?.role === "drawing",
 								action: () => r.editText(i().blocks[0])
 							},
 							{
-								label: j("menu.mirror"),
+								label: A("menu.mirror"),
 								icon: "mirror",
 								tone: "purple",
 								enabled: () => !a() && n.mirrorable().length > 0,
 								action: () => n.mirror()
 							},
 							{
-								label: j("menu.duplicate"),
+								label: A("menu.duplicate"),
 								icon: "copy",
 								tone: "blue",
 								shortcut: "Ctrl+D",
@@ -5542,26 +7017,26 @@ function dn(e, t) {
 								action: () => r.duplicateSelection()
 							},
 							{
-								label: j("menu.openWindow"),
+								label: A("menu.openWindow"),
 								icon: "window",
 								enabled: () => s()?.role === "component",
 								action: () => n.open(i().blocks[0])
 							},
 							{
-								label: j("bar.blockDocs"),
+								label: A("bar.blockDocs"),
 								icon: "help",
 								tone: "blue",
 								enabled: () => !!o(),
-								action: () => e.showDoc(z(e, o(), (e) => n.componentOf(e)))
+								action: () => e.showDoc(Qt(e, o(), (e) => n.componentOf(e)))
 							}
 						]
 					},
 					{
-						label: j("bar.group"),
+						label: A("bar.group"),
 						icon: "group",
 						items: [
 							{
-								label: j("group.make"),
+								label: A("group.make"),
 								icon: "group",
 								tone: "orange",
 								shortcut: "Ctrl+G",
@@ -5569,16 +7044,16 @@ function dn(e, t) {
 								action: () => r.groupSelection()
 							},
 							{
-								label: j("group.addTo"),
+								label: A("group.addTo"),
 								icon: "group",
 								enabled: () => !a() && n.freeSelected().length > 0 && n.doc.groups.length > 0,
 								items: () => n.doc.groups.map((e) => ({
-									label: nn(e.name),
+									label: pr(e.name),
 									action: () => n.doc.addToGroup(e.id, n.freeSelected())
 								}))
 							},
 							{
-								label: j("group.takeOut"),
+								label: A("group.takeOut"),
 								icon: "arrowLeft",
 								enabled: () => !a() && n.freeSelected().length < i().blocks.length,
 								action: () => n.doc.removeFromGroup(i().blocks)
@@ -5586,15 +7061,15 @@ function dn(e, t) {
 						]
 					},
 					{
-						label: j("bar.arrange"),
+						label: A("bar.arrange"),
 						icon: "cols",
 						items: [{
-							label: j("tb.align"),
+							label: A("tb.align"),
 							icon: "cols",
 							enabled: () => !a() && i().blocks.length >= 2,
 							items: () => n.alignItems()
 						}, {
-							label: j("bar.removeBlocks"),
+							label: A("bar.removeBlocks"),
 							icon: "trash",
 							shortcut: "Canc",
 							danger: !0,
@@ -5606,53 +7081,53 @@ function dn(e, t) {
 			},
 			{
 				id: "group",
-				label: j("bar.group"),
+				label: A("bar.group"),
 				context: !0,
 				groups: [{
-					label: j("bar.group"),
+					label: A("bar.group"),
 					icon: "group",
 					items: [
 						{
-							label: j("bar.groupCollapsed"),
+							label: A("bar.groupCollapsed"),
 							icon: "minus",
 							enabled: () => !a() && !!c(),
 							checked: () => !!c()?.collapsed,
 							action: () => n.doc.setGroup(c().id, { collapsed: !c().collapsed })
 						},
 						{
-							label: j("group.rename"),
+							label: A("group.rename"),
 							icon: "pencil",
 							enabled: () => !a() && !!c(),
 							action: () => n.renameGroup(c().id)
 						},
 						{
-							label: j("group.threadToggle"),
+							label: A("group.threadToggle"),
 							icon: "chip",
 							enabled: () => !a() && !!c(),
 							checked: () => !!c()?.thread,
 							action: () => n.doc.setGroup(c().id, { thread: !c().thread })
 						},
 						{
-							label: j("menu.duplicate"),
+							label: A("menu.duplicate"),
 							icon: "copy",
 							shortcut: "Ctrl+D",
 							enabled: () => !a(),
 							action: () => r.duplicateSelection()
 						},
 						{
-							label: j("group.ungroup"),
+							label: A("group.ungroup"),
 							icon: "group",
 							shortcut: "Ctrl+Shift+G",
 							enabled: () => !a(),
 							action: () => r.ungroupSelection()
 						},
 						{
-							label: j("bar.groupDocs"),
+							label: A("bar.groupDocs"),
 							icon: "help",
 							action: () => e.showDoc("ide/groups")
 						},
 						{
-							label: j("group.remove"),
+							label: A("group.remove"),
 							icon: "trash",
 							shortcut: "Canc",
 							danger: !0,
@@ -5664,17 +7139,17 @@ function dn(e, t) {
 			},
 			{
 				id: "link",
-				label: j("bar.ctx.link"),
+				label: A("bar.ctx.link"),
 				context: !0,
 				groups: [{
-					label: j("bar.ctx.link"),
+					label: A("bar.ctx.link"),
 					icon: "link",
 					items: [{
-						label: j("bar.linkDocs"),
+						label: A("bar.linkDocs"),
 						icon: "help",
 						action: () => e.showDoc("ide/links")
 					}, {
-						label: j("menu.removeLink"),
+						label: A("menu.removeLink"),
 						icon: "trash",
 						shortcut: "Canc",
 						danger: !0,
@@ -5689,33 +7164,54 @@ function dn(e, t) {
 		let n = t.view, r = () => n.selected ? n.doc.find(n.selected)?.node : null;
 		return [{
 			id: "component",
-			label: j("bar.ctx.component"),
+			label: A("bar.ctx.component"),
 			context: !0,
 			groups: [{
-				label: j("bar.ctx.component"),
+				label: A("bar.ctx.component"),
 				icon: "window",
 				items: [
 					{
-						label: j("menu.openObject"),
+						label: A("menu.openObject"),
 						icon: "blocks",
 						tone: "green",
 						size: "large",
 						enabled: () => n.objectsOf(n.selected).length > 0,
 						items: () => n.objectsOf(n.selected).map((e) => ({
-							label: nn(e.schema),
+							label: pr(e.schema),
 							action: () => n.openObject(n.selected, e.schema)
 						})),
 						action: () => n.openObject(n.selected)
 					},
 					{
-						label: j("bar.componentDocs"),
+						label: A("clip.cut"),
+						icon: "cut",
+						shortcut: "Ctrl+X",
+						enabled: () => !!r(),
+						action: () => n.cut()
+					},
+					{
+						label: A("clip.copy"),
+						icon: "copy",
+						shortcut: "Ctrl+C",
+						enabled: () => !!r(),
+						action: () => n.copy()
+					},
+					{
+						label: A("tpl.saveAs"),
+						icon: "template",
+						tone: "purple",
+						enabled: () => !!r(),
+						action: () => n.saveComponentAsTemplate()
+					},
+					{
+						label: A("bar.componentDocs"),
 						icon: "help",
 						tone: "blue",
 						enabled: () => !!r(),
 						action: () => e.showDoc(r().type)
 					},
 					{
-						label: j("window.remove"),
+						label: A("window.remove"),
 						icon: "trash",
 						shortcut: "Canc",
 						danger: !0,
@@ -5729,14 +7225,14 @@ function dn(e, t) {
 	let n = t.view, r = () => e.ws;
 	return [{
 		id: "element",
-		label: j("bar.ctx.element"),
+		label: A("bar.ctx.element"),
 		context: !0,
 		groups: [{
-			label: j("bar.ctx.element"),
+			label: A("bar.ctx.element"),
 			icon: "grid",
 			items: [
 				{
-					label: j("explorer.open"),
+					label: A("explorer.open"),
 					icon: "open",
 					tone: "green",
 					size: "large",
@@ -5747,7 +7243,7 @@ function dn(e, t) {
 					}
 				},
 				{
-					label: j("explorer.makeMain"),
+					label: A("explorer.makeMain"),
 					icon: "star",
 					tone: "yellow",
 					enabled: () => {
@@ -5760,7 +7256,17 @@ function dn(e, t) {
 					}
 				},
 				{
-					label: j("menu.docs"),
+					label: A("tpl.saveAs"),
+					icon: "template",
+					tone: "purple",
+					enabled: () => !!n.selectedElement(),
+					action: () => {
+						let t = n.selectedElement();
+						e.explorer.saveAsTemplate(t.kind, t.path, t.name);
+					}
+				},
+				{
+					label: A("menu.docs"),
 					icon: "help",
 					action: () => e.showDoc(n.selectedElement()?.kind === "windows" ? "ide/windows" : "ide/schemas")
 				}
@@ -5768,7 +7274,7 @@ function dn(e, t) {
 		}]
 	}];
 }
-function fn(e) {
+function wr(e) {
 	if (e.kind === "schema") {
 		let t = e.view.canvas.selection;
 		return {
@@ -5780,23 +7286,23 @@ function fn(e) {
 	return e.kind === "window" ? { component: !!e.view.selected && e.view.mode === "design" } : { element: !!e.view.selectedElement() };
 }
 // src/logicstudio/LogicStudioApp.js
-function pn({ args: e, openWindow: t } = {}) {
-	if (e?.file && hn(e.file)) {
-		k.logicHost?.runApp(e.file);
+function Tr({ args: e, openWindow: t } = {}) {
+	if (e?.file && Dr(e.file)) {
+		O.logicHost?.runApp(e.file);
 		let t = new h({
-			title: j("app.name"),
+			title: A("app.name"),
 			icon: "blocks",
 			width: 280,
 			height: 120
 		});
 		return setTimeout(() => t.emit("close"), 0), t;
 	}
-	let n = new gn(t);
+	let n = new kr(t);
 	return e?.file && v.exists(e.file) && n.open(e.file), n.win.on("launch", (e) => {
-		e?.file && hn(e.file) ? k.logicHost?.runApp(e.file) : e?.file && v.exists(e.file) && n.open(e.file);
+		e?.file && Dr(e.file) ? O.logicHost?.runApp(e.file) : e?.file && v.exists(e.file) && n.open(e.file);
 	}), n.win;
 }
-var mn = 0, hn = (e) => v.get(e)?.name.toLowerCase().endsWith(".lsapp"), gn = class {
+var Er = 0, Dr = (e) => v.get(e)?.name.toLowerCase().endsWith(".lsapp"), Or = (e) => v.get(e)?.name.toLowerCase().endsWith(".lstpl"), kr = class {
 	win;
 	openWindow;
 	ws = null;
@@ -5804,68 +7310,71 @@ var mn = 0, hn = (e) => v.get(e)?.name.toLowerCase().endsWith(".lsapp"), gn = cl
 	tabs = [];
 	active = null;
 	paletteWindow = null;
-	#e = I.get().palette;
+	#e = U.get().palette;
 	#t = new AbortController();
-	#n = ++mn;
+	#n = ++Er;
 	constructor(e) {
 		this.openWindow = e, this.win = new h({
-			title: j("app.name"),
+			title: A("app.name"),
 			icon: "blocks",
 			width: 1240,
 			height: 760,
 			minWidth: 760,
 			minHeight: 480
 		}), this.win.el.dataset.pan = "native", this.win.getState = () => ({ file: this.ws ? this.ws.projectFile ?? this.ws.single : null }), this.win.canClose = () => this.canClose();
-		let t = Mt(this);
-		this.win.on("destroy", () => {
+		let t = Un(this), n = () => {
+			this.palette?.render(), this.paletteWindow?.render();
+		}, r = () => this.refreshBar();
+		F.on("change", n), K.on("change", r), this.win.on("destroy", () => {
 			this.#t.abort(), t(), this.runner?.stop(), this.closePalette();
 			for (let e of this.tabs) e.bar?.destroy();
-		}), this.tabBar = new fe({
-			t: j,
+			F.off("change", n), K.off("change", r);
+		}), this.tabBar = new me({
+			t: A,
 			signal: this.#t.signal,
-			label: j("tabs.label"),
+			label: A("tabs.label"),
 			newButton: !1,
 			reorder: !0
 		}), this.tabBar.on("select", (e) => this.show(e)), this.tabBar.on("close", (e) => this.closeTab(e)), this.tabBar.on("move", ({ key: e, index: t }) => {
 			let n = this.tabs.findIndex((t) => t.key === e), [r] = this.tabs.splice(n, 1);
 			this.tabs.splice(t, 0, r), this.renderTabs();
-		}), this.barHost = y("div", { class: "ls-barhost" }), this.center = y("div", { class: "ls-center" }), this.explorer = new ve(this), this.palette = new ke(this), this.inspector = new ft(this), this.bottom = new mt(this), this.runner = new _t(this), this.status = y("div", { class: "ls-sbar" }), this.leftTabs = y("div", {
+		}), this.barHost = y("div", { class: "ls-barhost" }), this.center = y("div", { class: "ls-center" }), this.explorer = new yt(this), this.palette = new jt(this), this.inspector = new bn(this), this.bottom = new Sn(this), this.runner = new Tn(this), this.status = y("div", { class: "ls-sbar" }), this.leftTabs = y("div", {
 			class: "ls-ltabs",
 			role: "tablist"
 		}), this.leftBody = y("div", { class: "ls-lbody" }), this.left = y("div", { class: "ls-left" }, this.leftTabs, this.leftBody), this.right = y("div", { class: "ls-right" }, this.inspector.el);
-		let n = D.get("logicstudio.panels", {}) ?? {}, r = (e, t) => Number.isFinite(e) ? Math.min(480, Math.max(170, e)) : t, i = {
-			...n,
-			left: r(n.left, 220),
-			right: r(n.right, 280)
+		let i = E.get("logicstudio.panels", {}) ?? {}, a = (e, t) => Number.isFinite(e) ? Math.min(480, Math.max(170, e)) : t, o = {
+			...i,
+			left: a(i.left, 220),
+			right: a(i.right, 280)
 		};
-		this.left.style.width = `${i.left}px`, this.right.style.width = `${i.right}px`;
-		let a = (e, t, n) => ae({
+		this.left.style.width = `${o.left}px`, this.right.style.width = `${o.right}px`;
+		let s = (e, t, n) => oe({
 			get: () => e.offsetWidth,
 			min: 170,
 			max: 480,
 			reset: t === "left" ? 220 : 280,
 			invert: n,
 			host: e,
-			label: j("left.resize"),
+			label: A("left.resize"),
 			set: (n, r) => {
-				e.style.width = `${n}px`, r && D.set("logicstudio.panels", {
-					...D.get("logicstudio.panels", {}),
+				e.style.width = `${n}px`, r && E.set("logicstudio.panels", {
+					...E.get("logicstudio.panels", {}),
 					[t]: n
 				});
 			}
-		}), o = a(this.left, "left", !1), s = a(this.right, "right", !0);
+		}), c = s(this.left, "left", !1), l = s(this.right, "right", !0);
 		this.grips = {
-			left: o,
-			right: s
+			left: c,
+			right: l
 		}, this.collapsed = {
-			left: i.leftCollapsed === !0,
-			right: i.rightCollapsed !== !1
-		}, this.#i(), this.main = y("div", { class: "ls-main" }, this.tabBar.el, this.barHost, this.center, this.bottom.el), this.root = y("div", { class: "ls lgc-scope" }, y("div", { class: "ls-work" }, this.left, o, this.main, s, this.right), this.status), this.win.body.append(this.root), E(this.root, I.get().typeColors), this.leftTab = "project", this.home = new kt(this), this.explorer.render(), this.bottom.render(), this.tabs.push({
+			left: o.leftCollapsed === !0,
+			right: o.rightCollapsed !== !1
+		}, this.#i(), this.main = y("div", { class: "ls-main" }, this.tabBar.el, this.barHost, this.center, this.bottom.el), this.root = y("div", { class: "ls lgc-scope" }, y("div", { class: "ls-work" }, this.left, c, this.main, l, this.right), this.status), this.win.body.append(this.root), se(this.root, U.get().typeColors), this.leftTab = "project", this.home = new zn(this), this.explorer.render(), this.bottom.render(), this.tabs.push({
 			key: "home",
 			kind: "home",
-			label: j("tabs.home"),
+			label: A("tabs.home"),
 			view: this.home
-		}), this.show("home"), this.#a(), this.loadCatalog();
+		}), this.show("home"), this.#a(), this.loadCatalog(), F.refresh();
 	}
 	async loadCatalog() {
 		try {
@@ -5891,45 +7400,56 @@ var mn = 0, hn = (e) => v.get(e)?.name.toLowerCase().endsWith(".lsapp"), gn = cl
 		return null;
 	}
 	label(e) {
-		return e?.label?.[A.lang] ?? e?.label?.en ?? e?.type ?? "";
+		return e?.label?.[k.lang] ?? e?.label?.en ?? e?.type ?? "";
+	}
+	itemDef(e, t) {
+		if (String(e).startsWith("tpl:")) {
+			let t = F.get(e.slice(4));
+			return t && !t.broken ? dt(t) : null;
+		}
+		return t === "components" ? this.componentDef(e) : this.blockDef(e);
 	}
 	showDoc(e) {
-		return Ye(this, e);
+		return Zt(this, e);
 	}
 	docOfSelection() {
 		let e = this.current;
 		if (e?.kind === "schema") {
 			let t = e.view.selection;
-			return t.blocks.length === 1 ? z(this, e.view.doc.block(t.blocks[0]), (t) => e.view.componentOf(t)) : t.groups?.length ? "ide/groups" : t.links.length ? "ide/links" : "ide/schemas";
+			return t.blocks.length === 1 ? Qt(this, e.view.doc.block(t.blocks[0]), (t) => e.view.componentOf(t)) : t.groups?.length ? "ide/groups" : t.links.length ? "ide/links" : "ide/schemas";
 		}
 		return e?.kind === "window" ? (e.view.selected && e.view.doc.find(e.view.selected)?.node)?.type ?? "ide/windows" : e?.kind === "map" ? "ide/projects" : "ide/index";
 	}
 	renderStatus() {
 		let e = this.current, t = [];
-		this.engineError ? t.push(y("span", { class: "ls-eng off" }, j("status.noEngine"))) : t.push(y("span", { class: "ls-eng" }, j("status.engine", { n: (this.catalog?.packages ?? []).length }))), e?.view?.statusText && t.push(y("span", {}, e.view.statusText())), this.runner.program ? t.push(y("span", { class: "ls-run-st" }, this.runner.statusText())) : this.runner.result && t.push(y("span", { class: "ls-run-st" }, this.runner.result)), t.push(y("span", { class: "sp" })), this.ws && t.push(y("span", {}, this.ws.project ? j("status.project", { name: this.ws.name }) : j("status.single"))), this.status.replaceChildren(...t);
+		this.engineError ? t.push(y("span", { class: "ls-eng off" }, A("status.noEngine"))) : t.push(y("span", { class: "ls-eng" }, A("status.engine", { n: (this.catalog?.packages ?? []).length }))), e?.view?.statusText && t.push(y("span", {}, e.view.statusText())), this.runner.program ? t.push(y("span", { class: "ls-run-st" }, this.runner.statusText())) : this.runner.result && t.push(y("span", { class: "ls-run-st" }, this.runner.result)), t.push(y("span", { class: "sp" })), this.ws && t.push(y("span", {}, this.ws.project ? A("status.project", { name: this.ws.name }) : A("status.single"))), this.status.replaceChildren(...t);
 	}
 	async open(e) {
+		if (Or(e)) {
+			await _t(this, e);
+			return;
+		}
 		if (!await this.canClose()) return;
 		let t = e, n = v.get(e);
 		if (n?.name.toLowerCase().endsWith(".lsui")) {
-			let e = _n(n.parent);
+			let e = Ar(n.parent);
 			if (!e) {
 				await S(this.win, {
 					icon: "warning",
-					title: j("open.uiAlone"),
-					text: j("open.uiAloneText")
+					title: A("open.uiAlone"),
+					text: A("open.uiAloneText")
 				});
 				return;
 			}
 			t = e;
 		}
 		try {
-			let r = await _e.open(t);
-			this.setWorkspace(r), n?.name.toLowerCase().endsWith(".lsui") ? this.openElement("windows", r.relative(e)) : r.single ? this.openElement("schemas", v.get(r.single).name) : this.openMap(), $.add(t);
+			let r = await ye.open(t);
+			this.setWorkspace(r), n?.name.toLowerCase().endsWith(".lsui") ? this.openElement("windows", r.relative(e)) : r.single ? this.openElement("schemas", v.get(r.single).name) : this.openMap(), Mr.add(t);
 		} catch (e) {
 			await S(this.win, {
 				icon: "error",
-				title: j("open.failed"),
+				title: A("open.failed"),
 				text: e.message
 			});
 		}
@@ -5941,34 +7461,56 @@ var mn = 0, hn = (e) => v.get(e)?.name.toLowerCase().endsWith(".lsapp"), gn = cl
 			this.renderTabs(), this.refreshBar();
 		}), e.on("change", () => {
 			this.explorer.render(), this.inspector.render();
-		}), e.project?.on("change", () => this.bottom.render()), this.win.setTitle(j("app.name"), e.name), this.explorer.render(), this.bottom.render(), this.renderTabs();
+		}), e.project?.on("change", () => this.bottom.render()), this.win.setTitle(A("app.name"), e.name), this.explorer.render(), this.bottom.render(), this.renderTabs();
 	}
-	async newProject() {
-		let e = await S(this.win, {
+	async newProject(e = null) {
+		await F.refresh();
+		let t = pt(["project"], A("tpl.startEmptyProject")), n = F.get(e), r = [{
+			name: "name",
+			label: A("new.name"),
+			value: n?.name ?? A("new.default"),
+			required: !0,
+			maxLength: 80
+		}];
+		t.length > 1 && r.push({
+			name: "from",
+			type: "select",
+			label: A("tpl.startFrom"),
+			value: n?.id ?? "",
+			options: t
+		});
+		let i = await S(this.win, {
 			icon: "blocks",
-			title: j("new.title"),
-			text: j("new.text", { folder: j("new.folder") }),
-			fields: [{
-				name: "name",
-				label: j("new.name"),
-				value: j("new.default"),
-				required: !0,
-				maxLength: 80
-			}],
+			title: A("new.title"),
+			text: A("new.text", { folder: A("new.folder") }),
+			fields: r,
 			buttons: ["cancel", {
 				value: "ok",
-				label: j("new.create"),
+				label: A("new.create"),
 				primary: !0
 			}]
 		});
-		if (e?.button !== "ok") return;
-		let t = vn(v.root, j("new.folder")), n = await _e.create(t, e.values.name);
-		await this.open(n);
+		if (i?.button !== "ok") return;
+		let a = jr(v.root, A("new.folder"));
+		try {
+			let e = i.values.from ? await at(a, i.values.name, await F.read(i.values.from)) : await ye.create(a, i.values.name);
+			await this.open(e);
+		} catch (e) {
+			await S(this.win, {
+				icon: "error",
+				title: A("explorer.failed"),
+				text: e.message
+			});
+		}
 	}
 	async openProjectPicker() {
-		let e = await de(this.openWindow, {
-			title: j("open.pick"),
-			exts: ["lsproj", "lsch"]
+		let e = await pe(this.openWindow, {
+			title: A("open.pick"),
+			exts: [
+				"lsproj",
+				"lsch",
+				"lstpl"
+			]
 		});
 		e && await this.open(e.id ?? e);
 	}
@@ -5976,7 +7518,7 @@ var mn = 0, hn = (e) => v.get(e)?.name.toLowerCase().endsWith(".lsapp"), gn = cl
 		let n = `${e}:${t}`;
 		if (this.tabs.some((e) => e.key === n)) this.show(n);
 		else try {
-			let r = await this.ws.doc(t), i = this.ws.single ? r.data.name : this.ws.nameOf(e, t) ?? t, a = e === "schemas" ? new Ze(this, r, i) : new ct(this, r, i);
+			let r = await this.ws.doc(t), i = this.ws.single ? r.data.name : this.ws.nameOf(e, t) ?? t, a = e === "schemas" ? new nn(this, r, i) : new gn(this, r, i);
 			this.tabs.push({
 				key: n,
 				kind: e === "schemas" ? "schema" : "window",
@@ -5985,12 +7527,12 @@ var mn = 0, hn = (e) => v.get(e)?.name.toLowerCase().endsWith(".lsapp"), gn = cl
 				view: a,
 				doc: r
 			}), r.on("change", () => this.renderTabs()), this.runner.attachTab(this.tabs.at(-1)), this.show(n);
-			let o = I.get();
+			let o = U.get();
 			o.palette === "window" && o.autoOpen && this.openPalette({ focus: !1 });
 		} catch (e) {
 			await S(this.win, {
 				icon: "error",
-				title: j("open.failed"),
+				title: A("open.failed"),
 				text: e.message
 			});
 		}
@@ -5999,15 +7541,15 @@ var mn = 0, hn = (e) => v.get(e)?.name.toLowerCase().endsWith(".lsapp"), gn = cl
 		this.ws?.project && (this.tabs.some((e) => e.key === "map") || this.tabs.splice(+(this.tabs[0]?.kind === "home"), 0, {
 			key: "map",
 			kind: "map",
-			label: j("tabs.map", { name: this.ws.name }),
-			view: new dt(this)
+			label: A("tabs.map", { name: this.ws.name }),
+			view: new yn(this)
 		}), this.show("map"));
 	}
 	openHome() {
 		this.tabs.some((e) => e.kind === "home") || this.tabs.unshift({
 			key: "home",
 			kind: "home",
-			label: j("tabs.home"),
+			label: A("tabs.home"),
 			view: this.home
 		}), this.show("home");
 	}
@@ -6016,7 +7558,7 @@ var mn = 0, hn = (e) => v.get(e)?.name.toLowerCase().endsWith(".lsapp"), gn = cl
 	}
 	show(e) {
 		let t = this.tabs.find((t) => t.key === e);
-		t && (this.current?.view?.hide?.(), this.active = e, this.center.replaceChildren(t.view.el), t.kind !== "home" && (t.bar ??= $t(this, t)), this.barHost.replaceChildren(...t.bar ? [t.bar.el] : []), t.view.show?.(), this.renderTabs(), this.refreshBar(), this.renderLeft(), this.paletteWindow?.render(), this.inspector.render(), this.renderStatus());
+		t && (this.current?.view?.hide?.(), this.active = e, this.center.replaceChildren(t.view.el), t.kind !== "home" && (t.bar ??= ur(this, t)), this.barHost.replaceChildren(...t.bar ? [t.bar.el] : []), t.view.show?.(), this.renderTabs(), this.refreshBar(), this.renderLeft(), this.paletteWindow?.render(), this.inspector.render(), this.renderStatus());
 	}
 	async closeTab(e) {
 		let t = this.tabs.find((t) => t.key === e);
@@ -6024,18 +7566,18 @@ var mn = 0, hn = (e) => v.get(e)?.name.toLowerCase().endsWith(".lsapp"), gn = cl
 		if (t.doc?.dirty) {
 			let e = await S(this.win, {
 				icon: "warning",
-				title: j("close.unsaved", { name: t.label }),
-				text: j("close.unsavedText"),
+				title: A("close.unsaved", { name: t.label }),
+				text: A("close.unsavedText"),
 				buttons: [
 					"cancel",
 					{
 						value: "discard",
-						label: j("close.discard"),
+						label: A("close.discard"),
 						danger: !0
 					},
 					{
 						value: "save",
-						label: j("common.save"),
+						label: A("common.save"),
 						primary: !0
 					}
 				]
@@ -6048,8 +7590,8 @@ var mn = 0, hn = (e) => v.get(e)?.name.toLowerCase().endsWith(".lsapp"), gn = cl
 		this.tabs.splice(n, 1), this.active === e ? this.tabs.length ? this.show(this.tabs[Math.max(0, n - 1)].key) : this.#r() : this.renderTabs();
 	}
 	#r() {
-		this.current?.view?.hide?.(), this.active = null, this.barHost.replaceChildren(), this.center.replaceChildren(y("div", { class: "ls-notabs" }, y("p", {}, j("empty.text")), g({
-			label: j("tb.home"),
+		this.current?.view?.hide?.(), this.active = null, this.barHost.replaceChildren(), this.center.replaceChildren(y("div", { class: "ls-notabs" }, y("p", {}, A("empty.text")), g({
+			label: A("tb.home"),
 			icon: b("home"),
 			onClick: () => this.openHome()
 		}))), this.renderTabs(), this.refreshBar(), this.renderLeft(), this.paletteWindow?.render(), this.inspector.render(), this.renderStatus();
@@ -6075,15 +7617,15 @@ var mn = 0, hn = (e) => v.get(e)?.name.toLowerCase().endsWith(".lsapp"), gn = cl
 		let e = this.current;
 		e?.view?.setLimits?.(this.limits ?? {});
 		let t = this.currentDoc;
-		t?.history && !t._lsHistory && (t._lsHistory = !0, t.history.on("change", () => this.refreshBar())), tn(this, e);
+		t?.history && !t._lsHistory && (t._lsHistory = !0, t.history.on("change", () => this.refreshBar())), fr(this, e);
 	}
 	recentFiles() {
-		return $.list();
+		return Mr.list();
 	}
 	renderLeft() {
 		let e = this.current, t = this.paletteInWindow, n = e?.kind === "window" ? "components" : "blocks";
 		t ? this.leftTab = "project" : this.leftTab !== "project" && (this.leftTab = n);
-		let r = j(n === "components" ? "left.components" : "left.blocks");
+		let r = A(n === "components" ? "left.components" : "left.blocks");
 		if (this.collapsed.left) {
 			let e = (e) => () => {
 				this.leftTab = e, this.setCollapsed("left", !1);
@@ -6096,10 +7638,10 @@ var mn = 0, hn = (e) => v.get(e)?.name.toLowerCase().endsWith(".lsapp"), gn = cl
 			this.leftTabs.replaceChildren(y("button", {
 				type: "button",
 				class: "ls-fold",
-				title: j("side.expand"),
+				title: A("side.expand"),
 				"aria-expanded": "false",
 				onclick: e(this.leftTab)
-			}, b("arrowRight"))), this.leftBody.replaceChildren(y("div", { class: "ls-vtabs" }, i("project", j("left.project")), t ? null : i(n, r)));
+			}, b("arrowRight"))), this.leftBody.replaceChildren(y("div", { class: "ls-vtabs" }, i("project", A("left.project")), t ? null : i(n, r)));
 			return;
 		}
 		let i = (e, t) => y("button", {
@@ -6112,25 +7654,25 @@ var mn = 0, hn = (e) => v.get(e)?.name.toLowerCase().endsWith(".lsapp"), gn = cl
 			}
 		}, t);
 		this.leftTabs.replaceChildren(...[
-			i("project", j("left.project")),
+			i("project", A("left.project")),
 			t ? null : i(n, r),
 			y("button", {
 				type: "button",
 				class: "ls-fold",
-				title: j("side.collapse"),
+				title: A("side.collapse"),
 				"aria-expanded": "true",
 				onclick: () => this.setCollapsed("left", !0)
 			}, b("arrowLeft"))
 		].filter(Boolean)), this.leftBody.replaceChildren(this.leftTab === "project" ? this.explorer.el : this.palette.el), this.leftTab !== "project" && this.palette.render();
 	}
 	get paletteInWindow() {
-		return I.get().palette === "window";
+		return U.get().palette === "window";
 	}
 	openPalette({ focus: e = !0 } = {}) {
 		if (!this.paletteInWindow) return null;
 		let t = this.paletteWindow;
 		if (!t || t.closed) {
-			t = this.paletteWindow = new Ie(this), t.win.on("destroy", () => {
+			t = this.paletteWindow = new Rt(this), t.win.on("destroy", () => {
 				this.paletteWindow === t && (this.paletteWindow = null, this.refreshBar());
 			});
 			let e = t.at;
@@ -6146,13 +7688,13 @@ var mn = 0, hn = (e) => v.get(e)?.name.toLowerCase().endsWith(".lsapp"), gn = cl
 		this.paletteWindow && !this.paletteWindow.closed ? this.closePalette() : this.openPalette();
 	}
 	reveal(e) {
-		I.get().autoPanels && (e === "bottom" ? this.bottom.collapsed && (this.bottom.setCollapsed(!1, { remember: !1 }), this.refreshBar()) : this.collapsed[e] && this.setCollapsed(e, !1, { remember: !1 }));
+		U.get().autoPanels && (e === "bottom" ? this.bottom.collapsed && (this.bottom.setCollapsed(!1, { remember: !1 }), this.refreshBar()) : this.collapsed[e] && this.setCollapsed(e, !1, { remember: !1 }));
 	}
 	showPalette() {
 		this.paletteInWindow ? this.openPalette() : (this.leftTab = this.current?.kind === "window" ? "components" : "blocks", this.collapsed.left ? this.setCollapsed("left", !1) : this.renderLeft());
 	}
 	get linkDisplay() {
-		let e = I.get();
+		let e = U.get();
 		return {
 			display: {
 				portValues: e.portValues,
@@ -6163,11 +7705,11 @@ var mn = 0, hn = (e) => v.get(e)?.name.toLowerCase().endsWith(".lsapp"), gn = cl
 		};
 	}
 	setLinkPrefs(e) {
-		I.set(e), this.applyLinkPrefs(), this.refreshBar();
+		U.set(e), this.applyLinkPrefs(), this.refreshBar();
 	}
 	applyLinkPrefs() {
 		let { display: e, typeColors: t } = this.linkDisplay;
-		E(this.root, t), this.paletteWindow && !this.paletteWindow.closed && this.paletteWindow.applyPrefs();
+		se(this.root, t), this.paletteWindow && !this.paletteWindow.closed && this.paletteWindow.applyPrefs();
 		for (let n of this.tabs) {
 			let r = n.kind === "schema" || n.kind === "map" ? n.view?.canvas : null;
 			r && (r.setDisplay(e), r.setTypeColors(t));
@@ -6175,15 +7717,15 @@ var mn = 0, hn = (e) => v.get(e)?.name.toLowerCase().endsWith(".lsapp"), gn = cl
 		this.runner.live?.values(e.portValues || e.linkValues);
 	}
 	applyPrefs() {
-		let e = I.get(), t = this.#e;
+		let e = U.get(), t = this.#e;
 		this.#e = e.palette, this.paletteInWindow ? this.paletteWindow ? this.paletteWindow.applyPrefs() : t !== "window" && e.autoOpen && ["schema", "window"].includes(this.current?.kind) && this.openPalette({ focus: !1 }) : this.closePalette(), this.renderLeft();
-		for (let e of this.tabs) e.bar && en(this, e);
+		for (let e of this.tabs) e.bar && dr(this, e);
 		this.applyLinkPrefs(), this.refreshBar();
 	}
 	setCollapsed(e, t, { remember: n = !0 } = {}) {
 		if (this.collapsed[e] = t, this.#i(), n) try {
-			D.set("logicstudio.panels", {
-				...D.get("logicstudio.panels", {}),
+			E.set("logicstudio.panels", {
+				...E.get("logicstudio.panels", {}),
 				[`${e}Collapsed`]: t
 			});
 		} catch {}
@@ -6199,7 +7741,7 @@ var mn = 0, hn = (e) => v.get(e)?.name.toLowerCase().endsWith(".lsapp"), gn = cl
 			} catch (e) {
 				await S(this.win, {
 					icon: "error",
-					title: j("save.failed"),
+					title: A("save.failed"),
 					text: e.message
 				});
 			}
@@ -6210,18 +7752,18 @@ var mn = 0, hn = (e) => v.get(e)?.name.toLowerCase().endsWith(".lsapp"), gn = cl
 		if (!this.ws?.dirty) return !0;
 		let e = await S(this.win, {
 			icon: "warning",
-			title: j("close.project", { name: this.ws.name }),
-			text: j("close.unsavedText"),
+			title: A("close.project", { name: this.ws.name }),
+			text: A("close.unsavedText"),
 			buttons: [
 				"cancel",
 				{
 					value: "discard",
-					label: j("close.discard"),
+					label: A("close.discard"),
 					danger: !0
 				},
 				{
 					value: "save",
-					label: j("close.saveAll"),
+					label: A("close.saveAll"),
 					primary: !0
 				}
 			]
@@ -6237,7 +7779,7 @@ var mn = 0, hn = (e) => v.get(e)?.name.toLowerCase().endsWith(".lsapp"), gn = cl
 		}, { signal: this.#t.signal });
 	}
 };
-function _n(e) {
+function Ar(e) {
 	for (let t = e; t; t = v.get(t)?.parent) {
 		let e = v.children(t).find((e) => e.type === "file" && e.name.toLowerCase().endsWith(".lsproj"));
 		if (e) return e.id;
@@ -6245,16 +7787,16 @@ function _n(e) {
 	}
 	return null;
 }
-function vn(e, t) {
+function jr(e, t) {
 	return v.children(e).find((e) => e.type === "folder" && e.name.toLowerCase() === t.toLowerCase())?.id ?? v.create(e, {
 		type: "folder",
 		name: t
 	}).id;
 }
-var $ = {
-	list: () => (D.get("logicstudio.recent", []) ?? []).filter((e) => typeof e == "string" && v.exists(e)),
+var Mr = {
+	list: () => (E.get("logicstudio.recent", []) ?? []).filter((e) => typeof e == "string" && v.exists(e)),
 	add(e) {
-		D.set("logicstudio.recent", [e, ...this.list().filter((t) => t !== e)].slice(0, 10));
+		E.set("logicstudio.recent", [e, ...this.list().filter((t) => t !== e)].slice(0, 10));
 	}
 };
-export { pn as default, $ as recent };
+export { Tr as default, Mr as recent };
