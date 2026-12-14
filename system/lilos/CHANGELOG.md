@@ -1,5 +1,11 @@
 # Changelog di lilOS
 
+## 1.68.2 — 2026-12-15
+
+- **Correzione bug — la scelta dei file resta davanti.** La finestra per aprire o salvare un file è una finestra di dialogo: resta sopra le finestre in primo piano della sua app.
+- **Correzione bug — la tastiera resta nella finestra di dialogo.** Un clic sulla finestra bloccata non le toglie più il fuoco; Esc la chiude di nuovo. SDK 0.52.2.
+- Il kernel non cambia: dopo l'aggiornamento basta ricaricare la pagina.
+
 ## 1.68.1 — 2026-12-14
 
 - **Correzione bug — riquadro dei cursori A/B.** Il riquadro con le misure dei cursori non copre più le etichette e il titolo del primo asse dei valori; una serie senza nome si chiama «Valore». SDK 0.52.1.
