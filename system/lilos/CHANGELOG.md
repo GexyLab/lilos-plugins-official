@@ -1,5 +1,11 @@
 # Changelog di lilOS
 
+## 1.67.0 — 2026-12-14
+
+- **Nuova funzionalità — grafici 3D, dei campi e polari.** Superficie, barre e linea 3D, cascata, curve di livello, mappa di colore, campo vettoriale, linee di flusso, diagramma polare. Li usano Logic Studio IDE 1.32.0 e i pacchetti Grafici 3D 1.0.0 e Piano cartesiano 1.2.0.
+- **Per gli sviluppatori.** SDK 0.51.0: tipi `surface3d`, `bar3d`, `line3d`, `waterfall`, `contour`, `colormap`, `vector`, `streamlines`, `polar`; `view3d` e `setView3d`.
+- Il kernel non cambia: dopo l'aggiornamento basta ricaricare la pagina.
+
 ## 1.66.1 — 2026-12-14
 
 - **Correzione bug — finestre in primo piano sopra i messaggi.** Una finestra sempre in primo piano (per esempio i blocchi di Logic Studio) non copre più i messaggi e le finestre di dialogo della sua app: questi salgono sopra le finestre in primo piano della stessa app, sotto quelle delle altre app.

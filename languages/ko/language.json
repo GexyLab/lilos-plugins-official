@@ -3,9 +3,9 @@
   "language": "ko",
   "name": "한국어",
   "englishName": "Korean",
-  "version": "1.8.0",
+  "version": "1.9.0",
   "lilos": ">=1.35.0",
   "files": {
-    "strings.json": "sha256-iIcP+pm/7/9aKZOyLIxkeYV7wrcraJEPZC/vTgCzEwM="
+    "strings.json": "sha256-hsLC7LRv6vtZlN5u3DTo3tkkuZoKXFAUhaHM/9DAcLY="
   }
 }
