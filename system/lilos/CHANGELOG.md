@@ -1,5 +1,11 @@
 # Changelog di lilOS
 
+## 1.68.0 — 2026-12-14
+
+- **Nuova funzionalità — grafici con più assi.** Fino a 4 assi dei valori o pannelli impilati, zoom con la rotella e con un rettangolo, asse x collegato tra grafici della stessa finestra, cursori A/B con Δx, 1/Δx e Δy. Li usano i pacchetti Grafici 1.4.0 e Grafici dei controlli 1.1.0 di Logic Studio.
+- **Per gli sviluppatori.** SDK 0.52.0: assi multipli e pannelli impilati, zoom, `setViewX`, cursori A/B.
+- Il kernel non cambia: dopo l'aggiornamento basta ricaricare la pagina.
+
 ## 1.67.0 — 2026-12-14
 
 - **Nuova funzionalità — grafici 3D, dei campi e polari.** Superficie, barre e linea 3D, cascata, curve di livello, mappa di colore, campo vettoriale, linee di flusso, diagramma polare. Li usano Logic Studio IDE 1.32.0 e i pacchetti Grafici 3D 1.0.0 e Piano cartesiano 1.2.0.

@@ -1,13 +1,13 @@
 {
   "name": "lilos",
-  "version": "1.67.0",
+  "version": "1.68.0",
   "kernel": 1,
   "sdk": [
     "1",
     "2"
   ],
   "node": 22,
-  "commit": "b92ce7d262b88ffccad377a9b20981b079e01554",
+  "commit": "aef4f7fc972d0867af031e9e7da32e69c579230d",
   "date": "2026-12-14",
   "files": {
     "EULA.md": "sha256-ACsC0GIVznsVJo3ertofUyFre0vAq8kXDRJMZn2TWOM=",
@@ -51,15 +51,15 @@
     "system/kernel/tools/install.js": "sha256-p3+rMq/XX2uNKekSMpPZuU5wClIQb0bVcDOpRCYRhag=",
     "system/kernel/tools/lilos-install.json": "sha256-dEOqrQQdHvVCLpHdp3AlTe2E7CKm0rwKEqwxiFDs/0E=",
     "system/kernel/tools/pack.js": "sha256-CY8f9MV3Rqg/pRIwIf0j+QA6z8cawjA9zZrDqmxOLH0=",
-    "web/assets/boot-DM0X1eCj.js": "sha256-XXENrdkUJXAwF1azfH5ZRHhhng1LM3j5ubVD2RbX4Nc=",
-    "web/assets/boot-UOF1Q4SX.css": "sha256-5tZo9tD6M2LLaXM3pxwdDhJgt26NBZDO2RyQtqH4laM=",
-    "web/assets/index-DQC6NCSM.js": "sha256-EozoPTVqazOtSyMWkUqydp+qhh5xAM1czPBOhCxZUEo=",
+    "web/assets/boot-DP_kPz-6.css": "sha256-SlBTFWBRv2uyiNeGDahY9DeaJx4y/V3vjTOZTTjfHA8=",
+    "web/assets/boot-ZsHFRCTB.js": "sha256-Tc7+QDv8RAPHzD152BjrXejxFWvTd+8I61lOpyV3DBQ=",
+    "web/assets/index-BW0d0uwQ.js": "sha256-dehu5ZMIzlAQBuLQ86MAxnyqtqoF54ta+cCCycTqUjs=",
     "web/assets/index-Dx3l-BDz.css": "sha256-NCEpZQl3D8fduR8vrH0x2PpsSj6g3at45l92kETny00=",
-    "web/assets/system-B01AWWFT.js": "sha256-+s2O8m8/Mv5wGoji6g4mj+wJa5SA6M3eNG6NHj6aK4Y=",
+    "web/assets/system-2Q1Oqh8Y.js": "sha256-XwLRPuuFfC152d0ZKFEPelfqjuiteqe9nJwRd0PvQiM=",
     "web/assets/system-B57_SZgQ.css": "sha256-fJLzO+FRAJb3m542vODVXzOGquutBQ8D84nzMGfYvg4=",
     "web/favicon.svg": "sha256-79XhGd7Mhuct5Q4XQ5QnMYkI6NOXEZcwROrWH9/9aiA=",
     "web/host/sdk.js": "sha256-fTmIr2xQKIE/W/jpDJtxXvlc5DV8c+O1P3TGebxh5Lk=",
     "web/host/system.js": "sha256-7YoIbvVD60WCWiptdJ1LHBLuUi7r5f5iyPkr/kRqzlM=",
-    "web/index.html": "sha256-xvpWhZLLV6eCb5RP56ajAilCVYBLoAnwo3OMUMCc2lw="
+    "web/index.html": "sha256-heUMUImT/DQcPKwHDNTV2AwFcoWKBTB2vlDEihw8G98="
   }
 }

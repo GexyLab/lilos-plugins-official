@@ -3,9 +3,9 @@
   "language": "it",
   "name": "Italiano",
   "englishName": "Italian",
-  "version": "1.9.0",
+  "version": "1.10.0",
   "lilos": ">=1.35.0",
   "files": {
-    "strings.json": "sha256-b+rMHfBErRzsFkVIq74YQI6TvoFED1mA2R7N5bLoiHQ="
+    "strings.json": "sha256-Nig1lnpjRiqBkWiW7ieJm2RJgedh2eWm6eUFL6zo9d8="
   }
 }
