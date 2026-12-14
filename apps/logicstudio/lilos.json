@@ -1,6 +1,6 @@
 {
   "id": "logicstudio",
-  "version": "1.33.0",
+  "version": "1.33.1",
   "kind": "local",
   "name": "Logic Studio IDE",
   "description": "Logic blocks linked together, as in OpenBack: schemas, projects with windows made of UI components, consoles. The engine runs them in lilOS, also with lilOS closed.",
@@ -75,7 +75,7 @@
     "dist/groups-DXTNZYAy.js": "sha256-W9ip2dUGEh1QVeEiXmEkwU1h2cqNphCADbxqmDp9y1g=",
     "dist/groups-UscrQVoq.js": "sha256-FyDWjauDtWCl/iRVAtQmVpBBJ6o+KTRnyJM2qCIO2Vs=",
     "dist/index-CEeBv-5J.css": "sha256-RubG+unzcXVLSL2662pr4YbmDQd7d7DZy+6fzqjRJn8=",
-    "dist/index.js": "sha256-N35/OVVSbtQesj/88CKgdPNVP7lD1YvwL+zt8yUiMgM=",
+    "dist/index.js": "sha256-0qHJkiJuk1FMf2onnAukGzrybo3/B4lJ7sPGvuwQyQo=",
     "dist/it-s_Opu_3Y.js": "sha256-qEMu1AnDryeJtvnrRnO1BXf+uqwBQTGI3vzdYbA2/4M=",
     "dist/linked-settings-BoL3MfII.js": "sha256-GnRhyqxG9qeRaS224v3N3XK3kC2wIZ5h9wdwwi/zGZE=",
     "dist/linked-settings-bsCcCzKh.js": "sha256-ROhLhveJ2I3lxdE23W2U1T3uMVhAN7+Dxn3+hag1oQE=",

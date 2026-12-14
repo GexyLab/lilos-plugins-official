@@ -5367,11 +5367,15 @@ var In = class {
 		}
 		n.length && e.bottom.setProblems(n), this.live = x.live(this.program.id);
 		let { display: r } = e.linkDisplay;
-		!r.portValues && !r.linkValues && this.live.values(!1), this.consoles = new s(this.live), this.live.on("status", ({ status: t, error: n }) => {
-			t !== "running" && (t === "failed" && n && e.bottom.setProblems([{ message: n }]), this.#i());
-		}), this.live.on("finished", ({ value: e }) => {
+		!r.portValues && !r.linkValues && this.live.values(!1), this.consoles = new s(this.live);
+		let i = (e) => {
 			let t = JSON.stringify(e) ?? "null";
 			this.result = A("run.closed", { value: t.length > 60 ? `${t.slice(0, 59)}…` : t });
+		}, a = ({ status: t, error: n }) => {
+			t !== "running" && t !== "starting" && (t === "failed" && n && e.bottom.setProblems([{ message: n }]), this.#i());
+		};
+		this.live.on("status", a), this.live.on("finished", ({ value: e }) => i(e)), this.live.on("hello", ({ program: e }) => {
+			e && e.status !== "running" && e.status !== "starting" && (e.result && i(e.result.value), a(e));
 		}), this.live.on("gone", () => this.#i()), this.live.on("error", ({ message: t }) => e.bottom.setProblems([{ message: t }])), e.bottom.attach(this.consoles), this.attachAll(), this.#t = setInterval(() => e.renderStatus(), 1e3), e.refreshBar(), e.renderStatus();
 	}
 	argsText() {
