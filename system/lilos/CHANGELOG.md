@@ -1,5 +1,10 @@
 # Changelog di lilOS
 
+## 1.68.1 — 2026-12-14
+
+- **Correzione bug — riquadro dei cursori A/B.** Il riquadro con le misure dei cursori non copre più le etichette e il titolo del primo asse dei valori; una serie senza nome si chiama «Valore». SDK 0.52.1.
+- Il kernel non cambia: dopo l'aggiornamento basta ricaricare la pagina.
+
 ## 1.68.0 — 2026-12-14
 
 - **Nuova funzionalità — grafici con più assi.** Fino a 4 assi dei valori o pannelli impilati, zoom con la rotella e con un rettangolo, asse x collegato tra grafici della stessa finestra, cursori A/B con Δx, 1/Δx e Δy. Li usano i pacchetti Grafici 1.4.0 e Grafici dei controlli 1.1.0 di Logic Studio.
