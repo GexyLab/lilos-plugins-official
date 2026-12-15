@@ -1,6 +1,6 @@
 {
   "id": "logicstudio",
-  "version": "2.7.2",
+  "version": "2.8.0",
   "kind": "local",
   "name": "Logic Studio IDE",
   "description": "Logic blocks linked together, as in OpenBack: schemas, projects with windows made of UI components, consoles. The engine runs them in lilOS, also with lilOS closed; the Marketplace installs the modules of blocks.",
@@ -81,7 +81,7 @@
     "dist/groups-CjmwXmas.js": "sha256-x6x5dR3QRr07SQZeuImuWx+DLLg5txWjeeaBFYNfCVE=",
     "dist/groups-DOBVwqo9.js": "sha256-RTFkRyT17EvaE3Tp4ShASXIpMR3ZNyrIHXp2oFLxV2o=",
     "dist/index-iR7g2lkf.css": "sha256-N/SmMvBTVZMDFsqU3rw9F/MWTQ90mJV5w8n1PMU10Mc=",
-    "dist/index.js": "sha256-E6rbX2YyyofU/95p+JRgTBcy15/rT/xpBu87ThomQc4=",
+    "dist/index.js": "sha256-peqDqtaCL4ICD18SOHeyFor0WqzbqeulaAJ5boD78K0=",
     "dist/it-RMXZg6SU.js": "sha256-yO9klJ0omQD0xCuJ9jp9vgNjkhxKCf8620p+jNsQVRc=",
     "dist/linked-settings-DjBtKBn9.js": "sha256-/nNunncZWrCdYFY7MUD4NgpsXxujCv92ING2mYjnDXA=",
     "dist/linked-settings-Dq33qCXu.js": "sha256-PNnvzWAQPQJIsUiCof2XS9zO9RUn1ZPeIo/E6+UGkdQ=",
@@ -103,8 +103,8 @@
     "dist/templates-Deb2Xkye.js": "sha256-v3g7AE3aRCq+YOiodpSow63CIUFoPfm/5ttL1Tgp8+s=",
     "dist/tests-CXaQXqtH.js": "sha256-3XWkVbzL39Tr0xLuic5HSof44YkXbpodiO4VHW8UdHk=",
     "dist/tests-CtZvHB4Z.js": "sha256-wnR9wzKqRKR+wtnRbCp8SDqkkzPR/gY1tkLbklXXHIQ=",
-    "dist/windows-DhboDxtL.js": "sha256-eRSOsCE1rhGHNApvez/i3RmNpvl0FmMPJCR3vhgc3n8=",
-    "dist/windows-DjntwfCf.js": "sha256-3+h4pSKGN0yUuciK+QcpwMMyYxK5HJW2f0PZM24q1+w=",
+    "dist/windows-BH_WD_vI.js": "sha256-VgqynIimnUquPGnE27UZAR2k6kHadA3KyJpHqZDBzBg=",
+    "dist/windows-S3vanLEE.js": "sha256-R1lvn7coh/DCLQEL+EAqTe6o9/ChO+H7u7DJjUWpFT8=",
     "locales.json": "sha256-zIKSNvxtV4rWo+1Ns7U2q6JBN1H4YDCOZZgJWXmJkj4="
   }
 }
