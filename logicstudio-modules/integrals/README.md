@@ -12,7 +12,7 @@ Le funzioni sono espressioni di testo come in `functions` (`x e^x`, `1/(1+x^2)`�
 
 Ogni integrale numerico si ferma dopo 100000 valutazioni della funzione (2000000 per i doppi e tripli, 1000000 per le equazioni differenziali), così uno schema non blocca il motore.
 
-Il codice delle espressioni è in `lib/shared/mathexpr.js`, copia di `modules/_shared/mathexpr.js`.
+Il codice delle espressioni è in `lib/shared/mathexpr.js`, copia di `shared/mathexpr.js`.
 
 Gli errori escono dalla porta «Exception» del blocco, o vanno nella console principale se non è collegata.
 

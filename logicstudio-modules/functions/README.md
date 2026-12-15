@@ -9,7 +9,7 @@ Una funzione viaggia come testo: un'espressione come `3x^2 + 2sin(x) - ln(x)`, c
 - **Esponenziali e logaritmi**: Esponenziali, Logaritmi (in qualsiasi base), Crescita e decadimento esponenziale.
 - **Calcolo differenziale**: Derivata (simbolica, fino al 10° ordine), Derivata in un punto, Retta tangente, Limite (numerico), Polinomio di Taylor, Studio di funzione (zeri, massimi, minimi, flessi, crescenza), Derivata di un segnale (velocità di variazione nel tempo).
 
-Il codice delle espressioni (un parser nostro, senza `eval` e senza librerie) è in `lib/shared/mathexpr.js`, copia di `modules/_shared/mathexpr.js`.
+Il codice delle espressioni (un parser nostro, senza `eval` e senza librerie) è in `lib/shared/mathexpr.js`, copia di `shared/mathexpr.js`.
 
 Gli errori (un'espressione scritta male, un parametro senza valore, il logaritmo di un numero negativo…) escono dalla porta «Exception» del blocco, o vanno nella console principale se non è collegata.
 

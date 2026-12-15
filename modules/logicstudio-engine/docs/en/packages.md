@@ -9,7 +9,7 @@ This page is for whoever writes the code of a module. At the end there is a comp
 ## How it is made
 
 ```
-plugins/logicstudio-modules/esempio/
+modules/esempio/
   lsmodule.json        the manifest of the module
   blocks.js            the blocks: they run in the worker of each user
   components.js        the UI components: they run in the browser
@@ -805,10 +805,10 @@ Writes 4, then 5.
 
 ## Trying it
 
-1. Build the module: from the `plugins/` folder of the repository, `node scripts/build.mjs lsmodule/esempio`. The result is in `build/logicstudio-modules/esempio/`: every `.js` of the folder (`blocks.js`, `components.js`, `server.js`) is bundled into a single file, and `lsmodule.json` gets `types`, `blockCount`, `componentCount` and `credits` (from `credits.json`, if there is one) added.
+1. Build the module: in the repository's folder (LogicStudio4Lilos for GexyLab's modules), `npm run build -- lsmodule/esempio`. The result is in `build/logicstudio-modules/esempio/`: every `.js` of the folder (`blocks.js`, `components.js`, `server.js`) is bundled into a single file, and `lsmodule.json` gets `types`, `blockCount`, `componentCount` and `credits` (from `credits.json`, if there is one) added.
 2. Put the module in a **source**: a git repository with a folder (by default `logicstudio-modules`) that holds `catalog.json` (`{ "name": "My source", "format": 1, "modules": ["esempio"] }`) and the built `esempio/` folder. Commit, and tag the repository `v1.0.0`: the engine reads the version with the newest `vX.Y.Z` tag (with no tag, the default branch). The name in `lsmodule.json` must be that of the folder.
 3. In the IDE open the **Marketplace** (**File → Marketplace**). If you are an administrator, **Sources** → **Add the source**: the address of the repository (and the folder, if it is not `logicstudio-modules`). The engine uses the `git` of the computer: for a private repository the credentials git already has are needed.
-4. Look the module up and press **Install for me** (or **Install for everybody**, if you are an administrator). In the kernel log look for `Logic Studio: pacchetto esempio 1.0.0 (5 blocchi, 1 componenti)` and any «scartato» ("discarded") warnings.
+4. Look the module up and press **Install for me** (or **Install for everybody**, if you are an administrator). In the kernel log look for `Logic Studio: modulo esempio 1.0.0 (5 blocchi, 1 componenti)` and any «scartato» ("discarded") warnings.
 5. In the IDE the blocks are in the **Blocks** tab (Math, Text, Network, Time), the component in the **Components** tab of a window (Text and values). The module also appears in **Logic Studio → Settings → Modules**.
 6. Make a schema with your blocks, press **Test** and watch the values on the links.
 

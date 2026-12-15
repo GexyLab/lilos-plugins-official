@@ -9,7 +9,7 @@ Questa pagina è per chi scrive il codice di un modulo. Alla fine c'è un modulo
 ## Come è fatto
 
 ```
-plugins/logicstudio-modules/esempio/
+modules/esempio/
   lsmodule.json        il manifesto del modulo
   blocks.js            i blocchi: girano nel worker di ogni utente
   components.js        le Componenti UI: girano nel browser
@@ -805,10 +805,10 @@ Scrive 4, poi 5.
 
 ## Provarlo
 
-1. Costruisci il modulo: dalla cartella `plugins/` del repository, `node scripts/build.mjs lsmodule/esempio`. Il risultato è in `build/logicstudio-modules/esempio/`: ogni `.js` della cartella (`blocks.js`, `components.js`, `server.js`) è raccolto in un file solo, e `lsmodule.json` ha in più `types`, `blockCount`, `componentCount` e `credits` (da `credits.json`, se c'è).
+1. Costruisci il modulo: nella cartella del repository (LogicStudio4Lilos per i moduli di GexyLab), `npm run build -- lsmodule/esempio`. Il risultato è in `build/logicstudio-modules/esempio/`: ogni `.js` della cartella (`blocks.js`, `components.js`, `server.js`) è raccolto in un file solo, e `lsmodule.json` ha in più `types`, `blockCount`, `componentCount` e `credits` (da `credits.json`, se c'è).
 2. Metti il modulo in una **fonte**: un repository git con una cartella (di serie `logicstudio-modules`) che contiene `catalog.json` (`{ "name": "La mia fonte", "format": 1, "modules": ["esempio"] }`) e la cartella `esempio/` costruita. Fai il commit e metti al repository un tag `v1.0.0`: il motore legge la versione col tag `vX.Y.Z` più nuovo (senza tag, il ramo di serie). Il nome in `lsmodule.json` deve essere quello della cartella.
 3. Nell'IDE apri il **Marketplace** (**File → Marketplace**). Se sei amministratore, **Fonti** → **Aggiungi la fonte**: l'indirizzo del repository (e la cartella, se non è `logicstudio-modules`). Il motore usa il `git` del computer: per un repository privato servono le credenziali che git ha già.
-4. Cerca il modulo e premi **Installa per me** (o **Installa per tutti**, se sei amministratore). Nel log del kernel cerca `Logic Studio: pacchetto esempio 1.0.0 (5 blocchi, 1 componenti)` e gli eventuali avvisi «scartato».
+4. Cerca il modulo e premi **Installa per me** (o **Installa per tutti**, se sei amministratore). Nel log del kernel cerca `Logic Studio: modulo esempio 1.0.0 (5 blocchi, 1 componenti)` e gli eventuali avvisi «scartato».
 5. Nell'IDE i blocchi sono nella scheda **Blocchi** (Matematica, Testo, Rete, Tempo), la componente nella scheda **Componenti** di una finestra (Testo e valori). Il modulo compare anche in **Logic Studio → Impostazioni → Moduli**.
 6. Fai uno schema con i tuoi blocchi, premi **Prova** e guarda i valori sui collegamenti.
 

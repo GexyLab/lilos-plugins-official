@@ -34,7 +34,7 @@ Pensata per la scheda **Pannello di controllo → Logic Studio → Hardware**: u
 - Argomenti sempre controllati: porte solo dall'elenco del sistema, dispositivi solo dagli elenchi, numeri nei loro intervalli. Mai una shell: `spawn(percorso assoluto, [argomenti])`; su Windows PowerShell con `-EncodedCommand` e uno script fisso, i valori in variabili d'ambiente `LS_*`; i testi della voce su stdin.
 - Le espressioni regolari della seriale girano nel worker dell'utente, non nel kernel.
 - Mai aperti: le tastiere HID (su Linux anche gli altri tasti dello stesso hidraw); per i trasferimenti USB le memorie di massa, gli hub e gli HID. Gli schermi non sono webcam. Si stampano solo testi, PDF (non su Windows) e immagini.
-- File: solo la home dell'utente, **come l'utente** attraverso il servizio fs (`lib/shared/logic-files.js`, copia di `modules/_shared/logic-files.js`: le stesse regole di lilos).
+- File: solo la home dell'utente, **come l'utente** attraverso il servizio fs (`lib/shared/logic-files.js`, copia di `shared/logic-files.js`: le stesse regole di lilos).
 - Le librerie native si caricano solo quando un blocco le usa: se una non va, il modulo parte lo stesso e `/status` lo dice.
 
 ## Cosa serve sul computer
