@@ -2,24 +2,24 @@
 
 `core.not` · Logic · [Core blocks](core) · version 1
 
-Flips a yes/no: it sends **no** when it receives yes, and **yes** when it receives no.
+Flips a Boolean: it sends **no** when it receives yes, and **yes** when it receives no.
 
 ## Inputs
 
 | Port | Type | Description |
 |---|---|---|
-| **value** (`value`) | yes/no | The value to flip. |
+| **value** (`value`) | Boolean | The value to flip. |
 
 ## Outputs
 
 | Port | Type | Description |
 |---|---|---|
-| **result** (`result`) | yes/no | The opposite of the value. |
+| **result** (`result`) | Boolean | The opposite of the value. |
 | **Exception** (`error`) | object | In practice this block never sends anything here. |
 
 ## How it works
 
-At every value that arrives, the block reads it as yes/no and sends the opposite.
+At every value that arrives, the block reads it as Boolean and sends the opposite.
 
 | Value that arrives | Read as | result |
 |---|---|---|
@@ -63,5 +63,5 @@ This block has no errors of its own.
 ## See also
 
 - [AND](core.and), [OR](core.or), [XOR](core.xor)
-- [Cast to yes/no (Boolean())](core.toBool) to turn a value into yes/no without flipping it
+- [Cast to Boolean (Boolean())](core.toBool) to turn a value into a Boolean without flipping it
 - [How a block works](ide/blocks)

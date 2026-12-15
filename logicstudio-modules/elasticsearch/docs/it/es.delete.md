@@ -17,7 +17,7 @@ Cancella il documento con un **id** da un indice. Se il documento non c'è non �
 
 | Porta | Tipo | Descrizione |
 |---|---|---|
-| **trovato** (`found`) | sì/no | `true` se il documento c'era ed è stato cancellato, `false` se non c'era. |
+| **trovato** (`found`) | booleano | `true` se il documento c'era ed è stato cancellato, `false` se non c'era. |
 | **esito** (`result`) | testo | Nascosta. `deleted` oppure `not_found`. |
 | **Exception** (`error`) | oggetto | Quando la cancellazione non riesce: connessione mancante, indice o id non validi, indice che non c'è… |
 

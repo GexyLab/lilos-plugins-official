@@ -69,9 +69,9 @@ Se l'utente scrive 1 nel [Campo numerico](ui.number), l'[Etichetta](ui.label) mo
 
 Con il cursore a 1 passano le misure del sensore A (l'ingresso chiamato **2**); a 2 quelle del sensore B. Ogni nuova misura del sensore scelto passa subito; una nuova misura dell'altro sensore fa rimandare l'ultima del sensore scelto.
 
-### 3. Da sì/no a uno di due valori
+### 3. Da booleano a uno di due valori
 
-Un sì/no letto come numero vale 1 (sì) o 0 (no), e 0 non è una posizione valida. Per scegliere tra due valori con un sì/no, usa piuttosto [If · Else](core.if).
+Un booleano letto come numero vale 1 (sì) o 0 (no), e 0 non è una posizione valida. Per scegliere tra due valori con un booleano, usa piuttosto [If · Else](core.if).
 
 ## Errori
 

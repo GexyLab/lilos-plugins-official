@@ -21,7 +21,7 @@ Mette un testo tutto in minuscolo.
 
 A ogni valore che arriva, il blocco lo manda su **risultato** in minuscolo.
 
-Il valore che arriva viene prima scritto come testo: un numero con il punto (2,5 → `2.5`), sì/no come `true`/`false`, `null` come testo vuoto, oggetti e liste come JSON (la lista `[1,2,3]` diventa il testo `[1,2,3]`).
+Il valore che arriva viene prima scritto come testo: un numero con il punto (2,5 → `2.5`), i booleani come `true`/`false`, `null` come testo vuoto, oggetti e liste come JSON (la lista `[1,2,3]` diventa il testo `[1,2,3]`).
 
 - Vale anche per le lettere accentate e di altri alfabeti: `CIAO È` → `ciao è`.
 - Cifre, spazi e simboli restano come sono.

@@ -10,14 +10,14 @@ Legge e cambia il volume dell'uscita audio predefinita del computer dove gira li
 |---|---|---|
 | **leggi** (`read`) | impulso | Legge il volume. |
 | **imposta (0-100)** (`set`) | numero | Imposta il volume, da 0 a 100. |
-| **muto** (`mute`) | sì/no | `true` mette muto, `false` toglie il muto. |
+| **muto** (`mute`) | booleano | `true` mette muto, `false` toglie il muto. |
 
 ## Uscite
 
 | Porta | Tipo | Descrizione |
 |---|---|---|
 | **volume (0-100)** (`volume`) | numero | Il volume dopo l'operazione. |
-| **muto** (`muted`) | sì/no | Se l'uscita è muta. |
+| **muto** (`muted`) | booleano | Se l'uscita è muta. |
 | **Exception** (`error`) | oggetto | Volume non valido, nessuna uscita audio, manca un programma… |
 
 ## Come funziona

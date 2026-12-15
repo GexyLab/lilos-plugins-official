@@ -18,8 +18,8 @@ Reads a **field** of a hash, or the whole hash as an object when the field is em
 | Port | Type | Description |
 |---|---|---|
 | **value** (`value`) | any | With a field: its value (text, or converted with **JSON**), `null` if missing. Without a field: an object `{ "field": value }` with all the fields (empty if the hash is not there). |
-| **exists** (`exists`) | yes/no | Hidden. With a field: whether the field is there. Without a field: whether the hash has at least one field. |
-| **truncated** (`truncated`) | yes/no | Hidden. `true` if the hash has more fields than the module's limit (10000 by default) and only some of them came out. |
+| **exists** (`exists`) | Boolean | Hidden. With a field: whether the field is there. Without a field: whether the hash has at least one field. |
+| **truncated** (`truncated`) | Boolean | Hidden. `true` if the hash has more fields than the module's limit (10000 by default) and only some of them came out. |
 | **Exception** (`error`) | object | When the read fails: missing or closed connection, missing key, the key is not a hash, a value that is not JSON, time out… |
 
 The hidden ports are shown with the **eye** in the **Properties**.
@@ -34,7 +34,7 @@ This block has no added ports.
 |---|---|---|---|
 | **Key** (`key`) | text | empty | The key, when the **key** input has no value. At most 10000 characters. |
 | **Field (empty = all of them, HGETALL)** (`field`) | text | empty | The field to read, when the **field** input has no value. Empty: all the fields. |
-| **JSON (write with JSON.stringify, read with JSON.parse)** (`json`) | yes / no | no | See "The values" below and on the [Redis blocks](redis) page. |
+| **JSON (write with JSON.stringify, read with JSON.parse)** (`json`) | Boolean | no | See "The values" below and on the [Redis blocks](redis) page. |
 
 ## How it works
 

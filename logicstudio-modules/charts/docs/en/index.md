@@ -51,8 +51,8 @@ In the examples of these pages `[Lines: Sales]` is the object, in the schema, of
 | **data** (`data`) | any | Lines, Areas, Columns, Bars, Pie, Scatter, Radar, Stems, Error bars, Box plot | Replaces **all** the data of the chart with the data received. |
 | **add point** (`add`) | any | Lines, Areas, Columns, Bars, Scatter | Adds a point at the end, without removing the others. |
 | **clear** (`clear`) | pulse | all except Pie, Heat map and Radar | Removes all the points (the series stay, empty). |
-| **enabled** (`enabled`) | yes/no | all | `false` makes the chart lighter and turns it off: no values box, no click, no keyboard, no buttons. `true` turns it on again. |
-| **visible** (`visible`) | yes/no | all | `false` hides it, `true` shows it. |
+| **enabled** (`enabled`) | Boolean | all | `false` makes the chart lighter and turns it off: no values box, no click, no keyboard, no buttons. `true` turns it on again. |
+| **visible** (`visible`) | Boolean | all | `false` hides it, `true` shows it. |
 | **picked point** (`picked`) | object | all except Sparkline | Comes out when the viewer clicks a point, a column, a slice, a cell... (or presses **Enter** on the chart). The name changes: **picked column**, **picked bar**, **picked slice**, **picked class**, **picked cell**, **picked axis**, **picked box**. |
 | **Exception** (`error`) | object | all | Like every block; for charts nothing goes through it today. |
 
@@ -87,7 +87,7 @@ The **add point** input accepts:
 
 | Value | What it adds |
 |---|---|
-| a number (or a text with a number, or yes/no) | a point at the end of the first series |
+| a number (or a text with a number, or Boolean) | a point at the end of the first series |
 | a pair `[x, y]` | the point (x, y) in the first series |
 | `{"y": 5}`, `{"x": "Mar", "y": 5}`, `{"value": 5}` | a point in the first series |
 | `{"x": "Mar", "y": 5, "series": "South"}` | a point in the series "South" (created if it is not there) |

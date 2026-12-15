@@ -20,8 +20,8 @@ A group of options one under the other, each with its own dot: the user chooses 
 |---|---|---|
 | **value** (`value`) | text | Chooses the option with that value, without the group sending anything. |
 | **options** (`options`) | list | Replaces the options. |
-| **enabled** (`enabled`) | yes/no | `false` makes it lighter and it can no longer be chosen. See [Standard UI components](ui). |
-| **visible** (`visible`) | yes/no | `false` hides it. |
+| **enabled** (`enabled`) | Boolean | `false` makes it lighter and it can no longer be chosen. See [Standard UI components](ui). |
+| **visible** (`visible`) | Boolean | `false` hides it. |
 
 ### Outputs
 

@@ -27,7 +27,7 @@ Multiplies a signal by a window (Hann, Hamming, Blackman…) that brings it smoo
 | **Window** (`window`) | rectangular (none), Hann, Hamming, Blackman, Blackman-Harris, Flat-top, Bartlett (triangular), Kaiser, Tukey | Hann | The kind of window. |
 | **Kaiser β** (`beta`) | from 0 to 50 | 8.6 | The higher it is, the lower the side lobes and the wider the main lobe. It shows only with the **Kaiser** window. |
 | **Tukey α (tapered part)** (`alpha`) | from 0 to 1 | 0.5 | The fraction of the window taken by the two rises/falls (0 = rectangular, 1 = Hann). It shows only with the **Tukey** window. |
-| **Periodic (for spectra)** (`periodic`) | yes / no | yes | With yes the denominator is `N` ("DFT-even" window, right for the FFT); with no it is `N − 1` (symmetric, right for designing filters). |
+| **Periodic (for spectra)** (`periodic`) | Boolean | yes | With yes the denominator is `N` ("DFT-even" window, right for the FFT); with no it is `N − 1` (symmetric, right for designing filters). |
 | **fs of plain lists (Hz)** (`listFs`) | number more than 0 | 1000 | The sampling rate given to a plain list of numbers coming in. A real signal already carries its fs. |
 
 ## How it works

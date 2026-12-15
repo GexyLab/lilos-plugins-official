@@ -26,7 +26,7 @@ Lists the items of a folder in your home: files, folders, or both. For each one 
 |---|---|---|---|
 | **Path (~/… or /home/…)** (`path`) | text | `~` | The folder to list, when the **path** input has no value. `~` is your home. |
 | **Show** (`show`) | Files and folders, Files only, Folders only | Files and folders | Which items to list. |
-| **Hidden ones too (.name)** (`hidden`) | yes / no | no | If it is ticked, it also lists the items whose name starts with a dot. |
+| **Hidden ones too (.name)** (`hidden`) | Boolean | no | If it is ticked, it also lists the items whose name starts with a dot. |
 
 ## How it works
 

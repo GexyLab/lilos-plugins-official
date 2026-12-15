@@ -4,7 +4,7 @@
 
 Dà un **testo** scritto nelle sue impostazioni. Di serie è una **costante**: il testo esce all'avvio dello schema e non cambia. Se colleghi qualcosa al suo ingresso **imposta** diventa una **variabile**: il valore che arriva, scritto come testo, prende il posto di quello attuale.
 
-È uno dei quattro blocchi Costante · Variabile, uno per ogni tipo di dato: [numero](core.valueNumber), testo, [sì/no](core.valueBool) e [JSON](core.valueJson). Funzionano tutti allo stesso modo; cambia solo il tipo del valore. Dalla versione 2.1.0 di Blocchi di base prendono il posto del vecchio blocco unico [Costante · Variabile](core.value), che aveva l'impostazione **Tipo**.
+È uno dei quattro blocchi Costante · Variabile, uno per ogni tipo di dato: [numero](core.valueNumber), testo, [booleano](core.valueBool) e [JSON](core.valueJson). Funzionano tutti allo stesso modo; cambia solo il tipo del valore. Dalla versione 2.1.0 di Blocchi di base prendono il posto del vecchio blocco unico [Costante · Variabile](core.value), che aveva l'impostazione **Tipo**.
 
 ## Ingressi
 
@@ -68,7 +68,7 @@ Valore vuoto, **invia** e **imposta** mostrati e collegati. Scrivere nel campo c
 
 ## Vedi anche
 
-- [Costante · Variabile (numero)](core.valueNumber), [Costante · Variabile (sì/no)](core.valueBool) e [Costante · Variabile (JSON)](core.valueJson) per gli altri tipi di dato
+- [Costante · Variabile (numero)](core.valueNumber), [Costante · Variabile (booleano)](core.valueBool) e [Costante · Variabile (JSON)](core.valueJson) per gli altri tipi di dato
 - [Template (formatta)](core.format) per un testo fatto con dei valori
 - [Memoria (set · get)](core.store) per un valore da scrivere e leggere in momenti diversi
 - [Come funziona un blocco](ide/blocks)

@@ -17,7 +17,7 @@ Lists the **keys** that match a pattern (such as `utente:*`), even of a single t
 | Port | Type | Description |
 |---|---|---|
 | **keys** (`keys`) | list | The keys found, as a list of texts, without repeats and in no particular order. |
-| **truncated** (`truncated`) | yes/no | Hidden. `true` if there are more keys beyond the maximum and they did not come out. |
+| **truncated** (`truncated`) | Boolean | Hidden. `true` if there are more keys beyond the maximum and they did not come out. |
 | **Exception** (`error`) | object | When the search fails: missing or closed connection, invalid pattern, time out… |
 
 The hidden ports are shown with the **eye** in the **Properties**.

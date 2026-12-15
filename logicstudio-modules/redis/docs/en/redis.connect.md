@@ -17,7 +17,7 @@ Opens a connection to a **Redis** server and sends the reference, which must be 
 | Port | Type | Description |
 |---|---|---|
 | **connection** (`connection`) | object | The reference to the open connection. It is good for this program only. |
-| **connected** (`connected`) | yes/no | `true` when the connection is open, `false` when it is closed with **close**. |
+| **connected** (`connected`) | Boolean | `true` when the connection is open, `false` when it is closed with **close**. |
 | **server** (`info`) | object | Hidden. How the server is made: `{ "server": "redis.esempio.it:6379/0", "version": "7.2.4", "mode": "standalone", "database": 0 }`. |
 | **Exception** (`error`) | object | When the connection fails: a server that is not there, wrong password, forbidden address, time out… |
 
@@ -37,7 +37,7 @@ This block has no added ports.
 | **User (ACL, empty = default)** (`user`) | text | empty | The ACL user (Redis 6 or later). Empty: the `default` user, with the password only. |
 | **Password** (`password`) | password field | empty | The password. What you write is not shown and is encrypted by the engine (see below). |
 | **Encryption (TLS)** (`tls`) | On, certificate checked; On, certificate not checked; Off | On, certificate checked | Whether and how to encrypt the connection. See below. |
-| **Connect at start** (`atStart`) | yes / no | yes | If ticked, the block connects as soon as the program starts. If not, only with **connect**. |
+| **Connect at start** (`atStart`) | Boolean | yes | If ticked, the block connects as soon as the program starts. If not, only with **connect**. |
 
 ## How it works
 

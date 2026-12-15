@@ -10,25 +10,25 @@ A **stalk** (a thin line) for each value, from the base up to the value, with a 
 |---|---|---|---|
 | **Title** | text (translatable) | empty | Written above the chart; it also names the PNG and CSV files. |
 | **Height (px)** | 20 to 2000 | 200 | The height of the drawing, in pixels. |
-| **Legend** | yes/no | yes | Shows the legend (only from two series up). |
+| **Legend** | Boolean | yes | Shows the legend (only from two series up). |
 | **Unit** | text | empty | Written above the axis and after every value. |
 | **Decimals** | 0 to 10 | empty | The digits after the decimal point in the values box and in the table. |
 | **Minimum (empty: automatic)** | number | empty | The value at the bottom of the axis. With the logarithmic scale it counts only when greater than 0. |
 | **Maximum (empty: automatic)** | number | empty | The value at the top of the axis. With the logarithmic scale it counts only when greater than 0. |
 | **Colours** | `standard`, `blue` | `standard` | 8 different colours, or 6 shades of blue. |
-| **Table view, PNG and CSV buttons** | yes/no | yes | The three buttons at the top right. |
+| **Table view, PNG and CSV buttons** | Boolean | yes | The three buttons at the top right. |
 | **Scale of the values** | Linear, Logarithmic | Linear | See "Logarithmic scale". |
 | **Labels of the log axes** | Prefixes (1k, 10k), Powers (10³) | Prefixes | How the numbers of the axis are written with the logarithmic scale. |
 | **Base of the stems** | number | 0 | The value the stalks start from. |
 | **Name of the x axis** | text (translatable) | empty | Written on the x axis and in the table. |
 | **Name of the values axis** | text (translatable) | empty | Written on axis 1 (the one inside, on the left). |
 | **Value axes** | 1, 2, 3, 4 | 1 | How many value axes. See "Several value axes"; with more than one, the settings of axes 2–4 appear. |
-| **Line up the ticks of the axes** | yes/no | yes | With 2 or more axes: the ticks of the other axes follow those of axis 1. |
+| **Line up the ticks of the axes** | Boolean | yes | With 2 or more axes: the ticks of the other axes follow those of axis 1. |
 | **Axis 2 (right)**: name, unit, minimum, maximum, scale, decimals | as axis 1 | empty, linear scale | Axis 2 is inside, on the right. Only with 2 or more axes. |
 | **Axis 3 (outer left)**: name, unit, minimum, maximum, scale, decimals | as axis 1 | empty, linear scale | Axis 3 is outside, on the left. Only with 3 or more axes. |
 | **Axis 4 (outer right)**: name, unit, minimum, maximum, scale, decimals | as axis 1 | empty, linear scale | Axis 4 is outside, on the right. Only with 4 axes. |
 | **Link the x with (a name shared by the charts)** | text | empty | Charts in the same window with the same name share zoom, pan and cursor. Empty: not linked. |
-| **Cursors A and B (click on the chart)** | yes/no | no | A click places cursor A, the next one cursor B. See "Zoom, linked charts and cursors". |
+| **Cursors A and B (click on the chart)** | Boolean | no | A click places cursor A, the next one cursor B. See "Zoom, linked charts and cursors". |
 
 The Stems have no **Points kept per series**.
 
@@ -40,8 +40,8 @@ The Stems have no **Points kept per series**.
 |---|---|---|
 | **values or points {x, y}** (`data`) | any | Replaces all the data. Accepted shapes: see below. |
 | **clear** (`clear`) | pulse | Removes all the data. |
-| **enabled** (`enabled`) | yes/no | `false` makes it lighter and turns it off. |
-| **visible** (`visible`) | yes/no | `false` hides it. |
+| **enabled** (`enabled`) | Boolean | `false` makes it lighter and turns it off. |
+| **visible** (`visible`) | Boolean | `false` hides it. |
 | **x view {min, max} (null: whole)** (`viewX`) | object | Sets the part of x shown: `{min, max}` with numbers or ISO dates; `null`: all of it. Hidden in the block until it is linked. |
 
 There is no **add point**: to change a value send the whole list on **data**.

@@ -10,26 +10,26 @@ Come [Linee](charts.line), con lo spazio tra la linea e lo zero colorato. Le are
 |---|---|---|---|
 | **Titolo** | testo (traducibile) | vuoto | Scritto sopra il grafico; dà anche il nome ai file PNG e CSV. |
 | **Altezza (px)** | da 20 a 2000 | 200 | L'altezza del disegno. |
-| **Legenda** | sì/no | sì | Mostra la legenda (da due serie in su). |
+| **Legenda** | booleano | sì | Mostra la legenda (da due serie in su). |
 | **Unità** | testo | vuoto | Sopra l'asse e dopo ogni valore. |
 | **Decimali** | da 0 a 10 | vuoto | Cifre dopo la virgola nel riquadro e nella tabella. |
 | **Minimo (vuoto: automatico)** | numero | vuoto | Il valore in fondo all'asse. |
 | **Massimo (vuoto: automatico)** | numero | vuoto | Il valore in cima all'asse. |
 | **Punti tenuti per serie** | da 10 a 100000 | 1000 | Oltre, va via il punto più vecchio (vale anche il limite dell'amministratore). |
 | **Colori** | `standard`, `blue` | `standard` | 8 colori diversi, oppure 6 toni di blu. |
-| **Pulsanti vista tabella, PNG e CSV** | sì/no | sì | I tre pulsanti in alto a destra. |
+| **Pulsanti vista tabella, PNG e CSV** | booleano | sì | I tre pulsanti in alto a destra. |
 | **Scala dei valori** | Lineare, Logaritmica | Lineare | Vedi «Scala logaritmica» sotto. |
 | **Etichette degli assi logaritmici** | Prefissi (1k, 10k), Potenze (10³) | Prefissi | Come sono scritti i numeri degli assi con la scala logaritmica. |
 | **Impilate** | `none`, `stacked`, `percent` | `none` | `none`: aree una davanti all'altra; `stacked`: impilate; `percent`: impilate e portate al 100%. |
 | **Nome dell'asse dei valori** | testo (traducibile) | vuoto | Scritto sull'asse 1 (quello a sinistra, dentro). |
 | **Assi dei valori** | 1, 2, 3, 4 | 1 | Quanti assi dei valori (solo con le aree non impilate). Vedi «Più assi dei valori»; con più di uno compaiono le proprietà degli assi 2–4. |
-| **Allinea le tacche degli assi** | sì/no | sì | Con 2 o più assi: le tacche degli altri assi seguono quelle dell'asse 1. |
+| **Allinea le tacche degli assi** | booleano | sì | Con 2 o più assi: le tacche degli altri assi seguono quelle dell'asse 1. |
 | **Asse 2 (destra)**: nome, unità, minimo, massimo, scala, decimali | come l'asse 1 | vuoto, scala lineare | L'asse 2 sta dentro, a destra. Solo con 2 o più assi. |
 | **Asse 3 (sinistra, esterno)**: nome, unità, minimo, massimo, scala, decimali | come l'asse 1 | vuoto, scala lineare | L'asse 3 sta fuori, a sinistra. Solo con 3 o più assi. |
 | **Asse 4 (destra, esterno)**: nome, unità, minimo, massimo, scala, decimali | come l'asse 1 | vuoto, scala lineare | L'asse 4 sta fuori, a destra. Solo con 4 assi. |
-| **Zoom con il mouse** | sì/no | sì | Rotella, trascinamento e doppio clic (vedi «Zoom, grafici collegati e cursori»). |
+| **Zoom con il mouse** | booleano | sì | Rotella, trascinamento e doppio clic (vedi «Zoom, grafici collegati e cursori»). |
 | **Collega la x con (un nome comune ai grafici)** | testo | vuoto | I grafici della stessa finestra con lo stesso nome condividono zoom, spostamento e cursore. Vuoto: non collegato. |
-| **Cursori A e B (clic sul grafico)** | sì/no | no | Un clic mette il cursore A, il successivo il B. Vedi «Zoom, grafici collegati e cursori». |
+| **Cursori A e B (clic sul grafico)** | booleano | no | Un clic mette il cursore A, il successivo il B. Vedi «Zoom, grafici collegati e cursori». |
 
 ## Porte del suo oggetto nello schema
 
@@ -40,8 +40,8 @@ Come [Linee](charts.line), con lo spazio tra la linea e lo zero colorato. Le are
 | **dati (lista o oggetto)** (`data`) | qualsiasi | Sostituisce tutti i dati. Le forme sono quelle di [Linee](charts.line). |
 | **aggiungi punto** (`add`) | qualsiasi | Aggiunge un punto (o un punto per serie). |
 | **pulisci** (`clear`) | impulso | Toglie tutti i punti. |
-| **abilitato** (`enabled`) | sì/no | `false` lo rende più chiaro e lo spegne. |
-| **visibile** (`visible`) | sì/no | `false` lo nasconde. |
+| **abilitato** (`enabled`) | booleano | `false` lo rende più chiaro e lo spegne. |
+| **visibile** (`visible`) | booleano | `false` lo nasconde. |
 | **vista x {min, max} (null: intera)** (`viewX`) | oggetto | Imposta la parte della x mostrata: `{min, max}` con numeri o date ISO; `null`: tutta. Nascosta nel blocco finché non è collegata. |
 
 ### Uscite

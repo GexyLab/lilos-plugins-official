@@ -26,7 +26,7 @@ Trova una curva che **passa esattamente per** i punti dati, e dà il valore in u
 |---|---|---|---|
 | **Metodo** (`method`) | Lineare / Polinomio di Lagrange / Spline cubica naturale / Spline cubica not-a-knot (spline di MATLAB) / Cubica che rispetta la forma (pchip) / Akima modificata (makima) / Punto più vicino / Punto precedente (a gradini) / Punto successivo (a gradini) | Spline cubica naturale | Vedi la tabella **I metodi** qui sotto. |
 | **x (se l'ingresso non è collegato)** (`at`) | un testo (numero o espressione) | `0` | Dove calcolare quando l'ingresso **in** non è collegato: un numero o un'espressione come `pi/2`. |
-| **Ammetti x fuori dai dati** (`extrapolate`) | sì / no | no | Se attivata, si può chiedere un x fuori dall'intervallo dei dati (si prolunga il primo o l'ultimo pezzo). |
+| **Ammetti x fuori dai dati** (`extrapolate`) | booleano | no | Se attivata, si può chiedere un x fuori dall'intervallo dei dati (si prolunga il primo o l'ultimo pezzo). |
 | **Variabile della funzione** (`variable`) | un testo | `x` | Il nome della variabile nella funzione di testo. |
 
 ### I metodi

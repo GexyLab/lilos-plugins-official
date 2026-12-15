@@ -11,7 +11,7 @@ Scrive un **punto** (misura, tag, campi, tempo) in un bucket di InfluxDB, o una 
 | **esegui** (`run`) | impulso | Qualsiasi valore che arriva qui fa partire la scrittura. |
 | **connessione** (`connection`) | oggetto | Il riferimento dell'uscita **connessione** di [InfluxDB · Connessione (connect)](influx.connect). Non avvia il blocco. |
 | **misura** (`measurement`) | testo | Il nome della misura. Se ha un valore non vuoto, prende il posto della **Misura** delle impostazioni. Non avvia il blocco. |
-| **campi** (`fields`) | qualsiasi | I valori da scrivere: un oggetto `{ "temp": 21.5, "umidita": 40 }`. Un valore solo (un numero, un testo, sì/no) diventa il campo `value`. Non avvia il blocco. |
+| **campi** (`fields`) | qualsiasi | I valori da scrivere: un oggetto `{ "temp": 21.5, "umidita": 40 }`. Un valore solo (un numero, un testo, booleano) diventa il campo `value`. Non avvia il blocco. |
 | **tag** (`tags`) | oggetto | Nascosta. Altri tag, come oggetto `{ "stanza": "cucina" }`. Si sommano a quelli delle impostazioni. Non avvia il blocco. |
 | **tempo** (`time`) | qualsiasi | Nascosta. Il momento del punto: una data ISO (`2026-11-11T10:00:00Z`, anche con i nanosecondi) o i millisecondi dal 1970. Vuoto: lo mette il server. Non avvia il blocco. |
 | **punti (lista)** (`points`) | lista | Nascosta. Una lista di punti `{ "measurement": …, "tags": {…}, "fields": {…}, "time": … }`, scritti con una sola richiesta. Non avvia il blocco. |
@@ -34,7 +34,7 @@ Le porte nascoste si mostrano con l'**occhio** nelle **Proprietà**.
 | **Tag (JSON)** (`tags`) | un oggetto JSON | `{}` | I tag di tutti i punti, per esempio `{"sensore": "serra"}`. |
 | **Bucket (vuoto: quello della connessione)** (`bucket`) | testo | vuoto | Il bucket dove scrivere. Vuoto: quello della connessione. |
 | **Precisione del tempo** (`precision`) | Nanosecondi, Microsecondi, Millisecondi, Secondi | Millisecondi | L'unità dei tempi mandati al server. Più è fine, più i punti vicini restano distinti. |
-| **Numeri interi come integer (i)** (`integers`) | sì / no | no | Se è spuntato, un numero intero (`5`) va come integer (`5i`). Se no, tutti i numeri sono float. |
+| **Numeri interi come integer (i)** (`integers`) | booleano | no | Se è spuntato, un numero intero (`5`) va come integer (`5i`). Se no, tutti i numeri sono float. |
 
 ## Porte aggiuntive
 
@@ -55,7 +55,7 @@ Quando arriva un valore su **esegui**:
 
 - **Misura**: serve sempre, non può cominciare con `#` né avere un a capo. Virgole e spazi vengono messi in sicurezza da soli.
 - **Tag**: i nomi e i valori sono testo; un tag senza valore (o con `null`, o vuoto) si salta; un oggetto o una lista diventa testo JSON. I tag sono scritti in ordine alfabetico (l'ordine che InfluxDB preferisce).
-- **Campi**: serve almeno un campo con un valore. I numeri sono float (`21.5`); con **Numeri interi come integer** i numeri interi vanno come `5i`. I testi sono testi, sì/no sono `true`/`false`, oggetti e liste diventano testo JSON, `null` si salta. `NaN` e infinito non si possono scrivere.
+- **Campi**: serve almeno un campo con un valore. I numeri sono float (`21.5`); con **Numeri interi come integer** i numeri interi vanno come `5i`. I testi sono testi, i booleani sono `true`/`false`, oggetti e liste diventano testo JSON, `null` si salta. `NaN` e infinito non si possono scrivere.
 - **Tempo**: un numero (o un testo di sole cifre) è in **millisecondi**; un testo è una data ISO (con più cifre dopo i secondi, fino ai nanosecondi). Il tempo si converte nella **Precisione** scelta. Senza tempo, il punto prende l'ora del server.
 - Un punto con la stessa misura, gli stessi tag e lo stesso tempo di uno già scritto **lo sostituisce**: è così che funziona InfluxDB.
 

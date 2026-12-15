@@ -25,7 +25,7 @@ For the rules, the examples and the errors see the pages of the new blocks.
 
 | Port | Type | Description |
 |---|---|---|
-| **result** (`result`) | any | A text, a number (for **length**) or a yes/no (for **contains**). |
+| **result** (`result`) | any | A text, a number (for **length**) or a Boolean (for **contains**). |
 | **Exception** (`error`) | object | In practice this block never sends anything here. |
 
 ## Settings

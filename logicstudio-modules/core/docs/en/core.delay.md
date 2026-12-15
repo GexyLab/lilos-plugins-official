@@ -56,7 +56,7 @@ Two links start from the same Button:
 
 ```
 [Button: Call] pressed ──▶ on [Lamp]
-               pressed ──▶ value [Delay (setTimeout): 5 s] value ──▶ send [Constant · Variable: yes/no "no"] value ──▶ on [Lamp]
+               pressed ──▶ value [Delay (setTimeout): 5 s] value ──▶ send [Constant · Variable: Boolean "no"] value ──▶ on [Lamp]
 ```
 
 At the click the [Lamp](ui.lamp) turns on (pressed is yes) and 5 seconds later it turns off. With two clicks 2 seconds apart, the lamp turns off 5 seconds after the **first** click (at second 5) and then receives another "no" at second 7. If you want it to stay on for 5 seconds after the **last** click, use [Debounce](core.debounce) instead of Delay.

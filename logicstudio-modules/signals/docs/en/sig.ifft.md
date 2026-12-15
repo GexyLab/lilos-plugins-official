@@ -21,7 +21,7 @@ Does the reverse of the [FFT](sig.fft): from a **spectrum** it rebuilds the **si
 
 | Setting | Values | Default | What it does |
 |---|---|---|---|
-| **Real signal (drop the imaginary part)** (`real`) | yes / no | yes | Yes: sends only the real part. No: it also sends the imaginary part `im`, for complex signals. |
+| **Real signal (drop the imaginary part)** (`real`) | Boolean | yes | Yes: sends only the real part. No: it also sends the imaginary part `im`, for complex signals. |
 
 ## How it works
 

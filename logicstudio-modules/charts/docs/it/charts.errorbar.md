@@ -10,20 +10,20 @@ Un pallino per ogni misura, con una **barra verticale** che dice quanto è incer
 |---|---|---|---|
 | **Titolo** | testo (traducibile) | vuoto | Scritto sopra il grafico; dà anche il nome ai file PNG e CSV. |
 | **Altezza (px)** | da 20 a 2000 | 200 | L'altezza del disegno, in pixel. |
-| **Legenda** | sì/no | sì | Mostra la legenda (solo da due serie in su). |
+| **Legenda** | booleano | sì | Mostra la legenda (solo da due serie in su). |
 | **Unità** | testo | vuoto | Scritta sopra l'asse e dopo ogni valore. |
 | **Decimali** | da 0 a 10 | vuoto | Le cifre dopo la virgola nel riquadro dei valori e nella tabella. |
 | **Minimo (vuoto: automatico)** | numero | vuoto | Il valore in fondo all'asse. Con la scala logaritmica conta solo se è maggiore di 0. |
 | **Massimo (vuoto: automatico)** | numero | vuoto | Il valore in cima all'asse. Con la scala logaritmica conta solo se è maggiore di 0. |
 | **Colori** | `standard`, `blue` | `standard` | 8 colori diversi, oppure 6 toni di blu. |
-| **Pulsanti vista tabella, PNG e CSV** | sì/no | sì | I tre pulsanti in alto a destra. |
+| **Pulsanti vista tabella, PNG e CSV** | booleano | sì | I tre pulsanti in alto a destra. |
 | **Scala dei valori** | Lineare, Logaritmica | Lineare | Vedi «Scala logaritmica». |
 | **Etichette degli assi logaritmici** | Prefissi (1k, 10k), Potenze (10³) | Prefissi | Come sono scritti i numeri dell'asse con la scala logaritmica. |
-| **Unisci i punti** | sì/no | no | Una linea che passa per i pallini, in ordine di x. |
-| **Trattini alle estremità** | sì/no | sì | Un piccolo trattino orizzontale in cima e in fondo a ogni barra. |
+| **Unisci i punti** | booleano | no | Una linea che passa per i pallini, in ordine di x. |
+| **Trattini alle estremità** | booleano | sì | Un piccolo trattino orizzontale in cima e in fondo a ogni barra. |
 | **Nome dell'asse x** | testo (traducibile) | vuoto | Scritto sull'asse x e nella tabella. |
 | **Collega la x con (un nome comune ai grafici)** | testo | vuoto | I grafici della stessa finestra con lo stesso nome condividono zoom, spostamento e cursore. Vuoto: non collegato. |
-| **Cursori A e B (clic sul grafico)** | sì/no | no | Un clic mette il cursore A, il successivo il B. Vedi «Zoom, grafici collegati e cursori». |
+| **Cursori A e B (clic sul grafico)** | booleano | no | Un clic mette il cursore A, il successivo il B. Vedi «Zoom, grafici collegati e cursori». |
 
 ## Porte del suo oggetto nello schema
 
@@ -33,8 +33,8 @@ Un pallino per ogni misura, con una **barra verticale** che dice quanto è incer
 |---|---|---|
 | **punti {x, y, err}** (`data`) | qualsiasi | Sostituisce tutti i dati. Forme accettate: vedi sotto. |
 | **pulisci** (`clear`) | impulso | Toglie tutti i dati. |
-| **abilitato** (`enabled`) | sì/no | `false` lo rende più chiaro e lo spegne. |
-| **visibile** (`visible`) | sì/no | `false` lo nasconde. |
+| **abilitato** (`enabled`) | booleano | `false` lo rende più chiaro e lo spegne. |
+| **visibile** (`visible`) | booleano | `false` lo nasconde. |
 | **vista x {min, max} (null: intera)** (`viewX`) | oggetto | Imposta la parte della x mostrata: `{min, max}` con numeri o date ISO; `null`: tutta. Nascosta nel blocco finché non è collegata. |
 
 ### Uscite

@@ -10,10 +10,10 @@ Il **luogo delle radici**: dove vanno i **poli ad anello chiuso** quando il guad
 |---|---|---|---|
 | **Titolo** (`label`) | testo (traducibile) | vuoto | Scritto sopra il grafico; dà anche il nome ai file PNG e CSV. |
 | **Altezza (px)** (`height`) | da 60 a 2000 | 300 | L'altezza del disegno. |
-| **Legenda** (`legend`) | sì/no | sì | Mostra la legenda. |
-| **Pulsanti vista tabella, PNG e CSV** (`tools`) | sì/no | sì | I tre pulsanti in alto a destra. Nell'editor della finestra non si vedono. |
-| **Griglia** (`grid`) | sì/no | sì | Le linee leggere della griglia semplice. |
-| **Zoom con il mouse** (`zoom`) | sì/no | sì | Rotella, trascinamento e doppio clic. Nell'editor della finestra è spento. |
+| **Legenda** (`legend`) | booleano | sì | Mostra la legenda. |
+| **Pulsanti vista tabella, PNG e CSV** (`tools`) | booleano | sì | I tre pulsanti in alto a destra. Nell'editor della finestra non si vedono. |
+| **Griglia** (`grid`) | booleano | sì | Le linee leggere della griglia semplice. |
+| **Zoom con il mouse** (`zoom`) | booleano | sì | Rotella, trascinamento e doppio clic. Nell'editor della finestra è spento. |
 | **Griglia di smorzamento e frequenza** (`pzGrid`) | Automatica (s o z), Piano s (sgrid), Piano z (zgrid), Nessuna | Automatica | Automatica: z se il luogo è discreto, altrimenti s. |
 | **Linee di smorzamento (ζ)** (`zetas`) | numeri separati da spazi, virgole o punto e virgola | `0.1 0.2 0.3 0.4 0.5 0.6 0.7 0.8 0.9` | I valori di ζ da tracciare (tra 0 e 1). |
 
@@ -27,7 +27,7 @@ Il **luogo delle radici**: dove vanno i **poli ad anello chiuso** quando il guad
 | **guadagno k (i suoi poli sono segnati)** (`k`) | numero | Segna con un quadrato, su ogni ramo, il polo per quel k (k da 0 in su; tra due punti calcolati interpola). Non è un numero valido o è negativo: i quadrati spariscono. |
 | **pulisci** (`clear`) | impulso | Toglie il luogo. |
 | **vista intera** (`whole`) | impulso | Toglie lo zoom. Nascosta di serie. |
-| **abilitato** (`enabled`), **visibile** (`visible`) | sì/no | `false` lo spegne o lo nasconde. |
+| **abilitato** (`enabled`), **visibile** (`visible`) | booleano | `false` lo spegne o lo nasconde. |
 
 ### Uscite
 

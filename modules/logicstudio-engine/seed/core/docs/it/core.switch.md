@@ -31,7 +31,7 @@ Il confronto è tra testi, lettera per lettera:
 - le maiuscole contano: `Rosso` non è il caso `rosso`;
 - gli spazi contano: `"rosso "` non è il caso `rosso`;
 - i numeri sono scritti con il punto e senza zeri inutili: 3 trova il caso `3`, ma non `3.0` né `03`; 2,5 trova il caso `2.5` (non `2,5`);
-- sì/no sono scritti `true` e `false`: per riconoscerli chiama i casi `true` e `false`;
+- i booleani sono scritti `true` e `false`: per riconoscerli chiama i casi `true` e `false`;
 - `null` è il testo vuoto: non trova nessun caso (un caso non può avere il nome vuoto) e va su **altrimenti**;
 - oggetti e liste sono scritti in JSON (per esempio `[1,2]`).
 

@@ -26,7 +26,7 @@ Il filtro lineare più generale: scrivi tu i coefficienti **b** (ingresso) e **a
 |---|---|---|---|
 | **Coefficienti b (ingresso)** (`b`) | lista JSON, o numeri separati da spazi, virgole o punti e virgola | `[0.5, 0.5]` | I coefficienti che moltiplicano gli ingressi `x[n]`, `x[n−1]`, … |
 | **Coefficienti a (uscita)** (`a`) | come sopra | `[1]` | I coefficienti che moltiplicano le uscite passate; il primo (`a0`) divide tutto e non può essere 0. `[1]` vuol dire nessuna ricorsione (FIR). |
-| **Fase zero (avanti e indietro, filtfilt)** (`zeroPhase`) | sì / no | no | Filtra avanti e indietro: nessun ritardo di fase, ma niente stato tra le finestre. |
+| **Fase zero (avanti e indietro, filtfilt)** (`zeroPhase`) | booleano | no | Filtra avanti e indietro: nessun ritardo di fase, ma niente stato tra le finestre. |
 | **fs delle liste semplici (Hz)** (`listFs`) | numero maggiore di 0 | 1000 | La frequenza di campionamento data a una lista di numeri che arriva su **segnale**. Serve anche per i coefficienti mandati all'avvio. |
 
 I coefficienti si scrivono per esempio `[1, -0.5]`, oppure `1 -0.5`, oppure `1, -0.5`. Un solo numero (`2`) non basta: va scritto come lista (`[2]`) o accompagnato da un altro valore.

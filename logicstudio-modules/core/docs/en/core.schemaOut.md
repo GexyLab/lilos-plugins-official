@@ -19,7 +19,7 @@ None on the block: values leave from the port of the schema, in the map. This bl
 | Setting | Values | Default | What it does |
 |---|---|---|---|
 | **Port name** (`port`) | a text | `uscita` (Italian for "output") | The name of the port of the schema, as shown in the map and in the Properties of the schema. |
-| **Type** (`type`) | any, number, yes/no, text, object, list, pulse | any | The type of the port: the color of the dot and the type check on links. |
+| **Type** (`type`) | any, number, Boolean, text, object, list, pulse | any | The type of the port: the color of the dot and the type check on links. |
 | **Description** (`description`) | a text | empty | A note for you, about what comes out of this port. |
 
 ## How it works

@@ -27,7 +27,7 @@ Generates the elementary signals of system theory: impulse, step, ramp, decaying
 | **Width or time constant τ (s)** (`width`) | more than 0 | 0.1 | The width or the time constant. It shows only with Exponential, Rectangle, Sinc and Gaussian. |
 | **Sampling rate fs (Hz)** (`fs`) | more than 0 | 1000 | How many samples per second. |
 | **Samples N** (`samples`) | from 1 | 1000 | How many samples each frame has. |
-| **Time goes on (each frame after the last)** (`continue`) | yes / no | yes | With yes, each frame starts where the previous one ended (`t0` grows); with no, every frame starts at `t0 = 0`. |
+| **Time goes on (each frame after the last)** (`continue`) | Boolean | yes | With yes, each frame starts where the previous one ended (`t0` grows); with no, every frame starts at `t0 = 0`. |
 
 ## How it works
 

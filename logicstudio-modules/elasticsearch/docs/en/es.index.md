@@ -30,7 +30,7 @@ Hidden ports are shown with the **eye** in the **Properties**.
 |---|---|---|---|
 | **Index** (`index`) | text | empty | The index to write to, when the **index** input has no value. |
 | **Visible to searches** (`refresh`) | Soon (as the index refreshes), Wait until visible (wait_for), At once (refresh: costly) | Soon | When the document shows up in searches. "Soon" is Elasticsearch's normal behavior (about a second). `wait_for` makes the block wait until the document is visible; "At once" forces a refresh, which costs the cluster. |
-| **Only if new (op_type create)** (`create`) | yes / no | no | If ticked and there is an **id**, the write succeeds only if that id does not exist; otherwise it is a conflict error. Without an id nothing changes. |
+| **Only if new (op_type create)** (`create`) | Boolean | no | If ticked and there is an **id**, the write succeeds only if that id does not exist; otherwise it is a conflict error. Without an id nothing changes. |
 
 ## Added ports
 

@@ -10,18 +10,18 @@ The **magnitude** and the **phase** of one or more systems against frequency, in
 |---|---|---|---|
 | **Title** (`label`) | text (translatable) | empty | Written above the chart; it also names the PNG and CSV files. |
 | **Height (px)** (`height`) | 60 to 2000 | 300 | The height of the drawing (the two panels together). |
-| **Legend** (`legend`) | yes/no | yes | Shows the legend. |
-| **Table view, PNG and CSV buttons** (`tools`) | yes/no | yes | The three buttons at the top right. They are not shown in the window editor. |
-| **Grid** (`grid`) | yes/no | yes | The light lines of the grid. |
-| **Zoom with the mouse** (`zoom`) | yes/no | yes | Wheel, drag and double click. No: the wheel scrolls the window as usual. It is off in the window editor. |
+| **Legend** (`legend`) | Boolean | yes | Shows the legend. |
+| **Table view, PNG and CSV buttons** (`tools`) | Boolean | yes | The three buttons at the top right. They are not shown in the window editor. |
+| **Grid** (`grid`) | Boolean | yes | The light lines of the grid. |
+| **Zoom with the mouse** (`zoom`) | Boolean | yes | Wheel, drag and double click. No: the wheel scrolls the window as usual. It is off in the window editor. |
 | **Frequency in** (`freqUnit`) | rad/s, Hz | rad/s | The unit of the frequency axis, of the box and of the tables. |
 | **Magnitude in** (`magnitude`) | dB, Absolute value (log axis) | dB | dB: a linear axis in decibels. Absolute value: the ratio \|G\| on a logarithmic axis. |
 | **Panels** (`panels`) | Magnitude and phase, Magnitude only | Magnitude and phase | Magnitude only: the phase panel goes away and the magnitude takes the whole height. |
-| **Show the stability margins** (`margins`) | yes/no | yes | Marks the gain margin and the phase margin (see below). |
-| **Phase between −180° and 180°** (`wrap`) | yes/no | no | No: the phase is continuous, with no jumps of 360° (it can go below −360°). Yes: the phase is brought between −180° and 180° and the line breaks at each jump. |
+| **Show the stability margins** (`margins`) | Boolean | yes | Marks the gain margin and the phase margin (see below). |
+| **Phase between −180° and 180°** (`wrap`) | Boolean | no | No: the phase is continuous, with no jumps of 360° (it can go below −360°). Yes: the phase is brought between −180° and 180° and the line breaks at each jump. |
 | **Labels of the frequencies** (`logLabels`) | Prefixes (1k, 10k), Powers (10³) | Prefixes | How the values on the frequency axis are written. |
 | **Link the x with (a name shared by the charts)** (`link`) | text | empty | Charts in the same window with the same name share zoom, pan and cursor. Empty: not linked. |
-| **Cursors A and B (click on the chart)** (`cursors`) | yes/no | no | A click places cursor A, the next one cursor B. See "Zoom, linked charts and cursors". |
+| **Cursors A and B (click on the chart)** (`cursors`) | Boolean | no | A click places cursor A, the next one cursor B. See "Zoom, linked charts and cursors". |
 
 ## Ports of its object in the schema
 
@@ -33,8 +33,8 @@ The **magnitude** and the **phase** of one or more systems against frequency, in
 | one port for each **system** (added inputs, up to 8) | object | The response of one system; the name of the port is the name of the system in the legend. |
 | **clear** (`clear`) | pulse | Removes all the data. |
 | **whole view** (`whole`) | pulse | Takes the zoom away. Hidden by default. |
-| **enabled** (`enabled`) | yes/no | `false` makes it lighter and turns it off. |
-| **visible** (`visible`) | yes/no | `false` hides it. |
+| **enabled** (`enabled`) | Boolean | `false` makes it lighter and turns it off. |
+| **visible** (`visible`) | Boolean | `false` hides it. |
 | **x view {min, max} (null: whole)** (`viewX`) | object | Sets the part of x shown: `{min, max}` with numbers or ISO dates; `null`: all of it. Hidden in the block until it is linked. |
 
 The added ports have no settings of their own (no ⚙): the colour of each system is the one of the charts' palette, in port order.

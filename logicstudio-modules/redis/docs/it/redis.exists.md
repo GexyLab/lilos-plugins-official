@@ -16,7 +16,7 @@ Dice se una **chiave** esiste. Con una lista di chiavi dice se esistono tutte, e
 
 | Porta | Tipo | Descrizione |
 |---|---|---|
-| **esiste** (`exists`) | sì/no | `true` se la chiave esiste (con una lista: se esistono tutte). |
+| **esiste** (`exists`) | booleano | `true` se la chiave esiste (con una lista: se esistono tutte). |
 | **quante** (`count`) | numero | Nascosta. Quante delle chiavi esistono. Una chiave ripetuta nella lista conta ogni volta. |
 | **Exception** (`error`) | oggetto | Quando il controllo non riesce: connessione mancante o chiusa, chiave mancante, tempo scaduto… |
 

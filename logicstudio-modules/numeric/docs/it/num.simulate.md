@@ -22,7 +22,7 @@ Fa **scorrere nel tempo** un'equazione differenziale (o un sistema) mentre lo sc
 | **t** (`t`) | numero | Il tempo simulato, che parte da 0. |
 | **y (prima variabile)** (`y`) | numero | Il valore della prima variabile. |
 | **stato** (`state`) | lista | Il valore di tutte le variabili, in una lista nell'ordine di **Variabili**. |
-| **in corso** (`running`) | sì/no | `true` quando parte, `false` quando si ferma (con **stop**, a **t massimo** o per un errore). |
+| **in corso** (`running`) | booleano | `true` quando parte, `false` quando si ferma (con **stop**, a **t massimo** o per un errore). |
 | **Exception** (`error`) | oggetto | L'errore del blocco, con uno dei messaggi della sezione **Errori**. Nascosta di serie: si mostra con l'occhio nelle Proprietà. |
 
 ## Porte aggiuntive
@@ -42,7 +42,7 @@ Con **Aggiungi ingresso** (nelle Proprietà) si aggiungono altre **equazioni**: 
 | **Invia ogni (ms)** (`tick`) | numero (da 20 a 60000) | `100` | Ogni quanti millisecondi mandare il nuovo valore (da 20 a 60000). |
 | **Velocità (tempo simulato per secondo reale)** (`speed`) | numero (da 0.001 a 100000) | `1` | Quanto tempo simulato passa per ogni secondo vero: 1 è il tempo reale, 10 va dieci volte più veloce. |
 | **Fermati a t (0: mai)** (`tMax`) | numero (da 0) | `0` | Il tempo simulato a cui fermarsi (0: mai). |
-| **Parti da solo all'avvio del programma** (`auto`) | sì / no | no | Se attivata, la simulazione parte da sola all'avvio dello schema (solo se **avvia** non è collegato). |
+| **Parti da solo all'avvio del programma** (`auto`) | booleano | no | Se attivata, la simulazione parte da sola all'avvio dello schema (solo se **avvia** non è collegato). |
 
 «Parti da solo all'avvio del programma» si legge solo quando il blocco parte: non si collega (vedi [Impostazioni collegabili](ide/linked-settings)).
 

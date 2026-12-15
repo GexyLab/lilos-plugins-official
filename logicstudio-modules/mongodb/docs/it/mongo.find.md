@@ -22,7 +22,7 @@ Legge i documenti di una raccolta che corrispondono al **filtro**, con i campi, 
 | **documenti** (`documents`) | lista | I documenti letti, ognuno un oggetto in Extended JSON. |
 | **primo** (`first`) | oggetto | Nascosta. Il primo documento, oppure `null` se non ce ne sono. |
 | **quanti** (`count`) | numero | Quanti documenti sono usciti (non quanti ne ha la raccolta: per quello c'è [MongoDB · Conta (countDocuments)](mongo.count)). |
-| **troncato** (`truncated`) | sì/no | Nascosta. `true` se ci sono altri documenti oltre il limite del modulo (10000 di serie) e non sono usciti. |
+| **troncato** (`truncated`) | booleano | Nascosta. `true` se ci sono altri documenti oltre il limite del modulo (10000 di serie) e non sono usciti. |
 | **Exception** (`error`) | oggetto | Quando la lettura non riesce: connessione mancante o chiusa, filtro non valido, nome della raccolta non valido, tempo scaduto, risultato troppo grande… |
 
 Le porte nascoste si mostrano con l'**occhio** nelle **Proprietà**.

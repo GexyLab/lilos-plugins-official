@@ -2,7 +2,7 @@
 
 `core.consoleRead` · Console · [Core blocks](core) · version 1
 
-Asks a question in a console of the project, waits for the answer of whoever uses the program and sends it, already converted to the type you choose: text, number, yes/no or a key.
+Asks a question in a console of the project, waits for the answer of whoever uses the program and sends it, already converted to the type you choose: text, number, Boolean or a key.
 
 ## Inputs
 
@@ -15,7 +15,7 @@ Asks a question in a console of the project, waits for the answer of whoever use
 
 | Port | Type | Description |
 |---|---|---|
-| **value** (`value`) | any | The valid answer, in the chosen **Kind of answer**: text, number or yes/no (a key is a text of one character). |
+| **value** (`value`) | any | The valid answer, in the chosen **Kind of answer**: text, number or Boolean (a key is a text of one character). |
 | **cancelled** (`cancelled`) | pulse | A pulse when the question ends without a valid answer: **Esc**, time out, invalid answer without **Ask again**, hidden consoles without a default value. |
 | **Exception** (`error`) | object | When the block waits longer than the time a block may take (see **Watch out** below). |
 
@@ -25,11 +25,11 @@ Asks a question in a console of the project, waits for the answer of whoever use
 |---|---|---|---|
 | **Console** (`console`) | the consoles of the project (the main one has the star ★) | the main one | Where to ask the question. |
 | **Question** (`question`) | a text | empty | The text of the question, when the input **question** has no value. |
-| **Kind of answer** (`kind`) | text, number, yes/no, a key | text | What answer is needed, and what type it comes out as on **value**. |
+| **Kind of answer** (`kind`) | text, number, Boolean, a key | text | What answer is needed, and what type it comes out as on **value**. |
 | **Default value** (`fallback`) | a text | empty | The answer to use when **nobody can answer** (hidden consoles); in the console it shows in grey in the answer field. See below. |
 | **Time limit (seconds, 0 = none)** (`timeout`) | from 0 to 86400 | 0 | After how many seconds the question cancels itself. 0 means never. |
-| **Ask again if the answer is not valid** (`retry`) | yes / no | yes | With an invalid answer: if checked the question is repeated; if removed the question ends with **cancelled**. |
-| **Hide what is typed** (`secret`) | yes / no | no | For passwords: while you type you see dots and in the console a line of dots stays. |
+| **Ask again if the answer is not valid** (`retry`) | Boolean | yes | With an invalid answer: if checked the question is repeated; if removed the question ends with **cancelled**. |
+| **Hide what is typed** (`secret`) | Boolean | no | For passwords: while you type you see dots and in the console a line of dots stays. |
 
 ## How it works
 
@@ -52,7 +52,7 @@ When you press **Enter**, a line stays in the console with what you wrote (or do
 |---|---|---|---|
 | **text** | anything, even nothing | the text **as it is**, spaces included (at most 4000 characters) | — (it is always valid) |
 | **number** | digits with a `+` or `-` sign in front if you like, the comma **or** the dot for decimals, the exponent: `12`, `-3`, `2,5`, `2.5`, `,5`, `12,`, `1e3`, `1,5E-2`. Spaces at the sides allowed | the number | Serve un numero. Riprova. ("A number is needed. Try again.") |
-| **yes/no** | for yes: `sì`, `si`, `s`, `yes`, `y`, `true`, `1`, `vero`, `on`; for no: `no`, `n`, `false`, `0`, `falso`, `off`. Upper case and spaces at the sides do not count | yes or no | Serve sì o no. Riprova. ("A yes or no is needed. Try again.") |
+| **Boolean** | for yes: `sì`, `si`, `s`, `yes`, `y`, `true`, `1`, `vero`, `on`; for no: `no`, `n`, `false`, `0`, `falso`, `off`. Upper case and spaces at the sides do not count | yes or no | Serve sì o no. Riprova. ("A yes or no is needed. Try again.") |
 | **a key** | any key that writes a character | the character (a text) | Serve un tasto. Riprova. ("A key is needed. Try again.") |
 
 Notes on the kinds:
@@ -144,7 +144,7 @@ If nobody answers for more than 30 seconds the error described in **Watch out** 
 
 On Compare (== != < >) **b** has the initial value `y` and **starts it** removed.
 
-Pressing `y` the file is written; pressing `n` (or any other key) it is not. After 20 seconds without an answer **cancelled** comes out. Watch out: capital `Y` is another character; to accept both use the kind **yes/no**, which accepts `s`, `S`, `sì`, `yes`…
+Pressing `y` the file is written; pressing `n` (or any other key) it is not. After 20 seconds without an answer **cancelled** comes out. Watch out: capital `Y` is another character; to accept both use the kind **Boolean**, which accepts `s`, `S`, `sì`, `yes`…
 
 ### 3. A password
 

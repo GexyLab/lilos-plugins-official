@@ -17,7 +17,7 @@ Lists the **collections** of the connection's database: the names, and what kind
 |---|---|---|
 | **names** (`names`) | list | The names of the collections, in alphabetical order, as a list of texts. |
 | **collections** (`collections`) | list | Hidden. The collections as objects: `{ "name": "ordini", "type": "collection" }` (the type can also be `view` or `timeseries`). |
-| **truncated** (`truncated`) | yes/no | Hidden. `true` if there are more collections than the module's limit (10000 by default) and the others did not come out. |
+| **truncated** (`truncated`) | Boolean | Hidden. `true` if there are more collections than the module's limit (10000 by default) and the others did not come out. |
 | **Exception** (`error`) | object | When the read fails: missing or closed connection, permission denied, time out… |
 
 The hidden ports are shown with the **eye** in the **Properties**.

@@ -10,17 +10,17 @@ Colonne verticali, una per categoria e per serie: per confrontare quantità tra 
 |---|---|---|---|
 | **Titolo** | testo (traducibile) | vuoto | Scritto sopra il grafico; dà anche il nome ai file PNG e CSV. |
 | **Altezza (px)** | da 20 a 2000 | 200 | L'altezza del disegno. |
-| **Legenda** | sì/no | sì | Mostra la legenda (da due serie in su). |
+| **Legenda** | booleano | sì | Mostra la legenda (da due serie in su). |
 | **Unità** | testo | vuoto | Sopra l'asse e dopo ogni valore. |
 | **Decimali** | da 0 a 10 | vuoto | Cifre dopo la virgola nel riquadro e nella tabella. |
 | **Minimo (vuoto: automatico)** | numero | vuoto | Il valore in fondo all'asse. |
 | **Massimo (vuoto: automatico)** | numero | vuoto | Il valore in cima all'asse. |
 | **Punti tenuti per serie** | da 10 a 100000 | 1000 | Quanti valori tiene ogni serie (vale anche il limite dell'amministratore). |
 | **Colori** | `standard`, `blue` | `standard` | 8 colori diversi, oppure 6 toni di blu. |
-| **Pulsanti vista tabella, PNG e CSV** | sì/no | sì | I tre pulsanti in alto a destra. |
+| **Pulsanti vista tabella, PNG e CSV** | booleano | sì | I tre pulsanti in alto a destra. |
 | **Scala dei valori** | Lineare, Logaritmica | Lineare | Vedi «Scala logaritmica» sotto. |
 | **Etichette degli assi logaritmici** | Prefissi (1k, 10k), Potenze (10³) | Prefissi | Come sono scritti i numeri degli assi con la scala logaritmica. |
-| **Impilate** | sì/no | no | Le colonne delle serie una sopra l'altra invece che affiancate. |
+| **Impilate** | booleano | no | Le colonne delle serie una sopra l'altra invece che affiancate. |
 
 ## Porte del suo oggetto nello schema
 
@@ -31,8 +31,8 @@ Colonne verticali, una per categoria e per serie: per confrontare quantità tra 
 | **dati (lista o oggetto)** (`data`) | qualsiasi | Sostituisce tutti i dati. |
 | **aggiungi punto** (`add`) | qualsiasi | Aggiunge (o cambia) il valore di una categoria. |
 | **pulisci** (`clear`) | impulso | Toglie tutti i valori e tutte le categorie. |
-| **abilitato** (`enabled`) | sì/no | `false` lo rende più chiaro e lo spegne. |
-| **visibile** (`visible`) | sì/no | `false` lo nasconde. |
+| **abilitato** (`enabled`) | booleano | `false` lo rende più chiaro e lo spegne. |
+| **visibile** (`visible`) | booleano | `false` lo nasconde. |
 
 ### Uscite
 

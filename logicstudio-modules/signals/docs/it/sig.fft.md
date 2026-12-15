@@ -29,7 +29,7 @@ Calcola lo **spettro** di un segnale: dice quanto c'è di ogni frequenza. Usa la
 | **Spettro** (`sided`) | Monolatero (0 … fs/2), Bilatero (−fs/2 … fs/2) | Monolatero | Monolatero: solo le frequenze da 0 a fs/2. Bilatero: anche quelle negative. Un segnale complesso dà **sempre** uno spettro bilatero. |
 | **Scala** (`scale`) | Ampiezza, Efficace (RMS), Grezzo \|X[k]\| | Ampiezza | Ampiezza: un seno di ampiezza A dà A sulla sua frequenza. Efficace: lo stesso diviso per √2 (tranne a 0 Hz). Grezzo: il modulo della FFT senza nessuna divisione. |
 | **Punti (0 = N; di più = zero-padding)** (`size`) | numero, 0 o più | 0 | Quanti punti ha la FFT. 0 è la lunghezza del segnale. Con un numero più grande il segnale è completato con zeri; con uno più piccolo viene tagliato. |
-| **Arrotonda a una potenza di 2** (`pow2`) | sì / no | no | Porta i punti alla potenza di 2 successiva (1000 diventa 1024). |
+| **Arrotonda a una potenza di 2** (`pow2`) | booleano | no | Porta i punti alla potenza di 2 successiva (1000 diventa 1024). |
 | **fs delle liste semplici (Hz)** (`listFs`) | numero maggiore di 0 | 1000 | La frequenza di campionamento data a una lista semplice di numeri. Un segnale `{ fs, samples }` porta già la sua. |
 
 ## Come funziona

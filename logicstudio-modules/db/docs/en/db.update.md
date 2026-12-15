@@ -28,7 +28,7 @@ The hidden ports are shown with the **eye** in the **Properties**.
 | Setting | Values | Default | What it does |
 |---|---|---|---|
 | **Table (schema.table for a schema)** (`table`) | text | empty | The table to update, when the **table** input has no value. |
-| **All the rows (when there is no condition)** (`all`) | yes / no | no | If ticked, without conditions it changes **all** the rows of the table. If not, without conditions it gives an error. |
+| **All the rows (when there is no condition)** (`all`) | Boolean | no | If ticked, without conditions it changes **all** the rows of the table. If not, without conditions it gives an error. |
 
 ## Added ports
 

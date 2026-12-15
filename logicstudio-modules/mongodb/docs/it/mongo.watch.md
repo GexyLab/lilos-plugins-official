@@ -21,7 +21,7 @@ Manda ogni **modifica** di una raccolta (o di tutto il database) appena avviene:
 | **operazione** (`operation`) | testo | Che modifica è: `insert`, `update`, `replace` o `delete` (e, con **Tutte**, anche altre, come `drop` o `invalidate`). |
 | **chiave (_id)** (`key`) | oggetto | Nascosta. La chiave del documento: `{"_id": {"$oid": "…"}}`. |
 | **modifica** (`change`) | oggetto | Nascosta. La modifica completa come la manda MongoDB (`operationType`, `ns`, `documentKey`, `updateDescription` con i campi cambiati…). |
-| **in ascolto** (`listening`) | sì/no | Nascosta. `true` quando il blocco ha iniziato ad ascoltare, `false` quando smette (con **smetti**, per un errore o perché la connessione si è chiusa). |
+| **in ascolto** (`listening`) | booleano | Nascosta. `true` quando il blocco ha iniziato ad ascoltare, `false` quando smette (con **smetti**, per un errore o perché la connessione si è chiusa). |
 | **perse** (`dropped`) | numero | Nascosta. Quante modifiche sono andate perse perché il programma non le leggeva abbastanza in fretta (vedi sotto). |
 | **Exception** (`error`) | oggetto | Quando l'ascolto non parte o si interrompe: connessione mancante o chiusa, server singolo, pipeline non valida, troppe osservazioni, errore del server… |
 
@@ -38,8 +38,8 @@ Questo blocco non ha porte aggiuntive.
 | **Raccolta (vuoto = tutto il database)** (`collection`) | testo | vuoto | La raccolta da osservare. Vuoto: tutte le raccolte del database della connessione. L'ingresso **raccolta** (se ha un valore) prende il suo posto; un valore su **raccolta** non fa ripartire l'ascolto. |
 | **Modifiche** (`operation`) | Tutte, Inserimenti (insert), Aggiornamenti (update, replace), Eliminazioni (delete) | Tutte | Quali modifiche far uscire. |
 | **Altri passi (lista JSON, per esempio [{"$match": {"fullDocument.stato": "nuovo"}}])** (`pipeline`) | JSON | vuoto | Passi di aggregazione in più, applicati dopo la scelta di **Modifiche**: per esempio `$match` su `fullDocument.campo`. |
-| **Documento intero anche per gli aggiornamenti (updateLookup)** (`fullDocument`) | sì / no | sì | Per gli aggiornamenti il server aggiunge il documento intero com'è adesso. Senza, **documento** per un aggiornamento è `null` (si vede solo **modifica**). |
-| **Ascolta appena arriva la connessione** (`auto`) | sì / no | sì | Se è spuntato, quando arriva la connessione il blocco inizia ad ascoltare. Se no, solo con **ascolta**. |
+| **Documento intero anche per gli aggiornamenti (updateLookup)** (`fullDocument`) | booleano | sì | Per gli aggiornamenti il server aggiunge il documento intero com'è adesso. Senza, **documento** per un aggiornamento è `null` (si vede solo **modifica**). |
+| **Ascolta appena arriva la connessione** (`auto`) | booleano | sì | Se è spuntato, quando arriva la connessione il blocco inizia ad ascoltare. Se no, solo con **ascolta**. |
 
 ## Come funziona
 

@@ -26,7 +26,7 @@ Elenca gli elementi di una cartella della tua home: file, cartelle, o entrambi. 
 |---|---|---|---|
 | **Percorso (~/… o /home/…)** (`path`) | testo | `~` | La cartella da elencare, quando l'ingresso **percorso** non ha un valore. `~` è la tua home. |
 | **Mostra** (`show`) | File e cartelle, Solo file, Solo cartelle | File e cartelle | Quali elementi elencare. |
-| **Anche i nascosti (.nome)** (`hidden`) | sì / no | no | Se è spuntata, elenca anche gli elementi il cui nome comincia con un punto. |
+| **Anche i nascosti (.nome)** (`hidden`) | booleano | no | Se è spuntata, elenca anche gli elementi il cui nome comincia con un punto. |
 
 ## Come funziona
 

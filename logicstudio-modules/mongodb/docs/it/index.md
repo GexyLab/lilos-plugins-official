@@ -89,7 +89,7 @@ I documenti entrano e escono in **Extended JSON (relaxed)**, cioè JSON con qual
 | ObjectId | `{"$oid": "65a1b2c3d4e5f60718293a4b"}` |
 | Data | `{"$date": "2026-11-11T10:05:00Z"}` (esce così: `{"$date": "2026-11-11T10:05:00.000Z"}`) |
 | Dato binario | `{"$bytes": "base64"}` (come negli altri moduli database); dentro il documento diventa un binario di MongoDB |
-| Numeri, testi, sì/no, `null`, liste, oggetti | Come in JSON |
+| Numeri, testi, booleani, `null`, liste, oggetti | Come in JSON |
 
 - I numeri molto grandi (`Long`, `Decimal128`) escono come numeri, o come testo se un numero di Logic Studio non li rappresenterebbe senza perdere cifre.
 - **Il filtro, la modifica, la pipeline e le altre opzioni** possono essere un oggetto o un testo. Se il testo non è JSON, il blocco lo prova a leggere come nella shell di MongoDB: chiavi senza virgolette (`{stato: 'nuovo'}`), testi tra apici, `ObjectId("…")`, `ISODate("…")` o `new Date("…")`, virgole alla fine.
@@ -102,13 +102,13 @@ Le cambia un amministratore, nelle impostazioni del modulo `mongodb`, e valgono 
 
 | Impostazione | Predefinito | Valori | Cosa fa |
 |---|---|---|---|
-| **Permetti i database su questo computer e sulla rete locale** | no | sì / no | Se è spuntata, le connessioni possono andare a `localhost`, `192.168.x.x`, `10.x.x.x` e alle altre reti non pubbliche. Gli indirizzi link-local e multicast e i database di lilOS restano vietati. |
+| **Permetti i database su questo computer e sulla rete locale** | no | booleano | Se è spuntata, le connessioni possono andare a `localhost`, `192.168.x.x`, `10.x.x.x` e alle altre reti non pubbliche. Gli indirizzi link-local e multicast e i database di lilOS restano vietati. |
 | **Tempo massimo di un'operazione (secondi)** | 30 | da 1 a 600 | Quanto può durare una connessione o un'operazione. Allo scadere l'operazione si ferma con un errore (anche sul server, con `maxTimeMS`). |
 | **Documenti in un risultato, al massimo** | 10000 | da 1 a 1000000 | Il numero di documenti più alto che una lettura o un'aggregazione danno. Se ce ne sono di più, **troncato** è vero e gli altri non escono. |
 | **Dimensione massima di un risultato (KB)** | 4096 | da 16 a 65536 | Quanto può essere grande un risultato (misurato come JSON). Se è più grande, errore. |
 | **Connessioni aperte per utente, al massimo** | 10 | da 1 a 100 | Le connessioni aperte insieme da tutti i programmi di un utente. |
 | **Operazioni al minuto per utente, al massimo** | 600 | da 1 a 100000 | Le operazioni (connessioni, letture, scritture, conteggi, aggregazioni, apertura di un ascolto…) che un utente può fare in un minuto. |
-| **Permetti i database MongoDB** | sì | sì / no | Se è tolta, la connessione dà «L'amministratore non permette i database MongoDB». |
+| **Permetti i database MongoDB** | sì | booleano | Se è tolta, la connessione dà «L'amministratore non permette i database MongoDB». |
 
 ### Quote e limiti
 

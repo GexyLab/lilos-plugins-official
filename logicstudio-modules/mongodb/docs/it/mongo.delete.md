@@ -35,7 +35,7 @@ Gli ingressi aggiunti **tengono solo il loro valore**: un valore che arriva lì 
 | **Raccolta (collection)** (`collection`) | testo | vuoto | Il nome della raccolta, quando l'ingresso **raccolta** non ha un valore. Al massimo 200 caratteri, senza `$` né caratteri nulli. |
 | **Filtro (JSON, vuoto = tutti i documenti)** (`filter`) | JSON | vuoto | Il filtro, quando l'ingresso **filtro** non ha un valore. Vuoto: tutti i documenti. Si può scrivere anche come nella shell di MongoDB (vedi sotto). |
 | **Documenti** (`many`) | Il primo che corrisponde (…One), Tutti quelli che corrispondono (…Many) | Il primo che corrisponde | Se il blocco agisce sul primo documento che corrisponde o su tutti. |
-| **Tutti i documenti (anche con il filtro vuoto)** (`all`) | sì / no | no | Il permesso di cancellare con il filtro vuoto: senza, un filtro vuoto è un errore. |
+| **Tutti i documenti (anche con il filtro vuoto)** (`all`) | booleano | no | Il permesso di cancellare con il filtro vuoto: senza, un filtro vuoto è un errore. |
 
 ## Come funziona
 

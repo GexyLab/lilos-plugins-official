@@ -10,14 +10,14 @@ The **output of one or more systems over time**: the step, impulse, initial-cond
 |---|---|---|---|
 | **Title** (`label`) | text (translatable) | empty | Written above the chart; it also names the PNG and CSV files. |
 | **Height (px)** (`height`) | 60 to 2000 | 300 | The height of the drawing. |
-| **Legend** (`legend`) | yes/no | yes | Shows the legend. |
-| **Table view, PNG and CSV buttons** (`tools`) | yes/no | yes | The three buttons at the top right. They are not shown in the window editor. |
-| **Grid** (`grid`) | yes/no | yes | The light lines of the grid. |
-| **Zoom with the mouse** (`zoom`) | yes/no | yes | Wheel, drag and double click. It is off in the window editor. |
-| **Show rise, peak and settling** (`characteristics`) | yes/no | yes | Marks the characteristics of the response (see below). |
+| **Legend** (`legend`) | Boolean | yes | Shows the legend. |
+| **Table view, PNG and CSV buttons** (`tools`) | Boolean | yes | The three buttons at the top right. They are not shown in the window editor. |
+| **Grid** (`grid`) | Boolean | yes | The light lines of the grid. |
+| **Zoom with the mouse** (`zoom`) | Boolean | yes | Wheel, drag and double click. It is off in the window editor. |
+| **Show rise, peak and settling** (`characteristics`) | Boolean | yes | Marks the characteristics of the response (see below). |
 | **Settling band (% of the final value)** (`settle`) | 0.1 to 50 | 2 | The width of the band around the final value. Active only with the characteristics. |
 | **Link the x with (a name shared by the charts)** (`link`) | text | empty | Charts in the same window with the same name share zoom, pan and cursor. Empty: not linked. |
-| **Cursors A and B (click on the chart)** (`cursors`) | yes/no | no | A click places cursor A, the next one cursor B. See "Zoom, linked charts and cursors". |
+| **Cursors A and B (click on the chart)** (`cursors`) | Boolean | no | A click places cursor A, the next one cursor B. See "Zoom, linked charts and cursors". |
 
 ## Ports of its object in the schema
 
@@ -29,7 +29,7 @@ The **output of one or more systems over time**: the step, impulse, initial-cond
 | one port for each **system** (added inputs, up to 8) | object | The response of one system; the name of the port is the name in the legend. |
 | **clear** (`clear`) | pulse | Removes all the data. |
 | **whole view** (`whole`) | pulse | Takes the zoom away. Hidden by default. |
-| **enabled** (`enabled`), **visible** (`visible`) | yes/no | `false` turns it off or hides it. |
+| **enabled** (`enabled`), **visible** (`visible`) | Boolean | `false` turns it off or hides it. |
 | **x view {min, max} (null: whole)** (`viewX`) | object | Sets the part of x shown: `{min, max}` with numbers or ISO dates; `null`: all of it. Hidden in the block until it is linked. |
 
 ### Outputs

@@ -31,7 +31,7 @@ Le porte nascoste si mostrano con l'**occhio** nelle **Proprietà**.
 | **Inizio (data ISO; vuoto: 1970)** (`start`) | testo | vuoto | Da quando cancellare. Vuoto: dal 1970, cioè dall'inizio. |
 | **Fine (data ISO; vuoto: adesso)** (`stop`) | testo | vuoto | Fino a quando cancellare. Vuoto: fino ad adesso. |
 | **Bucket (vuoto: quello della connessione)** (`bucket`) | testo | vuoto | Il bucket dove cancellare. Vuoto: quello della connessione. |
-| **Tutti i dati dell'intervallo (senza filtro)** (`all`) | sì / no | no | Senza filtro il blocco si rifiuta di cancellare, a meno che questa casella non sia spuntata: allora cancella **tutti** i dati dell'intervallo. |
+| **Tutti i dati dell'intervallo (senza filtro)** (`all`) | booleano | no | Senza filtro il blocco si rifiuta di cancellare, a meno che questa casella non sia spuntata: allora cancella **tutti** i dati dell'intervallo. |
 
 ## Porte aggiuntive
 

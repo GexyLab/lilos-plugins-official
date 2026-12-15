@@ -24,7 +24,7 @@ Elenca le porte seriali del computer dove gira lilOS: quelle vere, quelle degli 
 
 | Impostazione | Valori | Predefinito | Cosa fa |
 |---|---|---|---|
-| **Sorveglia: manda quando cambiano** (`watch`) | sì/no | no | Il blocco legge l'elenco da solo, ogni tanto, e manda le uscite quando cambia (la prima volta subito). |
+| **Sorveglia: manda quando cambiano** (`watch`) | booleano | no | Il blocco legge l'elenco da solo, ogni tanto, e manda le uscite quando cambia (la prima volta subito). |
 | **Controlla ogni (secondi)** (`seconds`) | da 1 a 3600 | 5 | Ogni quanto rilegge l'elenco. Si vede solo con **Sorveglia**. |
 
 «Sorveglia: manda quando cambiano» e «Controlla ogni (secondi)» si leggono solo quando il blocco parte: non si collegano (vedi [Impostazioni collegabili](ide/linked-settings)).

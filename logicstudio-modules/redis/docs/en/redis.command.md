@@ -37,7 +37,7 @@ When a value arrives on **run**, the block sends the command to the server as it
 
 ### How the command is written
 
-- **A list**: the first item is the command name (upper or lower case), the others are the arguments. Numbers and yes/no become text (`10` → `"10"`), `null` the empty text, an object or a list (inside the list) the JSON text. Up to 10000 arguments.
+- **A list**: the first item is the command name (upper or lower case), the others are the arguments. Numbers and Booleans become text (`10` → `"10"`), `null` the empty text, an object or a list (inside the list) the JSON text. Up to 10000 arguments.
 - **A text**: if it begins with `[` it is a JSON list; otherwise it is words separated by spaces (`SADD tag a b c`). Quotes `"…"` (with `\` for special characters) or `'…'` keep together an argument with spaces.
 - **The name** of the command: letters, digits and `_ . | -`, up to 41 characters, and it begins with a letter (for sub-commands, for example `["MEMORY", "USAGE", "k"]`).
 

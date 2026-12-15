@@ -2,9 +2,9 @@
 
 `core.valueJson` · Valori · [Blocchi di base](core) · versione 1
 
-Dà un valore **JSON** scritto nelle sue impostazioni: un oggetto, una lista, ma anche un numero, un testo, un sì/no o `null`. Di serie è una **costante**: il valore esce all'avvio dello schema e non cambia. Se colleghi qualcosa al suo ingresso **imposta** diventa una **variabile**: il valore che arriva prende il posto di quello attuale, così com'è.
+Dà un valore **JSON** scritto nelle sue impostazioni: un oggetto, una lista, ma anche un numero, un testo, un booleano o `null`. Di serie è una **costante**: il valore esce all'avvio dello schema e non cambia. Se colleghi qualcosa al suo ingresso **imposta** diventa una **variabile**: il valore che arriva prende il posto di quello attuale, così com'è.
 
-È uno dei quattro blocchi Costante · Variabile, uno per ogni tipo di dato: [numero](core.valueNumber), [testo](core.valueText), [sì/no](core.valueBool) e JSON. Funzionano tutti allo stesso modo; cambia solo il tipo del valore. Dalla versione 2.1.0 di Blocchi di base prendono il posto del vecchio blocco unico [Costante · Variabile](core.value), che aveva l'impostazione **Tipo**.
+È uno dei quattro blocchi Costante · Variabile, uno per ogni tipo di dato: [numero](core.valueNumber), [testo](core.valueText), [booleano](core.valueBool) e JSON. Funzionano tutti allo stesso modo; cambia solo il tipo del valore. Dalla versione 2.1.0 di Blocchi di base prendono il posto del vecchio blocco unico [Costante · Variabile](core.value), che aveva l'impostazione **Tipo**.
 
 ## Ingressi
 
@@ -73,7 +73,7 @@ Valore in JSON `[3, 1, 2]`: all'avvio manda la lista, che puoi passare ai blocch
 
 ## Vedi anche
 
-- [Costante · Variabile (numero)](core.valueNumber), [Costante · Variabile (testo)](core.valueText) e [Costante · Variabile (sì/no)](core.valueBool) per gli altri tipi di dato
+- [Costante · Variabile (numero)](core.valueNumber), [Costante · Variabile (testo)](core.valueText) e [Costante · Variabile (booleano)](core.valueBool) per gli altri tipi di dato
 - [Cast da testo JSON (JSON.parse)](core.parseJson) per leggere un testo JSON che arriva
 - [Oggetto { }](core.compose) e [Lista [ ]](core.list) per fare un oggetto o una lista con dei valori
 - [Come funziona un blocco](ide/blocks)

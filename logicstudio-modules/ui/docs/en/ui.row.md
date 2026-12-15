@@ -11,7 +11,7 @@ A container that puts the components side by side, from left to right. If there 
 | **Space between (px)** | from 0 to 64 | 10 | The space between one component and the next (also between the rows, when they wrap). |
 | **Margin (px)** | from 0 to 64 | 0 | The empty space all around. |
 | **Alignment** | stretch, start, center, end | center | How the components sit **vertically** when they have different heights: **center** centers them, **start** aligns them at the top, **end** at the bottom, **stretch** lengthens them all to the height of the tallest (in a row it means «full height»). |
-| **Wraps when it needs to** | yes/no | yes | Off: the components always stay on the same row, even if they go off the edge. |
+| **Wraps when it needs to** | Boolean | yes | Off: the components always stay on the same row, even if they go off the edge. |
 
 ## Ports of its object in the schema
 

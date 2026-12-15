@@ -10,12 +10,12 @@ Divides the values of a measure into **classes** (equal intervals, for example f
 |---|---|---|---|
 | **Title** | text (translatable) | empty | Written above the chart; it also names the PNG and CSV files. |
 | **Height (px)** | 20 to 2000 | 200 | The height of the drawing. |
-| **Legend** | yes/no | yes | Shows the legend (only with more series, see below). |
+| **Legend** | Boolean | yes | Shows the legend (only with more series, see below). |
 | **Unit** | text | empty | The unit of the values: it appears in the title of the box of a class ("20 – 22 °C"). The vertical axis counts values and has no unit. |
 | **Decimals** | 0 to 10 | empty | The digits of the class limits in the box (at least those needed by the width of the classes, at most 6). |
 | **Points kept per series** | 10 to 100000 | 1000 | How many values are counted at most: beyond it, the oldest go away (the administrator's limit also applies). |
 | **Colours** | `standard`, `blue` | `standard` | 8 different colours, or 6 shades of blue. |
-| **Table view, PNG and CSV buttons** | yes/no | yes | The three buttons at the top right. |
+| **Table view, PNG and CSV buttons** | Boolean | yes | The three buttons at the top right. |
 | **Scale of the values** | Linear, Logarithmic | Linear | See "Logarithmic scale" below. |
 | **Labels of the log axes** | Prefixes (1k, 10k), Powers (10³) | Prefixes | How the numbers of the axes are written with the logarithmic scale. |
 | **Classes (0: automatic)** | 0 to 200 | 0 | How many classes to make. 0 chooses by itself. |
@@ -30,8 +30,8 @@ Divides the values of a measure into **classes** (equal intervals, for example f
 | **values** (`values`) | list | All the values to count. Replaces the ones that were there. |
 | **add value** (`add`) | number | One more value to count. |
 | **clear** (`clear`) | pulse | Removes all the values. |
-| **enabled** (`enabled`) | yes/no | `false` makes it lighter and turns it off. |
-| **visible** (`visible`) | yes/no | `false` hides it. |
+| **enabled** (`enabled`) | Boolean | `false` makes it lighter and turns it off. |
+| **visible** (`visible`) | Boolean | `false` hides it. |
 
 ### Outputs
 

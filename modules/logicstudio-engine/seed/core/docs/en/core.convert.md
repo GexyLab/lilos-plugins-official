@@ -8,7 +8,7 @@
 |---|---|
 | number | [Cast to number (Number())](core.toNumber) |
 | text | [Cast to text (String())](core.toText) |
-| yes/no | [Cast to yes/no (Boolean())](core.toBool) |
+| Boolean | [Cast to Boolean (Boolean())](core.toBool) |
 | JSON text | [Cast to JSON text (JSON.stringify)](core.toJson) |
 | from JSON text | [Cast from JSON text (JSON.parse)](core.parseJson) |
 
@@ -31,7 +31,7 @@ For the conversion rules, the examples and the errors see the pages of the new b
 
 | Setting | Values | Default | What it does |
 |---|---|---|---|
-| **To** (`to`) | number, text, yes/no, JSON text, from JSON text | number | What to convert to. |
+| **To** (`to`) | number, text, Boolean, JSON text, from JSON text | number | What to convert to. |
 
 ## See also
 

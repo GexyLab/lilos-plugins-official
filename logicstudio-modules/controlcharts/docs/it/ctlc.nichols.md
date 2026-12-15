@@ -10,12 +10,12 @@ Il **guadagno** (dB) contro la **fase** (gradi) dell'anello aperto, con la frequ
 |---|---|---|---|
 | **Titolo** (`label`) | testo (traducibile) | vuoto | Scritto sopra il grafico; dà anche il nome ai file PNG e CSV. |
 | **Altezza (px)** (`height`) | da 60 a 2000 | 300 | L'altezza del disegno. |
-| **Legenda** (`legend`) | sì/no | sì | Mostra la legenda. |
-| **Pulsanti vista tabella, PNG e CSV** (`tools`) | sì/no | sì | I tre pulsanti in alto a destra. Nell'editor della finestra non si vedono. |
-| **Griglia** (`grid`) | sì/no | sì | Le linee leggere della griglia. |
-| **Zoom con il mouse** (`zoom`) | sì/no | sì | Rotella, trascinamento e doppio clic. Nell'editor della finestra è spento. |
+| **Legenda** (`legend`) | booleano | sì | Mostra la legenda. |
+| **Pulsanti vista tabella, PNG e CSV** (`tools`) | booleano | sì | I tre pulsanti in alto a destra. Nell'editor della finestra non si vedono. |
+| **Griglia** (`grid`) | booleano | sì | Le linee leggere della griglia. |
+| **Zoom con il mouse** (`zoom`) | booleano | sì | Rotella, trascinamento e doppio clic. Nell'editor della finestra è spento. |
 | **Frequenza in** (`freqUnit`) | rad/s, Hz | rad/s | L'unità delle frequenze nel riquadro e nelle tabelle. |
-| **Griglia ad anello chiuso (M e N)** (`ngrid`) | sì/no | sì | Disegna le curve M e N. |
+| **Griglia ad anello chiuso (M e N)** (`ngrid`) | booleano | sì | Disegna le curve M e N. |
 | **Curve M (dB)** (`mLevels`) | numeri separati da spazi, virgole o punto e virgola | `6 3 1 0.5 0.25 0 -1 -3 -6 -12 -20 -40` | I livelli del modulo ad anello chiuso. Attivo solo con la griglia. |
 | **Curve N (gradi)** (`nLevels`) | numeri separati da spazi, virgole o punto e virgola | `-1 -5 -10 -20 -30 -45 -60 -90 -120 -150 -180 -210 -240 -270 -300 -315 -330 -345 -350 -355 -359` | I livelli della fase ad anello chiuso. Attivo solo con la griglia. |
 
@@ -29,7 +29,7 @@ Il **guadagno** (dB) contro la **fase** (gradi) dell'anello aperto, con la frequ
 | una porta per ogni **sistema** (ingressi aggiunti, fino a 8) | oggetto | La risposta di un sistema; il nome della porta è il nome nella legenda. |
 | **pulisci** (`clear`) | impulso | Toglie tutti i dati. |
 | **vista intera** (`whole`) | impulso | Toglie lo zoom. Nascosta di serie. |
-| **abilitato** (`enabled`), **visibile** (`visible`) | sì/no | `false` lo spegne o lo nasconde. |
+| **abilitato** (`enabled`), **visibile** (`visible`) | booleano | `false` lo spegne o lo nasconde. |
 
 ### Uscite
 

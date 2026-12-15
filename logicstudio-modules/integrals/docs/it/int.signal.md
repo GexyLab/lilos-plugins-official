@@ -26,7 +26,7 @@ Somma nel tempo un valore che arriva dal vivo, per esempio da un sensore: da una
 | **Unità di tempo** (`per`) | secondo / minuto / ora | secondo | L'unità di tempo del segnale: un valore in L/min vuole **minuto**. |
 | **Metodo** (`method`) | Trapezi (media degli ultimi due valori) / Rettangoli (l'ultimo valore vale fino al prossimo) | Trapezi | Come si somma tra un valore e il successivo. |
 | **Valore iniziale** (`start`) | numero | 0 | Da dove parte l'integrale, e il valore a cui torna con **azzera**. |
-| **Tieni tra un minimo e un massimo (anti-windup)** (`limit`) | sì / no | no | Tiene l'integrale dentro un intervallo. |
+| **Tieni tra un minimo e un massimo (anti-windup)** (`limit`) | booleano | no | Tiene l'integrale dentro un intervallo. |
 | **Minimo** (`min`) | numero | 0 | Il più basso valore dell'integrale. Si vede solo con **anti-windup**. |
 | **Massimo** (`max`) | numero | 100 | Il più alto valore dell'integrale. Si vede solo con **anti-windup**. |
 

@@ -31,13 +31,13 @@ Questo blocco non ha porte aggiuntive.
 | Impostazione | Valori | Predefinito | Cosa fa |
 |---|---|---|---|
 | **Canale** (`channel`) | testo | vuoto | Il canale, quando l'ingresso **canale** non ha un valore. Al massimo 10000 caratteri. |
-| **JSON (scrivi con JSON.stringify, leggi con JSON.parse)** (`json`) | sì / no | no | Vedi «I valori» sotto e nella pagina [Blocchi Redis](redis). |
+| **JSON (scrivi con JSON.stringify, leggi con JSON.parse)** (`json`) | booleano | no | Vedi «I valori» sotto e nella pagina [Blocchi Redis](redis). |
 
 ## Come funziona
 
 Quando arriva un valore su **esegui**, il blocco fa `PUBLISH canale messaggio`.
 
-- **I valori che scrivi**: senza l'opzione **JSON** un testo resta un testo, numeri e sì/no diventano testo (`5`, `true`), `null` il testo vuoto, un oggetto o una lista sono scritti come testo JSON. Con **JSON** spuntato, qualsiasi valore (anche un testo) è scritto con `JSON.stringify`.
+- **I valori che scrivi**: senza l'opzione **JSON** un testo resta un testo, numeri e booleani diventano testo (`5`, `true`), `null` il testo vuoto, un oggetto o una lista sono scritti come testo JSON. Con **JSON** spuntato, qualsiasi valore (anche un testo) è scritto con `JSON.stringify`.
 - Il messaggio non è salvato da nessuna parte: se non c'è nessun iscritto, **ricevuto da** è 0 e il messaggio è perso. Per messaggi che devono aspettare usa una lista ([Redis · Lista: aggiungi (LPUSH · RPUSH)](redis.push)).
 - Chi ascolta con [Redis · Iscriviti (SUBSCRIBE · PSUBSCRIBE)](redis.subscribe) con **JSON** spuntato riceve il messaggio già convertito.
 

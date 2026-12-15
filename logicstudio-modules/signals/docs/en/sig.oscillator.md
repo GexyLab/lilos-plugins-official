@@ -33,7 +33,7 @@ A text with a number (`"2.5"`) is fine for **frequency** and **amplitude**.
 | **Duty cycle (%)** (`duty`) | from 0 to 100 | 50 | The part of the period where the wave is "high". It shows only with **Square** and **Pulse train**. |
 | **Sampling rate fs (Hz)** (`fs`) | more than 0 | 1000 | How many samples per second. |
 | **Samples N** (`samples`) | from 1 | 1000 | How many samples each frame has. |
-| **Time goes on (each frame after the last)** (`continue`) | yes / no | yes | With yes, each frame starts where the previous one ended (`t0` grows and the phase does not jump). With no, every frame starts at `t0 = 0`. |
+| **Time goes on (each frame after the last)** (`continue`) | Boolean | yes | With yes, each frame starts where the previous one ended (`t0` grows and the phase does not jump). With no, every frame starts at `t0 = 0`. |
 
 ## How it works
 

@@ -18,8 +18,8 @@ Shows a list in rows and columns: every item of the list is a row, every field o
 | Port | Type | Description |
 |---|---|---|
 | **rows** (`rows`) | list | The rows to show. Replaces the whole table. |
-| **enabled** (`enabled`) | yes/no | `false` makes it lighter and a row can no longer be chosen. See [Standard UI components](ui). |
-| **visible** (`visible`) | yes/no | `false` hides it. |
+| **enabled** (`enabled`) | Boolean | `false` makes it lighter and a row can no longer be chosen. See [Standard UI components](ui). |
+| **visible** (`visible`) | Boolean | `false` hides it. |
 
 ### Outputs
 

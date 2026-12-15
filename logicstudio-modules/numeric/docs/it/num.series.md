@@ -17,7 +17,7 @@ Calcola una **somma** Σ o una **produttoria** Π dei termini `f(n)`, per n da u
 | Porta | Tipo | Descrizione |
 |---|---|---|
 | **valore** (`value`) | numero | Il valore della somma o del prodotto. Non esce se la serie non converge. |
-| **converge** (`converges`) | sì/no | `true` se la serie converge (o se è finita), `false` se diverge; per una serie che si ferma al limite dei termini può non esserci (vuoto). |
+| **converge** (`converges`) | booleano | `true` se la serie converge (o se è finita), `false` se diverge; per una serie che si ferma al limite dei termini può non esserci (vuoto). |
 | **somme parziali** (`partial`) | lista | Le somme (o i prodotti) parziali, al massimo quante dice **Somme parziali tenute**, per vedere come ci si avvicina al valore. |
 | **termini usati** (`terms`) | numero | Quanti termini sono stati usati. |
 | **Exception** (`error`) | oggetto | L'errore del blocco, con uno dei messaggi della sezione **Errori**. Nascosta di serie: si mostra con l'occhio nelle Proprietà. |

@@ -24,7 +24,7 @@ The network interfaces of the computer where lilOS runs (cable, Wi-Fi, VPN): IP 
 | Setting | Values | Default | What it does |
 |---|---|---|---|
 | **Read by itself every (seconds, 0 = never)** (`seconds`) | from 0 to 86400 | 0 | With a number, the block reads by itself and sends the outputs only when something changes. |
-| **Internal ones too (loopback)** (`internal`) | yes/no | no | |
+| **Internal ones too (loopback)** (`internal`) | Boolean | no | |
 
 «Read by itself every (seconds, 0 = never)» is read only when the block starts: it cannot be linked (see [Linked settings](ide/linked-settings)).
 

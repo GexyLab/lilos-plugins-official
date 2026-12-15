@@ -27,7 +27,7 @@ Generates a **chirp**: a sine whose frequency changes in time, from a start freq
 | **Amplitude** (`amplitude`) | number | 1 | The peak of the signal. |
 | **Sampling rate fs (Hz)** (`fs`) | more than 0 | 1000 | How many samples per second. |
 | **Samples N** (`samples`) | from 1 | 1000 | How many samples each frame has; with `fs` it gives the length `T = N / fs` of the sweep. |
-| **Time goes on (each frame after the last)** (`continue`) | yes / no | yes | Changes only the `t0` written in the frame (see below). |
+| **Time goes on (each frame after the last)** (`continue`) | Boolean | yes | Changes only the `t0` written in the frame (see below). |
 
 ## How it works
 

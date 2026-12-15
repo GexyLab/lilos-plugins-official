@@ -18,7 +18,7 @@
 |---|---|---|
 | **message** (`message`) | text | The text of each notification; with **Messages are JSON**, the value read from the JSON (if the text is valid JSON). |
 | **notification** (`data`) | object | Hidden. Each whole notification: `{ "channel": "ordini", "payload": …, "pid": 4821 }` (`pid` is the number of the server process that sent it). |
-| **listening** (`listening`) | yes/no | `true` when listening began; `false` when it ends (with **stop** or because the connection closed). |
+| **listening** (`listening`) | Boolean | `true` when listening began; `false` when it ends (with **stop** or because the connection closed). |
 | **Exception** (`error`) | object | When listening does not begin: not a PostgreSQL connection, invalid channel, closed connection... |
 
 ## Settings
@@ -26,7 +26,7 @@
 | Setting | Values | Default | What it does |
 |---|---|---|---|
 | **Channel** (`channel`) | text | `eventi` | The name of the channel to listen to: letters, digits, `_` and `$`, starting with a letter or `_`, at most 63 characters. |
-| **Messages are JSON** (`json`) | yes / no | no | If ticked, the text of each notification is read as JSON: **message** sends the object or list. If the text is not valid JSON, the text comes out. |
+| **Messages are JSON** (`json`) | Boolean | no | If ticked, the text of each notification is read as JSON: **message** sends the object or list. If the text is not valid JSON, the text comes out. |
 
 ## Added ports
 

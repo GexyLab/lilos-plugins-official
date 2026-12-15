@@ -23,7 +23,7 @@ Converte una temperatura tra gradi Celsius, Fahrenheit, kelvin e gradi Rankine.
 |---|---|---|---|
 | **Da** (`from`) | le unità della tabella sotto | °C | L'unità in cui arriva il valore. |
 | **A** (`to`) | le unità della tabella sotto | °F | L'unità in cui va convertito. |
-| **Arrotonda** (`round`) | sì / no | no | Arrotonda il risultato. |
+| **Arrotonda** (`round`) | booleano | no | Arrotonda il risultato. |
 | **Decimali** (`decimals`) | da 0 a 10 | 2 | Quanti decimali tenere. Si vede solo con **Arrotonda**. |
 
 ## Come funziona

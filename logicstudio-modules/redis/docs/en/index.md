@@ -90,9 +90,9 @@ The databases lilOS uses for itself (the addresses written in the kernel's confi
 
 Redis keeps **text**. The blocks behave like this:
 
-- A **text** stays a text; a number or a yes/no becomes text (`5`, `true`); `null` the empty text; an object or a list are written as JSON text.
+- A **text** stays a text; a number or a Boolean becomes text (`5`, `true`); `null` the empty text; an object or a list are written as JSON text.
 - Binary data `{ "$bytes": "base64" }` (as in the other database modules) is written as binary data.
-- With the **JSON** option of the blocks that read and write, the value is written with `JSON.stringify` and reread with `JSON.parse`: objects, lists, numbers and yes/no come back as such. If the text read is not JSON, the block gives the error "Il valore … non è JSON: togli l'opzione JSON per leggerlo come testo" (the value is not JSON: remove the JSON option to read it as text). In [Redis · Subscribe (SUBSCRIBE · PSUBSCRIBE)](redis.subscribe) a message that is not JSON stays a text, without an error.
+- With the **JSON** option of the blocks that read and write, the value is written with `JSON.stringify` and reread with `JSON.parse`: objects, lists, numbers and Booleans come back as such. If the text read is not JSON, the block gives the error "Il valore … non è JSON: togli l'opzione JSON per leggerlo come testo" (the value is not JSON: remove the JSON option to read it as text). In [Redis · Subscribe (SUBSCRIBE · PSUBSCRIBE)](redis.subscribe) a message that is not JSON stays a text, without an error.
 - The replies of [Redis · Command (call)](redis.command) become Logic Studio values (texts, numbers, `null`, lists).
 
 ### Module settings
@@ -101,14 +101,14 @@ An administrator changes them, in the settings of the `redis` module, and they h
 
 | Setting | Default | Values | What it does |
 |---|---|---|---|
-| **Allow the databases on this computer and on the local network** | no | yes / no | If ticked, connections can go to `localhost`, `192.168.x.x`, `10.x.x.x` and the other non-public networks. Link-local and multicast addresses and lilOS's databases stay forbidden. |
+| **Allow the databases on this computer and on the local network** | no | Boolean | If ticked, connections can go to `localhost`, `192.168.x.x`, `10.x.x.x` and the other non-public networks. Link-local and multicast addresses and lilOS's databases stay forbidden. |
 | **Time limit of an operation (seconds)** | 30 | 1 to 600 | How long a connection or a command can last. When it runs out the operation stops with an error. |
 | **Values in a result, at most (keys, list items, hash fields)** | 10000 | 1 to 1000000 | The highest number of values that [Redis · Find keys (SCAN)](redis.scan), [Redis · List: range (LRANGE)](redis.range), [Redis · Hash: get (HGET · HGETALL)](redis.hget) and [Redis · List: take (LPOP · RPOP · BLPOP)](redis.pop) (with **How many**) give. If there are more, **truncated** is true and the others do not come out. |
 | **Size of a result, at most (KB)** | 4096 | 16 to 65536 | How big a result can be (measured as JSON). If it is bigger, an error. |
 | **Connections open per user, at most (each subscription counts as one)** | 10 | 1 to 100 | The connections open together from all the programs of a user, including those of subscriptions and waits. |
 | **Operations per minute per user, at most** | 600 | 1 to 100000 | The operations (connections, commands, opening a subscription…) a user can do in a minute. |
-| **Allow the Redis databases** | yes | yes / no | If unticked, the connection gives "L'amministratore non permette i database Redis" (the administrator does not allow the Redis databases). |
-| **Allow the «Command» block (any command except the administration ones)** | yes | yes / no | If unticked, [Redis · Command (call)](redis.command) gives "L'amministratore ha disattivato il blocco Comando (impostazioni del modulo)" (the administrator switched off the Command block). |
+| **Allow the Redis databases** | yes | Boolean | If unticked, the connection gives "L'amministratore non permette i database Redis" (the administrator does not allow the Redis databases). |
+| **Allow the «Command» block (any command except the administration ones)** | yes | Boolean | If unticked, [Redis · Command (call)](redis.command) gives "L'amministratore ha disattivato il blocco Comando (impostazioni del modulo)" (the administrator switched off the Command block). |
 
 ### Quotas and limits
 

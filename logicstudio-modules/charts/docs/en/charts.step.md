@@ -10,14 +10,14 @@
 |---|---|---|---|
 | **Title** | text (translatable) | empty | Written above the chart; it also names the PNG and CSV files. |
 | **Height (px)** | 20 to 2000 | 200 | The height of the drawing. Every lane is at most 34 pixels high. |
-| **Legend** | yes/no | yes | Shows the legend (from two lanes up); a click hides a lane. |
+| **Legend** | Boolean | yes | Shows the legend (from two lanes up); a click hides a lane. |
 | **Points kept per series** | 10 to 100000 | 1000 | How many state changes each lane keeps (the administrator's limit also applies). |
-| **Colours** | `standard`, `blue` | `standard` | The colours of the yes/no lanes. |
-| **Table view, PNG and CSV buttons** | yes/no | yes | The three buttons at the top right. |
+| **Colours** | `standard`, `blue` | `standard` | The colours of the Boolean lanes. |
+| **Table view, PNG and CSV buttons** | Boolean | yes | The three buttons at the top right. |
 | **Time shown (seconds, 0: all)** | 0 to 604800 | 300 | How far back the chart shows (300 = 5 minutes, 604800 = one week). 0: from the first state received to now. |
-| **Zoom with the mouse** | yes/no | yes | Wheel, drag and double click (see "Zoom, linked charts and cursors"). |
+| **Zoom with the mouse** | Boolean | yes | Wheel, drag and double click (see "Zoom, linked charts and cursors"). |
 | **Link the x with (a name shared by the charts)** | text | empty | Charts in the same window with the same name share zoom, pan and cursor. Empty: not linked. |
-| **Cursors A and B (click on the chart)** | yes/no | no | A click places cursor A, the next one cursor B. See "Zoom, linked charts and cursors". |
+| **Cursors A and B (click on the chart)** | Boolean | no | A click places cursor A, the next one cursor B. See "Zoom, linked charts and cursors". |
 
 ## Ports of its object in the schema
 
@@ -26,8 +26,8 @@
 | Port | Type | Description |
 |---|---|---|
 | **clear** (`clear`) | pulse | Removes all the states of all the lanes. |
-| **enabled** (`enabled`) | yes/no | `false` makes it lighter and turns it off. |
-| **visible** (`visible`) | yes/no | `false` hides it. |
+| **enabled** (`enabled`) | Boolean | `false` makes it lighter and turns it off. |
+| **visible** (`visible`) | Boolean | `false` hides it. |
 | *added states* | any | One per lane: every value that arrives is the new state of that lane, from now. |
 | **x view {min, max} (null: whole)** (`viewX`) | object | Sets the part of x shown: `{min, max}` with numbers or ISO dates; `null`: all of it. Hidden in the block until it is linked. |
 
@@ -52,7 +52,7 @@ You add them from the **Properties** with **Add input**: in the window editor wi
 ## How it works
 
 - **A value on a port = a state change now**, at the instant it arrives in the window. The state lasts until the next value (or until now, if it is the last).
-- **Yes/no lanes**: if only values that mean yes or no arrive in a lane, the lane is **yes/no**: where it is "yes" there is a full bar of the colour of the lane, where it is "no" a thin line. These count as yes: `true`, `1`, `"true"`, `"on"`, `"1"`, `"yes"`, `"sì"`, `"si"`, `"acceso"`, `"aperto"`; as no: `false`, `0`, `"false"`, `"off"`, `"0"`, `"no"`, `"spento"`, `"chiuso"` (capitals and spaces do not matter; "sì", "acceso" and "aperto" are Italian for yes, on and open, "spento" and "chiuso" for off and closed). In the box you read "on" and "off".
+- **Boolean lanes**: if only values that mean yes or no arrive in a lane, the lane is **Boolean**: where it is "yes" there is a full bar of the colour of the lane, where it is "no" a thin line. These count as yes: `true`, `1`, `"true"`, `"on"`, `"1"`, `"yes"`, `"sì"`, `"si"`, `"acceso"`, `"aperto"`; as no: `false`, `0`, `"false"`, `"off"`, `"0"`, `"no"`, `"spento"`, `"chiuso"` (capitals and spaces do not matter; "sì", "acceso" and "aperto" are Italian for yes, on and open, "spento" and "chiuso" for off and closed). In the box you read "on" and "off".
 - **Lanes in words**: if even a single different value arrives in the lane (for example `"paused"` or `2`), **the whole lane** becomes a lane in words: every state is a coloured stretch with its name written inside, if there is room. Every different state has its own colour, given in the order the states appear in the chart (the same state has the same colour in all lanes). These colours are always the `standard` ones.
 - **Objects and lists** become their JSON text (`{"phase": 2}` is the state `{"phase":2}`). **`null`** means "no state": from there the lane is empty until the next value.
 - **The scrolling**: with a **Time shown** greater than 0 the chart redraws by itself and the right edge is always now; the states that left the left edge go away (the last one before the edge stays, entering from the left). With 0 the chart shows everything, from the first state, and redraws only when a new value arrives.
@@ -64,7 +64,7 @@ You add them from the **Properties** with **Add input**: in the window editor wi
 |---|---|
 | `time` | the instant as an ISO date |
 | `x` | the same instant in milliseconds |
-| `values` | the state of each visible lane at that instant: `true`/`false` for the yes/no lanes, the value for the others, for example `{"pump": true, "phase": "filling"}` |
+| `values` | the state of each visible lane at that instant: `true`/`false` for the Boolean lanes, the value for the others, for example `{"pump": true, "phase": "filling"}` |
 
 ## Zoom, linked charts and cursors
 
@@ -106,7 +106,7 @@ Every time someone turns the [Switch](ui.toggle) on or off, the "pump" lane chan
 [Interval (setInterval): 5 s] pulse ──▶ read [readFile: ~/door.txt] content ──▶ door [Steps: Entrance]
 ```
 
-The file contains `aperto` or `chiuso` (open or closed): the lane is yes/no. Every 5 seconds the state arrives even if it has not changed: the drawing does not change (the state continues), but every reading counts among the **Points kept per series** (with 1000 points and a reading every 5 seconds, the lane keeps about 83 minutes: more than the default **Time shown**, so it is fine). With very frequent readings and a long **Time shown**, it is better to send only the changes: for example [On change (edge)](core.edge) sends a pulse only when a yes/no changes.
+The file contains `aperto` or `chiuso` (open or closed): the lane is Boolean. Every 5 seconds the state arrives even if it has not changed: the drawing does not change (the state continues), but every reading counts among the **Points kept per series** (with 1000 points and a reading every 5 seconds, the lane keeps about 83 minutes: more than the default **Time shown**, so it is fine). With very frequent readings and a long **Time shown**, it is better to send only the changes: for example [On change (edge)](core.edge) sends a pulse only when a Boolean changes.
 
 ### 3. What was happening at 10:15?
 
@@ -118,7 +118,7 @@ A click on the chart at the height of 10:15 writes `{"time": "2026-11-11T09:15:0
 
 ## Accessibility and keyboard
 
-**Tab** to reach it; the arrows go from one state change to the next (of any lane), **Enter** sends the states of that instant to **picked point**, **Esc** clears the choice. The box lists every lane with its state. **Show as a table**: one row for each change (Time) and one column per lane, with "on"/"off" for the yes/no lanes; a lane with no change at that instant has an empty cell.
+**Tab** to reach it; the arrows go from one state change to the next (of any lane), **Enter** sends the states of that instant to **picked point**, **Esc** clears the choice. The box lists every lane with its state. **Show as a table**: one row for each change (Time) and one column per lane, with "on"/"off" for the Boolean lanes; a lane with no change at that instant has an empty cell.
 
 ## See also
 

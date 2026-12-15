@@ -10,22 +10,22 @@ A **table of numbers** as bars in a row, one per cell (rows × columns), in a bo
 |---|---|---|---|
 | **Title** (`label`) | text (translatable) | empty | Written above the chart; it also names the PNG and CSV files. |
 | **Height (px)** (`height`) | 60 to 2000 | 360 | The height of the drawing. |
-| **Legend** (`legend`) | yes/no | yes | Shows the legend. |
-| **Table view, PNG and CSV buttons** (`tools`) | yes/no | yes | The three buttons at the top right. They do not show in the window editor. |
+| **Legend** (`legend`) | Boolean | yes | Shows the legend. |
+| **Table view, PNG and CSV buttons** (`tools`) | Boolean | yes | The three buttons at the top right. They do not show in the window editor. |
 | **Colours** (`colormap`) | Viridis, Turbo, Cividis, Magma, Cool–warm, Hot, Grey | Viridis | The colour map. |
-| **Colour bar** (`colorbar`) | yes/no | yes | The bar with the colour scale, on the right. |
+| **Colour bar** (`colorbar`) | Boolean | yes | The bar with the colour scale, on the right. |
 | **Minimum z (empty: automatic)** (`min`), **Maximum z (empty: automatic)** (`max`) | numbers | empty | The ends of the z axis and of the colours. Values beyond them are cut at the edge of the box. |
 | **Name of the x axis** (`xLabel`), **Name of the y axis** (`yLabel`), **Name of the z axis** (`zLabel`) | text (translatable) | `x`, `y`, `z` | Written beside the axes. |
 | **Unit of x** (`xUnit`), **Unit of y** (`yUnit`), **Unit of z** (`unit`) | text | empty | After the axis name and after the values in the box. |
 | **Decimals** (`decimals`) | 0 to 10 | empty | Digits after the point in the box and in the table. |
-| **Grid on the walls** (`grid`) | yes/no | yes | The light lines on the three walls at the back. |
+| **Grid on the walls** (`grid`) | Boolean | yes | The light lines on the three walls at the back. |
 | **Height of the box (against its side)** (`boxHeight`) | 0.2 to 2 | 0.75 | How tall the box is compared with its side. |
-| **Turn with the mouse** (`rotate`) | yes/no | yes | No: the view stays fixed (from the keyboard too). It is off in the window editor. |
+| **Turn with the mouse** (`rotate`) | Boolean | yes | No: the view stays fixed (from the keyboard too). It is off in the window editor. |
 | **First view: azimuth (degrees)** (`az`) | −180 to 180 | −37.5 | How far the box is turned round the vertical axis at the start, and after a double click. |
 | **First view: elevation (degrees)** (`el`) | 0 to 90 | 30 | How high the eye is: 0 from the side, 90 from above. |
 | **Colour of the bars** (`barColor`) | By height, Gradient along the bar, One colour per row | By height | By height: each bar has the colour of its value. Gradient: the colours of the map from 0 to the value, along the bar. One colour per row: the row's tint (there is no colour bar). |
 | **Width of the bars (0.1 to 1)** (`barWidth`) | 0.1 to 1 | 0.8 | The width of a bar against its place: 1 makes them touch. |
-| **Write the values on the bars** (`barValues`) | yes/no | no | The value above each bar. |
+| **Write the values on the bars** (`barValues`) | Boolean | no | The value above each bar. |
 
 ## Ports of its object in the schema
 
@@ -37,7 +37,7 @@ A **table of numbers** as bars in a row, one per cell (rows × columns), in a bo
 | **clear** (`clear`) | pulse | Removes all the data. |
 | **view { az, el, zoom }** (`view`) | object | Turns the view: `az` and `el` in degrees, `zoom` from 0.5 to 4; what is missing stays as it is. Hidden by default. |
 | **first view** (`whole`) | pulse | Goes back to the first view (the one of **First view**, zoom 1). Hidden by default. |
-| **enabled** (`enabled`), **visible** (`visible`) | yes/no | `false` turns it off or hides it. |
+| **enabled** (`enabled`), **visible** (`visible`) | Boolean | `false` turns it off or hides it. |
 
 ### Outputs
 

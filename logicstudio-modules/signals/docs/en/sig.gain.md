@@ -24,10 +24,10 @@ Changes the level of a signal: multiplies it by a gain (in times or in dB), adds
 | **Gain** (`gain`) | number | 1 | The factor to multiply by. |
 | **Gain in** (`unit`) | times (×) / decibel (dB) | times | How to read the gain. With **dB** the factor is `10^(gain/20)`: 6 dB is about ×2, −20 dB is ×0.1. |
 | **Offset (added at the end)** (`offset`) | number | 0 | A value added to every sample after the gain. |
-| **Remove the mean (DC) first** (`removeMean`) | yes / no | no | Before anything else it subtracts the mean of the signal (the DC component). |
+| **Remove the mean (DC) first** (`removeMean`) | Boolean | no | Before anything else it subtracts the mean of the signal (the DC component). |
 | **Normalize** (`normalize`) | no / peak to the level / RMS to the level | no | Brings the largest `abs(x)` (peak) or the effective value (RMS) to the **Level**. |
 | **Level** (`level`) | number from 0 up | 1 | The wanted peak or RMS. It shows only with **Normalize** on peak or RMS. |
-| **Invert (× −1)** (`invert`) | yes / no | no | Changes the sign of the gain. |
+| **Invert (× −1)** (`invert`) | Boolean | no | Changes the sign of the gain. |
 | **fs of plain lists (Hz)** (`listFs`) | number more than 0 | 1000 | The sampling rate given to a plain list of numbers coming in. A real signal already carries its fs. |
 
 ## How it works

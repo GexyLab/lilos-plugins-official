@@ -24,7 +24,7 @@ At every value that arrives, the block converts it and sends the result on **res
 | Value that arrives | Result |
 |---|---|
 | a number | the same number |
-| yes / no | 1 / 0 |
+| Boolean | 1 / 0 |
 | a text with a number | the number; spaces at the sides do not count and the **first** comma counts as a dot: `" 7 "` → 7, `"2,5"` → 2.5, `"1e3"` → 1000, `"0x10"` → 16, `"Infinity"` → infinity |
 | an empty text or one of only spaces | 0 |
 | `null` | 0 |
@@ -64,7 +64,7 @@ Redis sends the text `1204`: after the cast the number 1204 arrives.
 - The Constant · Variable blocks, one per kind of data (for example [Constant · Variable (number)](core.valueNumber)) for a fixed value
 - [Compare (== != < >)](core.compare)
 - [Cast to text (String())](core.toText)
-- [Cast to yes/no (Boolean())](core.toBool)
+- [Cast to Boolean (Boolean())](core.toBool)
 - [Cast to JSON text (JSON.stringify)](core.toJson)
 - [Cast from JSON text (JSON.parse)](core.parseJson)
 - [How a block works](ide/blocks)

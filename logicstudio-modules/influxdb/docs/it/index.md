@@ -62,13 +62,13 @@ Le cambia un amministratore, nelle impostazioni del modulo `influxdb`, e valgono
 
 | Impostazione | Predefinito | Valori | Cosa fa |
 |---|---|---|---|
-| **Permetti i database su questo computer e sulla rete locale** | no | sì / no | Permette `localhost` e le reti locali. Link-local e multicast restano vietati. |
+| **Permetti i database su questo computer e sulla rete locale** | no | booleano | Permette `localhost` e le reti locali. Link-local e multicast restano vietati. |
 | **Tempo massimo di un'operazione (secondi)** | 30 | da 1 a 600 | Quanto può durare una richiesta, risposta compresa. |
 | **Righe di un risultato (e punti di una scrittura), al massimo** | 10000 | da 1 a 1000000 | Le righe di una query e i punti di una scrittura. Con più righe il risultato è **troncato**. |
 | **Dimensione massima di un risultato (KB)** | 4096 | da 16 a 65536 | Quanto può essere grande una risposta (e un risultato). |
 | **Connessioni aperte per utente, al massimo** | 10 | da 1 a 100 | Quante connessioni può tenere aperte un utente, con tutti i suoi programmi. |
 | **Operazioni al minuto per utente, al massimo** | 600 | da 1 a 100000 | Quante operazioni (compresa ogni connessione) può fare un utente in un minuto. |
-| **Permetti InfluxDB** | sì | sì / no | Se non è spuntata, nessuno può aprire una connessione InfluxDB. |
+| **Permetti InfluxDB** | sì | booleano | Se non è spuntata, nessuno può aprire una connessione InfluxDB. |
 
 ### Quote e limiti
 

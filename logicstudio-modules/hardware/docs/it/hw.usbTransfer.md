@@ -30,7 +30,7 @@ Parla direttamente con un dispositivo USB, con trasferimenti di **controllo**, *
 | **PID (esadecimale, es. 2341)** (`productId`) | 4 cifre esadecimali | vuoto | Il prodotto. |
 | **Numero di serie (facoltativo)** (`serialNumber`) | testo | vuoto | Per scegliere tra due dispositivi uguali. |
 | **Interfaccia** (`interface`) | da 0 a 255 | 0 | L'interfaccia da prendere. |
-| **Stacca il driver del sistema (Linux)** (`detachDriver`) | sì/no | no | Su Linux toglie al sistema l'interfaccia (e gliela ridà alla chiusura). |
+| **Stacca il driver del sistema (Linux)** (`detachDriver`) | booleano | no | Su Linux toglie al sistema l'interfaccia (e gliela ridà alla chiusura). |
 | **Trasferimento** (`kind`) | Controllo, Bulk, Interrupt | Controllo | |
 | **Direzione** (`direction`) | In (dal dispositivo), Out (al dispositivo) | In | |
 | **Endpoint** (`endpoint`) | da 1 a 15 | 1 | Il numero dell'endpoint (senza il bit della direzione). Con Bulk e Interrupt. |

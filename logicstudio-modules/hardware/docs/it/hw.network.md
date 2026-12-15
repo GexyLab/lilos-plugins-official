@@ -24,7 +24,7 @@ Le interfacce di rete del computer dove gira lilOS (cavo, Wi-Fi, VPN): indirizzi
 | Impostazione | Valori | Predefinito | Cosa fa |
 |---|---|---|---|
 | **Leggi da solo ogni (secondi, 0 = mai)** (`seconds`) | da 0 a 86400 | 0 | Con un numero, il blocco legge da solo e manda le uscite solo quando qualcosa cambia. |
-| **Anche quelle interne (loopback)** (`internal`) | sì/no | no | |
+| **Anche quelle interne (loopback)** (`internal`) | booleano | no | |
 
 «Leggi da solo ogni (secondi, 0 = mai)» si legge solo quando il blocco parte: non si collega (vedi [Impostazioni collegabili](ide/linked-settings)).
 

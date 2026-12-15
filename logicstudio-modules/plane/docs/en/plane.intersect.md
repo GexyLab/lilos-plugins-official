@@ -18,7 +18,7 @@ Where two objects **meet**: two lines, two segments, a line and a circle, two ci
 | **points [[x, y], …]** (`points`) | list | The list of the common points, each one a list `[x, y]` (empty if there are none). |
 | **first point** (`point`) | list | The first point, a list `[x, y]`. It is not sent if there are none. |
 | **count** | number | How many points: 0, 1 or 2. |
-| **found** | yes/no | **yes** if there is at least one point, **no** otherwise. |
+| **found** | Boolean | **yes** if there is at least one point, **no** otherwise. |
 | **none** | pulse | A pulse when the two objects do **not** meet. |
 | **Exception** (`error`) | object | An object is not of the expected type, or the two objects coincide (infinitely many common points). |
 

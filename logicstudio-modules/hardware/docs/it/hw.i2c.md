@@ -30,7 +30,7 @@ Legge e scrive i registri di un dispositivo I²C collegato a una scheda Linux, c
 | **Registro** (`register`) | `0x00`…`0xff` | `0x00` | |
 | **Dimensione** (`size`) | Byte, Word (16 bit), Blocco (byte) | Byte | |
 | **Byte da leggere** (`length`) | da 1 a 32 | 2 | Con Blocco. |
-| **«leggi» cerca sul bus (i2cdetect)** (`scan`) | sì/no | no | **leggi** cerca i dispositivi invece di leggere un registro. |
+| **«leggi» cerca sul bus (i2cdetect)** (`scan`) | booleano | no | **leggi** cerca i dispositivi invece di leggere un registro. |
 
 ## Come funziona
 

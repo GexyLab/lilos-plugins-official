@@ -33,7 +33,7 @@ Gli ingressi aggiunti **tengono solo il loro valore**: un valore che arriva lì 
 | Impostazione | Valori | Predefinito | Cosa fa |
 |---|---|---|---|
 | **Chiave** (`key`) | testo | vuoto | La chiave, quando l'ingresso **chiave** non ha un valore. Al massimo 10000 caratteri. |
-| **JSON (scrivi con JSON.stringify, leggi con JSON.parse)** (`json`) | sì / no | no | Vedi «I valori» sotto e nella pagina [Blocchi Redis](redis). |
+| **JSON (scrivi con JSON.stringify, leggi con JSON.parse)** (`json`) | booleano | no | Vedi «I valori» sotto e nella pagina [Blocchi Redis](redis). |
 
 ## Come funziona
 
@@ -42,7 +42,7 @@ Quando arriva un valore su **esegui**, il blocco scrive i campi con `HSET chiave
 - I campi sono quelli dell'oggetto sull'ingresso **campi**, più gli ingressi aggiunti che hanno un valore (se un campo c'è in tutti e due, vale l'ingresso aggiunto). Un ingresso aggiunto che non ha ancora ricevuto un valore non conta.
 - Senza nessun campo c'è un errore.
 - Gli altri campi dell'hash restano come sono: si scrivono solo quelli indicati.
-- **I valori che scrivi**: senza l'opzione **JSON** un testo resta un testo, numeri e sì/no diventano testo (`5`, `true`), `null` il testo vuoto, un oggetto o una lista sono scritti come testo JSON. Con **JSON** spuntato, qualsiasi valore (anche un testo) è scritto con `JSON.stringify`.
+- **I valori che scrivi**: senza l'opzione **JSON** un testo resta un testo, numeri e booleani diventano testo (`5`, `true`), `null` il testo vuoto, un oggetto o una lista sono scritti come testo JSON. Con **JSON** spuntato, qualsiasi valore (anche un testo) è scritto con `JSON.stringify`.
 
 ## Esempi
 

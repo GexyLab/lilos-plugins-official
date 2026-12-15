@@ -10,26 +10,26 @@ One point for each pair of values (x, y), without lines: to see whether two meas
 |---|---|---|---|
 | **Title** | text (translatable) | empty | Written above the chart; it also names the PNG and CSV files. |
 | **Height (px)** | 20 to 2000 | 200 | The height of the drawing. |
-| **Legend** | yes/no | yes | Shows the legend (from two series up). |
+| **Legend** | Boolean | yes | Shows the legend (from two series up). |
 | **Unit** | text | empty | The unit of the **y**: above the vertical axis and after the y values. |
 | **Decimals** | 0 to 10 | empty | Digits after the decimal point of the y in the box and in the table. |
 | **Minimum (empty: automatic)** | number | empty | The value at the bottom of the vertical axis (y). |
 | **Maximum (empty: automatic)** | number | empty | The value at the top of the vertical axis (y). |
 | **Points kept per series** | 10 to 100000 | 1000 | Beyond it, the point that arrived first goes away (the administrator's limit also applies). |
 | **Colours** | `standard`, `blue` | `standard` | 8 different colours, or 6 shades of blue. |
-| **Table view, PNG and CSV buttons** | yes/no | yes | The three buttons at the top right. |
+| **Table view, PNG and CSV buttons** | Boolean | yes | The three buttons at the top right. |
 | **Scale of the x axis (numbers)** | Linear, Logarithmic | Linear | See "Logarithmic scale" below. Only with numeric x. |
 | **Scale of the values** | Linear, Logarithmic | Linear | See "Logarithmic scale" below. |
 | **Labels of the log axes** | Prefixes (1k, 10k), Powers (10³) | Prefixes | How the numbers of the axes are written with the logarithmic scale. |
 | **Name of the values axis** | text (translatable) | empty | Written on axis 1 (the one inside, on the left). |
 | **Value axes** | 1, 2, 3, 4 | 1 | How many value axes. See "Several value axes"; with more than one, the settings of axes 2–4 appear. |
-| **Line up the ticks of the axes** | yes/no | yes | With 2 or more axes: the ticks of the other axes follow those of axis 1. |
+| **Line up the ticks of the axes** | Boolean | yes | With 2 or more axes: the ticks of the other axes follow those of axis 1. |
 | **Axis 2 (right)**: name, unit, minimum, maximum, scale, decimals | as axis 1 | empty, linear scale | Axis 2 is inside, on the right. Only with 2 or more axes. |
 | **Axis 3 (outer left)**: name, unit, minimum, maximum, scale, decimals | as axis 1 | empty, linear scale | Axis 3 is outside, on the left. Only with 3 or more axes. |
 | **Axis 4 (outer right)**: name, unit, minimum, maximum, scale, decimals | as axis 1 | empty, linear scale | Axis 4 is outside, on the right. Only with 4 axes. |
-| **Zoom with the mouse** | yes/no | yes | Wheel, drag and double click (see "Zoom, linked charts and cursors"). |
+| **Zoom with the mouse** | Boolean | yes | Wheel, drag and double click (see "Zoom, linked charts and cursors"). |
 | **Link the x with (a name shared by the charts)** | text | empty | Charts in the same window with the same name share zoom, pan and cursor. Empty: not linked. |
-| **Cursors A and B (click on the chart)** | yes/no | no | A click places cursor A, the next one cursor B. See "Zoom, linked charts and cursors". |
+| **Cursors A and B (click on the chart)** | Boolean | no | A click places cursor A, the next one cursor B. See "Zoom, linked charts and cursors". |
 
 **Minimum** and **Maximum** apply only to the y: the x axis always adapts to the points.
 
@@ -42,8 +42,8 @@ One point for each pair of values (x, y), without lines: to see whether two meas
 | **points {x, y}** (`data`) | any | All the points. Replaces the ones that were there. |
 | **add point** (`add`) | any | Adds a point. |
 | **clear** (`clear`) | pulse | Removes all the points. |
-| **enabled** (`enabled`) | yes/no | `false` makes it lighter and turns it off. |
-| **visible** (`visible`) | yes/no | `false` hides it. |
+| **enabled** (`enabled`) | Boolean | `false` makes it lighter and turns it off. |
+| **visible** (`visible`) | Boolean | `false` hides it. |
 | **x view {min, max} (null: whole)** (`viewX`) | object | Sets the part of x shown: `{min, max}` with numbers or ISO dates; `null`: all of it. Hidden in the block until it is linked. |
 
 ### Outputs

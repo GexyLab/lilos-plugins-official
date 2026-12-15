@@ -25,9 +25,9 @@ Scatta una foto con una webcam del computer dove gira lilOS. La foto (JPEG) può
 | Impostazione | Valori | Predefinito | Cosa fa |
 |---|---|---|---|
 | **Webcam (nome; vuoto: la prima)** (`camera`) | testo | vuoto | La webcam, come la dà [enumerateDevices (webcam)](hw.webcamList). |
-| **Salvala in un file** (`save`) | sì/no | no | Salva la foto in **File**. |
+| **Salvala in un file** (`save`) | booleano | no | Salva la foto in **File**. |
 | **File (.jpg; {now} = data e ora)** (`path`) | testo | `~/foto-{now}.jpg` | Il file, nella tua home; deve finire in `.jpg` o `.jpeg`. |
-| **Manda l'immagine su «immagine»** (`sendImage`) | sì/no | sì | Toglilo se la foto va solo nel file. |
+| **Manda l'immagine su «immagine»** (`sendImage`) | booleano | sì | Toglilo se la foto va solo nel file. |
 | **Larghezza massima (px)** (`width`) | da 16 a 1280 | 640 | La foto si rimpicciolisce per starci, con le sue proporzioni. |
 | **Altezza massima (px)** (`height`) | da 16 a 720 | 480 | |
 | **Qualità JPEG (1-100)** (`quality`) | da 1 a 100 | 85 | Più alta: foto più bella e più pesante. |

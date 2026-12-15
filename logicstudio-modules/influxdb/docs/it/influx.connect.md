@@ -17,7 +17,7 @@ Apre una connessione a un server **InfluxDB** (2.x, 3.x, 1.8 e successivi) e man
 | Porta | Tipo | Descrizione |
 |---|---|---|
 | **connessione** (`connection`) | oggetto | Il riferimento alla connessione aperta. Vale solo per questo programma. |
-| **connesso** (`connected`) | sì/no | `true` quando la connessione è aperta, `false` quando viene chiusa con **chiudi**. |
+| **connesso** (`connected`) | booleano | `true` quando la connessione è aperta, `false` quando viene chiusa con **chiudi**. |
 | **informazioni sul server** (`info`) | oggetto | Nascosta. Com'è fatto il server: `{ "version": "2.7.10", "major": 2, "build": "OSS", "url": "http://localhost:8086", "org": "casa", "bucket": "sensori" }`. `major` è `null` se la versione non si capisce. |
 | **Exception** (`error`) | oggetto | Quando la connessione non riesce: server che non c'è, token sbagliato, indirizzo non permesso, tempo scaduto… |
 
@@ -38,7 +38,7 @@ Questo blocco non ha porte aggiuntive.
 | **Utente (1.x)** (`user`) | testo | vuoto | L'utente, solo per «Utente e password». |
 | **Token (password per 1.x)** (`password`) | campo password | vuoto | Il token (o la password di 1.x). Quello che scrivi non si vede e viene cifrato dal motore (vedi sotto). |
 | **Certificato (https)** (`tls`) | Controllato, Non controllato (cifrato comunque) | Controllato | Solo per `https://`. «Non controllato» accetta anche certificati scaduti o autofirmati: la connessione è cifrata ma non si è sicuri di parlare col server giusto. |
-| **Connetti all'avvio** (`atStart`) | sì / no | sì | Se è spuntato, il blocco si collega appena il programma parte. Se no, solo con **connetti**. |
+| **Connetti all'avvio** (`atStart`) | booleano | sì | Se è spuntato, il blocco si collega appena il programma parte. Se no, solo con **connetti**. |
 
 ## Come funziona
 

@@ -17,7 +17,7 @@ Deletes the document with an **id** from an index. If the document is not there 
 
 | Port | Type | Description |
 |---|---|---|
-| **found** (`found`) | yes/no | `true` if the document was there and was deleted, `false` if it was not there. |
+| **found** (`found`) | Boolean | `true` if the document was there and was deleted, `false` if it was not there. |
 | **result** (`result`) | text | Hidden. `deleted` or `not_found`. |
 | **Exception** (`error`) | object | When the deletion fails: missing connection, invalid index or id, index not found… |
 

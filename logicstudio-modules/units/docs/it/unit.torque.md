@@ -23,7 +23,7 @@ Converte una coppia (momento di una forza): newton metro, chilogrammi forza metr
 |---|---|---|---|
 | **Da** (`from`) | le unità della tabella sotto | N·m | L'unità in cui arriva il valore. |
 | **A** (`to`) | le unità della tabella sotto | lbf·ft | L'unità in cui va convertito. |
-| **Arrotonda** (`round`) | sì / no | no | Arrotonda il risultato. |
+| **Arrotonda** (`round`) | booleano | no | Arrotonda il risultato. |
 | **Decimali** (`decimals`) | da 0 a 10 | 2 | Quanti decimali tenere. Si vede solo con **Arrotonda**. |
 
 ## Come funziona

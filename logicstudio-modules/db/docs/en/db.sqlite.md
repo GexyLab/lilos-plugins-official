@@ -17,7 +17,7 @@ Opens a **SQLite** database: a file in your home (made when missing), or a datab
 | Port | Type | Description |
 |---|---|---|
 | **connection** (`connection`) | object | The reference to the open database. It only works for this program. |
-| **connected** (`connected`) | yes/no | `true` when the database is open, `false` when it is closed with **close**. |
+| **connected** (`connected`) | Boolean | `true` when the database is open, `false` when it is closed with **close**. |
 | **server** (`info`) | object | Hidden. For example `{ "kind": "sqlite", "label": "SQLite", "name": "~/Documenti/dati.sqlite", "server": "SQLite 3.49.1", "file": "~/Documenti/dati.sqlite" }`; in memory `name` and `file` are `:memory:`. |
 | **Exception** (`error`) | object | When the database does not open: a file that does not exist in read-only mode, an invalid path, a protected file, already open in another program, too big... |
 
@@ -32,9 +32,9 @@ This block has no added ports.
 | Setting | Values | Default | What it does |
 |---|---|---|---|
 | **File (~/…)** (`file`) | text | `~/Documenti/dati.sqlite` | The database file, in your home: `~/…` or `/home/<user>/…`. If it does not exist, it is made (the folder must exist). It does not count with **In memory**. |
-| **In memory (no file)** (`memory`) | yes / no | no | If ticked, the database lives only in memory while the program runs: no file, no saving. |
-| **Read only** (`readOnly`) | yes / no | no | The database can only be read: the file must exist, statements that write give an error, and the file is not touched (nor locked for the other programs). |
-| **Connect at start** (`atStart`) | yes / no | yes | If ticked, the database opens as soon as the program starts. If not, only with **connect**. |
+| **In memory (no file)** (`memory`) | Boolean | no | If ticked, the database lives only in memory while the program runs: no file, no saving. |
+| **Read only** (`readOnly`) | Boolean | no | The database can only be read: the file must exist, statements that write give an error, and the file is not touched (nor locked for the other programs). |
+| **Connect at start** (`atStart`) | Boolean | yes | If ticked, the database opens as soon as the program starts. If not, only with **connect**. |
 
 ## How it works
 
@@ -57,7 +57,7 @@ This block has no added ports.
 
 - **One connection only**: a program's statements go one after the other. A [SQL · Transaction (BEGIN · COMMIT · ROLLBACK)](db.transaction) keeps the database busy until it is committed or rolled back, and a [SQL · Read rows one by one (cursor)](db.cursor) until the rows end: the other blocks wait their turn.
 - **A thread of its own**: SQLite runs (compiled to WebAssembly with `sql.js`) in a thread of its own. If a query goes over the time limit of an operation, the thread is stopped **without blocking lilOS**, and the changes not yet saved are lost.
-- **Values**: SQLite has few types. Numbers and texts come out as they are; binary data (`BLOB`) as `{ "$bytes": "base64" }`; dates are texts (SQLite has no date type). Yes/no become 1 and 0; objects and lists become JSON text.
+- **Values**: SQLite has few types. Numbers and texts come out as they are; binary data (`BLOB`) as `{ "$bytes": "base64" }`; dates are texts (SQLite has no date type). Booleans become 1 and 0; objects and lists become JSON text.
 - **Parameters**: `:name` becomes `?`; strings, quoted names (`"…"`, backticks, square brackets) and comments are not touched.
 - **More statements**: without parameters a query may have more statements (`CREATE TABLE …; INSERT …`); the last result comes out.
 - **Writing**: [SQL · Insert (INSERT)](db.insert) uses `RETURNING *`: the inserted rows come out and **last id** is the first field of the last row (usually the `INTEGER PRIMARY KEY` column).

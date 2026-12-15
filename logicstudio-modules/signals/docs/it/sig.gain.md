@@ -24,10 +24,10 @@ Cambia il livello di un segnale: lo moltiplica per un guadagno (in volte o in dB
 | **Guadagno** (`gain`) | numero | 1 | Il fattore per cui si moltiplica. |
 | **Guadagno in** (`unit`) | volte (×) / decibel (dB) | volte | Come leggere il guadagno. Con **dB** il fattore è `10^(guadagno/20)`: 6 dB sono circa ×2, −20 dB sono ×0,1. |
 | **Offset (aggiunto alla fine)** (`offset`) | numero | 0 | Un valore sommato a ogni campione dopo il guadagno. |
-| **Togli prima la media (continua)** (`removeMean`) | sì / no | no | Prima di tutto sottrae la media del segnale (la componente continua). |
+| **Togli prima la media (continua)** (`removeMean`) | booleano | no | Prima di tutto sottrae la media del segnale (la componente continua). |
 | **Normalizza** (`normalize`) | no / picco al livello / RMS al livello | no | Porta il valore massimo `abs(x)` (picco) o il valore efficace (RMS) al **Livello**. |
 | **Livello** (`level`) | numero da 0 in su | 1 | Il picco o l'RMS voluti. Si vede solo con **Normalizza** su picco o RMS. |
-| **Inverti (× −1)** (`invert`) | sì / no | no | Cambia il segno del guadagno. |
+| **Inverti (× −1)** (`invert`) | booleano | no | Cambia il segno del guadagno. |
 | **fs delle liste semplici (Hz)** (`listFs`) | numero maggiore di 0 | 1000 | La frequenza di campionamento data a una lista semplice di numeri in ingresso. Un segnale vero porta già la sua fs. |
 
 ## Come funziona

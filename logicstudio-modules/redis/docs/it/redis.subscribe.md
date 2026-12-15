@@ -20,7 +20,7 @@ Manda ogni **messaggio** pubblicato su uno o più canali (o su dei modelli come 
 | **messaggio** (`message`) | qualsiasi | Il messaggio: un testo, oppure (con **JSON**) il valore convertito (se il messaggio non è JSON resta un testo). |
 | **canale** (`channel`) | testo | Il canale su cui è stato pubblicato. |
 | **modello** (`pattern`) | testo | Nascosta. Con i modelli, il modello che ha corrisposto (per esempio `notizie.*`). Senza modelli non esce niente. |
-| **in ascolto** (`listening`) | sì/no | Nascosta. `true` quando il blocco ha iniziato ad ascoltare, `false` quando smette (con **smetti**, per un errore o perché la connessione si è chiusa). |
+| **in ascolto** (`listening`) | booleano | Nascosta. `true` quando il blocco ha iniziato ad ascoltare, `false` quando smette (con **smetti**, per un errore o perché la connessione si è chiusa). |
 | **persi** (`dropped`) | numero | Nascosta. Quanti messaggi sono andati persi perché il programma non li leggeva abbastanza in fretta. |
 | **Exception** (`error`) | oggetto | Quando l'ascolto non parte o si interrompe: connessione mancante o chiusa, nessun canale, troppi canali o iscrizioni, connessione dell'iscrizione caduta… |
 
@@ -35,9 +35,9 @@ Questo blocco non ha porte aggiuntive.
 | Impostazione | Valori | Predefinito | Cosa fa |
 |---|---|---|---|
 | **Canali (separati da virgole)** (`channels`) | testo | vuoto | I canali da ascoltare, per esempio `allarmi, avvisi`. Fino a 32. Con i modelli: `stanza:*, notizie.*`. |
-| **Modelli, come notizie.* (PSUBSCRIBE)** (`pattern`) | sì / no | no | Se è spuntato, i canali sono modelli: `*` vale qualsiasi testo, `?` un carattere, `[ab]` uno dei due. |
-| **JSON (scrivi con JSON.stringify, leggi con JSON.parse)** (`json`) | sì / no | no | Vedi «I valori» sotto e nella pagina [Blocchi Redis](redis). |
-| **Ascolta appena arriva la connessione** (`auto`) | sì / no | sì | Se è spuntato, quando arriva la connessione il blocco inizia ad ascoltare. Se no, solo con **ascolta**. |
+| **Modelli, come notizie.* (PSUBSCRIBE)** (`pattern`) | booleano | no | Se è spuntato, i canali sono modelli: `*` vale qualsiasi testo, `?` un carattere, `[ab]` uno dei due. |
+| **JSON (scrivi con JSON.stringify, leggi con JSON.parse)** (`json`) | booleano | no | Vedi «I valori» sotto e nella pagina [Blocchi Redis](redis). |
+| **Ascolta appena arriva la connessione** (`auto`) | booleano | sì | Se è spuntato, quando arriva la connessione il blocco inizia ad ascoltare. Se no, solo con **ascolta**. |
 
 ## Come funziona
 

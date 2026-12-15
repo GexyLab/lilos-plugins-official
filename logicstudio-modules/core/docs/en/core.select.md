@@ -69,9 +69,9 @@ If the user writes 1 in the [Number field](ui.number), the [Label](ui.label) sho
 
 With the slider at 1 the measures of sensor A pass (the input named **2**); at 2 those of sensor B. Every new measure of the chosen sensor goes through at once; a new measure of the other sensor makes the last one of the chosen sensor go out again.
 
-### 3. From yes/no to one of two values
+### 3. From a Boolean to one of two values
 
-A yes/no read as a number is 1 (yes) or 0 (no), and 0 is not a valid position. To choose between two values with a yes/no, use [If · Else](core.if) instead.
+A Boolean read as a number is 1 (yes) or 0 (no), and 0 is not a valid position. To choose between two values with a Boolean, use [If · Else](core.if) instead.
 
 ## Errors
 

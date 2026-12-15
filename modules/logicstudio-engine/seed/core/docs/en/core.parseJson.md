@@ -2,7 +2,7 @@
 
 `core.parseJson` · Values · [Core blocks](core) · version 1
 
-Reads a JSON text and sends the value it describes (object, list, number, text or yes/no).
+Reads a JSON text and sends the value it describes (object, list, number, text or Boolean).
 
 ## Inputs
 
@@ -23,7 +23,7 @@ At every value that arrives, the block converts it and sends the result on **res
 
 Reads a JSON text and sends the value it describes: `'{"x":[1,2]}'` → the object with the list; `'[1,2,3]'` → the list; `'42'` → the number 42; `'true'` → yes.
 
-- If a number or a yes/no arrives, it is first written as text: 5 → 5.
+- If a number or a Boolean arrives, it is first written as text: 5 → 5.
 - If an object or a list arrives, the result is an equal copy.
 - An empty text or `null` give an error (`Unexpected end of JSON input`).
 - A text that is not JSON (`abc`, `{a:1}`, `{'a':1}`) gives an error, with the message of the JSON reader in English.
@@ -62,6 +62,6 @@ If the user writes `{"a":1}` the object comes out; if they write `{a:1}` nothing
 - [Decompose](core.decompose)
 - [Cast to number (Number())](core.toNumber)
 - [Cast to text (String())](core.toText)
-- [Cast to yes/no (Boolean())](core.toBool)
+- [Cast to Boolean (Boolean())](core.toBool)
 - [Cast to JSON text (JSON.stringify)](core.toJson)
 - [How a block works](ide/blocks)

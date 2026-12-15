@@ -27,7 +27,7 @@ Turns a shape, points or a list of shapes into **SVG** text, ready to be shown o
 | **Point radius (pixels)** (`pointRadius`) | 0 to 50 | 3 | The radius of the points, in pixels. |
 | **Margin (pixels)** (`padding`) | 0 to 1000 | 10 | The margin around the drawing, in pixels. |
 | **Width (pixels)** (`width`) | 10 to 4000 | 400 | The width of the drawing in pixels; the height follows the proportions. |
-| **y goes up (as in maths)** (`flipY`) | yes / no | yes | If on, y goes up as in maths (in SVG it normally goes down). |
+| **y goes up (as in maths)** (`flipY`) | Boolean | yes | If on, y goes up as in maths (in SVG it normally goes down). |
 
 ## How it works
 

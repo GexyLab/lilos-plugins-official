@@ -19,7 +19,7 @@ Legge le righe di una tabella **senza scrivere SQL**: scegli la tabella, le colo
 |---|---|---|
 | **righe** (`rows`) | lista | Le righe lette, ognuna un oggetto `{ "colonna": valore }`. |
 | **prima riga** (`first`) | oggetto | La prima riga, oppure `null` se non ce ne sono. |
-| **altre righe** (`truncated`) | sì/no | Nascosta. `true` se la tabella ha altre righe oltre a quelle lette (cioè oltre il **Righe al massimo**). |
+| **altre righe** (`truncated`) | booleano | Nascosta. `true` se la tabella ha altre righe oltre a quelle lette (cioè oltre il **Righe al massimo**). |
 | **Exception** (`error`) | oggetto | Quando la lettura non riesce: connessione mancante o chiusa, nome non valido, tabella che non c'è, tempo scaduto… |
 
 Le porte nascoste si mostrano con l'**occhio** nelle **Proprietà**.

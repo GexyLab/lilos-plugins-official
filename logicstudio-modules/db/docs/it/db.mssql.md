@@ -17,7 +17,7 @@ Apre una connessione a **Microsoft SQL Server** (anche **Azure SQL**) e manda il
 | Porta | Tipo | Descrizione |
 |---|---|---|
 | **connessione** (`connection`) | oggetto | Il riferimento alla connessione aperta. Vale solo per questo programma. |
-| **connesso** (`connected`) | sì/no | `true` quando la connessione è aperta, `false` quando viene chiusa con **chiudi**. |
+| **connesso** (`connected`) | booleano | `true` quando la connessione è aperta, `false` quando viene chiusa con **chiudi**. |
 | **server** (`info`) | oggetto | Nascosta. Com'è fatto il server: `{ "kind": "mssql", "label": "SQL Server", "name": "srv.esempio.it:1433/magazzino", "server": "SQL Server …" }`. |
 | **Exception** (`error`) | oggetto | Quando la connessione non riesce: server che non c'è, password sbagliata, indirizzo non permesso, tempo scaduto… |
 
@@ -39,7 +39,7 @@ Questo blocco non ha porte aggiuntive.
 | **Password** (`password`) | campo password | vuota | La password dell'utente. Quello che scrivi non si vede e viene cifrato dal motore. |
 | **Connessione cifrata (TLS)** (`tls`) | No (non cifrata), Cifrata (certificato non controllato), Cifrata e controllata | Cifrata (certificato non controllato) | Se e come cifrare la connessione. Azure SQL vuole sempre la connessione cifrata. |
 | **Connessioni nel pool** (`poolSize`) | da 1 a 10 | 4 | Quante connessioni al server il blocco tiene aperte al massimo (una transazione ne occupa una). Quelle libere si chiudono dopo 30 secondi. |
-| **Connetti all'avvio** (`atStart`) | sì / no | sì | Se è spuntato, il blocco si collega appena il programma parte. Se no, solo con **connetti**. |
+| **Connetti all'avvio** (`atStart`) | booleano | sì | Se è spuntato, il blocco si collega appena il programma parte. Se no, solo con **connetti**. |
 
 ## Come funziona
 
@@ -56,7 +56,7 @@ Questo blocco non ha porte aggiuntive.
 - **Cifratura**: di serie è «Cifrata (certificato non controllato)», perché molti server hanno un certificato proprio. Per Azure SQL e per i server con un certificato vero scegli «Cifrata e controllata».
 - **Pool**: il blocco tiene da sé un piccolo pool (una connessione fa una richiesta per volta).
 - **Valori**: `BIGINT` esce come numero quando è esatto, come testo altrimenti; `DECIMAL`, `NUMERIC` e `MONEY` escono come numeri; date e ore come testo ISO; `VARBINARY` come `{ "$bytes": "base64" }`. Una colonna senza nome esce come `col1`, `col2`…
-- **Parametri**: `:nome` diventa `@p1`, `@p2`…, con il tipo scelto dal valore (intero, decimale, sì/no, testo Unicode, binario). Un testo ISO resta un testo: usa `CONVERT` o `CAST` nell'SQL se serve una data.
+- **Parametri**: `:nome` diventa `@p1`, `@p2`…, con il tipo scelto dal valore (intero, decimale, booleano, testo Unicode, binario). Un testo ISO resta un testo: usa `CONVERT` o `CAST` nell'SQL se serve una data.
 - **Più istruzioni**: una query può avere più istruzioni; esce l'ultimo risultato che ha righe.
 - **Scrittura**: [SQL · Inserisci (INSERT)](db.insert) usa `OUTPUT INSERTED.*`: escono le righe inserite e **ultimo id** è il primo campo dell'ultima riga (di solito la colonna `IDENTITY`).
 - **Leggi tabella**: con **Salta righe** il blocco usa `OFFSET … FETCH` (e `ORDER BY (SELECT NULL)` se non scegli un ordine); senza, `TOP`.

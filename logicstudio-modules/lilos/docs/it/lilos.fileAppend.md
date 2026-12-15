@@ -25,7 +25,7 @@ Aggiunge un valore in fondo a un file della tua home, senza toccare quello che c
 |---|---|---|---|
 | **Percorso (~/… o /home/…)** (`path`) | testo | `~/registro.txt` | Il file a cui aggiungere, quando l'ingresso **percorso** non ha un valore. |
 | **Formato** (`mode`) | Testo, JSON, uno per riga | Testo | **Testo**: il valore come testo. **JSON, uno per riga**: il valore come JSON su una sola riga, seguito da un a capo (il formato «JSON Lines»). |
-| **A capo dopo ognuno** (`newline`) | sì / no | sì | Solo con il formato Testo: aggiunge un a capo dopo ogni valore, così ogni valore è su una riga sua. |
+| **A capo dopo ognuno** (`newline`) | booleano | sì | Solo con il formato Testo: aggiunge un a capo dopo ogni valore, così ogni valore è su una riga sua. |
 
 ## Come funziona
 

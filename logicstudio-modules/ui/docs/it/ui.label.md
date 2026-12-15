@@ -19,8 +19,8 @@ Un testo nella finestra: un titolo, una spiegazione, un messaggio che uno schema
 | Porta | Tipo | Descrizione |
 |---|---|---|
 | **testo** (`text`) | testo | Sostituisce il testo mostrato. |
-| **abilitato** (`enabled`) | sì/no | `false` la rende più chiara. Vedi [Componenti UI standard](ui). |
-| **visibile** (`visible`) | sì/no | `false` la nasconde. |
+| **abilitato** (`enabled`) | booleano | `false` la rende più chiara. Vedi [Componenti UI standard](ui). |
+| **visibile** (`visible`) | booleano | `false` la nasconde. |
 
 ### Uscite
 

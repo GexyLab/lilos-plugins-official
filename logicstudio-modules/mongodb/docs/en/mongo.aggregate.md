@@ -20,7 +20,7 @@ Runs an **aggregation pipeline**: a list of stages (`$match`, `$group`, `$sort`,
 | **documents** (`documents`) | list | The documents of the result, each an object in Extended JSON. |
 | **first** (`first`) | object | Hidden. The first document, or `null` if there are none. |
 | **count** (`count`) | number | How many documents came out. |
-| **truncated** (`truncated`) | yes/no | Hidden. `true` if the result had more documents than the module's limit (10000 by default) and the others did not come out. |
+| **truncated** (`truncated`) | Boolean | Hidden. `true` if the result had more documents than the module's limit (10000 by default) and the others did not come out. |
 | **Exception** (`error`) | object | When the aggregation fails: missing or closed connection, invalid pipeline, a stage the server refuses, time out, result too large… |
 
 The hidden ports are shown with the **eye** in the **Properties**.

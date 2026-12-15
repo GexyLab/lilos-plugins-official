@@ -33,7 +33,7 @@ Un testo con un numero (`"2,5"`) va bene per **frequenza** e **ampiezza**.
 | **Duty cycle (%)** (`duty`) | da 0 a 100 | 50 | La parte del periodo in cui l'onda è «alta». Si vede solo con **Quadra** e **Treno di impulsi**. |
 | **Frequenza di campionamento fs (Hz)** (`fs`) | più di 0 | 1000 | Quanti campioni al secondo. |
 | **Campioni N** (`samples`) | da 1 | 1000 | Quanti campioni ha ogni finestra. |
-| **Il tempo continua (ogni finestra dopo l'ultima)** (`continue`) | sì / no | sì | Con sì, ogni finestra riparte dove è finita la precedente (`t0` cresce e la fase non salta). Con no, ogni finestra comincia a `t0 = 0`. |
+| **Il tempo continua (ogni finestra dopo l'ultima)** (`continue`) | booleano | sì | Con sì, ogni finestra riparte dove è finita la precedente (`t0` cresce e la fase non salta). Con no, ogni finestra comincia a `t0 = 0`. |
 
 ## Come funziona
 

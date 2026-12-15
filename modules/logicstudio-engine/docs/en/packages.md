@@ -224,7 +224,7 @@ A port is `{ name, type, label, trigger }`:
 | `type` | In the IDE | Typical value |
 |---|---|---|
 | `number` | number | `12.5` |
-| `bool` | yes/no | `true` |
+| `bool` | Boolean | `true` |
 | `text` | text | `"ciao"` |
 | `object` | object | `{ "nome": "Ada" }` |
 | `list` | list | `[1, 2, 3]` |
@@ -832,7 +832,7 @@ For a new version: raise `version`, build again, commit and tag `v1.0.1`, and in
 - **`stop()` does not always run.** It does not run when the kernel shuts down, nor when the worker of the user closes because of an error or memory. Do not trust `stop()` with anything that must be saved.
 - **A worker keeps the blocks it has loaded.** A worker loads the blocks of the installed modules when it starts, and those of the modules that arrived later when the next program starts; but a block it already knows is not loaded again while the worker is open. After changing `blocks.js` raise the version and update the module: the programs that start again take the new one.
 - **Memory belongs to the user.** All the programs of a user are in the same worker, with its memory quota (128 MB by default). A block that keeps huge lists in `b.memory()` can make all the programs of that user stop.
-- **Values travel as JSON.** The arguments and results of actions, the console lines and the values for windows leave the worker: use only JSON values (numbers, texts, yes/no, lists, simple objects).
+- **Values travel as JSON.** The arguments and results of actions, the console lines and the values for windows leave the worker: use only JSON values (numbers, texts, Booleans, lists, simple objects).
 - **External libraries go in the credits.** Put the libraries the module uses in `credits.json`: the build writes them into `lsmodule.json` and the Marketplace shows them.
 - Keep `en` and `it` in all the labels: the lilOS language packs do not translate modules.
 

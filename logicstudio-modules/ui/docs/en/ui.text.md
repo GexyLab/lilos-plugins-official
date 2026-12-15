@@ -10,7 +10,7 @@ A field where the user types a line of text. It sends the text when the user has
 |---|---|---|---|
 | **Label** | text (translatable) | empty | Text above the field. |
 | **Placeholder** | text (translatable) | empty | Gray text inside the empty field, which disappears as soon as the user types (for example «first and last name»). |
-| **Hide what is typed** | yes/no | no | Shows dots in place of the letters, for passwords. |
+| **Hide what is typed** | Boolean | no | Shows dots in place of the letters, for passwords. |
 
 The field always opens empty: there is no property for an initial text (use the **text** input with an at start value).
 
@@ -21,8 +21,8 @@ The field always opens empty: there is no property for an initial text (use the 
 | Port | Type | Description |
 |---|---|---|
 | **text** (`value`) | text | Replaces the text in the field, without the field sending anything. |
-| **enabled** (`enabled`) | yes/no | `false` makes it lighter and it can no longer be typed in. See [Standard UI components](ui). |
-| **visible** (`visible`) | yes/no | `false` hides it. |
+| **enabled** (`enabled`) | Boolean | `false` makes it lighter and it can no longer be typed in. See [Standard UI components](ui). |
+| **visible** (`visible`) | Boolean | `false` hides it. |
 
 ### Outputs
 

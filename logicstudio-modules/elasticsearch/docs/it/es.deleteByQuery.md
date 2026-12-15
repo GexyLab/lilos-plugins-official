@@ -26,8 +26,8 @@ Cancella **tutti i documenti** che una query trova in un indice. Una query vuota
 |---|---|---|---|
 | **Indice** (`index`) | testo | vuoto | L'indice (uno solo) dove cancellare, quando l'ingresso **indice** non ha un valore. |
 | **Query (JSON)** (`query`) | testo JSON su più righe | vuoto | Quali documenti cancellare, in Query DSL: `{ "range": { "data": { "lt": "2026-01-01" } } }`. Se ha le chiavi di un corpo (`{ "query": … }`), conta la sua `query`. |
-| **Tutti i documenti (anche senza query)** (`all`) | sì / no | no | Senza questa casella, una query che prende tutto è un errore. Spuntata, si cancellano **tutti** i documenti dell'indice. |
-| **Visibile subito (refresh)** (`refresh`) | sì / no | no | Se è spuntata, dopo la cancellazione l'indice viene rinfrescato e la cancellazione si vede subito nelle ricerche. Costa al cluster. |
+| **Tutti i documenti (anche senza query)** (`all`) | booleano | no | Senza questa casella, una query che prende tutto è un errore. Spuntata, si cancellano **tutti** i documenti dell'indice. |
+| **Visibile subito (refresh)** (`refresh`) | booleano | no | Se è spuntata, dopo la cancellazione l'indice viene rinfrescato e la cancellazione si vede subito nelle ricerche. Costa al cluster. |
 
 ## Porte aggiuntive
 

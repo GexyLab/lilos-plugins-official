@@ -17,8 +17,8 @@ A thin horizontal line, or an empty space, between two components of a column.
 
 | Port | Type | Description |
 |---|---|---|
-| **enabled** (`enabled`) | yes/no | `false` makes it lighter (you hardly notice). See [Standard UI components](ui). |
-| **visible** (`visible`) | yes/no | `false` hides it: the space or the line disappears. |
+| **enabled** (`enabled`) | Boolean | `false` makes it lighter (you hardly notice). See [Standard UI components](ui). |
+| **visible** (`visible`) | Boolean | `false` hides it: the space or the line disappears. |
 
 ### Outputs
 

@@ -10,7 +10,7 @@ Dalla 1.9.0 il vecchio **Contatore (++ −−)** è diviso in **Incrementa (++)*
 
 Dalla 1.10.0 anche le vecchie **Funzioni Math** sono divise in un blocco per ogni operazione: **Arrotonda**, **Arrotonda per difetto**, **Arrotonda per eccesso**, **Valore assoluto**, **Radice quadrata**, **Cambia segno**, **Seno**, **Coseno**, **Logaritmo naturale** ed **Esponenziale**. Il blocco vecchio è obsoleto allo stesso modo.
 
-Dalla 2.1.0 il vecchio **Costante · Variabile** è diviso in un blocco per ogni tipo di dato: **Costante · Variabile (numero)**, **(testo)**, **(sì/no)** e **(JSON)**. Non c'è più l'impostazione «Tipo»: l'uscita ha il tipo del dato (qualsiasi per JSON) e il valore si scrive in un campo adatto (numero, testo su più righe, casella, testo JSON). Il blocco vecchio è obsoleto: negli schemi salvati funziona ancora, ma non compare più nell'elenco dei blocchi.
+Dalla 2.1.0 il vecchio **Costante · Variabile** è diviso in un blocco per ogni tipo di dato: **Costante · Variabile (numero)**, **(testo)**, **(booleano)** e **(JSON)**. Non c'è più l'impostazione «Tipo»: l'uscita ha il tipo del dato (qualsiasi per JSON) e il valore si scrive in un campo adatto (numero, testo su più righe, casella, testo JSON). Il blocco vecchio è obsoleto: negli schemi salvati funziona ancora, ma non compare più nell'elenco dei blocchi.
 
 Alcuni blocchi permettono di aggiungere porte (per esempio AND, Somma, Template, Switch · Case): si aggiungono e si tolgono nella barra delle proprietà dell'IDE.
 

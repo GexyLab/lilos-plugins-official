@@ -19,7 +19,7 @@ Records from the microphone of the computer where lilOS runs into a file of your
 | **file saved** (`saved`) | text | Where the recording was saved. |
 | **size (bytes)** (`size`) | number | How big the file is. |
 | **seconds** (`seconds`) | number | How long it lasted. |
-| **recording** (`recording`) | yes/no | `true` when it starts, `false` when it ends. |
+| **recording** (`recording`) | Boolean | `true` when it starts, `false` when it ends. |
 | **Exception** (`error`) | object | The microphone is not there, the format is not right, the file cannot be written… |
 
 ## Settings

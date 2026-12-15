@@ -10,17 +10,17 @@
 |---|---|---|---|
 | **Titolo** (`label`) | testo (traducibile) | vuoto | Scritto sopra il grafico; dà anche il nome ai file PNG e CSV. |
 | **Altezza (px)** (`height`) | da 60 a 2000 | 360 | L'altezza del disegno. |
-| **Legenda** (`legend`) | sì/no | sì | Mostra la legenda. |
-| **Pulsanti vista tabella, PNG e CSV** (`tools`) | sì/no | sì | I tre pulsanti in alto a destra. Nell'editor della finestra non si vedono. |
+| **Legenda** (`legend`) | booleano | sì | Mostra la legenda. |
+| **Pulsanti vista tabella, PNG e CSV** (`tools`) | booleano | sì | I tre pulsanti in alto a destra. Nell'editor della finestra non si vedono. |
 | **Colori** (`colormap`) | Viridis, Turbo, Cividis, Magma, Freddo–caldo, Caldo, Grigio | Viridis | La mappa di colori. |
-| **Barra dei colori** (`colorbar`) | sì/no | sì | La barra con la scala dei colori, a destra. |
+| **Barra dei colori** (`colorbar`) | booleano | sì | La barra con la scala dei colori, a destra. |
 | **Minimo z (vuoto: automatico)** (`min`), **Massimo z (vuoto: automatico)** (`max`) | numeri | vuoti | Gli estremi dell'asse z e dei colori. I valori fuori sono tagliati sul bordo della scatola. |
 | **Nome dell'asse x** (`xLabel`), **Nome dell'asse y** (`yLabel`), **Nome dell'asse z** (`zLabel`) | testo (traducibile) | `x`, `y`, `z` | Scritti accanto agli assi. |
 | **Unità di x** (`xUnit`), **Unità di y** (`yUnit`), **Unità di z** (`unit`) | testo | vuoto | Dopo il nome dell'asse e dopo i valori nel riquadro. |
 | **Decimali** (`decimals`) | da 0 a 10 | vuoto | Cifre dopo la virgola nel riquadro e nella tabella. |
-| **Griglia sulle pareti** (`grid`) | sì/no | sì | Le linee leggere sulle tre pareti dietro. |
+| **Griglia sulle pareti** (`grid`) | booleano | sì | Le linee leggere sulle tre pareti dietro. |
 | **Altezza della scatola (rispetto al lato)** (`boxHeight`) | da 0,2 a 2 | 0,75 | Quanto è alta la scatola in confronto al suo lato. |
-| **Gira con il mouse** (`rotate`) | sì/no | sì | No: la vista resta ferma (anche da tastiera). Nell'editor della finestra è spento. |
+| **Gira con il mouse** (`rotate`) | booleano | sì | No: la vista resta ferma (anche da tastiera). Nell'editor della finestra è spento. |
 | **Prima vista: azimut (gradi)** (`az`) | da −180 a 180 | −37,5 | Di quanto è girata la scatola attorno all'asse verticale all'inizio, e dopo il doppio clic. |
 | **Prima vista: elevazione (gradi)** (`el`) | da 0 a 90 | 30 | Da quanto in alto si guarda: 0 di lato, 90 dall'alto. |
 | **Colore delle curve** (`lineColor`) | Secondo il valore, Uno per curva (secondo il tempo), Uniforme | Secondo il valore | Secondo il valore: ogni tratto ha il colore della sua altezza. Uno per curva: ogni curva ha un colore, dalla prima all'ultima (la barra dei colori mostra la posizione). Uniforme: tutte del colore della serie (senza barra). |
@@ -39,7 +39,7 @@ I nomi degli assi seguono i dati della griglia: **Nome dell'asse y** (e **Unità
 | **pulisci** (`clear`) | impulso | Toglie tutti i dati. |
 | **vista { az, el, zoom }** (`view`) | oggetto | Gira la vista: `az` e `el` in gradi, `zoom` da 0,5 a 4; quello che manca resta com'è. Nascosta di serie. |
 | **prima vista** (`whole`) | impulso | Torna alla prima vista (quella di **Prima vista**, zoom 1). Nascosta di serie. |
-| **abilitato** (`enabled`), **visibile** (`visible`) | sì/no | `false` lo spegne o lo nasconde. |
+| **abilitato** (`enabled`), **visibile** (`visible`) | booleano | `false` lo spegne o lo nasconde. |
 
 ### Uscite
 

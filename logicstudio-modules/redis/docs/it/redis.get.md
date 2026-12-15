@@ -17,7 +17,7 @@ Legge il valore di una **chiave** di testo. Se la chiave non c'è, il valore è 
 | Porta | Tipo | Descrizione |
 |---|---|---|
 | **valore** (`value`) | qualsiasi | Il valore della chiave: un testo, oppure (con **JSON**) il valore già convertito. `null` se la chiave non c'è. |
-| **esiste** (`exists`) | sì/no | Nascosta. `true` se la chiave c'è (anche con il testo vuoto), `false` se manca. |
+| **esiste** (`exists`) | booleano | Nascosta. `true` se la chiave c'è (anche con il testo vuoto), `false` se manca. |
 | **Exception** (`error`) | oggetto | Quando la lettura non riesce: connessione mancante o chiusa, chiave mancante, la chiave è di un altro tipo, valore che non è JSON, tempo scaduto… |
 
 Le porte nascoste si mostrano con l'**occhio** nelle **Proprietà**.
@@ -31,13 +31,13 @@ Questo blocco non ha porte aggiuntive.
 | Impostazione | Valori | Predefinito | Cosa fa |
 |---|---|---|---|
 | **Chiave** (`key`) | testo | vuoto | La chiave, quando l'ingresso **chiave** non ha un valore. Al massimo 10000 caratteri. |
-| **JSON (scrivi con JSON.stringify, leggi con JSON.parse)** (`json`) | sì / no | no | Vedi «I valori» sotto e nella pagina [Blocchi Redis](redis). |
+| **JSON (scrivi con JSON.stringify, leggi con JSON.parse)** (`json`) | booleano | no | Vedi «I valori» sotto e nella pagina [Blocchi Redis](redis). |
 
 ## Come funziona
 
 Quando arriva un valore su **esegui**, il blocco chiede a Redis `GET chiave`.
 
-- **I valori che leggi**: senza **JSON** esce sempre il testo. Con **JSON** il testo è letto con `JSON.parse`: numeri, sì/no, oggetti e liste tornano tali; se il testo non è JSON c'è un errore («Il valore … non è JSON»).
+- **I valori che leggi**: senza **JSON** esce sempre il testo. Con **JSON** il testo è letto con `JSON.parse`: numeri, booleani, oggetti e liste tornano tali; se il testo non è JSON c'è un errore («Il valore … non è JSON»).
 - **Chiave mancante** non è un errore: **valore** è `null` (anche con **JSON**) e **esiste** `false`. Per distinguere «manca» da «è vuota» usa **esiste**, oppure [Redis · Esiste (EXISTS)](redis.exists).
 - Il blocco legge solo chiavi di **testo** (string). Una chiave che è un hash, una lista… dà «La chiave contiene un altro tipo di valore»: per quelli ci sono [Redis · Hash: leggi (HGET · HGETALL)](redis.hget) e [Redis · Lista: intervallo (LRANGE)](redis.range).
 - Il testo che esce non può superare la dimensione massima di un risultato (4096 KB di serie).

@@ -39,7 +39,7 @@ Quando arriva un valore su **esegui**:
 - **senza tabella** il blocco manda su **tabelle** l'elenco delle tabelle e delle viste (al massimo le righe massime del modulo, 10000 di serie);
 - **con una tabella** manda su **colonne** le sue colonne, nell'ordine in cui sono nella tabella.
 
-Le colonne hanno: `name` (il nome), `type` (il tipo, come lo scrive il database: `integer`, `varchar(80)`, `NUMBER(10,2)`…), `nullable` (sì/no: accetta `NULL`), `default` (il valore predefinito, o `null`) e `key` (sì/no: fa parte della chiave primaria).
+Le colonne hanno: `name` (il nome), `type` (il tipo, come lo scrive il database: `integer`, `varchar(80)`, `NUMBER(10,2)`…), `nullable` (booleano: accetta `NULL`), `default` (il valore predefinito, o `null`) e `key` (booleano: fa parte della chiave primaria).
 
 ### Cosa elenca ogni database
 

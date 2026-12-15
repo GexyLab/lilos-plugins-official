@@ -22,7 +22,7 @@ Cerca i documenti di uno o più indici con una **query** (Query DSL, in JSON) e 
 | **documenti** (`hits`) | lista | I documenti trovati: ognuno è un oggetto con i campi del documento e in più `_id`, l'id. |
 | **totale** (`total`) | numero | Quanti documenti ha trovato la ricerca in tutto (non solo quelli usciti). Elasticsearch conta con esattezza fino a 10000: oltre, il numero può essere approssimato, a meno che nel corpo della ricerca non ci sia `"track_total_hits": true`. |
 | **aggregazioni** (`aggregations`) | oggetto | Nascosta. Il risultato delle aggregazioni (`aggs`) della ricerca, o `null`. |
-| **troncato** (`truncated`) | sì/no | Nascosta. `true` se hai chiesto più documenti di quelli che il modulo permette (10000 di serie). |
+| **troncato** (`truncated`) | booleano | Nascosta. `true` se hai chiesto più documenti di quelli che il modulo permette (10000 di serie). |
 | **Exception** (`error`) | oggetto | Quando la ricerca non riesce: connessione mancante, indice non valido, query sbagliata, risultato troppo grande… |
 
 Le porte nascoste si mostrano con l'**occhio** nelle **Proprietà**.

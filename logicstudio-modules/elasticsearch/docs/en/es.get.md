@@ -18,7 +18,7 @@ Reads the **document** with an id from an index. If the document is not there it
 | Port | Type | Description |
 |---|---|---|
 | **document** (`document`) | object | The document (its `_source`, that is the fields you wrote), or `null` if it is not there. The id is not inside the document. |
-| **found** (`found`) | yes/no | `true` if the document is there. |
+| **found** (`found`) | Boolean | `true` if the document is there. |
 | **Exception** (`error`) | object | When the read fails: missing connection, invalid index, missing id, index not found… |
 
 ## Settings

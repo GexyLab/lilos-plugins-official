@@ -25,7 +25,7 @@ Adds a value at the end of a file in your home, without touching what is already
 |---|---|---|---|
 | **Path (~/… or /home/…)** (`path`) | text | `~/registro.txt` | The file to append to, when the **path** input has no value. |
 | **Format** (`mode`) | Text, JSON, one per line | Text | **Text**: the value as text. **JSON, one per line**: the value as JSON on a single line, followed by a new line (the "JSON Lines" format). |
-| **New line after each one** (`newline`) | yes / no | yes | Only with the Text format: adds a new line after each value, so every value is on its own line. |
+| **New line after each one** (`newline`) | Boolean | yes | Only with the Text format: adds a new line after each value, so every value is on its own line. |
 
 ## How it works
 

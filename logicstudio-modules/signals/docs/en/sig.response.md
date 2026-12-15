@@ -17,7 +17,7 @@ Works out how a filter treats each frequency: **magnitude** (gain, also in dB), 
 | **response** (`response`) | object | `{ kind: "response", fs, f, mag, db, phase, groupDelay }`: the frequencies `f` (Hz), the magnitude `mag` (ratio), the magnitude `db` (dB, never below −300), the phase `phase` (**degrees**, unwrapped, with no 360° jumps) and the group delay `groupDelay` (**seconds**). For [To chart](sig.toChart) and the charts. |
 | **poles** (`poles`) | list | The poles of `H(z)`: a list of objects `{ re, im, abs }` (real part, imaginary part, magnitude). Hidden by default: show it with the eye in Properties. |
 | **zeros** (`zeros`) | list | The zeros of `H(z)`, in the same format. Hidden by default: show it with the eye in Properties. |
-| **stable** (`stable`) | yes/no | True if all the poles are inside the unit circle (`abs < 1`). An FIR filter is always stable. Hidden by default: show it with the eye in Properties. |
+| **stable** (`stable`) | Boolean | True if all the poles are inside the unit circle (`abs < 1`). An FIR filter is always stable. Hidden by default: show it with the eye in Properties. |
 | **Exception** (`error`) | object | Invalid coefficients. |
 
 ## Settings

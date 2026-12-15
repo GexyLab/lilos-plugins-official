@@ -20,8 +20,8 @@ A drop-down menu: the choice made is shown, and a click opens the list of option
 |---|---|---|
 | **value** (`value`) | text | Shows the option with that value, without the Selection sending anything. |
 | **options** (`options`) | list | Replaces the options. |
-| **enabled** (`enabled`) | yes/no | `false` makes it lighter and it can no longer be opened. See [Standard UI components](ui). |
-| **visible** (`visible`) | yes/no | `false` hides it. |
+| **enabled** (`enabled`) | Boolean | `false` makes it lighter and it can no longer be opened. See [Standard UI components](ui). |
+| **visible** (`visible`) | Boolean | `false` hides it. |
 
 ### Outputs
 

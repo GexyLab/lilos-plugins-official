@@ -40,7 +40,7 @@ Ogni volta che arriva un valore su un ingresso, il blocco prende l'ultimo valore
 |---|---|
 | un testo | così com'è (spazi compresi) |
 | un numero | con il punto: 2,5 → `2.5` |
-| sì / no | `true` / `false` |
+| booleano | `true` / `false` |
 | `null` | testo vuoto |
 | un oggetto o una lista | JSON compatto: `[1,"x"]` |
 

@@ -9,7 +9,7 @@ Una casella con il suo testo accanto, spuntata o no. Quando l'utente la cambia, 
 | Proprietà | Valori | Predefinito | Descrizione |
 |---|---|---|---|
 | **Etichetta** | testo (traducibile) | «Casella» | Il testo accanto alla casella. Anche un clic sul testo cambia la spunta. |
-| **Spuntata all'inizio** | sì/no | no | Come si vede la casella quando la finestra si apre. |
+| **Spuntata all'inizio** | booleano | no | Come si vede la casella quando la finestra si apre. |
 
 ## Porte del suo oggetto nello schema
 
@@ -17,15 +17,15 @@ Una casella con il suo testo accanto, spuntata o no. Quando l'utente la cambia, 
 
 | Porta | Tipo | Descrizione |
 |---|---|---|
-| **valore** (`value`) | sì/no | Mette o toglie la spunta, senza che la casella mandi niente. |
-| **abilitato** (`enabled`) | sì/no | `false` la rende più chiara e non si può più cambiare. Vedi [Componenti UI standard](ui). |
-| **visibile** (`visible`) | sì/no | `false` la nasconde. |
+| **valore** (`value`) | booleano | Mette o toglie la spunta, senza che la casella mandi niente. |
+| **abilitato** (`enabled`) | booleano | `false` la rende più chiara e non si può più cambiare. Vedi [Componenti UI standard](ui). |
+| **visibile** (`visible`) | booleano | `false` la nasconde. |
 
 ### Uscite
 
 | Porta | Tipo | Descrizione |
 |---|---|---|
-| **valore** (`value`) | sì/no | Quando l'utente la cambia: `true` se ora è spuntata, `false` se non lo è. |
+| **valore** (`value`) | booleano | Quando l'utente la cambia: `true` se ora è spuntata, `false` se non lo è. |
 | **Exception** (`error`) | oggetto | Come ogni blocco; per questa componente oggi non ci passa niente. |
 
 ## Come funziona
@@ -34,7 +34,7 @@ Una casella con il suo testo accanto, spuntata o no. Quando l'utente la cambia, 
 
 **Lo schema** la cambia con l'ingresso **valore**, e in quel caso la casella **non** manda niente. Come per l'[Interruttore](ui.toggle), la spunta c'è solo con `true`, il testo `"true"` o il numero `1`; ogni altro valore (anche il testo `"1"` o `"sì"`) la toglie.
 
-**All'apertura** si vede lo stato di **Spuntata all'inizio**, ma il programma non lo riceve finché l'utente non cambia la casella. Se lo schema deve conoscerlo, dagli lo stesso valore con un blocco [Costante · Variabile (sì/no)](core.valueBool).
+**All'apertura** si vede lo stato di **Spuntata all'inizio**, ma il programma non lo riceve finché l'utente non cambia la casella. Se lo schema deve conoscerlo, dagli lo stesso valore con un blocco [Costante · Variabile (booleano)](core.valueBool).
 
 La differenza con l'Interruttore è solo nell'aspetto: la Casella mostra il suo testo, l'Interruttore no. Di solito la casella si usa per una scelta da confermare dopo (in un modulo), l'interruttore per qualcosa che ha effetto subito.
 
@@ -75,7 +75,7 @@ Finestra «Esporta»
 [Pulsante: Esporta] premuto ──▶ esporta
 ```
 
-Nel blocco [Oggetto { }](core.compose) aggiungi i campi **note**, **immagini** (senza «lo avvia») ed **esporta**. I due blocchi [Costante · Variabile (sì/no)](core.valueBool) (senza niente su **invia**, mandano il valore all'avvio) danno lo stato iniziale (`false`), così il campo c'è anche se l'utente non tocca la casella. Premendo **Esporta** la console mostra per esempio `{"note":true,"immagini":false,"esporta":true}`.
+Nel blocco [Oggetto { }](core.compose) aggiungi i campi **note**, **immagini** (senza «lo avvia») ed **esporta**. I due blocchi [Costante · Variabile (booleano)](core.valueBool) (senza niente su **invia**, mandano il valore all'avvio) danno lo stato iniziale (`false`), così il campo c'è anche se l'utente non tocca la casella. Premendo **Esporta** la console mostra per esempio `{"note":true,"immagini":false,"esporta":true}`.
 
 ## Accessibilità e tastiera
 

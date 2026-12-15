@@ -19,8 +19,8 @@ Un pulsante che apre la finestra di lilOS per scegliere un file (o una cartella)
 | Porta | Tipo | Descrizione |
 |---|---|---|
 | **percorso** (`value`) | testo | Mostra quel percorso accanto al pulsante, senza che la componente mandi niente. |
-| **abilitato** (`enabled`) | sì/no | `false` la rende più chiara e il pulsante non si può più premere. Vedi [Componenti UI standard](ui). |
-| **visibile** (`visible`) | sì/no | `false` la nasconde. |
+| **abilitato** (`enabled`) | booleano | `false` la rende più chiara e il pulsante non si può più premere. Vedi [Componenti UI standard](ui). |
+| **visibile** (`visible`) | booleano | `false` la nasconde. |
 
 ### Uscite
 

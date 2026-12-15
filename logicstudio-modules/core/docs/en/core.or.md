@@ -8,26 +8,26 @@ Sends **yes** if at least one of the inputs that have a value is **yes**.
 
 | Port | Type | Description |
 |---|---|---|
-| **a** | yes/no | The first condition. |
-| **b** | yes/no | The second condition. |
+| **a** | Boolean | The first condition. |
+| **b** | Boolean | The second condition. |
 
 ## Outputs
 
 | Port | Type | Description |
 |---|---|---|
-| **result** (`result`) | yes/no | **yes** if at least one input with a value is yes, otherwise **no**. |
+| **result** (`result`) | Boolean | **yes** if at least one input with a value is yes, otherwise **no**. |
 | **Exception** (`error`) | object | In practice this block never sends anything here. |
 
 ## Added ports
 
-In the **Properties**, **Ports** section, you can add up to 16 more inputs (fewer, if an administrator has lowered the limit of added ports), of type yes/no, named with the following letters: **c**, **d**, **e**… up to **r**. They show in italics on the block. See [How a block works](ide/blocks).
+In the **Properties**, **Ports** section, you can add up to 16 more inputs (fewer, if an administrator has lowered the limit of added ports), of type Boolean, named with the following letters: **c**, **d**, **e**… up to **r**. They show in italics on the block. See [How a block works](ide/blocks).
 
 ## How it works
 
 Every time a value arrives on an input, the block does the count again with the last value of each input and sends the result on **result**, even if it has not changed.
 
 - Inputs that have not received anything yet do not count: with only **a** = no the result is **no**.
-- Every value is read as yes/no:
+- Every value is read as Boolean:
   - a text is **no** if, once spaces are removed and ignoring case, it is empty, `0`, `false`, `no` or `off`; any other text is **yes** (even `"falso"`);
   - a number is **no** if it is 0, **yes** otherwise;
   - `null` is **no**; objects and lists are **yes**, even empty.

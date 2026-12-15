@@ -2,7 +2,7 @@
 
 `core.compare` · Logic · [Core blocks](core) · version 1
 
-Compares two values (equal, different, greater, less…) and says whether the comparison is true: with a yes/no and with a pulse on **if true** or on **if false**.
+Compares two values (equal, different, greater, less…) and says whether the comparison is true: with a Boolean and with a pulse on **if true** or on **if false**.
 
 ## Inputs
 
@@ -15,7 +15,7 @@ Compares two values (equal, different, greater, less…) and says whether the co
 
 | Port | Type | Description |
 |---|---|---|
-| **result** (`result`) | yes/no | **yes** if the comparison is true, **no** if it is false. |
+| **result** (`result`) | Boolean | **yes** if the comparison is true, **no** if it is false. |
 | **if true** (`true`) | pulse | A pulse when the comparison is true. |
 | **if false** (`false`) | pulse | A pulse when the comparison is false. |
 | **Exception** (`error`) | object | In practice this block never sends anything here. |
@@ -50,7 +50,7 @@ Comparing as texts means **letter by letter**, like in the dictionary but with c
 - Upper case counts and comes before lower case: `"Z"` < `"a"`; `"Roma"` ≠ `"roma"`.
 - Accented letters come after all the letters without accent: `"è"` > `"z"`.
 - Spaces count: `"ciao "` ≠ `"ciao"`.
-- `null` is the empty text `""`; yes/no are `"true"`/`"false"`; objects and lists are written as JSON (so two objects are equal if they have the same fields **in the same order**).
+- `null` is the empty text `""`; Booleans are `"true"`/`"false"`; objects and lists are written as JSON (so two objects are equal if they have the same fields **in the same order**).
 
 ### Edge cases
 

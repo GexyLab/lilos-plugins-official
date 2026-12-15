@@ -23,7 +23,7 @@ Converte una frequenza o una velocità di rotazione: hertz e multipli, giri al m
 |---|---|---|---|
 | **Da** (`from`) | le unità della tabella sotto | Hz | L'unità in cui arriva il valore. |
 | **A** (`to`) | le unità della tabella sotto | rpm | L'unità in cui va convertito. |
-| **Arrotonda** (`round`) | sì / no | no | Arrotonda il risultato. |
+| **Arrotonda** (`round`) | booleano | no | Arrotonda il risultato. |
 | **Decimali** (`decimals`) | da 0 a 10 | 2 | Quanti decimali tenere. Si vede solo con **Arrotonda**. |
 
 ## Come funziona

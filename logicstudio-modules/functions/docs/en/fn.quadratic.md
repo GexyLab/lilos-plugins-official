@@ -19,7 +19,7 @@ Solves the equation `ax² + bx + c = 0`: the two solutions (also complex), the d
 | **x₁** (`x1`) | number | The smaller solution. It comes out only when Δ ≥ 0 (real solutions). |
 | **x₂** (`x2`) | number | The bigger solution (equal to **x₁** if Δ = 0). It comes out only when Δ ≥ 0. |
 | **Δ (discriminant)** (`delta`) | number | The discriminant b² − 4ac. |
-| **complex roots** (`complex`) | yes/no | `true` if Δ < 0 (the solutions are complex). Hidden by default: show it with the eye in the Properties. |
+| **complex roots** (`complex`) | Boolean | `true` if Δ < 0 (the solutions are complex). Hidden by default: show it with the eye in the Properties. |
 | **roots {re, im}** (`roots`) | list | The two solutions as a list of `{re, im}` objects (real part and imaginary part). For Δ < 0 they are two conjugate complex numbers. Hidden by default: show it with the eye in the Properties. |
 | **vertex x** (`vertexX`) | number | The x of the vertex, −b / 2a. Hidden by default: show it with the eye in the Properties. |
 | **vertex y** (`vertexY`) | number | The y of the vertex. Hidden by default: show it with the eye in the Properties. |

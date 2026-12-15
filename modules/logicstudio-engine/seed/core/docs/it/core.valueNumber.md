@@ -4,7 +4,7 @@
 
 Dà un **numero** scritto nelle sue impostazioni. Di serie è una **costante**: il numero esce all'avvio dello schema e non cambia. Se colleghi qualcosa al suo ingresso **imposta** diventa una **variabile**: il numero che arriva prende il posto di quello attuale.
 
-È uno dei quattro blocchi Costante · Variabile, uno per ogni tipo di dato: numero, [testo](core.valueText), [sì/no](core.valueBool) e [JSON](core.valueJson). Funzionano tutti allo stesso modo; cambia solo il tipo del valore. Dalla versione 2.1.0 di Blocchi di base prendono il posto del vecchio blocco unico [Costante · Variabile](core.value), che aveva l'impostazione **Tipo**.
+È uno dei quattro blocchi Costante · Variabile, uno per ogni tipo di dato: numero, [testo](core.valueText), [booleano](core.valueBool) e [JSON](core.valueJson). Funzionano tutti allo stesso modo; cambia solo il tipo del valore. Dalla versione 2.1.0 di Blocchi di base prendono il posto del vecchio blocco unico [Costante · Variabile](core.value), che aveva l'impostazione **Tipo**.
 
 ## Ingressi
 
@@ -75,7 +75,7 @@ Valore `30`. All'avvio il confronto riceve 30; ogni volta che l'utente sposta il
 
 ## Vedi anche
 
-- [Costante · Variabile (testo)](core.valueText), [Costante · Variabile (sì/no)](core.valueBool) e [Costante · Variabile (JSON)](core.valueJson) per gli altri tipi di dato
+- [Costante · Variabile (testo)](core.valueText), [Costante · Variabile (booleano)](core.valueBool) e [Costante · Variabile (JSON)](core.valueJson) per gli altri tipi di dato
 - [Costanti](constants) per π, la velocità della luce e le altre costanti già pronte
 - [Memoria (set · get)](core.store) per un valore da scrivere e leggere in momenti diversi, che si può anche svuotare
 - [All'avvio (main)](core.onStart) per un semplice impulso alla partenza

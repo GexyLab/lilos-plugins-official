@@ -28,7 +28,7 @@ Le porte nascoste si mostrano con l'**occhio** nelle **Proprietà**.
 | Impostazione | Valori | Predefinito | Cosa fa |
 |---|---|---|---|
 | **Tabella (schema.tabella per uno schema)** (`table`) | testo | vuoto | La tabella da aggiornare, quando l'ingresso **tabella** non ha un valore. |
-| **Tutte le righe (quando non c'è una condizione)** (`all`) | sì / no | no | Se è spuntato, senza condizioni cambia **tutte** le righe della tabella. Se no, senza condizioni dà errore. |
+| **Tutte le righe (quando non c'è una condizione)** (`all`) | booleano | no | Se è spuntato, senza condizioni cambia **tutte** le righe della tabella. Se no, senza condizioni dà errore. |
 
 ## Porte aggiuntive
 

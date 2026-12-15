@@ -14,7 +14,7 @@ Prende un campo da un oggetto (o un elemento da una lista) e lo manda. Il campo 
 
 | Porta | Tipo | Descrizione |
 |---|---|---|
-| **valore** (`value`) | qualsiasi | Il valore del campo, così com'è: numero, testo, sì/no, oggetto, lista o `null`. |
+| **valore** (`value`) | qualsiasi | Il valore del campo, così com'è: numero, testo, booleano, oggetto, lista o `null`. |
 | **Exception** (`error`) | oggetto | Quando il campo non c'è. |
 
 ## Impostazioni

@@ -17,7 +17,7 @@ Apre una connessione a un server **ClickHouse** e manda il riferimento, che va c
 | Porta | Tipo | Descrizione |
 |---|---|---|
 | **connessione** (`connection`) | oggetto | Il riferimento alla connessione aperta. Vale solo per questo programma. |
-| **connesso** (`connected`) | sì/no | `true` quando la connessione è aperta, `false` quando viene chiusa con **chiudi**. |
+| **connesso** (`connected`) | booleano | `true` quando la connessione è aperta, `false` quando viene chiusa con **chiudi**. |
 | **server** (`info`) | oggetto | Nascosta. Com'è fatto il server: `{ "kind": "clickhouse", "label": "ClickHouse", "name": "ch.esempio.it:8123/misure", "server": "ClickHouse 24.8.1.1" }`. |
 | **Exception** (`error`) | oggetto | Quando la connessione non riesce: server che non c'è, password sbagliata, indirizzo non permesso, tempo scaduto… |
 
@@ -37,7 +37,7 @@ Questo blocco non ha porte aggiuntive.
 | **Utente** (`user`) | testo | `default` | L'utente. |
 | **Password** (`password`) | campo password | vuota | La password dell'utente (può essere vuota: l'utente `default` di solito non ne ha). Quello che scrivi non si vede e viene cifrato dal motore. |
 | **Connessione cifrata (TLS)** (`tls`) | No (non cifrata), Cifrata (certificato non controllato), Cifrata e controllata | No (non cifrata) | Se e come cifrare la connessione: «No» usa HTTP, le altre due HTTPS. |
-| **Connetti all'avvio** (`atStart`) | sì / no | sì | Se è spuntato, il blocco si collega appena il programma parte. Se no, solo con **connetti**. |
+| **Connetti all'avvio** (`atStart`) | booleano | sì | Se è spuntato, il blocco si collega appena il programma parte. Se no, solo con **connetti**. |
 
 Questo blocco non ha **Connessioni nel pool**: ogni istruzione è una richiesta HTTP a sé.
 
@@ -54,7 +54,7 @@ Questo blocco non ha **Connessioni nel pool**: ogni istruzione è una richiesta 
 
 - **Niente transazioni**: ClickHouse non annulla le modifiche. Il blocco [SQL · Transazione (BEGIN · COMMIT · ROLLBACK)](db.transaction) con una connessione ClickHouse dà l'errore «ClickHouse non annulla le modifiche: le transazioni non sono supportate».
 - **Inserimenti molto grandi**: un [SQL · Inserisci (INSERT)](db.insert) con tante righe viene diviso in più istruzioni (al massimo 1000 parametri ciascuna, per esempio 250 righe di 4 colonne). Con gli altri database le istruzioni stanno in una transazione; ClickHouse non ne ha, quindi se un'istruzione a metà fallisce, le righe delle istruzioni prima **restano inserite**.
-- **Parametri**: `:nome` diventa il parametro del server `{p1:Tipo}`, con il tipo scelto dal valore: intero (`Int64`), decimale (`Float64`), sì/no (`Bool`), testo (`String`), binario (come testo esadecimale, `unhex`). Un testo resta un `String`: per una data usa nell'SQL `toDateTime(:quando)` (o `parseDateTimeBestEffort(:quando)`).
+- **Parametri**: `:nome` diventa il parametro del server `{p1:Tipo}`, con il tipo scelto dal valore: intero (`Int64`), decimale (`Float64`), booleano (`Bool`), testo (`String`), binario (come testo esadecimale, `unhex`). Un testo resta un `String`: per una data usa nell'SQL `toDateTime(:quando)` (o `parseDateTimeBestEffort(:quando)`).
 - **Valori**: gli interi a 64 bit e più grandi escono come numeri quando sono esatti, come testo altrimenti; il resto come ClickHouse lo scrive in JSON (date e ore come testo).
 - **Righe lette man mano**: la risposta arriva a righe e la lettura si ferma dopo le righe massime del modulo (più una, per dire **troncato**). Una risposta di oltre 64 MB si ferma con «Risposta di ClickHouse troppo grande».
 - **FORMAT**: se la query finisce con `FORMAT …` (per esempio `FORMAT CSV`), il testo della risposta esce così com'è in un'unica riga `{ "result": "…" }`.

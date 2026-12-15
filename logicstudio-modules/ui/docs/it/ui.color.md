@@ -30,8 +30,8 @@ I sette colori, sempre gli stessi:
 | Porta | Tipo | Descrizione |
 |---|---|---|
 | **colore** (`value`) | testo | Sceglie il colore con quel codice, senza che la componente mandi niente. |
-| **abilitato** (`enabled`) | sì/no | `false` la rende più chiara e non si può più scegliere. Vedi [Componenti UI standard](ui). |
-| **visibile** (`visible`) | sì/no | `false` la nasconde. |
+| **abilitato** (`enabled`) | booleano | `false` la rende più chiara e non si può più scegliere. Vedi [Componenti UI standard](ui). |
+| **visibile** (`visible`) | booleano | `false` la nasconde. |
 
 ### Uscite
 

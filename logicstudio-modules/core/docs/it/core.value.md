@@ -8,10 +8,10 @@
 |---|---|
 | numero | [Costante · Variabile (numero)](core.valueNumber) |
 | testo | [Costante · Variabile (testo)](core.valueText) |
-| sì/no | [Costante · Variabile (sì/no)](core.valueBool) |
+| booleano | [Costante · Variabile (booleano)](core.valueBool) |
 | JSON | [Costante · Variabile (JSON)](core.valueJson) |
 
-I blocchi nuovi funzionano allo stesso modo (gli ingressi nascosti **invia** e **imposta**, il valore che esce all'avvio se **invia** non è collegato), ma la loro uscita **valore** ha il tipo del dato (numero, testo o sì/no; qualsiasi per JSON) e l'impostazione **Valore** è un campo adatto al tipo: un numero, un testo su più righe, una casella **Sì**, un testo JSON. Per le regole, gli esempi e gli errori vedi le pagine dei nuovi blocchi.
+I blocchi nuovi funzionano allo stesso modo (gli ingressi nascosti **invia** e **imposta**, il valore che esce all'avvio se **invia** non è collegato), ma la loro uscita **valore** ha il tipo del dato (numero, testo o booleano; qualsiasi per JSON) e l'impostazione **Valore** è un campo adatto al tipo: un numero, un testo su più righe, una casella **Sì**, un testo JSON. Per le regole, gli esempi e gli errori vedi le pagine dei nuovi blocchi.
 
 ## Ingressi
 
@@ -31,7 +31,7 @@ I blocchi nuovi funzionano allo stesso modo (gli ingressi nascosti **invia** e *
 
 | Impostazione | Valori | Predefinito | Cosa fa |
 |---|---|---|---|
-| **Tipo** (`kind`) | numero, testo, sì/no, JSON | numero | Come leggere il testo di **Valore** e come convertire quello che arriva su **imposta**. |
+| **Tipo** (`kind`) | numero, testo, booleano, JSON | numero | Come leggere il testo di **Valore** e come convertire quello che arriva su **imposta**. |
 | **Valore** (`value`) | un testo (fino a 2000 caratteri) | `0` | Il valore da mandare, scritto come testo. Per una variabile è il valore di partenza. |
 
 ## Vedi anche

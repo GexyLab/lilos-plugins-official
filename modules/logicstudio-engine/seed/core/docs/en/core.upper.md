@@ -21,7 +21,7 @@ Puts a text all in upper case.
 
 At every value that arrives, the block sends it on **result** in upper case.
 
-The value that arrives is first written as text: a number with the dot (2.5 → `2.5`), yes/no as `true`/`false`, `null` as an empty text, objects and lists as JSON (the list `[1,2,3]` becomes the text `[1,2,3]`).
+The value that arrives is first written as text: a number with the dot (2.5 → `2.5`), Booleans as `true`/`false`, `null` as an empty text, objects and lists as JSON (the list `[1,2,3]` becomes the text `[1,2,3]`).
 
 - It also works for accented letters and for other alphabets: `Ciao è` → `CIAO È`.
 - Some letters change length: `straße` → `STRASSE`.

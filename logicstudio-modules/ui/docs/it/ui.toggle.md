@@ -9,7 +9,7 @@ Un interruttore a levetta, acceso o spento. Quando l'utente lo sposta, manda il 
 | Proprietà | Valori | Predefinito | Descrizione |
 |---|---|---|---|
 | **Etichetta** | testo (traducibile) | «Interruttore» | Il nome dell'interruttore per i lettori di schermo. **Oggi non si vede** nella finestra (vedi sotto). |
-| **Acceso all'inizio** | sì/no | no | Come si vede l'interruttore quando la finestra si apre. |
+| **Acceso all'inizio** | booleano | no | Come si vede l'interruttore quando la finestra si apre. |
 
 ## Porte del suo oggetto nello schema
 
@@ -17,15 +17,15 @@ Un interruttore a levetta, acceso o spento. Quando l'utente lo sposta, manda il 
 
 | Porta | Tipo | Descrizione |
 |---|---|---|
-| **valore** (`value`) | sì/no | Accende o spegne l'interruttore, senza che mandi niente. |
-| **abilitato** (`enabled`) | sì/no | `false` lo rende più chiaro e non si può più spostare. Vedi [Componenti UI standard](ui). |
-| **visibile** (`visible`) | sì/no | `false` lo nasconde. |
+| **valore** (`value`) | booleano | Accende o spegne l'interruttore, senza che mandi niente. |
+| **abilitato** (`enabled`) | booleano | `false` lo rende più chiaro e non si può più spostare. Vedi [Componenti UI standard](ui). |
+| **visibile** (`visible`) | booleano | `false` lo nasconde. |
 
 ### Uscite
 
 | Porta | Tipo | Descrizione |
 |---|---|---|
-| **valore** (`value`) | sì/no | Quando l'utente lo sposta: `true` se ora è acceso, `false` se è spento. |
+| **valore** (`value`) | booleano | Quando l'utente lo sposta: `true` se ora è acceso, `false` se è spento. |
 | **Exception** (`error`) | oggetto | Come ogni blocco; per questa componente oggi non ci passa niente. |
 
 ## Come funziona
@@ -39,9 +39,9 @@ Un interruttore a levetta, acceso o spento. Quando l'utente lo sposta, manda il 
 | `true`, il testo `"true"`, il numero `1` | acceso |
 | qualsiasi altra cosa: `false`, `0`, `"1"`, `"sì"`, `"on"`, `null` | spento |
 
-> Attenzione: il **testo** `"1"` e il testo `"sì"` lo **spengono**. Se il valore viene da un file o da un testo, passalo prima da [Cast in sì/no (Boolean())](core.toBool).
+> Attenzione: il **testo** `"1"` e il testo `"sì"` lo **spengono**. Se il valore viene da un file o da un testo, passalo prima da [Cast in booleano (Boolean())](core.toBool).
 
-**All'apertura** si vede lo stato di **Acceso all'inizio**, ma il programma non lo riceve: l'uscita manda qualcosa solo quando l'utente lo sposta. Se lo schema deve sapere lo stato iniziale, dagli lo stesso valore con un blocco [Costante · Variabile (sì/no)](core.valueBool). Con l'opzione «Una finestra riaperta mostra subito gli ultimi valori», riaprendo la finestra l'interruttore mostra l'ultimo stato (dell'utente o dello schema).
+**All'apertura** si vede lo stato di **Acceso all'inizio**, ma il programma non lo riceve: l'uscita manda qualcosa solo quando l'utente lo sposta. Se lo schema deve sapere lo stato iniziale, dagli lo stesso valore con un blocco [Costante · Variabile (booleano)](core.valueBool). Con l'opzione «Una finestra riaperta mostra subito gli ultimi valori», riaprendo la finestra l'interruttore mostra l'ultimo stato (dell'utente o dello schema).
 
 **L'etichetta non si vede.** L'interruttore disegna solo la levetta: il testo dell'**Etichetta** è solo per i lettori di schermo. Per una scritta visibile, metti l'interruttore in una [Riga](ui.row) con un'[Etichetta](ui.label) accanto, oppure usa una [Casella di spunta](ui.checkbox), che mostra il suo testo.
 
@@ -96,5 +96,5 @@ Accendendo **Estate**, **Inverno** si spegne, e viceversa. Non c'è un giro senz
 
 - [Casella di spunta](ui.checkbox), con il testo visibile
 - [Spia](ui.lamp), per mostrare uno stato senza farlo cambiare
-- [NOT](core.not), [Cast in sì/no (Boolean())](core.toBool)
+- [NOT](core.not), [Cast in booleano (Boolean())](core.toBool)
 - [Componenti UI standard](ui)

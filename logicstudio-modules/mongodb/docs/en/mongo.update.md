@@ -39,7 +39,7 @@ The added inputs **only keep their value**: a value arriving there does not star
 | **Filter (JSON, empty = every document)** (`filter`) | JSON | empty | The filter, when the **filter** input has no value. Empty: every document. It can also be written as in the MongoDB shell (see below). |
 | **Update (JSON, e.g. {"$set": {"done": true}})** (`update`) | JSON | empty | The change, when the **update** input has no value. |
 | **Documents** (`many`) | The first one that matches (…One), All those that match (…Many) | The first one that matches | Whether the block acts on the first document that matches or on all of them. |
-| **Insert it when none matches (upsert)** (`upsert`) | yes / no | no | If no document matches, it creates a new one from the filter and the change. |
+| **Insert it when none matches (upsert)** (`upsert`) | Boolean | no | If no document matches, it creates a new one from the filter and the change. |
 
 ## How it works
 

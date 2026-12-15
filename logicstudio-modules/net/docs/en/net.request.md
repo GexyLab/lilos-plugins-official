@@ -52,7 +52,7 @@ When a value arrives on **send**:
 - The default value `https://` alone is not an address: if you write nothing, the block gives "Indirizzo (URL) non valido: https://" ("Invalid address (URL): https://").
 - Each added input with a value becomes `name=value` in the address, written correctly (spaces, accents and symbols are encoded). Inputs without a value (or with `null`) do not count.
 - If the address already has a parameter with the same name, it is **replaced**: with `https://example.com/search?q=old` and the input **q** = `new`, the request goes to `https://example.com/search?q=new`.
-- A list becomes the same parameter repeated: **tag** = `["a", "b"]` gives `tag=a&tag=b`. An object becomes JSON text. Numbers and yes/no become text (`5`, `true`).
+- A list becomes the same parameter repeated: **tag** = `["a", "b"]` gives `tag=a&tag=b`. An object becomes JSON text. Numbers and Booleans become text (`5`, `true`).
 - User name and password in the address (`https://user:password@example.com/`) are sent as "Basic" authentication.
 
 ### The headers
@@ -66,7 +66,7 @@ When a value arrives on **send**:
 ### The body
 
 - With **GET** the body is not sent, even if **body** has a value.
-- With POST, PUT, PATCH and DELETE: a **text** is sent as it is, with `Content-Type: text/plain; charset=utf-8`; any other value (object, list, number, yes/no) is sent as JSON, with `Content-Type: application/json`.
+- With POST, PUT, PATCH and DELETE: a **text** is sent as it is, with `Content-Type: text/plain; charset=utf-8`; any other value (object, list, number, Boolean) is sent as JSON, with `Content-Type: application/json`.
 - If you write `Content-Type` in the headers yourself, yours applies. For example, to send a form write the body as the text `name=Anna&age=30` and the header `{"Content-Type": "application/x-www-form-urlencoded"}`.
 - If **body** has no value (or is `null`), the request goes out without a body.
 - The body can be at most 5 MB.

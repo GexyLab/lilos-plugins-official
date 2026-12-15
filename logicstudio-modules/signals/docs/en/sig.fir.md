@@ -32,7 +32,7 @@ Filters a signal with an **FIR** (finite impulse response) filter: low-pass, hig
 | **Window** (`window`) | Rectangular, Hann, Hamming, Blackman, Blackman-Harris, Flat-top, Bartlett, Kaiser, Tukey | Hamming | The window that smooths the coefficients: it decides ripple and steepness. It shows only with the four pass/stop kinds. |
 | **Kaiser β** (`beta`) | from 0 to 50 | 8.6 | The parameter of the Kaiser window. It shows only with the **Kaiser** window. |
 | **Coefficients b** (`list`) | JSON list | `[0.25, 0.5, 0.25]` | The coefficients to use. It shows only with **coefficients of the list**. |
-| **Zero phase (forward and backward, filtfilt)** (`zeroPhase`) | yes / no | no | Filters forward and backward: no delay, but no state between frames. |
+| **Zero phase (forward and backward, filtfilt)** (`zeroPhase`) | Boolean | no | Filters forward and backward: no delay, but no state between frames. |
 | **fs of plain lists (Hz)** (`listFs`) | number more than 0 | 1000 | The sampling rate given to a list of numbers coming in on **signal**. It is also used for the coefficients sent at the start. |
 
 ## How it works

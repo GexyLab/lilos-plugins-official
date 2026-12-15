@@ -18,7 +18,7 @@ Dice **quanto un anello è lontano dall'instabilità**. Dato il sistema d'anello
 | **margine di fase (°)** (`pm`) | numero | Di quanti gradi si può aggiungere ritardo di fase prima dell'instabilità. Vale `Infinity` se il modulo non attraversa mai 0 dB. |
 | **attraversamento di fase (rad/s)** (`wcg`) | numero | La pulsazione dove la fase vale −180°. `null` se non c'è. Nascosta di serie: si mostra con l'occhio nelle Proprietà. |
 | **attraversamento di guadagno (rad/s)** (`wcp`) | numero | La pulsazione dove il modulo vale 0 dB. `null` se non c'è. Nascosta di serie. |
-| **anello chiuso stabile** (`stable`) | sì/no | `true` se tutti i poli dell'anello chiuso con retroazione unitaria negativa sono stabili. |
+| **anello chiuso stabile** (`stable`) | booleano | `true` se tutti i poli dell'anello chiuso con retroazione unitaria negativa sono stabili. |
 
 ## Impostazioni
 

@@ -22,7 +22,7 @@ Esegue un'istruzione SQL su una connessione e manda il risultato: le righe, la p
 | **righe modificate** (`affected`) | numero | Quante righe ha cambiato un `UPDATE`, `DELETE` o `INSERT`. Per una `SELECT` il numero dipende dal database: non usarlo. |
 | **ultimo id** (`lastId`) | qualsiasi | Nascosta. L'ultimo numero generato da un inserimento (`AUTO_INCREMENT`, `IDENTITY`…), dove il database lo dà; altrimenti `null`. |
 | **colonne** (`fields`) | lista | Nascosta. I nomi delle colonne del risultato, nell'ordine. |
-| **troncato** (`truncated`) | sì/no | Nascosta. `true` se c'erano più righe di quelle massime e le altre non sono uscite. |
+| **troncato** (`truncated`) | booleano | Nascosta. `true` se c'erano più righe di quelle massime e le altre non sono uscite. |
 | **Exception** (`error`) | oggetto | Quando la query non riesce: connessione mancante o chiusa, parametro senza valore, errore dell'SQL, tempo scaduto, risultato troppo grande… |
 
 Le porte nascoste si mostrano con l'**occhio** nelle **Proprietà**.

@@ -16,7 +16,7 @@ Il limite di una funzione quando x tende a un punto o all'infinito, calcolato **
 | Porta | Tipo | Descrizione |
 |---|---|---|
 | **limite** (`value`) | numero | Il limite. Un numero se il limite è finito; il numero infinito (+∞ o −∞) se la funzione cresce senza limite (con **esiste** falso); niente se il limite non c'è o non si riesce a stabilire. |
-| **esiste** (`exists`) | sì/no | `true` solo se il limite è un **numero finito**. Per un limite infinito è `false` (il valore +∞ o −∞ esce comunque su **limite**). |
+| **esiste** (`exists`) | booleano | `true` solo se il limite è un **numero finito**. Per un limite infinito è `false` (il valore +∞ o −∞ esce comunque su **limite**). |
 | **da sinistra** (`left`) | numero | Il limite da sinistra (x → x₀⁻): un numero, ±∞, o niente. Solo per un x₀ finito. Nascosta di serie: si mostra con l'occhio nelle Proprietà. |
 | **da destra** (`right`) | numero | Il limite da destra (x → x₀⁺), come **da sinistra**. Nascosta di serie: si mostra con l'occhio nelle Proprietà. |
 | **Exception** (`error`) | oggetto | L'errore del blocco, con uno dei messaggi della sezione **Errori**. Nascosta di serie: si mostra con l'occhio nelle Proprietà. |

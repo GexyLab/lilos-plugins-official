@@ -73,7 +73,7 @@ Passo 5, Parte da 100: **meno**, **meno** → 95, 90.
 ## Vedi anche
 
 - [Incrementa (++)](core.increment) per un conteggio che sale
-- [Al cambio (fronte ↑↓)](core.edge) per contare i cambiamenti di un sì/no
+- [Al cambio (fronte ↑↓)](core.edge) per contare i cambiamenti di un booleano
 - [Memoria (set · get)](core.store) per tenere un valore qualsiasi
 - [Sottrazione (−)](core.subtract) per togliere numeri che arrivano
 - [Contatore (++ −−)](core.counter), il vecchio blocco unico (obsoleto)

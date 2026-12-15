@@ -18,7 +18,7 @@ Scrive il valore di una **chiave**, con una scadenza se vuoi e, se vuoi, solo se
 
 | Porta | Tipo | Descrizione |
 |---|---|---|
-| **scritto** (`ok`) | sì/no | `true` se il valore è stato scritto; `false` se **Quando** lo ha impedito (NX con una chiave che c'è, XX con una chiave che manca). |
+| **scritto** (`ok`) | booleano | `true` se il valore è stato scritto; `false` se **Quando** lo ha impedito (NX con una chiave che c'è, XX con una chiave che manca). |
 | **Exception** (`error`) | oggetto | Quando la scrittura non riesce: connessione mancante o chiusa, chiave mancante, scadenza non valida, tempo scaduto… |
 
 Le porte nascoste si mostrano con l'**occhio** nelle **Proprietà**.
@@ -34,13 +34,13 @@ Questo blocco non ha porte aggiuntive.
 | **Chiave** (`key`) | testo | vuoto | La chiave, quando l'ingresso **chiave** non ha un valore. Al massimo 10000 caratteri. |
 | **Scade tra secondi (EX, 0 = mai)** (`seconds`) | numero intero da 0 | 0 | Dopo quanti secondi la chiave sparisce da sola. 0: mai. Al massimo 100 anni. |
 | **Quando** (`mode`) | Sempre, Solo se la chiave non esiste (NX), Solo se la chiave esiste (XX) | Sempre | Con NX il blocco non sovrascrive; con XX non crea. |
-| **JSON (scrivi con JSON.stringify, leggi con JSON.parse)** (`json`) | sì / no | no | Vedi «I valori» sotto e nella pagina [Blocchi Redis](redis). |
+| **JSON (scrivi con JSON.stringify, leggi con JSON.parse)** (`json`) | booleano | no | Vedi «I valori» sotto e nella pagina [Blocchi Redis](redis). |
 
 ## Come funziona
 
 Quando arriva un valore su **esegui**, il blocco scrive la chiave con `SET chiave valore [EX secondi] [NX | XX]`.
 
-- **I valori che scrivi**: senza l'opzione **JSON** un testo resta un testo, numeri e sì/no diventano testo (`5`, `true`), `null` il testo vuoto, un oggetto o una lista sono scritti come testo JSON. Con **JSON** spuntato, qualsiasi valore (anche un testo) è scritto con `JSON.stringify`.
+- **I valori che scrivi**: senza l'opzione **JSON** un testo resta un testo, numeri e booleani diventano testo (`5`, `true`), `null` il testo vuoto, un oggetto o una lista sono scritti come testo JSON. Con **JSON** spuntato, qualsiasi valore (anche un testo) è scritto con `JSON.stringify`.
 - Un valore binario `{ "$bytes": "base64" }` degli altri blocchi è scritto come dati binari.
 - **Scadenza**: con un numero di secondi maggiore di 0 la chiave sparisce da sola. Scrivere di nuovo la chiave **toglie** la scadenza che aveva, se non la rimetti.
 - **Quando**: «Solo se la chiave non esiste» (NX) è il modo di prendere un «lucchetto» o di scrivere un valore una volta sola: **scritto** dice se ce l'hai fatta.

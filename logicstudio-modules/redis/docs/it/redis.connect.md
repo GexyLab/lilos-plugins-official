@@ -17,7 +17,7 @@ Apre una connessione a un server **Redis** e manda il riferimento, che va colleg
 | Porta | Tipo | Descrizione |
 |---|---|---|
 | **connessione** (`connection`) | oggetto | Il riferimento alla connessione aperta. Vale solo per questo programma. |
-| **connesso** (`connected`) | sì/no | `true` quando la connessione è aperta, `false` quando viene chiusa con **chiudi**. |
+| **connesso** (`connected`) | booleano | `true` quando la connessione è aperta, `false` quando viene chiusa con **chiudi**. |
 | **server** (`info`) | oggetto | Nascosta. Com'è fatto il server: `{ "server": "redis.esempio.it:6379/0", "version": "7.2.4", "mode": "standalone", "database": 0 }`. |
 | **Exception** (`error`) | oggetto | Quando la connessione non riesce: server che non c'è, password sbagliata, indirizzo non permesso, tempo scaduto… |
 
@@ -37,7 +37,7 @@ Questo blocco non ha porte aggiuntive.
 | **Utente (ACL, vuoto = default)** (`user`) | testo | vuoto | L'utente ACL (Redis 6 o successivo). Vuoto: l'utente `default`, con solo la password. |
 | **Password** (`password`) | campo password | vuota | La password. Quello che scrivi non si vede e viene cifrato dal motore (vedi sotto). |
 | **Cifratura (TLS)** (`tls`) | Sì, con il certificato controllato; Sì, senza controllare il certificato; No | Sì, con il certificato controllato | Se e come cifrare la connessione. Vedi sotto. |
-| **Connetti all'avvio** (`atStart`) | sì / no | sì | Se è spuntato, il blocco si collega appena il programma parte. Se no, solo con **connetti**. |
+| **Connetti all'avvio** (`atStart`) | booleano | sì | Se è spuntato, il blocco si collega appena il programma parte. Se no, solo con **connetti**. |
 
 ## Come funziona
 

@@ -25,9 +25,9 @@ Takes a photo with a webcam of the computer where lilOS runs. The photo (JPEG) c
 | Setting | Values | Default | What it does |
 |---|---|---|---|
 | **Webcam (name; empty: the first one)** (`camera`) | text | empty | The webcam, as given by [enumerateDevices (webcams)](hw.webcamList). |
-| **Save it to a file** (`save`) | yes/no | no | Saves the photo in **File**. |
+| **Save it to a file** (`save`) | Boolean | no | Saves the photo in **File**. |
 | **File (.jpg; {now} = date and time)** (`path`) | text | `~/foto-{now}.jpg` | The file, in your home; it must end in `.jpg` or `.jpeg`. |
-| **Send the image to «image»** (`sendImage`) | yes/no | yes | Turn it off if the photo goes only to the file. |
+| **Send the image to «image»** (`sendImage`) | Boolean | yes | Turn it off if the photo goes only to the file. |
 | **Width at most (px)** (`width`) | from 16 to 1280 | 640 | The photo is shrunk to fit, keeping its proportions. |
 | **Height at most (px)** (`height`) | from 16 to 720 | 480 | |
 | **JPEG quality (1-100)** (`quality`) | from 1 to 100 | 85 | Higher: a nicer and heavier photo. |

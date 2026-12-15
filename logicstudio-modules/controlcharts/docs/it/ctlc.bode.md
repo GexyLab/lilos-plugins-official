@@ -10,18 +10,18 @@ Il **modulo** e la **fase** di uno o più sistemi in funzione della frequenza, i
 |---|---|---|---|
 | **Titolo** (`label`) | testo (traducibile) | vuoto | Scritto sopra il grafico; dà anche il nome ai file PNG e CSV. |
 | **Altezza (px)** (`height`) | da 60 a 2000 | 300 | L'altezza del disegno (i due pannelli insieme). |
-| **Legenda** (`legend`) | sì/no | sì | Mostra la legenda. |
-| **Pulsanti vista tabella, PNG e CSV** (`tools`) | sì/no | sì | I tre pulsanti in alto a destra. Nell'editor della finestra non si vedono. |
-| **Griglia** (`grid`) | sì/no | sì | Le linee leggere della griglia. |
-| **Zoom con il mouse** (`zoom`) | sì/no | sì | Rotella, trascinamento e doppio clic. No: la rotella scorre la finestra come sempre. Nell'editor della finestra è spento. |
+| **Legenda** (`legend`) | booleano | sì | Mostra la legenda. |
+| **Pulsanti vista tabella, PNG e CSV** (`tools`) | booleano | sì | I tre pulsanti in alto a destra. Nell'editor della finestra non si vedono. |
+| **Griglia** (`grid`) | booleano | sì | Le linee leggere della griglia. |
+| **Zoom con il mouse** (`zoom`) | booleano | sì | Rotella, trascinamento e doppio clic. No: la rotella scorre la finestra come sempre. Nell'editor della finestra è spento. |
 | **Frequenza in** (`freqUnit`) | rad/s, Hz | rad/s | L'unità dell'asse delle frequenze, del riquadro e delle tabelle. |
 | **Modulo in** (`magnitude`) | dB, Valore assoluto (asse logaritmico) | dB | dB: asse lineare in decibel. Valore assoluto: il rapporto \|G\| su un asse logaritmico. |
 | **Pannelli** (`panels`) | Modulo e fase, Solo modulo | Modulo e fase | Solo modulo: il pannello della fase sparisce e il modulo prende tutta l'altezza. |
-| **Mostra i margini di stabilità** (`margins`) | sì/no | sì | Segna margine di guadagno e di fase (vedi sotto). |
-| **Fase tra −180° e 180°** (`wrap`) | sì/no | no | No: la fase è continua, senza salti di 360° (può scendere sotto −360°). Sì: la fase è riportata tra −180° e 180° e la linea si interrompe a ogni salto. |
+| **Mostra i margini di stabilità** (`margins`) | booleano | sì | Segna margine di guadagno e di fase (vedi sotto). |
+| **Fase tra −180° e 180°** (`wrap`) | booleano | no | No: la fase è continua, senza salti di 360° (può scendere sotto −360°). Sì: la fase è riportata tra −180° e 180° e la linea si interrompe a ogni salto. |
 | **Etichette delle frequenze** (`logLabels`) | Prefissi (1k, 10k), Potenze (10³) | Prefissi | Come si scrivono i valori sull'asse delle frequenze. |
 | **Collega la x con (un nome comune ai grafici)** (`link`) | testo | vuoto | I grafici della stessa finestra con lo stesso nome condividono zoom, spostamento e cursore. Vuoto: non collegato. |
-| **Cursori A e B (clic sul grafico)** (`cursors`) | sì/no | no | Un clic mette il cursore A, il successivo il B. Vedi «Zoom, grafici collegati e cursori». |
+| **Cursori A e B (clic sul grafico)** (`cursors`) | booleano | no | Un clic mette il cursore A, il successivo il B. Vedi «Zoom, grafici collegati e cursori». |
 
 ## Porte del suo oggetto nello schema
 
@@ -33,8 +33,8 @@ Il **modulo** e la **fase** di uno o più sistemi in funzione della frequenza, i
 | una porta per ogni **sistema** (ingressi aggiunti, fino a 8) | oggetto | La risposta di un sistema; il nome della porta è il nome del sistema nella legenda. |
 | **pulisci** (`clear`) | impulso | Toglie tutti i dati. |
 | **vista intera** (`whole`) | impulso | Toglie lo zoom. Nascosta di serie. |
-| **abilitato** (`enabled`) | sì/no | `false` lo rende più chiaro e lo spegne. |
-| **visibile** (`visible`) | sì/no | `false` lo nasconde. |
+| **abilitato** (`enabled`) | booleano | `false` lo rende più chiaro e lo spegne. |
+| **visibile** (`visible`) | booleano | `false` lo nasconde. |
 | **vista x {min, max} (null: intera)** (`viewX`) | oggetto | Imposta la parte della x mostrata: `{min, max}` con numeri o date ISO; `null`: tutta. Nascosta nel blocco finché non è collegata. |
 
 Le porte aggiunte non hanno impostazioni proprie (niente ⚙): il colore di ogni sistema è quello della tavolozza dei grafici, in ordine di porta.

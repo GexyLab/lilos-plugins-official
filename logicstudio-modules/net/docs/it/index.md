@@ -32,7 +32,7 @@ Le cambia un amministratore, nelle impostazioni del modulo `net`, e valgono subi
 
 | Impostazione | Predefinito | Valori | Cosa fa |
 |---|---|---|---|
-| **Permetti le richieste a questo computer e alla rete locale** | no | sì / no | Se è spuntata, le richieste possono andare a `localhost`, `127.0.0.1`, `192.168.x.x`, `10.x.x.x` e alle altre reti non pubbliche. Gli indirizzi link-local e multicast restano vietati. |
+| **Permetti le richieste a questo computer e alla rete locale** | no | booleano | Se è spuntata, le richieste possono andare a `localhost`, `127.0.0.1`, `192.168.x.x`, `10.x.x.x` e alle altre reti non pubbliche. Gli indirizzi link-local e multicast restano vietati. |
 | **Tempo massimo di una richiesta (secondi)** | 20 | da 1 a 120 | Quanto può durare una richiesta, reindirizzamenti e lettura della risposta compresi. |
 | **Dimensione massima di una risposta (KB)** | 1024 | da 1 a 10240 | Quanto può essere grande una risposta, dopo la decompressione. |
 

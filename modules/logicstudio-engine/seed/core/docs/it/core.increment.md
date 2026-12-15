@@ -78,7 +78,7 @@ Mostra **imposta** e collega a essa un campo numerico: se l'utente scrive 40, il
 ## Vedi anche
 
 - [Decrementa (−−)](core.decrement) per un conteggio che scende
-- [Al cambio (fronte ↑↓)](core.edge) per contare i cambiamenti di un sì/no
+- [Al cambio (fronte ↑↓)](core.edge) per contare i cambiamenti di un booleano
 - [Memoria (set · get)](core.store) per tenere un valore qualsiasi
 - [Somma (+)](core.add) per sommare numeri che arrivano
 - [Range](coll.range) per una lista di numeri in fila

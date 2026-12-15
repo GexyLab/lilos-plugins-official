@@ -89,7 +89,7 @@ Documents go in and out as **Extended JSON (relaxed)**, that is JSON with a few 
 | ObjectId | `{"$oid": "65a1b2c3d4e5f60718293a4b"}` |
 | Date | `{"$date": "2026-11-11T10:05:00Z"}` (it comes out like this: `{"$date": "2026-11-11T10:05:00.000Z"}`) |
 | Binary data | `{"$bytes": "base64"}` (as in the other database modules); inside the document it becomes a MongoDB binary |
-| Numbers, texts, yes/no, `null`, lists, objects | As in JSON |
+| Numbers, texts, Booleans, `null`, lists, objects | As in JSON |
 
 - Very big numbers (`Long`, `Decimal128`) come out as numbers, or as text if a Logic Studio number could not represent them without losing digits.
 - **The filter, the change, the pipeline and the other options** can be an object or a text. If the text is not JSON, the block tries to read it as in the MongoDB shell: keys without quotes (`{stato: 'nuovo'}`), texts in single quotes, `ObjectId("…")`, `ISODate("…")` or `new Date("…")`, trailing commas.
@@ -102,13 +102,13 @@ An administrator changes them, in the settings of the `mongodb` module, and they
 
 | Setting | Default | Values | What it does |
 |---|---|---|---|
-| **Allow the databases on this computer and on the local network** | no | yes / no | If ticked, connections can go to `localhost`, `192.168.x.x`, `10.x.x.x` and the other non-public networks. Link-local and multicast addresses and lilOS's databases stay forbidden. |
+| **Allow the databases on this computer and on the local network** | no | Boolean | If ticked, connections can go to `localhost`, `192.168.x.x`, `10.x.x.x` and the other non-public networks. Link-local and multicast addresses and lilOS's databases stay forbidden. |
 | **Time limit of an operation (seconds)** | 30 | 1 to 600 | How long a connection or an operation can last. When it runs out the operation stops with an error (on the server too, with `maxTimeMS`). |
 | **Documents in a result, at most** | 10000 | 1 to 1000000 | The highest number of documents a read or an aggregation gives. If there are more, **truncated** is true and the others do not come out. |
 | **Size of a result, at most (KB)** | 4096 | 16 to 65536 | How big a result can be (measured as JSON). If it is bigger, an error. |
 | **Connections open per user, at most** | 10 | 1 to 100 | The connections open together from all the programs of a user. |
 | **Operations per minute per user, at most** | 600 | 1 to 100000 | The operations (connections, reads, writes, counts, aggregations, opening a watch…) a user can do in a minute. |
-| **Allow the MongoDB databases** | yes | yes / no | If unticked, the connection gives "L'amministratore non permette i database MongoDB" (the administrator does not allow the MongoDB databases). |
+| **Allow the MongoDB databases** | yes | Boolean | If unticked, the connection gives "L'amministratore non permette i database MongoDB" (the administrator does not allow the MongoDB databases). |
 
 ### Quotas and limits
 

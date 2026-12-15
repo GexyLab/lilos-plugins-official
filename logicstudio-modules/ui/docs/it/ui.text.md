@@ -10,7 +10,7 @@ Un campo in cui l'utente scrive una riga di testo. Manda il testo quando l'utent
 |---|---|---|---|
 | **Etichetta** | testo (traducibile) | vuoto | Scritta sopra il campo. |
 | **Suggerimento** | testo (traducibile) | vuoto | Testo grigio dentro il campo vuoto, che sparisce appena l'utente scrive (per esempio «nome e cognome»). |
-| **Nascondi quello che si scrive** | sì/no | no | Mostra pallini al posto delle lettere, per le password. |
+| **Nascondi quello che si scrive** | booleano | no | Mostra pallini al posto delle lettere, per le password. |
 
 Il campo si apre sempre vuoto: non c'è una proprietà per un testo iniziale (usa l'ingresso **testo** con un valore iniziale).
 
@@ -21,8 +21,8 @@ Il campo si apre sempre vuoto: non c'è una proprietà per un testo iniziale (us
 | Porta | Tipo | Descrizione |
 |---|---|---|
 | **testo** (`value`) | testo | Sostituisce il testo nel campo, senza che il campo mandi niente. |
-| **abilitato** (`enabled`) | sì/no | `false` lo rende più chiaro e non si può più scrivere. Vedi [Componenti UI standard](ui). |
-| **visibile** (`visible`) | sì/no | `false` lo nasconde. |
+| **abilitato** (`enabled`) | booleano | `false` lo rende più chiaro e non si può più scrivere. Vedi [Componenti UI standard](ui). |
+| **visibile** (`visible`) | booleano | `false` lo nasconde. |
 
 ### Uscite
 

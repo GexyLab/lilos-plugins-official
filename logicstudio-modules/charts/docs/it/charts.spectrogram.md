@@ -21,20 +21,20 @@ Il grafico **non calcola** lo spettro: lo riceve già calcolato, per esempio dal
 |---|---|---|---|
 | **Titolo** | testo (traducibile) | vuoto | Scritto sopra il grafico; dà anche il nome ai file PNG e CSV. |
 | **Altezza (px)** | da 20 a 2000 | 320 | L'altezza del disegno. Con la forma d'onda, questa prende circa il 28% dell'altezza. |
-| **Pulsanti vista tabella, PNG e CSV** | sì/no | sì | I tre pulsanti in alto a destra. |
+| **Pulsanti vista tabella, PNG e CSV** | booleano | sì | I tre pulsanti in alto a destra. |
 | **Scala delle frequenze** | Lineare, Logaritmica, Mel (come sentiamo) | Lineare | Come sono distribuite le frequenze sull'asse verticale. |
 | **Intervallo mostrato (dB sotto il massimo)** | da 10 a 300 | 80 | Quanti dB sotto il massimo hanno un colore; sotto, il colore più scuro. |
 | **Massimo (dB, vuoto: automatico)** | numero | vuoto | Il valore dei dB che prende il colore più chiaro. Vuoto: il valore più alto dei dati. |
 | **Colori** | Magma, Viridis, Cividis, Turbo, Freddo–caldo, Caldo, Grigio | Magma | La mappa dei colori. |
-| **Barra dei colori** | sì/no | sì | La barra a destra con i dB. |
-| **Forma d'onda sopra (quando il segnale è collegato)** | sì/no | sì | Disegna il segnale sopra lo spettrogramma, se è arrivato. |
+| **Barra dei colori** | booleano | sì | La barra a destra con i dB. |
+| **Forma d'onda sopra (quando il segnale è collegato)** | booleano | sì | Disegna il segnale sopra lo spettrogramma, se è arrivato. |
 | **Frequenza più bassa (Hz, vuoto: tutte)** | numero da 0 | vuoto | Taglia le frequenze sotto questo valore. |
 | **Frequenza più alta (Hz, vuoto: tutte)** | numero | vuoto | Taglia le frequenze sopra questo valore. |
-| **Tempo reale: le colonne nuove a destra, a scorrimento** | sì/no | no | Vedi «Tempo reale». |
+| **Tempo reale: le colonne nuove a destra, a scorrimento** | booleano | no | Vedi «Tempo reale». |
 | **Tempo mostrato in tempo reale (s)** | da 0,1 a 3600 | 10 | Quanti secondi si vedono. Attivo solo con il tempo reale. |
-| **Zoom con il mouse** | sì/no | sì | Rotella, trascinamento e doppio clic (vedi sotto). |
+| **Zoom con il mouse** | booleano | sì | Rotella, trascinamento e doppio clic (vedi sotto). |
 | **Collega la x con (un nome comune ai grafici)** | testo | vuoto | I grafici della stessa finestra con lo stesso nome condividono zoom, spostamento e cursore. Vuoto: non collegato. |
-| **Cursori A e B (clic sul grafico)** | sì/no | no | Un clic mette il cursore A, il successivo il B. Vedi «Zoom, grafici collegati e cursori». |
+| **Cursori A e B (clic sul grafico)** | booleano | no | Un clic mette il cursore A, il successivo il B. Vedi «Zoom, grafici collegati e cursori». |
 
 Lo Spettrogramma non ha **Legenda**, **Unità**, **Decimali** né **Punti tenuti**.
 
@@ -48,8 +48,8 @@ Lo Spettrogramma non ha **Legenda**, **Unità**, **Decimali** né **Punti tenuti
 | **segnale (la forma d'onda sopra)** (`signal`) | qualsiasi | Il segnale da disegnare sopra: `{ fs, t0, samples }` o una lista di numeri. |
 | **pulisci** (`clear`) | impulso | Toglie lo spettrogramma e il segnale. |
 | **vista intera** (`whole`) | impulso | Toglie lo zoom. Nascosta di serie: si mostra con l'occhio nelle Proprietà. |
-| **abilitato** (`enabled`) | sì/no | `false` lo rende più chiaro e lo spegne. |
-| **visibile** (`visible`) | sì/no | `false` lo nasconde. |
+| **abilitato** (`enabled`) | booleano | `false` lo rende più chiaro e lo spegne. |
+| **visibile** (`visible`) | booleano | `false` lo nasconde. |
 | **vista x {min, max} (null: intera)** (`viewX`) | oggetto | Imposta la parte della x mostrata: `{min, max}` con numeri o date ISO; `null`: tutta. Nascosta nel blocco finché non è collegata. |
 
 ### Uscite

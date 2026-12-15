@@ -2,7 +2,7 @@
 
 `core.consoleRead` · Console · [Blocchi di base](core) · versione 1
 
-Fa una domanda in una console del progetto, aspetta la risposta di chi usa il programma e la manda, già convertita nel tipo che scegli: testo, numero, sì/no o un tasto.
+Fa una domanda in una console del progetto, aspetta la risposta di chi usa il programma e la manda, già convertita nel tipo che scegli: testo, numero, booleano o un tasto.
 
 ## Ingressi
 
@@ -15,7 +15,7 @@ Fa una domanda in una console del progetto, aspetta la risposta di chi usa il pr
 
 | Porta | Tipo | Descrizione |
 |---|---|---|
-| **valore** (`value`) | qualsiasi | La risposta valida, nel **Tipo di dato** scelto: testo, numero o sì/no (un tasto è un testo di un carattere). |
+| **valore** (`value`) | qualsiasi | La risposta valida, nel **Tipo di dato** scelto: testo, numero o booleano (un tasto è un testo di un carattere). |
 | **annullato** (`cancelled`) | impulso | Un impulso quando la domanda finisce senza una risposta valida: **Esc**, tempo scaduto, risposta non valida senza **Richiedi**, console nascoste senza valore predefinito. |
 | **Exception** (`error`) | oggetto | Quando il blocco aspetta più del tempo massimo di un blocco (vedi **Attenzione** sotto). |
 
@@ -25,11 +25,11 @@ Fa una domanda in una console del progetto, aspetta la risposta di chi usa il pr
 |---|---|---|---|
 | **Console** (`console`) | le console del progetto (la principale ha la stella ★) | la principale | Dove fare la domanda. |
 | **Domanda** (`question`) | un testo | vuoto | Il testo della domanda, quando l'ingresso **domanda** non ha un valore. |
-| **Tipo di dato** (`kind`) | testo, numero, sì/no, un tasto | testo | Che risposta serve, e in che tipo esce su **valore**. |
+| **Tipo di dato** (`kind`) | testo, numero, booleano, un tasto | testo | Che risposta serve, e in che tipo esce su **valore**. |
 | **Valore predefinito** (`fallback`) | un testo | vuoto | La risposta da usare quando **nessuno può rispondere** (console nascoste); nella console si vede in grigio nel campo della risposta. Vedi sotto. |
 | **Tempo massimo (secondi, 0 = nessuno)** (`timeout`) | da 0 a 86400 | 0 | Dopo quanti secondi la domanda si annulla da sola. 0 vuol dire mai. |
-| **Richiedi se il dato non va bene** (`retry`) | sì / no | sì | Con una risposta non valida: se è spuntata la domanda si ripete; se è tolta la domanda finisce con **annullato**. |
-| **Nascondi quello che si scrive** (`secret`) | sì / no | no | Per le password: mentre scrivi si vedono dei pallini e nella console resta una riga di pallini. |
+| **Richiedi se il dato non va bene** (`retry`) | booleano | sì | Con una risposta non valida: se è spuntata la domanda si ripete; se è tolta la domanda finisce con **annullato**. |
+| **Nascondi quello che si scrive** (`secret`) | booleano | no | Per le password: mentre scrivi si vedono dei pallini e nella console resta una riga di pallini. |
 
 ## Come funziona
 
@@ -52,7 +52,7 @@ Quando premi **Invio**, nella console resta una riga con quello che hai scritto 
 |---|---|---|---|
 | **testo** | tutto, anche niente | il testo **così com'è**, spazi compresi (al massimo 4000 caratteri) | — (è sempre valida) |
 | **numero** | cifre con un segno `+` o `-` davanti se vuoi, la virgola **o** il punto per i decimali, l'esponente: `12`, `-3`, `2,5`, `2.5`, `,5`, `12,`, `1e3`, `1,5E-2`. Spazi ai lati ammessi | il numero | Serve un numero. Riprova. |
-| **sì/no** | per sì: `sì`, `si`, `s`, `yes`, `y`, `true`, `1`, `vero`, `on`; per no: `no`, `n`, `false`, `0`, `falso`, `off`. Maiuscole e spazi ai lati non contano | sì o no | Serve sì o no. Riprova. |
+| **booleano** | per sì: `sì`, `si`, `s`, `yes`, `y`, `true`, `1`, `vero`, `on`; per no: `no`, `n`, `false`, `0`, `falso`, `off`. Maiuscole e spazi ai lati non contano | sì o no | Serve sì o no. Riprova. |
 | **un tasto** | un tasto qualsiasi che scrive un carattere | il carattere (un testo) | Serve un tasto. Riprova. |
 
 Note sui tipi:
@@ -144,7 +144,7 @@ Se nessuno risponde per più di 30 secondi scatta l'errore descritto in **Attenz
 
 Su Confronto (== ≠ < >) **b** ha il valore iniziale `s` e **lo avvia** tolto.
 
-Premendo `s` il file viene scritto; premendo `n` (o qualsiasi altro tasto) no. Dopo 20 secondi senza risposta esce **annullato**. Attenzione: `S` maiuscola è un altro carattere; per accettarle tutte e due usa il tipo **sì/no**, che accetta `s`, `S`, `sì`, `yes`…
+Premendo `s` il file viene scritto; premendo `n` (o qualsiasi altro tasto) no. Dopo 20 secondi senza risposta esce **annullato**. Attenzione: `S` maiuscola è un altro carattere; per accettarle tutte e due usa il tipo **booleano**, che accetta `s`, `S`, `sì`, `yes`…
 
 ### 3. Una password
 

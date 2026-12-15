@@ -1,6 +1,6 @@
 {
   "name": "elasticsearch",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "label": {
     "en": "Elasticsearch blocks",
     "it": "Blocchi Elasticsearch"

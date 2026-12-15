@@ -16,7 +16,7 @@ None. A text has no ports, not even the **Exception**, and does not link to anyt
 | **Size (px)** (`size`) | 8 to 96 | 14 | The size of the letters. |
 | **Colour** (`color`) | a colour, or empty | empty | Empty: the text colour of the theme (light or dark). |
 | **Background** (`background`) | a colour, or empty | empty | A coloured box behind the text; empty: none. |
-| **Bold**, **Italic**, **Underlined** | yes/no | no | The style of the letters. |
+| **Bold**, **Italic**, **Underlined** | Boolean | no | The style of the letters. |
 | **Alignment** (`align`) | left, centre, right | left | Where the shorter lines go, inside the width of the text. |
 | **Width (px)** (`w`) | 0 to 4000 | 0 | 0: the text is as wide as its longest line. A number: longer lines wrap at that width. |
 

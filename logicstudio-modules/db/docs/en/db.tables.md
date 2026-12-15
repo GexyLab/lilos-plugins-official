@@ -39,7 +39,7 @@ When a value arrives on **run**:
 - **without a table** the block sends on **tables** the list of tables and views (at most the module's maximum rows, 10000 by default);
 - **with a table** it sends on **columns** its columns, in the order they have in the table.
 
-The columns have: `name`, `type` (the type, as the database writes it: `integer`, `varchar(80)`, `NUMBER(10,2)`...), `nullable` (yes/no: accepts `NULL`), `default` (the default value, or `null`) and `key` (yes/no: part of the primary key).
+The columns have: `name`, `type` (the type, as the database writes it: `integer`, `varchar(80)`, `NUMBER(10,2)`...), `nullable` (Boolean: accepts `NULL`), `default` (the default value, or `null`) and `key` (Boolean: part of the primary key).
 
 ### What each database lists
 

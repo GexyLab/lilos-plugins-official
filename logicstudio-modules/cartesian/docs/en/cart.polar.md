@@ -10,8 +10,8 @@
 |---|---|---|---|
 | **Title** (`label`) | text (translatable) | empty | Written above the chart; it also names the PNG and CSV files. |
 | **Height (px)** (`height`) | 60 to 2000 | 320 | The height of the drawing. |
-| **Legend** (`legend`) | yes/no | yes | Shows the legend. |
-| **Table view, PNG and CSV buttons** (`tools`) | yes/no | yes | The three buttons at the top right. They do not show in the window editor. |
+| **Legend** (`legend`) | Boolean | yes | Shows the legend. |
+| **Table view, PNG and CSV buttons** (`tools`) | Boolean | yes | The three buttons at the top right. They do not show in the window editor. |
 | **Angles of the data in** (`angleUnit`) | Degrees, Radians | Degrees | The unit of the angles in the data (on the chart they are always degrees). |
 | **Where 0° is** (`zero`) | From the data (else on the right), On the right (mathematics), At the top (antennas, compass) | From the data | **From the data**: if the data say so (as the pattern of an array does: at the top) it follows them, otherwise 0° is on the right. |
 | **Angles grow** (`direction`) | From the data (else anticlockwise), Anticlockwise, Clockwise | From the data | As above: the data may say "clockwise"; otherwise anticlockwise. |
@@ -21,11 +21,11 @@
 | **dB at the centre** (`floor`) | a number less than or equal to 0 | −40 | The dB value of the centre of the chart. Active only with the Decibels or From the data scale. |
 | **Value at the centre (empty: 0)** (`rMin`) | number | empty | With the linear scale: the value of the centre. Active only with the Linear or From the data scale. |
 | **Value at the edge (empty: the largest)** (`rMax`) | number | empty | The value of the outer circle (in dB: the maximum rounded up to 10 dB, when empty). |
-| **The largest value becomes 0 dB (or 1)** (`normalize`) | yes/no | no | Divides each series by its maximum: 0 dB at the top (or 1 in linear). |
-| **Filled** (`fill`) | yes/no | no | Fills, faint, the figure of each series. |
+| **The largest value becomes 0 dB (or 1)** (`normalize`) | Boolean | no | Divides each series by its maximum: 0 dB at the top (or 1 in linear). |
+| **Filled** (`fill`) | Boolean | no | Fills, faint, the figure of each series. |
 | **Points** (`markers`) | When there are few, Always, Never | When there are few | A dot on each value; "when there are few": up to 40 per series. |
-| **Show the −3 dB width of the main lobe** (`beamwidth`) | yes/no | no | Two dashed rays and the number in degrees on the right (for the first series). |
-| **Show the highest side lobe** (`sidelobe`) | yes/no | no | A dot on the highest side lobe, with its level against the main one and its angle (for the first series). |
+| **Show the −3 dB width of the main lobe** (`beamwidth`) | Boolean | no | Two dashed rays and the number in degrees on the right (for the first series). |
+| **Show the highest side lobe** (`sidelobe`) | Boolean | no | A dot on the highest side lobe, with its level against the main one and its angle (for the first series). |
 | **Unit of the values** (`unit`) | text | empty | After the values in the box (in dB there is "dB"). |
 | **Decimals** (`decimals`) | 0 to 10 | empty | Digits after the point in the box. |
 
@@ -39,7 +39,7 @@
 | one port for each **series** (added inputs, up to 8) | any | A series; the port's name is the name in the legend. The empty text removes it. |
 | **clear** (`clear`) | pulse | Removes all the data. |
 | **whole view** (`whole`) | pulse | Hidden by default. |
-| **enabled** (`enabled`), **visible** (`visible`) | yes/no | `false` turns it off or hides it. |
+| **enabled** (`enabled`), **visible** (`visible`) | Boolean | `false` turns it off or hides it. |
 
 ### Outputs
 

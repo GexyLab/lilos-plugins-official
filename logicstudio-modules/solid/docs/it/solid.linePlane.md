@@ -18,7 +18,7 @@ Dove una retta incontra un piano: il punto di intersezione, il parametro t e se 
 |---|---|---|
 | **punto** (`point`) | lista | Il punto di intersezione. **Non esce** se la retta è parallela al piano. |
 | **t (punto + t·direzione)** (`t`) | numero | Il parametro: l'intersezione è punto + t·direzione. Nascosta di serie: si mostra con l'occhio nelle Proprietà. |
-| **parallela** (`parallel`) | sì/no | `true` se la retta è parallela al piano (o ci sta dentro), altrimenti `false`. |
+| **parallela** (`parallel`) | booleano | `true` se la retta è parallela al piano (o ci sta dentro), altrimenti `false`. |
 | **Exception** (`error`) | oggetto | L'errore, se c'è (vedi **Errori**). Nascosta di serie: si mostra con l'occhio nelle Proprietà. |
 
 ## Come funziona

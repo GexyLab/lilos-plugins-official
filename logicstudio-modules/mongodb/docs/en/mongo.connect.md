@@ -17,7 +17,7 @@ Opens a connection to a **MongoDB** server and sends the reference, which must b
 | Port | Type | Description |
 |---|---|---|
 | **connection** (`connection`) | object | The reference to the open connection. It is good for this program only. |
-| **connected** (`connected`) | yes/no | `true` when the connection is open, `false` when it is closed with **close**. |
+| **connected** (`connected`) | Boolean | `true` when the connection is open, `false` when it is closed with **close**. |
 | **server** (`info`) | object | Hidden. How the server is made: `{ "server": "db.esempio.it:27017/vendite", "database": "vendite", "version": "7.0.5", "replicaSet": "rs0", "primary": true, "changeStreams": true }`. `replicaSet` is `null` for a single server; `changeStreams` tells whether [MongoDB · Watch changes (watch)](mongo.watch) can work. |
 | **Exception** (`error`) | object | When the connection fails: invalid or forbidden address, a server that is not there, access denied, time out… |
 
@@ -39,7 +39,7 @@ This block has no added ports.
 | **Password** (`password`) | password field | empty | The user's password. What you write is not shown and is encrypted by the engine (see below). |
 | **Users database (authSource, empty = admin)** (`authSource`) | text | empty | The database where the user is. Empty: the one in the address (URI), else `admin`. |
 | **Encryption (TLS)** (`tls`) | On, certificate checked; On, certificate not checked; Off | On, certificate checked | Whether and how to encrypt the connection. See below. |
-| **Connect at start** (`atStart`) | yes / no | yes | If ticked, the block connects as soon as the program starts. If not, only with **connect**. |
+| **Connect at start** (`atStart`) | Boolean | yes | If ticked, the block connects as soon as the program starts. If not, only with **connect**. |
 
 ## How it works
 

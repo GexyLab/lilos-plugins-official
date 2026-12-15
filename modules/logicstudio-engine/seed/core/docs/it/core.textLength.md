@@ -21,7 +21,7 @@ Conta quanto è lungo un testo.
 
 A ogni valore che arriva, il blocco manda su **risultato** la lunghezza del testo: `ciao` → 4; testo vuoto → 0.
 
-Il valore che arriva viene prima scritto come testo: un numero con il punto (2,5 → `2.5`), sì/no come `true`/`false`, `null` come testo vuoto, oggetti e liste come JSON (la lista `[1,2,3]` diventa il testo `[1,2,3]`). Quindi il numero 2,5 (testo `2.5`) è lungo 3, e la lista `[1,2,3]` (testo `[1,2,3]`) è lunga **7**, non 3: per il numero di elementi di una lista usa [Length](coll.length).
+Il valore che arriva viene prima scritto come testo: un numero con il punto (2,5 → `2.5`), i booleani come `true`/`false`, `null` come testo vuoto, oggetti e liste come JSON (la lista `[1,2,3]` diventa il testo `[1,2,3]`). Quindi il numero 2,5 (testo `2.5`) è lungo 3, e la lista `[1,2,3]` (testo `[1,2,3]`) è lunga **7**, non 3: per il numero di elementi di una lista usa [Length](coll.length).
 
 - Conta le unità del testo come le conta il computer: le lettere normali, accentate comprese, valgono 1, ma molte emoji valgono **2** (`😀` → 2).
 - Gli spazi contano: per non contare quelli ai lati metti prima [Togli spazi ai lati (trim)](core.trim).

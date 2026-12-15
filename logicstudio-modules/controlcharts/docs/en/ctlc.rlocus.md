@@ -10,10 +10,10 @@ The **root locus**: where the **closed-loop poles** go as the gain k grows from 
 |---|---|---|---|
 | **Title** (`label`) | text (translatable) | empty | Written above the chart; it also names the PNG and CSV files. |
 | **Height (px)** (`height`) | 60 to 2000 | 300 | The height of the drawing. |
-| **Legend** (`legend`) | yes/no | yes | Shows the legend. |
-| **Table view, PNG and CSV buttons** (`tools`) | yes/no | yes | The three buttons at the top right. They are not shown in the window editor. |
-| **Grid** (`grid`) | yes/no | yes | The light lines of the plain grid. |
-| **Zoom with the mouse** (`zoom`) | yes/no | yes | Wheel, drag and double click. It is off in the window editor. |
+| **Legend** (`legend`) | Boolean | yes | Shows the legend. |
+| **Table view, PNG and CSV buttons** (`tools`) | Boolean | yes | The three buttons at the top right. They are not shown in the window editor. |
+| **Grid** (`grid`) | Boolean | yes | The light lines of the plain grid. |
+| **Zoom with the mouse** (`zoom`) | Boolean | yes | Wheel, drag and double click. It is off in the window editor. |
 | **Grid of damping and frequency** (`pzGrid`) | Automatic (s or z), s plane (sgrid), z plane (zgrid), None | Automatic | Automatic: z if the locus is discrete, otherwise s. |
 | **Damping lines (ζ)** (`zetas`) | numbers separated by spaces, commas or semicolons | `0.1 0.2 0.3 0.4 0.5 0.6 0.7 0.8 0.9` | The values of ζ to draw (between 0 and 1). |
 
@@ -27,7 +27,7 @@ The **root locus**: where the **closed-loop poles** go as the gain k grows from 
 | **gain k (its poles are marked)** (`k`) | number | Marks with a square, on each branch, the pole for that k (k from 0 up; between two computed points it interpolates). If it is not a valid number or is negative, the squares go away. |
 | **clear** (`clear`) | pulse | Removes the locus. |
 | **whole view** (`whole`) | pulse | Takes the zoom away. Hidden by default. |
-| **enabled** (`enabled`), **visible** (`visible`) | yes/no | `false` turns it off or hides it. |
+| **enabled** (`enabled`), **visible** (`visible`) | Boolean | `false` turns it off or hides it. |
 
 ### Outputs
 

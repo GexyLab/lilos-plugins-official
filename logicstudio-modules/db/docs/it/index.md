@@ -111,14 +111,14 @@ Le cambia un amministratore, nelle impostazioni del modulo `db`, e valgono dall'
 
 | Impostazione | Predefinito | Valori | Cosa fa |
 |---|---|---|---|
-| **Permetti i database su questo computer e sulla rete locale** | no | sì / no | Se è spuntata, le connessioni possono andare a `localhost`, `192.168.x.x`, `10.x.x.x` e alle altre reti non pubbliche. Gli indirizzi link-local e multicast e i database di lilOS restano vietati. |
+| **Permetti i database su questo computer e sulla rete locale** | no | booleano | Se è spuntata, le connessioni possono andare a `localhost`, `192.168.x.x`, `10.x.x.x` e alle altre reti non pubbliche. Gli indirizzi link-local e multicast e i database di lilOS restano vietati. |
 | **Tempo massimo di un'operazione (secondi)** | 30 | da 1 a 600 | Quanto può durare una connessione o una query. Allo scadere l'operazione si ferma con un errore. |
 | **Righe massime di un risultato** | 10000 | da 1 a 1000000 | Il numero di righe più alto che una query, una lettura o un cursore danno. Se ce ne sono di più, **troncato** (o **altre righe**) è vero e le altre non escono. |
 | **Dimensione massima di un risultato (KB)** | 4096 | da 16 a 65536 | Quanto può essere grande un risultato (misurato come JSON). Se è più grande, errore. |
 | **Connessioni aperte per utente, al massimo** | 10 | da 1 a 100 | Le connessioni aperte insieme da tutti i programmi di un utente. |
 | **Operazioni al minuto per utente, al massimo** | 600 | da 1 a 100000 | Le operazioni (query, letture, scritture, passi di un cursore, apertura di connessioni…) che un utente può fare in un minuto. |
 | **Dimensione massima di un file SQLite (MB)** | 1024 | da 1 a 1024 | Quanto può essere grande il file di un database SQLite. |
-| **Permetti PostgreSQL**, **MySQL e MariaDB**, **SQL Server**, **SQLite**, **Oracle**, **ClickHouse** | sì | sì / no | Quali database si possono usare. Un tipo disattivato dà errore alla connessione. |
+| **Permetti PostgreSQL**, **MySQL e MariaDB**, **SQL Server**, **SQLite**, **Oracle**, **ClickHouse** | sì | booleano | Quali database si possono usare. Un tipo disattivato dà errore alla connessione. |
 
 ### Quote e limiti
 

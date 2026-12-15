@@ -45,7 +45,7 @@ Come vengono scritti i valori:
 |---|---|
 | un testo | così com'è |
 | un numero | con il punto e tutti i decimali: 36,5 → `36.5`; 0,1 + 0,2 → `0.30000000000000004` |
-| sì / no | `true` / `false` |
+| booleano | `true` / `false` |
 | `null` | testo vuoto |
 | un oggetto o una lista | JSON compatto: `{"a":[1]}`, `[1,2]` |
 

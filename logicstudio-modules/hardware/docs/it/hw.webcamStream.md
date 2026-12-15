@@ -8,14 +8,14 @@ Manda le immagini di una webcam del computer dove gira lilOS, poche al secondo, 
 
 | Porta | Tipo | Descrizione |
 |---|---|---|
-| **acceso** (`on`) | sì/no | `true` accende la webcam, `false` la spegne. |
+| **acceso** (`on`) | booleano | `true` accende la webcam, `false` la spegne. |
 
 ## Uscite
 
 | Porta | Tipo | Descrizione |
 |---|---|---|
 | **immagine (data URL)** (`image`) | testo | Ogni fotogramma come `data:image/jpeg;base64,…`. |
-| **in corso** (`running`) | sì/no | `true` quando la webcam si accende, `false` quando si spegne (anche da sola). |
+| **in corso** (`running`) | booleano | `true` quando la webcam si accende, `false` quando si spegne (anche da sola). |
 | **Exception** (`error`) | oggetto | La webcam non c'è, è usata da un altro programma, si è fermata… |
 
 ## Impostazioni
@@ -27,7 +27,7 @@ Manda le immagini di una webcam del computer dove gira lilOS, poche al secondo, 
 | **Larghezza massima (px)** (`width`) | da 16 a 1280 | 320 | |
 | **Altezza massima (px)** (`height`) | da 16 a 720 | 240 | |
 | **Qualità JPEG (1-100)** (`quality`) | da 1 a 100 | 70 | |
-| **Parte da solo** (`atStart`) | sì/no | no | Accende la webcam quando parte il programma (o il suo gruppo). |
+| **Parte da solo** (`atStart`) | booleano | no | Accende la webcam quando parte il programma (o il suo gruppo). |
 
 ## Come funziona
 

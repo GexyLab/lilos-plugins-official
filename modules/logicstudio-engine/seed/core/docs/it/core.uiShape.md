@@ -33,8 +33,8 @@ I colori si scrivono `#rrggbb`, `#rrggbbaa`, `rgb()`, `hsl()` o con un nome; que
 | **riempimento** (`fill`) | testo | Un colore nuovo per l'interno (non per la linea). |
 | **colore della linea** (`stroke`) | testo | Un colore nuovo per la linea e le punte delle frecce. |
 | **testo** (`text`) | testo | Il testo al centro; un testo vuoto lo toglie. |
-| **abilitato** (`enabled`) | sì/no | `false` la rende più chiara. |
-| **visibile** (`visible`) | sì/no | `false` la nasconde. |
+| **abilitato** (`enabled`) | booleano | `false` la rende più chiara. |
+| **visibile** (`visible`) | booleano | `false` la nasconde. |
 
 ### Uscite
 

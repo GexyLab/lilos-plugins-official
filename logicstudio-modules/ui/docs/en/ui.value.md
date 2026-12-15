@@ -20,8 +20,8 @@ Shows a value that arrives from a schema: a number formatted for the user's lang
 | Port | Type | Description |
 |---|---|---|
 | **value** (`value`) | any | The value to show. |
-| **enabled** (`enabled`) | yes/no | `false` makes it lighter. See [Standard UI components](ui). |
-| **visible** (`visible`) | yes/no | `false` hides it. |
+| **enabled** (`enabled`) | Boolean | `false` makes it lighter. See [Standard UI components](ui). |
+| **visible** (`visible`) | Boolean | `false` hides it. |
 
 ### Outputs
 

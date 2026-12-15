@@ -40,10 +40,10 @@ Without added outputs, the block does nothing.
 ```
 [On start (main)] pulse ──▶ start [Sequence (then)] 1 ──▶ send [Constant · Variable (number): 0]       value ──▶ value [Gauge: level]
                                       2 ──▶ send [Constant · Variable (text): "Ready"] value ──▶ text [Label: status]
-                                      3 ──▶ send [Constant · Variable (yes/no): true]    value ──▶ enabled [Button: Start]
+                                      3 ──▶ send [Constant · Variable (Boolean): true]    value ──▶ enabled [Button: Start]
 ```
 
-At start the three Constant · Variable blocks (a number, a text and a yes/no) that have **send** linked to the Sequence (in the Properties show **send** with the eye) go off in this order: first the [Gauge](ui.gauge) goes back to 0, then the [Label](ui.label) shows `Ready`, then the [Button](ui.button) can be pressed.
+At start the three Constant · Variable blocks (a number, a text and a Boolean) that have **send** linked to the Sequence (in the Properties show **send** with the eye) go off in this order: first the [Gauge](ui.gauge) goes back to 0, then the [Label](ui.label) shows `Ready`, then the [Button](ui.button) can be pressed.
 
 ### 2. Clear the console and then write
 

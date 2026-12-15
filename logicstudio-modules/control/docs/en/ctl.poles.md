@@ -19,7 +19,7 @@ Finds the **poles** and **zeros** of a system, the **static gain**, and says whe
 | **zeros** (`zeros`) | list | The zeros, in the same format. Hidden by default. |
 | **damping of the poles** (`damping`) | list | For each pole `{ re, im, zeta, wn }`: the damping `ζ` and the natural frequency `ωn` (rad/s). Hidden by default. |
 | **DC gain** (`dcGain`) | number | The value of `H` at frequency 0 (`s = 0`, or `z = 1` for a discrete system). Hidden by default. |
-| **stable** (`stable`) | yes/no | `true` if all the poles are stable. |
+| **stable** (`stable`) | Boolean | `true` if all the poles are stable. |
 
 ## Settings
 

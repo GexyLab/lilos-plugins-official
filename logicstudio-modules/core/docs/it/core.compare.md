@@ -2,7 +2,7 @@
 
 `core.compare` · Logica · [Blocchi di base](core) · versione 1
 
-Confronta due valori (uguale, diverso, maggiore, minore…) e dice se il confronto è vero: con un sì/no e con un impulso su **se vero** o su **se falso**.
+Confronta due valori (uguale, diverso, maggiore, minore…) e dice se il confronto è vero: con un booleano e con un impulso su **se vero** o su **se falso**.
 
 ## Ingressi
 
@@ -15,7 +15,7 @@ Confronta due valori (uguale, diverso, maggiore, minore…) e dice se il confron
 
 | Porta | Tipo | Descrizione |
 |---|---|---|
-| **risultato** (`result`) | sì/no | **sì** se il confronto è vero, **no** se è falso. |
+| **risultato** (`result`) | booleano | **sì** se il confronto è vero, **no** se è falso. |
 | **se vero** (`true`) | impulso | Un impulso quando il confronto è vero. |
 | **se falso** (`false`) | impulso | Un impulso quando il confronto è falso. |
 | **Exception** (`error`) | oggetto | In pratica questo blocco non manda mai niente qui. |
@@ -50,7 +50,7 @@ Confrontare come testi vuol dire **lettera per lettera**, come nel dizionario ma
 - Le maiuscole contano e vengono prima delle minuscole: `"Z"` < `"a"`; `"Roma"` ≠ `"roma"`.
 - Le lettere accentate vengono dopo tutte le lettere senza accento: `"è"` > `"z"`.
 - Gli spazi contano: `"ciao "` ≠ `"ciao"`.
-- `null` vale il testo vuoto `""`; sì/no valgono `"true"`/`"false"`; oggetti e liste vengono scritti in JSON (quindi due oggetti sono uguali se hanno gli stessi campi **nello stesso ordine**).
+- `null` vale il testo vuoto `""`; i booleani valgono `"true"`/`"false"`; oggetti e liste vengono scritti in JSON (quindi due oggetti sono uguali se hanno gli stessi campi **nello stesso ordine**).
 
 ### Casi limite
 

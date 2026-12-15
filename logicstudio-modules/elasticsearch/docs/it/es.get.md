@@ -18,7 +18,7 @@ Legge il **documento** con un id da un indice. Se il documento non c'è non è u
 | Porta | Tipo | Descrizione |
 |---|---|---|
 | **documento** (`document`) | oggetto | Il documento (il suo `_source`, cioè i campi che hai scritto), o `null` se non c'è. L'id non è dentro il documento. |
-| **trovato** (`found`) | sì/no | `true` se il documento c'è. |
+| **trovato** (`found`) | booleano | `true` se il documento c'è. |
 | **Exception** (`error`) | oggetto | Quando la lettura non riesce: connessione mancante, indice non valido, id mancante, indice che non c'è… |
 
 ## Impostazioni

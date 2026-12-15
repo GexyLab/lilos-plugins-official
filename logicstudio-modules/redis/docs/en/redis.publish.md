@@ -31,13 +31,13 @@ This block has no added ports.
 | Setting | Values | Default | What it does |
 |---|---|---|---|
 | **Channel** (`channel`) | text | empty | The channel, when the **channel** input has no value. At most 10000 characters. |
-| **JSON (write with JSON.stringify, read with JSON.parse)** (`json`) | yes / no | no | See "The values" below and on the [Redis blocks](redis) page. |
+| **JSON (write with JSON.stringify, read with JSON.parse)** (`json`) | Boolean | no | See "The values" below and on the [Redis blocks](redis) page. |
 
 ## How it works
 
 When a value arrives on **run**, the block does `PUBLISH channel message`.
 
-- **The values you write**: without the **JSON** option a text stays a text, numbers and yes/no become text (`5`, `true`), `null` the empty text, an object or a list are written as JSON text. With **JSON** ticked, any value (a text too) is written with `JSON.stringify`.
+- **The values you write**: without the **JSON** option a text stays a text, numbers and Booleans become text (`5`, `true`), `null` the empty text, an object or a list are written as JSON text. With **JSON** ticked, any value (a text too) is written with `JSON.stringify`.
 - The message is not saved anywhere: if there are no subscribers, **received by** is 0 and the message is lost. For messages that must wait use a list ([Redis · List: add (LPUSH · RPUSH)](redis.push)).
 - Whoever listens with [Redis · Subscribe (SUBSCRIBE · PSUBSCRIBE)](redis.subscribe) with **JSON** ticked receives the message already converted.
 

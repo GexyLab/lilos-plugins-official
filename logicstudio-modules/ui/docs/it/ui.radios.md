@@ -20,8 +20,8 @@ Un gruppo di opzioni una sotto l'altra, ognuna con il suo pallino: l'utente ne s
 |---|---|---|
 | **valore** (`value`) | testo | Sceglie l'opzione con quel valore, senza che il gruppo mandi niente. |
 | **opzioni** (`options`) | lista | Sostituisce le opzioni. |
-| **abilitato** (`enabled`) | sì/no | `false` lo rende più chiaro e non si può più scegliere. Vedi [Componenti UI standard](ui). |
-| **visibile** (`visible`) | sì/no | `false` lo nasconde. |
+| **abilitato** (`enabled`) | booleano | `false` lo rende più chiaro e non si può più scegliere. Vedi [Componenti UI standard](ui). |
+| **visibile** (`visible`) | booleano | `false` lo nasconde. |
 
 ### Uscite
 

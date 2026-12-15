@@ -33,8 +33,8 @@ Colours are written `#rrggbb`, `#rrggbbaa`, `rgb()`, `hsl()` or with a name; any
 | **fill** (`fill`) | text | A new colour for the inside (not for the line). |
 | **line colour** (`stroke`) | text | A new colour for the line and the arrowheads. |
 | **text** (`text`) | text | The text in the centre; an empty text removes it. |
-| **enabled** (`enabled`) | yes/no | `false` makes it fainter. |
-| **visible** (`visible`) | yes/no | `false` hides it. |
+| **enabled** (`enabled`) | Boolean | `false` makes it fainter. |
+| **visible** (`visible`) | Boolean | `false` hides it. |
 
 ### Outputs
 

@@ -32,7 +32,7 @@ Filtra un segnale con un filtro **FIR** (a risposta finita): passa-basso, passa-
 | **Finestra** (`window`) | Rettangolare, Hann, Hamming, Blackman, Blackman-Harris, Flat-top, Bartlett, Kaiser, Tukey | Hamming | La finestra che smussa i coefficienti: decide ondulazione e ripidità. Si vede solo con i quattro tipi passa/elimina. |
 | **β di Kaiser** (`beta`) | da 0 a 50 | 8,6 | Il parametro della finestra di Kaiser. Si vede solo con la finestra **Kaiser**. |
 | **Coefficienti b** (`list`) | lista JSON | `[0.25, 0.5, 0.25]` | I coefficienti da usare. Si vede solo con **coefficienti della lista**. |
-| **Fase zero (avanti e indietro, filtfilt)** (`zeroPhase`) | sì / no | no | Filtra avanti e indietro: nessun ritardo, ma niente stato tra le finestre. |
+| **Fase zero (avanti e indietro, filtfilt)** (`zeroPhase`) | booleano | no | Filtra avanti e indietro: nessun ritardo, ma niente stato tra le finestre. |
 | **fs delle liste semplici (Hz)** (`listFs`) | numero maggiore di 0 | 1000 | La frequenza di campionamento data a una lista di numeri che arriva su **segnale**. Serve anche per i coefficienti mandati all'avvio. |
 
 ## Come funziona

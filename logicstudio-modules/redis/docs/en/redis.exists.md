@@ -16,7 +16,7 @@ Tells whether a **key** exists. With a list of keys it tells whether they all ex
 
 | Port | Type | Description |
 |---|---|---|
-| **exists** (`exists`) | yes/no | `true` if the key exists (with a list: if they all exist). |
+| **exists** (`exists`) | Boolean | `true` if the key exists (with a list: if they all exist). |
 | **how many** (`count`) | number | Hidden. How many of the keys exist. A key repeated in the list counts every time. |
 | **Exception** (`error`) | object | When the check fails: missing or closed connection, missing key, time out… |
 

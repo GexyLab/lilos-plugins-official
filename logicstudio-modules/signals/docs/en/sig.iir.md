@@ -30,7 +30,7 @@ Filters a signal with a classic **IIR** (infinite impulse response) filter: Butt
 | **Upper frequency (Hz)** (`f2`) | more than **f1** and less than fs/2 | 200 | The **upper** frequency of the band. It shows only with **band-pass** or **band-stop**. |
 | **Pass-band ripple (dB)** (`ripple`) | more than 0 | 1 | How much the gain may ripple in the pass band. It shows only with **Chebyshev I**. |
 | **Stop-band attenuation (dB)** (`attenuation`) | more than 0 | 40 | The least attenuation in the stop band. It shows only with **Chebyshev II**. |
-| **Zero phase (forward and backward, filtfilt)** (`zeroPhase`) | yes / no | no | Filters forward and backward: no phase delay, but no state between frames (see below). |
+| **Zero phase (forward and backward, filtfilt)** (`zeroPhase`) | Boolean | no | Filters forward and backward: no phase delay, but no state between frames (see below). |
 | **fs of plain lists (Hz)** (`listFs`) | number more than 0 | 1000 | The sampling rate given to a list of numbers coming in on **signal**. It is also used for the coefficients sent at the start. |
 
 ## How it works

@@ -8,7 +8,7 @@
 |---|---|
 | numero | [Cast in numero (Number())](core.toNumber) |
 | testo | [Cast in testo (String())](core.toText) |
-| sì/no | [Cast in sì/no (Boolean())](core.toBool) |
+| booleano | [Cast in booleano (Boolean())](core.toBool) |
 | testo JSON | [Cast in testo JSON (JSON.stringify)](core.toJson) |
 | da testo JSON | [Cast da testo JSON (JSON.parse)](core.parseJson) |
 
@@ -31,7 +31,7 @@ Per le regole di conversione, gli esempi e gli errori vedi le pagine dei nuovi b
 
 | Impostazione | Valori | Predefinito | Cosa fa |
 |---|---|---|---|
-| **In** (`to`) | numero, testo, sì/no, testo JSON, da testo JSON | numero | In cosa convertire. |
+| **In** (`to`) | numero, testo, booleano, testo JSON, da testo JSON | numero | In cosa convertire. |
 
 ## Vedi anche
 

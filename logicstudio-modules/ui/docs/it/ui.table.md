@@ -18,8 +18,8 @@ Mostra una lista in righe e colonne: ogni elemento della lista è una riga, ogni
 | Porta | Tipo | Descrizione |
 |---|---|---|
 | **righe** (`rows`) | lista | Le righe da mostrare. Sostituisce tutta la tabella. |
-| **abilitato** (`enabled`) | sì/no | `false` la rende più chiara e non si può più scegliere una riga. Vedi [Componenti UI standard](ui). |
-| **visibile** (`visible`) | sì/no | `false` la nasconde. |
+| **abilitato** (`enabled`) | booleano | `false` la rende più chiara e non si può più scegliere una riga. Vedi [Componenti UI standard](ui). |
+| **visibile** (`visible`) | booleano | `false` la nasconde. |
 
 ### Uscite
 

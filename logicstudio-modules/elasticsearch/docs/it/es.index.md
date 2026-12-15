@@ -30,7 +30,7 @@ Le porte nascoste si mostrano con l'**occhio** nelle **Proprietà**.
 |---|---|---|---|
 | **Indice** (`index`) | testo | vuoto | L'indice dove scrivere, quando l'ingresso **indice** non ha un valore. |
 | **Visibile alle ricerche** (`refresh`) | Tra poco (al prossimo refresh), Aspetta che sia visibile (wait_for), Subito (refresh: costoso) | Tra poco | Quando il documento si vede nelle ricerche. «Tra poco» è il comportamento normale di Elasticsearch (circa un secondo). `wait_for` fa aspettare il blocco finché il documento è visibile; «Subito» forza un refresh, che costa al cluster. |
-| **Solo se non c'è già (op_type create)** (`create`) | sì / no | no | Se è spuntato e c'è un **id**, la scrittura riesce solo se quell'id non esiste; altrimenti è un errore di conflitto. Senza id non cambia niente. |
+| **Solo se non c'è già (op_type create)** (`create`) | booleano | no | Se è spuntato e c'è un **id**, la scrittura riesce solo se quell'id non esiste; altrimenti è un errore di conflitto. Senza id non cambia niente. |
 
 ## Porte aggiuntive
 

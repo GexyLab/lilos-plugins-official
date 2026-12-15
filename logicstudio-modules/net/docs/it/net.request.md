@@ -52,7 +52,7 @@ Quando arriva un valore su **invia**:
 - Il valore predefinito `https://` da solo non è un indirizzo: se non scrivi niente, il blocco dà «Indirizzo (URL) non valido: https://».
 - Ogni ingresso aggiunto con un valore diventa `nome=valore` nell'indirizzo, scritto in modo corretto (spazi, accenti e simboli vengono codificati). Gli ingressi senza valore (o con `null`) non contano.
 - Se l'indirizzo ha già un parametro con lo stesso nome, viene **sostituito**: con `https://esempio.it/cerca?q=vecchio` e l'ingresso **q** = `nuovo`, la richiesta va a `https://esempio.it/cerca?q=nuovo`.
-- Una lista diventa lo stesso parametro ripetuto: **tag** = `["a", "b"]` dà `tag=a&tag=b`. Un oggetto diventa testo JSON. Numeri e sì/no diventano testo (`5`, `true`).
+- Una lista diventa lo stesso parametro ripetuto: **tag** = `["a", "b"]` dà `tag=a&tag=b`. Un oggetto diventa testo JSON. Numeri e booleani diventano testo (`5`, `true`).
 - Nome utente e password nell'indirizzo (`https://utente:password@esempio.it/`) vengono mandati come autenticazione «Basic».
 
 ### Le intestazioni
@@ -66,7 +66,7 @@ Quando arriva un valore su **invia**:
 ### Il corpo
 
 - Con **GET** il corpo non viene mandato, anche se **corpo** ha un valore.
-- Con POST, PUT, PATCH e DELETE: un **testo** è mandato così com'è, con `Content-Type: text/plain; charset=utf-8`; qualsiasi altro valore (oggetto, lista, numero, sì/no) è mandato come JSON, con `Content-Type: application/json`.
+- Con POST, PUT, PATCH e DELETE: un **testo** è mandato così com'è, con `Content-Type: text/plain; charset=utf-8`; qualsiasi altro valore (oggetto, lista, numero, booleano) è mandato come JSON, con `Content-Type: application/json`.
 - Se nelle intestazioni scrivi tu `Content-Type`, vale il tuo. Per esempio, per mandare un modulo scrivi il corpo come testo `nome=Anna&eta=30` e l'intestazione `{"Content-Type": "application/x-www-form-urlencoded"}`.
 - Se **corpo** non ha un valore (o è `null`), la richiesta parte senza corpo.
 - Il corpo può essere al massimo di 5 MB.

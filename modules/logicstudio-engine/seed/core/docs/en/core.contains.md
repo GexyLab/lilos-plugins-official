@@ -14,7 +14,7 @@ Checks if a text contains a word or a phrase: sends yes or no.
 
 | Port | Type | Description |
 |---|---|---|
-| **result** (`result`) | yes/no | Yes if the text contains **Find**, no otherwise. |
+| **result** (`result`) | Boolean | Yes if the text contains **Find**, no otherwise. |
 | **Exception** (`error`) | object | In practice this block never sends anything here. |
 
 ## Settings
@@ -25,9 +25,9 @@ Checks if a text contains a word or a phrase: sends yes or no.
 
 ## How it works
 
-At every value that arrives, the block checks if it contains **Find** and sends the yes/no on **result**.
+At every value that arrives, the block checks if it contains **Find** and sends the Boolean on **result**.
 
-The value that arrives is first written as text: a number with the dot (2.5 → `2.5`), yes/no as `true`/`false`, `null` as an empty text, objects and lists as JSON (the list `[1,2,3]` becomes the text `[1,2,3]`).
+The value that arrives is first written as text: a number with the dot (2.5 → `2.5`), Booleans as `true`/`false`, `null` as an empty text, objects and lists as JSON (the list `[1,2,3]` becomes the text `[1,2,3]`).
 
 - It looks for **exactly** the text in **Find**: upper case counts (`World` does not find `world`). To ignore it, first put [Lower case (toLowerCase)](core.lower) and write **Find** in lower case.
 - With **Find** empty the result is always **yes**.

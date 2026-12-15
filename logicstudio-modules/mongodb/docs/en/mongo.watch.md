@@ -21,7 +21,7 @@ Sends every **change** of a collection (or of the whole database) as it happens:
 | **operation** (`operation`) | text | What change it is: `insert`, `update`, `replace` or `delete` (and, with **All**, others too, such as `drop` or `invalidate`). |
 | **key (_id)** (`key`) | object | Hidden. The document's key: `{"_id": {"$oid": "…"}}`. |
 | **change** (`change`) | object | Hidden. The whole change as MongoDB sends it (`operationType`, `ns`, `documentKey`, `updateDescription` with the changed fields…). |
-| **listening** (`listening`) | yes/no | Hidden. `true` when the block has started listening, `false` when it stops (with **stop**, because of an error or because the connection closed). |
+| **listening** (`listening`) | Boolean | Hidden. `true` when the block has started listening, `false` when it stops (with **stop**, because of an error or because the connection closed). |
 | **lost** (`dropped`) | number | Hidden. How many changes were lost because the program did not read them fast enough (see below). |
 | **Exception** (`error`) | object | When listening does not start or is interrupted: missing or closed connection, single server, invalid pipeline, too many watches, server error… |
 
@@ -38,8 +38,8 @@ This block has no added ports.
 | **Collection (empty = the whole database)** (`collection`) | text | empty | The collection to watch. Empty: every collection of the connection's database. The **collection** input (if it has a value) takes its place; a value on **collection** does not restart listening. |
 | **Changes** (`operation`) | All, Inserts (insert), Updates (update, replace), Deletes (delete) | All | Which changes to output. |
 | **More stages (JSON list, e.g. [{"$match": {"fullDocument.status": "new"}}])** (`pipeline`) | JSON | empty | More aggregation stages, applied after the **Changes** choice: for example `$match` on `fullDocument.field`. |
-| **Whole document also for updates (updateLookup)** (`fullDocument`) | yes / no | yes | For updates the server adds the whole document as it is now. Without it, **document** for an update is `null` (only **change** shows what changed). |
-| **Listen as soon as the connection arrives** (`auto`) | yes / no | yes | If ticked, when the connection arrives the block starts listening. If not, only with **listen**. |
+| **Whole document also for updates (updateLookup)** (`fullDocument`) | Boolean | yes | For updates the server adds the whole document as it is now. Without it, **document** for an update is `null` (only **change** shows what changed). |
+| **Listen as soon as the connection arrives** (`auto`) | Boolean | yes | If ticked, when the connection arrives the block starts listening. If not, only with **listen**. |
 
 ## How it works
 

@@ -15,7 +15,7 @@ Reads **one option** of the command-line arguments, with its short name (`-o`) a
 | Port | Type | Description |
 |---|---|---|
 | **value** (`value`) | any | The value of the option (see **Value**); if it is not there, **When it is not given**. |
-| **given** (`present`) | yes/no | Whether the option is on the command line. |
+| **given** (`present`) | Boolean | Whether the option is on the command line. |
 | **Exception** (`error`) | object | A required option that is missing, a value that is not a number, an option without its value. |
 
 ## Settings
@@ -24,10 +24,10 @@ Reads **one option** of the command-line arguments, with its short name (`-o`) a
 |---|---|---|---|
 | **Short name** (`short`) | one letter (or empty) | empty | `o` stands for `-o`. Dashes written in front are removed. |
 | **Long name** (`long`) | a name (or empty) | `output` | `output` stands for `--output`. At least one of the two names is needed. |
-| **Kind** (`kind`) | Flag, With a value, Repeatable | With a value | **Flag, yes/no**: it is there or it is not (`-v`, `--verbose`), yes/no comes out. **With a value**: `-o FILE`, `-oFILE`, `--output FILE`, `--output=FILE`; the last one given comes out. **Repeatable, a list**: like With a value, but all of them come out in a list (`-I a -I b` → `["a","b"]`). |
-| **Value** (`type`) | Text, Number, Yes/no | Text | Only for With a value and Repeatable: how to convert the value. A **Number** accepts the comma (`2,5`); a **Yes/no** is no for `0`, `false`, `no`, `off` and empty. |
+| **Kind** (`kind`) | Flag, With a value, Repeatable | With a value | **Flag, Boolean**: it is there or it is not (`-v`, `--verbose`), Boolean comes out. **With a value**: `-o FILE`, `-oFILE`, `--output FILE`, `--output=FILE`; the last one given comes out. **Repeatable, a list**: like With a value, but all of them come out in a list (`-I a -I b` → `["a","b"]`). |
+| **Value** (`type`) | Text, Number, Boolean | Text | Only for With a value and Repeatable: how to convert the value. A **Number** accepts the comma (`2,5`); a **Boolean** is no for `0`, `false`, `no`, `off` and empty. |
 | **When it is not given** (`default`) | text | empty | The value if the option is missing, converted like the others. Empty: `null` comes out (a Flag: no; a Repeatable: an empty list). For a Repeatable you write several values separated by commas. |
-| **Required** (`required`) | yes/no | no | If it is missing, an Exception comes out instead of the values. |
+| **Required** (`required`) | Boolean | no | If it is missing, an Exception comes out instead of the values. |
 
 ## How it reads the line
 

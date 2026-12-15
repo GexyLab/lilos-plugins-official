@@ -24,8 +24,8 @@ Una barra con una manopola da trascinare: l'utente sceglie un numero tra un mini
 | **valore** (`value`) | numero | Sposta il cursore, senza che mandi niente. |
 | **min** (`min`) | numero | Cambia il minimo. |
 | **max** (`max`) | numero | Cambia il massimo. |
-| **abilitato** (`enabled`) | sì/no | `false` lo rende più chiaro e non si può più spostare. Vedi [Componenti UI standard](ui). |
-| **visibile** (`visible`) | sì/no | `false` lo nasconde. |
+| **abilitato** (`enabled`) | booleano | `false` lo rende più chiaro e non si può più spostare. Vedi [Componenti UI standard](ui). |
+| **visibile** (`visible`) | booleano | `false` lo nasconde. |
 
 ### Uscite
 

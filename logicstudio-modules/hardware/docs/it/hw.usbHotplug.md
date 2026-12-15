@@ -8,7 +8,7 @@ Avvisa quando un dispositivo USB viene collegato o scollegato dal computer dove 
 
 | Porta | Tipo | Descrizione |
 |---|---|---|
-| **acceso** (`on`) | sì/no | `true` comincia a sorvegliare, `false` smette. |
+| **acceso** (`on`) | booleano | `true` comincia a sorvegliare, `false` smette. |
 
 ## Uscite
 
@@ -25,7 +25,7 @@ Avvisa quando un dispositivo USB viene collegato o scollegato dal computer dove 
 |---|---|---|---|
 | **Solo VID (esadecimale, es. 2341)** (`vendorId`) | 4 cifre esadecimali | vuoto | Avvisa solo per i dispositivi di quel produttore. |
 | **Solo PID (esadecimale, es. 2341)** (`productId`) | 4 cifre esadecimali | vuoto | Avvisa solo per quel prodotto. |
-| **Parte da solo** (`atStart`) | sì/no | sì | Comincia a sorvegliare quando parte il programma (o il suo gruppo). |
+| **Parte da solo** (`atStart`) | booleano | sì | Comincia a sorvegliare quando parte il programma (o il suo gruppo). |
 
 ## Come funziona
 

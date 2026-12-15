@@ -17,10 +17,10 @@ A dot that turns on and off, like the lamp of an electrical panel, with a text n
 
 | Port | Type | Description |
 |---|---|---|
-| **on** (`on`) | yes/no | Turns the lamp on or off. |
+| **on** (`on`) | Boolean | Turns the lamp on or off. |
 | **color** (`color`) | text | Changes the color: `green`, `red`, `yellow` or `blue` (the English names). |
-| **enabled** (`enabled`) | yes/no | `false` makes it lighter. See [Standard UI components](ui). |
-| **visible** (`visible`) | yes/no | `false` hides it. |
+| **enabled** (`enabled`) | Boolean | `false` makes it lighter. See [Standard UI components](ui). |
+| **visible** (`visible`) | Boolean | `false` hides it. |
 
 ### Outputs
 
@@ -40,7 +40,7 @@ When opened the lamp is **off**, whatever the properties say: it turns on only w
 | `false`, `0`, `""`, `null` | off |
 | the text `"false"` | off |
 
-> Beware: the **text** `"0"` and the text `"no"` turn it **on**. If the value comes from a file or from a text, first pass it through [Cast to yes/no (Boolean())](core.toBool).
+> Beware: the **text** `"0"` and the text `"no"` turn it **on**. If the value comes from a file or from a text, first pass it through [Cast to Boolean (Boolean())](core.toBool).
 
 **color** — the name of one of the four colors, **in English**: `green`, `red`, `yellow`, `blue`. Changing the color neither turns the lamp on nor off. With a different name (for example `rosso` or `#ff0000`) the lamp stays gray when on, without light: it looks off.
 
@@ -82,7 +82,7 @@ Add to the [Switch · Case](core.switch) block the outputs **ok**, **warning**, 
         error   ──▶ send [Constant · Variable: red]    value ──▶ color
 ```
 
-The file `status.txt` contains one word: `ok`, `warning` or `error`. The first [Constant · Variable (yes/no)](core.valueBool) block (nothing on **send**) turns the lamp on at the start; the other three, [Constant · Variable (text)](core.valueText) blocks, have the **send** input linked (show it with the eye next to the port, in the Properties), so they send the color only when needed. Until the file is read, the lamp is on in its color from the Properties.
+The file `status.txt` contains one word: `ok`, `warning` or `error`. The first [Constant · Variable (Boolean)](core.valueBool) block (nothing on **send**) turns the lamp on at the start; the other three, [Constant · Variable (text)](core.valueText) blocks, have the **send** input linked (show it with the eye next to the port, in the Properties), so they send the color only when needed. Until the file is read, the lamp is on in its color from the Properties.
 
 ## Accessibility
 

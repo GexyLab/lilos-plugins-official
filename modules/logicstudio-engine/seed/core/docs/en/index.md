@@ -18,12 +18,12 @@ The other blocks come with other modules: [Lists and matrices](collections), the
 |---|---|
 | [Constant · Variable (number)](core.valueNumber) | Sends a fixed number: once when the schema starts, or at every pulse if you link **send**. If you link **set**, the value can change and it becomes a variable. |
 | [Constant · Variable (text)](core.valueText) | The same, with a text. |
-| [Constant · Variable (yes/no)](core.valueBool) | The same, with a yes/no. |
+| [Constant · Variable (Boolean)](core.valueBool) | The same, with a Boolean. |
 | [Constant · Variable (JSON)](core.valueJson) | The same, with a JSON value (object, list…). |
 | [Store (set · get)](core.store) | Keeps a value aside: you write it with **set**, read it with **read**, empty it with **clear**. |
 | [Cast to number (Number())](core.toNumber) | Turns a value into a number. |
 | [Cast to text (String())](core.toText) | Turns a value into text. |
-| [Cast to yes/no (Boolean())](core.toBool) | Turns a value into yes/no. |
+| [Cast to Boolean (Boolean())](core.toBool) | Turns a value into a Boolean. |
 | [Cast to JSON text (JSON.stringify)](core.toJson) | Writes a value as JSON text. |
 | [Cast from JSON text (JSON.parse)](core.parseJson) | Reads a JSON text and sends the object, list or value it describes. |
 
@@ -38,8 +38,8 @@ The old single blocks [Counter (++ −−)](core.counter), [String functions](co
 | [AND](core.and) | Yes only if all the inputs that have a value are yes. |
 | [OR](core.or) | Yes if at least one input is yes. |
 | [XOR](core.xor) | Yes if the inputs that are yes are an odd number. |
-| [NOT](core.not) | Flips a yes/no. |
-| [Compare (== != < >)](core.compare) | Compares two values (=, ≠, >, ≥, <, ≤): sends a yes/no and a pulse on **if true** or **if false**. |
+| [NOT](core.not) | Flips a Boolean. |
+| [Compare (== != < >)](core.compare) | Compares two values (=, ≠, >, ≥, <, ≤): sends a Boolean and a pulse on **if true** or **if false**. |
 | [If · Else](core.if) | Sends a value on **then** or on **else**, depending on a condition. |
 | [Switch · Case](core.switch) | Sends a pulse on the output of the case equal to the value, or on **otherwise**. |
 | [Pick by index (MUX)](core.select) | Lets only one of its inputs through, the one given by **which**. |
@@ -47,7 +47,7 @@ The old single blocks [Counter (++ −−)](core.counter), [String functions](co
 | [Merge](core.merge) | Joins several inputs into one output: every value that arrives goes through. |
 | [Await all (join)](core.join) | A pulse on **ready** when something has arrived on all the added inputs. |
 | [Sequence (then)](core.sequence) | At every pulse on **start**, a pulse on each output, from top to bottom. |
-| [On change (edge)](core.edge) | A pulse when a yes/no changes: **becomes true** or **becomes false**. |
+| [On change (edge)](core.edge) | A pulse when a Boolean changes: **becomes true** or **becomes false**. |
 
 ### Math
 
@@ -110,7 +110,7 @@ The old single blocks [Counter (++ −−)](core.counter), [String functions](co
 | Block | What it does |
 |---|---|
 | [Print (console.log)](core.consoleWrite) | Writes a line to a console, with a level (normal, information, warning, error); it can clear it. |
-| [Input (readline)](core.consoleRead) | Asks a question and sends the answer as text, number, yes/no or a key. |
+| [Input (readline)](core.consoleRead) | Asks a question and sends the answer as text, number, Boolean or a key. |
 
 ### Exceptions
 
@@ -141,7 +141,7 @@ The arguments the program was started with (`lilos logic run FILE ARGUMENTS…`,
 | Block | What it does |
 |---|---|
 | [Arguments (argv)](core.args) | All the arguments, the options with `-` and `--` read into an object, the positional ones. |
-| [Option (-x · --name)](core.option) | A single option, with its short and long name: flag, with a value or repeatable; number, text or yes/no; required or with a default value. |
+| [Option (-x · --name)](core.option) | A single option, with its short and long name: flag, with a value or repeatable; number, text or Boolean; required or with a default value. |
 | [Exit (close the program · return)](core.exit) | Closes the whole program with a value: with `lilos logic run`, a whole number from 0 to 255 is the exit code. |
 
 ### Drawing
@@ -175,8 +175,8 @@ Many blocks convert what they receive. The rules are the same across the whole m
 | It needs | How it is read |
 |---|---|
 | **a number** | A number stays as it is; yes is 1 and no is 0. A text is read after changing the **first** comma into a dot: `"2,5"` → 2.5, `" 42 "` → 42, `"1e3"` → 1000, `""` → 0. `"1.234,5"` and `"ciao"` are not numbers. A missing value is 0. |
-| **a yes/no** | A text is **no** if, once spaces are removed and ignoring case, it is empty, `0`, `false`, `no` or `off`; any other text is **yes** (even the Italian word `falso`). Other values: 0, `null` and a missing value are no; every object and every list, even empty, is yes. |
-| **a text** | A text stays as it is; a number or a yes/no becomes its text (`21.5`, `true`); `null` becomes an empty text; an object or a list becomes JSON on one line (`{"a":1}`). |
+| **a Boolean** | A text is **no** if, once spaces are removed and ignoring case, it is empty, `0`, `false`, `no` or `off`; any other text is **yes** (even the Italian word `falso`). Other values: 0, `null` and a missing value are no; every object and every list, even empty, is yes. |
+| **a text** | A text stays as it is; a number or a Boolean becomes its text (`21.5`, `true`); `null` becomes an empty text; an object or a list becomes JSON on one line (`{"a":1}`). |
 
 ### The Exception
 

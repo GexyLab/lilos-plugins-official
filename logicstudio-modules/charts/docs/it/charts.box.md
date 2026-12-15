@@ -18,18 +18,18 @@ Una **scatola** per ogni gruppo di valori, che riassume come sono distribuiti: d
 |---|---|---|---|
 | **Titolo** | testo (traducibile) | vuoto | Scritto sopra il grafico; dà anche il nome ai file PNG e CSV. |
 | **Altezza (px)** | da 20 a 2000 | 240 | L'altezza del disegno, in pixel. |
-| **Legenda** | sì/no | sì | Mostra la legenda (solo da due gruppi in su). |
+| **Legenda** | booleano | sì | Mostra la legenda (solo da due gruppi in su). |
 | **Unità** | testo | vuoto | Scritta sopra l'asse e dopo ogni valore. |
 | **Decimali** | da 0 a 10 | vuoto | Le cifre dopo la virgola nel riquadro dei valori e nella tabella. |
 | **Minimo (vuoto: automatico)** | numero | vuoto | Il valore in fondo all'asse. Con la scala logaritmica conta solo se è maggiore di 0. |
 | **Massimo (vuoto: automatico)** | numero | vuoto | Il valore in cima all'asse. Con la scala logaritmica conta solo se è maggiore di 0. |
 | **Colori** | `standard`, `blue` | `standard` | 8 colori diversi, oppure 6 toni di blu. |
-| **Pulsanti vista tabella, PNG e CSV** | sì/no | sì | I tre pulsanti in alto a destra. |
+| **Pulsanti vista tabella, PNG e CSV** | booleano | sì | I tre pulsanti in alto a destra. |
 | **Scala dei valori** | Lineare, Logaritmica | Lineare | Vedi «Scala logaritmica». |
 | **Etichette degli assi logaritmici** | Prefissi (1k, 10k), Potenze (10³) | Prefissi | Come sono scritti i numeri dell'asse con la scala logaritmica. |
 | **Baffi (IQR, 0: minimo e massimo)** | da 0 a 10 | 1,5 | Quante volte l'IQR possono allungarsi i baffi oltre la scatola. 0: i baffi arrivano al minimo e al massimo, e non ci sono valori anomali. |
-| **Segna la media** | sì/no | no | Un rombo alla media di ogni gruppo. |
-| **Mostra ogni valore** | sì/no | no | Un puntino per ogni valore, accanto alla scatola. |
+| **Segna la media** | booleano | no | Un rombo alla media di ogni gruppo. |
+| **Mostra ogni valore** | booleano | no | Un puntino per ogni valore, accanto alla scatola. |
 
 ## Porte del suo oggetto nello schema
 
@@ -39,8 +39,8 @@ Una **scatola** per ogni gruppo di valori, che riassume come sono distribuiti: d
 |---|---|---|
 | **gruppi di valori (nome → lista)** (`data`) | qualsiasi | Sostituisce tutti i dati. Forme accettate: vedi sotto. |
 | **pulisci** (`clear`) | impulso | Toglie tutti i dati. |
-| **abilitato** (`enabled`) | sì/no | `false` lo rende più chiaro e lo spegne. |
-| **visibile** (`visible`) | sì/no | `false` lo nasconde. |
+| **abilitato** (`enabled`) | booleano | `false` lo rende più chiaro e lo spegne. |
+| **visibile** (`visible`) | booleano | `false` lo nasconde. |
 
 ### Uscite
 

@@ -10,12 +10,12 @@ The open-loop **gain** (dB) against the **phase** (degrees), with the frequency 
 |---|---|---|---|
 | **Title** (`label`) | text (translatable) | empty | Written above the chart; it also names the PNG and CSV files. |
 | **Height (px)** (`height`) | 60 to 2000 | 300 | The height of the drawing. |
-| **Legend** (`legend`) | yes/no | yes | Shows the legend. |
-| **Table view, PNG and CSV buttons** (`tools`) | yes/no | yes | The three buttons at the top right. They are not shown in the window editor. |
-| **Grid** (`grid`) | yes/no | yes | The light lines of the grid. |
-| **Zoom with the mouse** (`zoom`) | yes/no | yes | Wheel, drag and double click. It is off in the window editor. |
+| **Legend** (`legend`) | Boolean | yes | Shows the legend. |
+| **Table view, PNG and CSV buttons** (`tools`) | Boolean | yes | The three buttons at the top right. They are not shown in the window editor. |
+| **Grid** (`grid`) | Boolean | yes | The light lines of the grid. |
+| **Zoom with the mouse** (`zoom`) | Boolean | yes | Wheel, drag and double click. It is off in the window editor. |
 | **Frequency in** (`freqUnit`) | rad/s, Hz | rad/s | The unit of the frequencies in the box and in the tables. |
-| **Closed-loop grid (M and N)** (`ngrid`) | yes/no | yes | Draws the M and N curves. |
+| **Closed-loop grid (M and N)** (`ngrid`) | Boolean | yes | Draws the M and N curves. |
 | **M contours (dB)** (`mLevels`) | numbers separated by spaces, commas or semicolons | `6 3 1 0.5 0.25 0 -1 -3 -6 -12 -20 -40` | The levels of the closed-loop magnitude. Active only with the grid. |
 | **N contours (degrees)** (`nLevels`) | numbers separated by spaces, commas or semicolons | `-1 -5 -10 -20 -30 -45 -60 -90 -120 -150 -180 -210 -240 -270 -300 -315 -330 -345 -350 -355 -359` | The levels of the closed-loop phase. Active only with the grid. |
 
@@ -29,7 +29,7 @@ The open-loop **gain** (dB) against the **phase** (degrees), with the frequency 
 | one port for each **system** (added inputs, up to 8) | object | The response of one system; the name of the port is the name in the legend. |
 | **clear** (`clear`) | pulse | Removes all the data. |
 | **whole view** (`whole`) | pulse | Takes the zoom away. Hidden by default. |
-| **enabled** (`enabled`), **visible** (`visible`) | yes/no | `false` turns it off or hides it. |
+| **enabled** (`enabled`), **visible** (`visible`) | Boolean | `false` turns it off or hides it. |
 
 ### Outputs
 

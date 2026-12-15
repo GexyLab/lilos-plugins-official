@@ -8,7 +8,7 @@ Misura quanto è forte il suono che arriva al microfono del computer dove gira l
 
 | Porta | Tipo | Descrizione |
 |---|---|---|
-| **acceso** (`on`) | sì/no | `true` comincia a misurare, `false` smette. |
+| **acceso** (`on`) | booleano | `true` comincia a misurare, `false` smette. |
 
 ## Uscite
 
@@ -16,7 +16,7 @@ Misura quanto è forte il suono che arriva al microfono del computer dove gira l
 |---|---|---|
 | **livello (dB)** (`db`) | numero | Il livello medio (RMS) di ogni misura, da -120 (silenzio) a 0 (il massimo). |
 | **picco (dB)** (`peak`) | numero | Il picco di ogni misura. Nascosto. |
-| **sopra la soglia** (`over`) | sì/no | Cambia quando il livello passa sopra o sotto la **Soglia**. |
+| **sopra la soglia** (`over`) | booleano | Cambia quando il livello passa sopra o sotto la **Soglia**. |
 | **diventato forte** (`loud`) | impulso | Il livello è appena passato sopra la soglia. |
 | **Exception** (`error`) | oggetto | Il microfono non c'è, ffmpeg manca, la misura si è fermata… |
 
@@ -27,7 +27,7 @@ Misura quanto è forte il suono che arriva al microfono del computer dove gira l
 | **Microfono (nome; vuoto: quello predefinito)** (`mic`) | testo | vuoto | Il microfono. |
 | **Misure al secondo** (`hz`) | da 0,5 a 20 | 5 | Quante volte al secondo arriva il livello. |
 | **Soglia (dB)** (`threshold`) | da -120 a 0 | -30 | |
-| **Parte da solo** (`atStart`) | sì/no | no | Comincia a misurare quando parte il programma (o il suo gruppo). |
+| **Parte da solo** (`atStart`) | booleano | no | Comincia a misurare quando parte il programma (o il suo gruppo). |
 
 ## Come funziona
 

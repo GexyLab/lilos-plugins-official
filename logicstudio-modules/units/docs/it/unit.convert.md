@@ -24,7 +24,7 @@ Converte un valore da un'unità a un'altra, con le due unità che arrivano **com
 
 | Impostazione | Valori | Predefinito | Cosa fa |
 |---|---|---|---|
-| **Arrotonda** (`round`) | sì / no | no | Arrotonda il risultato. |
+| **Arrotonda** (`round`) | booleano | no | Arrotonda il risultato. |
 | **Decimali** (`decimals`) | da 0 a 10 | 2 | Quanti decimali tenere. Si vede solo con **Arrotonda**. |
 
 ## Come funziona

@@ -22,8 +22,8 @@ Il campo si apre sempre vuoto: per una data iniziale usa l'ingresso **valore (IS
 | Porta | Tipo | Descrizione |
 |---|---|---|
 | **valore (ISO)** (`value`) | testo | Mette una data o un'ora nel campo, senza che il campo mandi niente. |
-| **abilitato** (`enabled`) | sì/no | `false` lo rende più chiaro e non si può più cambiare. Vedi [Componenti UI standard](ui). |
-| **visibile** (`visible`) | sì/no | `false` lo nasconde. |
+| **abilitato** (`enabled`) | booleano | `false` lo rende più chiaro e non si può più cambiare. Vedi [Componenti UI standard](ui). |
+| **visibile** (`visible`) | booleano | `false` lo nasconde. |
 
 ### Uscite
 

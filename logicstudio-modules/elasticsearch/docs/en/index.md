@@ -65,14 +65,14 @@ An administrator changes them, in the settings of the `elasticsearch` module, an
 
 | Setting | Default | Values | What it does |
 |---|---|---|---|
-| **Allow the databases on this computer and on the local network** | no | yes / no | Allows `localhost` and local networks. Link-local and multicast stay forbidden. |
+| **Allow the databases on this computer and on the local network** | no | Boolean | Allows `localhost` and local networks. Link-local and multicast stay forbidden. |
 | **Time limit of an operation (seconds)** | 30 | 1 to 600 | How long a request can last, response included. |
 | **Documents of a result (and of a bulk), at most** | 10000 | 1 to 1000000 | The documents of a search, of a list of indices and of a _bulk. Search gives at most that many (**truncated** tells if there were more). |
 | **Size of a result, at most (KB)** | 4096 | 16 to 65536 | How big a response (and a result) can be. |
 | **Open connections per user, at most** | 10 | 1 to 100 | How many connections a user can keep open, with all their programs. |
 | **Operations per minute per user, at most** | 600 | 1 to 100000 | How many operations (every connection included) a user can make in a minute. |
-| **Allow Elasticsearch** | yes | yes / no | If it is not ticked, nobody can connect to an Elasticsearch. |
-| **Allow OpenSearch** | yes | yes / no | If it is not ticked, nobody can connect to an OpenSearch. |
+| **Allow Elasticsearch** | yes | Boolean | If it is not ticked, nobody can connect to an Elasticsearch. |
+| **Allow OpenSearch** | yes | Boolean | If it is not ticked, nobody can connect to an OpenSearch. |
 
 ### Quotas and limits
 

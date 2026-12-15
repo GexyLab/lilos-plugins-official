@@ -18,7 +18,7 @@ Takes a value from the **start** or the **end** of a list and sends it. It can a
 |---|---|---|
 | **value** (`value`) | any | The value taken (text, or converted with **JSON**). `null` if the list is empty. With **How many** greater than 0, the first of the values taken. |
 | **values** (`values`) | list | Hidden. The values taken, in a list (empty if there was nothing). |
-| **empty** (`empty`) | yes/no | Hidden. `true` if nothing was taken (empty list or the wait ran out). |
+| **empty** (`empty`) | Boolean | Hidden. `true` if nothing was taken (empty list or the wait ran out). |
 | **Exception** (`error`) | object | When the operation fails: missing or closed connection, missing key, the key is not a list, a value that is not JSON, time out… |
 
 The hidden ports are shown with the **eye** in the **Properties**.
@@ -34,9 +34,9 @@ This block has no added ports.
 | **Key** (`key`) | text | empty | The key, when the **key** input has no value. At most 10000 characters. |
 | **Side** (`side`) | Start (left: L…), End (right: R…) | Start (left: L…) | Where to take from: `LPOP` from the start, `RPOP` from the end. |
 | **How many (0 = one)** (`count`) | whole number from 0 | 0 | How many values to take at once. 0: one. It needs Redis 6.2 or later. It does not apply with the wait. |
-| **Wait for a value when the list is empty (BLPOP · BRPOP)** (`block`) | yes / no | no | If ticked, with an empty list the block waits for someone to add a value. |
+| **Wait for a value when the list is empty (BLPOP · BRPOP)** (`block`) | Boolean | no | If ticked, with an empty list the block waits for someone to add a value. |
 | **Wait at most (seconds, up to 25)** (`timeout`) | 0.1 to 25 | 5 | How long to wait, with the wait on. When the time is over, **empty** is true. |
-| **JSON (write with JSON.stringify, read with JSON.parse)** (`json`) | yes / no | no | See "The values" below and on the [Redis blocks](redis) page. |
+| **JSON (write with JSON.stringify, read with JSON.parse)** (`json`) | Boolean | no | See "The values" below and on the [Redis blocks](redis) page. |
 
 ## How it works
 
@@ -46,7 +46,7 @@ When a value arrives on **run**, the block takes from the list with `LPOP key` (
 - **With the wait** (`BLPOP` / `BRPOP`): if the list is empty the block waits for the chosen time (at most 25 seconds) for a value to arrive, and takes it as soon as it arrives. For the wait the kernel opens a **connection of its own**, which counts in the user's open connections and closes at the end; so the other operations do not wait. With the wait only one value is taken.
 - **One wait at a time**: the block, like every block, handles values one at a time; another **run** during the wait waits for its turn. For a worker that always waits, link **empty** (when the wait runs out) to a [Delay (setTimeout)](core.delay) and then back to **run**, or use [Redis · Subscribe (SUBSCRIBE · PSUBSCRIBE)](redis.subscribe) with [Redis · Publish (PUBLISH)](redis.publish).
 - The block's time limit (30 seconds by default) counts with the wait too: keep it below.
-- **The values you read**: without **JSON** the text always comes out. With **JSON** the text is read with `JSON.parse`: numbers, yes/no, objects and lists come back as such; if the text is not JSON there is an error ("Il valore … non è JSON").
+- **The values you read**: without **JSON** the text always comes out. With **JSON** the text is read with `JSON.parse`: numbers, Booleans, objects and lists come back as such; if the text is not JSON there is an error ("Il valore … non è JSON").
 
 ## Examples
 

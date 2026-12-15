@@ -15,7 +15,7 @@ Tells you whether a file or a folder in your home is there, what type it is and 
 
 | Port | Type | Description |
 |---|---|---|
-| **exists** (`exists`) | yes/no | `true` if the path is there, `false` if it is not. |
+| **exists** (`exists`) | Boolean | `true` if the path is there, `false` if it is not. |
 | **if it exists** (`yes`) | pulse | Sends `true` only if the path is there. |
 | **if not** (`no`) | pulse | Sends `true` only if the path is not there. |
 | **kind (file, folder)** (`kind`) | text | `file` or `folder` (or another lilOS type, like `app`); empty text if it does not exist. |

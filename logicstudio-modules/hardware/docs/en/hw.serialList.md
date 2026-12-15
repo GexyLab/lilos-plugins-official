@@ -24,7 +24,7 @@ Lists the serial ports of the computer where lilOS runs: the real ones, those of
 
 | Setting | Values | Default | What it does |
 |---|---|---|---|
-| **Watch: send when they change** (`watch`) | yes/no | no | The block reads the list by itself, now and then, and sends the outputs when it changes (the first time right away). |
+| **Watch: send when they change** (`watch`) | Boolean | no | The block reads the list by itself, now and then, and sends the outputs when it changes (the first time right away). |
 | **Check every (seconds)** (`seconds`) | from 1 to 3600 | 5 | How often it reads the list again. It is seen only with **Watch**. |
 
 «Watch: send when they change» and «Check every (seconds)» are read only when the block starts: they cannot be linked (see [Linked settings](ide/linked-settings)).

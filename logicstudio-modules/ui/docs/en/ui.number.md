@@ -23,8 +23,8 @@ The field always opens empty: for an initial number use the **value** input with
 | Port | Type | Description |
 |---|---|---|
 | **value** (`value`) | number | Puts a number in the field, without the field sending anything. |
-| **enabled** (`enabled`) | yes/no | `false` makes it lighter and it can no longer be typed in. See [Standard UI components](ui). |
-| **visible** (`visible`) | yes/no | `false` hides it. |
+| **enabled** (`enabled`) | Boolean | `false` makes it lighter and it can no longer be typed in. See [Standard UI components](ui). |
+| **visible** (`visible`) | Boolean | `false` hides it. |
 
 ### Outputs
 

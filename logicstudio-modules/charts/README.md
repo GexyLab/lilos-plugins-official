@@ -2,7 +2,7 @@
 
 I **grafici** di Logic Studio, come Componenti UI per le finestre (`.lsui`) dei progetti:
 
-- **nel tempo**: linee, aree (anche impilate o al 100%), tempo reale (gli ultimi secondi o minuti, una serie per ogni porta aggiunta), gradini (stati sì/no o testo nel tempo, una porta per stato), mini linea (sta in una riga di testo);
+- **nel tempo**: linee, aree (anche impilate o al 100%), tempo reale (gli ultimi secondi o minuti, una serie per ogni porta aggiunta), gradini (stati booleani o testo nel tempo, una porta per stato), mini linea (sta in una riga di testo);
 - **confronti**: colonne (affiancate o impilate), barre orizzontali (ordinabili), torta e ciambella (al massimo 6 fette), radar (da 3 a 12 assi);
 - **distribuzioni**: dispersione (punti x, y), istogramma (classi automatiche o fisse), mappa di calore (una griglia), box plot (quartili, mediana, baffi a 1,5 IQR, valori anomali; gruppi di valori o scatole già calcolate);
 - **segnali e misure** (da Grafici 1.3.0): spettrogramma (tempo × frequenza in dB, con la forma d'onda sopra; scala delle frequenze lineare, logaritmica o Mel; mappe di colore magma, viridis, cividis, turbo, caldo, grigio; anche in tempo reale a scorrimento), steli (un gambo per valore, per i segnali discreti), barre di errore (punti con la loro incertezza).

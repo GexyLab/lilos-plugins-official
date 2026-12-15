@@ -16,7 +16,7 @@ Nessuno. Un testo non ha porte, nemmeno l'**Exception**, e non si collega a nien
 | **Dimensione (px)** (`size`) | da 8 a 96 | 14 | La grandezza delle lettere. |
 | **Colore** (`color`) | un colore, o vuoto | vuoto | Vuoto: il colore del testo del tema (chiaro o scuro). |
 | **Sfondo** (`background`) | un colore, o vuoto | vuoto | Un riquadro colorato dietro il testo; vuoto: nessuno. |
-| **Grassetto**, **Corsivo**, **Sottolineato** | sì/no | no | Lo stile delle lettere. |
+| **Grassetto**, **Corsivo**, **Sottolineato** | booleano | no | Lo stile delle lettere. |
 | **Allineamento** (`align`) | a sinistra, al centro, a destra | a sinistra | Dove vanno le righe più corte, dentro la larghezza del testo. |
 | **Larghezza (px)** (`w`) | da 0 a 4000 | 0 | 0: il testo è largo quanto la sua riga più lunga. Un numero: le righe più lunghe vanno a capo a quella larghezza. |
 

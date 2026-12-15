@@ -17,7 +17,7 @@ Apre una connessione a un server **Oracle Database** (12c o successivo) e manda 
 | Porta | Tipo | Descrizione |
 |---|---|---|
 | **connessione** (`connection`) | oggetto | Il riferimento alla connessione aperta. Vale solo per questo programma. |
-| **connesso** (`connected`) | sì/no | `true` quando la connessione è aperta, `false` quando viene chiusa con **chiudi**. |
+| **connesso** (`connected`) | booleano | `true` quando la connessione è aperta, `false` quando viene chiusa con **chiudi**. |
 | **server** (`info`) | oggetto | Nascosta. Com'è fatto il server: `{ "kind": "oracle", "label": "Oracle", "name": "ora.esempio.it:1521", "server": "Oracle Database 23ai …" }`. |
 | **Exception** (`error`) | oggetto | Quando la connessione non riesce: server che non c'è, password sbagliata, servizio sconosciuto, indirizzo non permesso, tempo scaduto… |
 
@@ -38,7 +38,7 @@ Questo blocco non ha porte aggiuntive.
 | **Password** (`password`) | campo password | vuota | La password dell'utente. Quello che scrivi non si vede e viene cifrato dal motore. |
 | **Connessione cifrata (TLS)** (`tls`) | No (non cifrata), Cifrata (certificato non controllato), Cifrata e controllata | No (non cifrata) | Se e come cifrare la connessione (Oracle la chiama *tcps*: la porta cifrata è di solito la 2484). |
 | **Connessioni nel pool** (`poolSize`) | da 1 a 10 | 4 | Quante connessioni al server il blocco tiene aperte al massimo (una transazione ne occupa una). |
-| **Connetti all'avvio** (`atStart`) | sì / no | sì | Se è spuntato, il blocco si collega appena il programma parte. Se no, solo con **connetti**. |
+| **Connetti all'avvio** (`atStart`) | booleano | sì | Se è spuntato, il blocco si collega appena il programma parte. Se no, solo con **connetti**. |
 
 ## Come funziona
 
@@ -55,7 +55,7 @@ Questo blocco non ha porte aggiuntive.
 - **Nomi delle colonne in maiuscolo**: Oracle scrive in maiuscolo i nomi scritti senza virgolette, quindi le colonne di una query escono come `ID`, `NOME`, `TOTALE`. Per leggerle con [Get proprietà (obj.campo)](core.get) usa il nome maiuscolo. I blocchi senza SQL ([SQL · Leggi tabella (SELECT)](db.select), [SQL · Inserisci (INSERT)](db.insert)…) fanno da soli: un nome tutto minuscolo (`clienti`, `nome`) è messo in maiuscolo; un nome con maiuscole resta com'è.
 - **Parametri**: `:nome` diventa `:1`, `:2`… (per posizione); un nome usato due volte vale due parametri con lo stesso valore.
 - **Niente punto e virgola finale**: Oracle non lo accetta in fondo a una istruzione; una sola istruzione per query.
-- **Valori**: `NUMBER` esce come numero quando è esatto, come testo altrimenti; `CLOB` come testo; `BLOB` e `RAW` come `{ "$bytes": "base64" }`; `DATE` e `TIMESTAMP` come testo ISO. Sì/no diventano 1 e 0 (il tipo `BOOLEAN` esiste solo da Oracle 23ai); oggetti e liste diventano testo JSON.
+- **Valori**: `NUMBER` esce come numero quando è esatto, come testo altrimenti; `CLOB` come testo; `BLOB` e `RAW` come `{ "$bytes": "base64" }`; `DATE` e `TIMESTAMP` come testo ISO. I booleani diventano 1 e 0 (il tipo `BOOLEAN` esiste solo da Oracle 23ai); oggetti e liste diventano testo JSON.
 - **Scrittura**: ogni riga è un'istruzione `INSERT` a sé (Oracle non ha l'inserimento di più righe in uno) e non c'è `RETURNING`: **ultimo id** resta vuoto. Fuori da una transazione ogni istruzione è confermata subito (*autocommit*).
 - **Leggi tabella**: usa `OFFSET … ROWS FETCH NEXT … ROWS ONLY`.
 - **Tabelle**: [SQL · Tabelle e colonne (schema)](db.tables) elenca le tabelle e le viste dell'utente con cui ti sei collegato.

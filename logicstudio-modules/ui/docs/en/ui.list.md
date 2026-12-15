@@ -20,8 +20,8 @@ A list of items that is always open, in a box that scrolls: the user clicks an i
 |---|---|---|
 | **items** (`items`) | list | Replaces the items. |
 | **chosen** (`value`) | any | Highlights the item with that value, without the list sending anything. |
-| **enabled** (`enabled`) | yes/no | `false` makes it lighter and it can no longer be chosen. See [Standard UI components](ui). |
-| **visible** (`visible`) | yes/no | `false` hides it. |
+| **enabled** (`enabled`) | Boolean | `false` makes it lighter and it can no longer be chosen. See [Standard UI components](ui). |
+| **visible** (`visible`) | Boolean | `false` hides it. |
 
 ### Outputs
 

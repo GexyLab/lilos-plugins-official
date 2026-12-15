@@ -33,7 +33,7 @@ Connects a program to the MIDI instruments of the computer where lilOS runs: it 
 | **Input port (name; empty: none)** (`input`) | text | empty | The exact name of the port to receive from. |
 | **Output port (name; empty: none)** (`output`) | text | empty | The exact name of the port to send to. |
 | **Only channel (0 = all)** (`channel`) | from 0 to 16 | 0 | It receives only the messages of that channel; it is also the channel of the messages sent without a channel. |
-| **Open at start** (`atStart`) | yes/no | no | Opens the ports when the program (or its group) starts. |
+| **Open at start** (`atStart`) | Boolean | no | Opens the ports when the program (or its group) starts. |
 
 ## How it works
 

@@ -10,7 +10,7 @@ Solo **PostgreSQL**: manda una **notifica** su un canale. Chi ascolta quel canal
 |---|---|---|
 | **esegui** (`run`) | impulso | Qualsiasi valore che arriva qui manda la notifica. |
 | **connessione** (`connection`) | oggetto | Il riferimento di un blocco di connessione **PostgreSQL**. Non avvia il blocco. |
-| **messaggio** (`message`) | qualsiasi | Il contenuto della notifica. Un testo è mandato così com'è; un oggetto o una lista come testo JSON; un numero o un sì/no come testo; nessun valore, un messaggio vuoto. Non avvia il blocco. |
+| **messaggio** (`message`) | qualsiasi | Il contenuto della notifica. Un testo è mandato così com'è; un oggetto o una lista come testo JSON; un numero o un booleano come testo; nessun valore, un messaggio vuoto. Non avvia il blocco. |
 
 ## Uscite
 

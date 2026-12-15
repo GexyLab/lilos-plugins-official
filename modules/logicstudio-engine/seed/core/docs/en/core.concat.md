@@ -40,7 +40,7 @@ Every time a value arrives on an input, the block takes the last value of each i
 |---|---|
 | a text | as it is (spaces included) |
 | a number | with the dot: 2.5 → `2.5` |
-| yes / no | `true` / `false` |
+| Boolean | `true` / `false` |
 | `null` | empty text |
 | an object or a list | compact JSON: `[1,"x"]` |
 

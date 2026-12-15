@@ -16,9 +16,9 @@ Tells whether a **point** is inside a shape, on its edge or outside: polygon, ci
 | Port | Type | Description |
 |---|---|---|
 | **where** | text | The text `inside`, `edge` (on the edge) or `outside`. |
-| **inside** | yes/no | **yes** if the point is inside, edge excluded. |
-| **on the edge** (`edge`) | yes/no | **yes** if the point is on the edge. |
-| **outside** | yes/no | **yes** if the point is outside. |
+| **inside** | Boolean | **yes** if the point is inside, edge excluded. |
+| **on the edge** (`edge`) | Boolean | **yes** if the point is on the edge. |
+| **outside** | Boolean | **yes** if the point is outside. |
 | **Exception** (`error`) | object | A value is not a point or a shape, or the shape is not one of the supported ones. |
 
 ## Settings

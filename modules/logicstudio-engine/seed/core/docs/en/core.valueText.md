@@ -4,7 +4,7 @@
 
 Gives a **text** written in its settings. By default it is a **constant**: the text goes out at the start of the schema and does not change. If you link something to its **set** input it becomes a **variable**: the value that arrives, written as text, replaces the current one.
 
-It is one of the four Constant · Variable blocks, one per kind of data: [number](core.valueNumber), text, [yes/no](core.valueBool) and [JSON](core.valueJson). They all work the same way; only the kind of the value changes. Since version 2.1.0 of Core blocks they take the place of the old single block [Constant · Variable](core.value), which had the setting **Kind**.
+It is one of the four Constant · Variable blocks, one per kind of data: [number](core.valueNumber), text, [Boolean](core.valueBool) and [JSON](core.valueJson). They all work the same way; only the kind of the value changes. Since version 2.1.0 of Core blocks they take the place of the old single block [Constant · Variable](core.value), which had the setting **Kind**.
 
 ## Inputs
 
@@ -68,7 +68,7 @@ Empty value, **send** and **set** shown and linked. Typing in the field only cha
 
 ## See also
 
-- [Constant · Variable (number)](core.valueNumber), [Constant · Variable (yes/no)](core.valueBool) and [Constant · Variable (JSON)](core.valueJson) for the other kinds of data
+- [Constant · Variable (number)](core.valueNumber), [Constant · Variable (Boolean)](core.valueBool) and [Constant · Variable (JSON)](core.valueJson) for the other kinds of data
 - [Template string](core.format) for a text made with values
 - [Store (set · get)](core.store) for a value to write and read at different moments
 - [How a block works](ide/blocks)

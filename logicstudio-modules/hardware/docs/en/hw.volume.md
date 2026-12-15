@@ -10,14 +10,14 @@ Reads and changes the volume of the default audio output of the computer where l
 |---|---|---|
 | **read** (`read`) | pulse | Reads the volume. |
 | **set (0-100)** (`set`) | number | Sets the volume, from 0 to 100. |
-| **mute** (`mute`) | yes/no | `true` mutes, `false` unmutes. |
+| **mute** (`mute`) | Boolean | `true` mutes, `false` unmutes. |
 
 ## Outputs
 
 | Port | Type | Description |
 |---|---|---|
 | **volume (0-100)** (`volume`) | number | The volume after the operation. |
-| **muted** (`muted`) | yes/no | Whether the output is muted. |
+| **muted** (`muted`) | Boolean | Whether the output is muted. |
 | **Exception** (`error`) | object | Volume not valid, no audio output, a program is missing… |
 
 ## How it works

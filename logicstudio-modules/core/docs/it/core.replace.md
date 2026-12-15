@@ -28,7 +28,7 @@ Sostituisce ogni volta che compare una parola o una frase con un'altra.
 
 A ogni valore che arriva, il blocco sostituisce **tutte** le volte che **Cerca** compare con **Sostituisci con** e manda il testo su **risultato**.
 
-Il valore che arriva viene prima scritto come testo: un numero con il punto (2,5 → `2.5`), sì/no come `true`/`false`, `null` come testo vuoto, oggetti e liste come JSON (la lista `[1,2,3]` diventa il testo `[1,2,3]`).
+Il valore che arriva viene prima scritto come testo: un numero con il punto (2,5 → `2.5`), i booleani come `true`/`false`, `null` come testo vuoto, oggetti e liste come JSON (la lista `[1,2,3]` diventa il testo `[1,2,3]`).
 
 - Cerca **esattamente** com'è scritto: le maiuscole contano e non ci sono caratteri speciali o «jolly». Con Cerca `.` e Sostituisci con vuoto, `a.b.c` → `abc`.
 - Con **Sostituisci con** vuoto, il testo trovato viene tolto.

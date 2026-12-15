@@ -27,7 +27,7 @@ Genera rumore casuale: bianco (gaussiano o uniforme), rosa o marrone. Serve per 
 | **Seme (0 = ogni volta diverso)** (`seed`) | 0 o più, intero | 0 | Con un numero maggiore di 0 il rumore è sempre lo stesso a ogni avvio; con 0 è diverso a ogni avvio. |
 | **Frequenza di campionamento fs (Hz)** (`fs`) | più di 0 | 1000 | Quanti campioni al secondo. |
 | **Campioni N** (`samples`) | da 1 | 1000 | Quanti campioni ha ogni finestra. |
-| **Il tempo continua (ogni finestra dopo l'ultima)** (`continue`) | sì / no | sì | Con sì, `t0` di ogni finestra riparte da dove è finita la precedente; con no, ogni finestra ha `t0 = 0`. |
+| **Il tempo continua (ogni finestra dopo l'ultima)** (`continue`) | booleano | sì | Con sì, `t0` di ogni finestra riparte da dove è finita la precedente; con no, ogni finestra ha `t0 = 0`. |
 
 ## Come funziona
 

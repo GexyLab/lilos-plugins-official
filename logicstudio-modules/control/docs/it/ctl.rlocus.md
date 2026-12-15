@@ -17,7 +17,7 @@ Mostra **come si muovono i poli dell'anello chiuso** quando il guadagno `k` cres
 |---|---|---|
 | **luogo** (`locus`) | oggetto | `{ kind: 'locus', branches, gains, poles, zeros, Ts }`. `branches` è una lista di **rami**, uno per ogni polo di `G`; ogni ramo è la lista dei punti `{ re, im }` di quella radice, uno per ogni valore di `gains`. `gains` sono i valori di `k` (il primo è sempre 0, poi crescono). `poles` e `zeros` sono i poli e gli zeri di `G`; `Ts` il tempo di campionamento. Si collega al grafico [Luogo delle radici](ctlc.rlocus). |
 | **poli ad anello chiuso a k** (`poles`) | lista | Solo se `k` ha un valore: i poli dell'anello chiuso a quel guadagno, come lista di `{ re, im }` (12 cifre significative). Nascosta di serie. |
-| **stabile a k** (`stable`) | sì/no | Solo se `k` ha un valore: `true` se tutti quei poli sono stabili (parte reale minore di 0 nel continuo, modulo minore di 1 nel discreto, senza tolleranza). Nascosta di serie. |
+| **stabile a k** (`stable`) | booleano | Solo se `k` ha un valore: `true` se tutti quei poli sono stabili (parte reale minore di 0 nel continuo, modulo minore di 1 nel discreto, senza tolleranza). Nascosta di serie. |
 
 ## Impostazioni
 

@@ -10,10 +10,10 @@ I **poli** (×) e gli **zeri** (○) di uno o più sistemi sul piano complesso, 
 |---|---|---|---|
 | **Titolo** (`label`) | testo (traducibile) | vuoto | Scritto sopra il grafico; dà anche il nome ai file PNG e CSV. |
 | **Altezza (px)** (`height`) | da 60 a 2000 | 300 | L'altezza del disegno. |
-| **Legenda** (`legend`) | sì/no | sì | Mostra la legenda. |
-| **Pulsanti vista tabella, PNG e CSV** (`tools`) | sì/no | sì | I tre pulsanti in alto a destra. Nell'editor della finestra non si vedono. |
-| **Griglia** (`grid`) | sì/no | sì | Le linee leggere della griglia semplice. |
-| **Zoom con il mouse** (`zoom`) | sì/no | sì | Rotella, trascinamento e doppio clic. Nell'editor della finestra è spento. |
+| **Legenda** (`legend`) | booleano | sì | Mostra la legenda. |
+| **Pulsanti vista tabella, PNG e CSV** (`tools`) | booleano | sì | I tre pulsanti in alto a destra. Nell'editor della finestra non si vedono. |
+| **Griglia** (`grid`) | booleano | sì | Le linee leggere della griglia semplice. |
+| **Zoom con il mouse** (`zoom`) | booleano | sì | Rotella, trascinamento e doppio clic. Nell'editor della finestra è spento. |
 | **Griglia di smorzamento e frequenza** (`pzGrid`) | Automatica (s o z), Piano s (sgrid), Piano z (zgrid), Nessuna | Automatica | Automatica: z se almeno un sistema è discreto, altrimenti s. |
 | **Linee di smorzamento (ζ)** (`zetas`) | numeri separati da spazi, virgole o punto e virgola | `0.1 0.2 0.3 0.4 0.5 0.6 0.7 0.8 0.9` | I valori di ζ da tracciare (tra 0 e 1). |
 | **Frequenze naturali (rad/s, vuoto: automatiche)** (`wns`) | numeri | vuoto | I cerchi di ωn sul piano s. Vuoto: valori tondi scelti dal grafico. Non conta sul piano z, dove le curve sono k·π/(10·T). |
@@ -28,7 +28,7 @@ I **poli** (×) e gli **zeri** (○) di uno o più sistemi sul piano complesso, 
 | una porta per ogni **sistema** (ingressi aggiunti, fino a 8) | oggetto | I poli e gli zeri di un sistema; il nome della porta è il nome nella legenda. |
 | **pulisci** (`clear`) | impulso | Toglie tutti i dati. |
 | **vista intera** (`whole`) | impulso | Toglie lo zoom. Nascosta di serie. |
-| **abilitato** (`enabled`), **visibile** (`visible`) | sì/no | `false` lo spegne o lo nasconde. |
+| **abilitato** (`enabled`), **visibile** (`visible`) | booleano | `false` lo spegne o lo nasconde. |
 
 ### Uscite
 

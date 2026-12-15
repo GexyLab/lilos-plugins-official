@@ -73,7 +73,7 @@ Step 5, Start from 100: **down**, **down** → 95, 90.
 ## See also
 
 - [Increment (++)](core.increment) for a count that goes up
-- [On change (edge)](core.edge) to count the changes of a yes/no
+- [On change (edge)](core.edge) to count the changes of a Boolean
 - [Store (set · get)](core.store) to keep any value
 - [Subtract (−)](core.subtract) to take away numbers that arrive
 - [Counter (++ −−)](core.counter), the old single block (obsolete)

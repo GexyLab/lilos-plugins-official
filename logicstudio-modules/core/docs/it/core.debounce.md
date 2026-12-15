@@ -84,5 +84,5 @@ Trascinando il [Cursore](ui.slider) da 10 a 80 escono decine di valori; il file 
 ## Vedi anche
 
 - [Ritardo (setTimeout)](core.delay) e [Throttle](core.throttle)
-- [Al cambio (fronte ↑↓)](core.edge) per reagire solo quando un sì/no cambia
+- [Al cambio (fronte ↑↓)](core.edge) per reagire solo quando un booleano cambia
 - [Come funziona un blocco](ide/blocks)

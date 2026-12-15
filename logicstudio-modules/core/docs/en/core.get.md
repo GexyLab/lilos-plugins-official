@@ -14,7 +14,7 @@ Takes a field from an object (or an item from a list) and sends it. The field is
 
 | Port | Type | Description |
 |---|---|---|
-| **value** (`value`) | any | The value of the field, as it is: number, text, yes/no, object, list or `null`. |
+| **value** (`value`) | any | The value of the field, as it is: number, text, Boolean, object, list or `null`. |
 | **Exception** (`error`) | object | When the field is not there. |
 
 ## Settings

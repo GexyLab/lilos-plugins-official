@@ -9,7 +9,7 @@ A toggle switch, on or off. When the user moves it, it sends the new state to th
 | Property | Values | Default | Description |
 |---|---|---|---|
 | **Label** | text (translatable) | «Switch» | The name of the switch for screen readers. **Today it is not shown** in the window (see below). |
-| **On at the start** | yes/no | no | How the switch looks when the window opens. |
+| **On at the start** | Boolean | no | How the switch looks when the window opens. |
 
 ## Ports of its object in the schema
 
@@ -17,15 +17,15 @@ A toggle switch, on or off. When the user moves it, it sends the new state to th
 
 | Port | Type | Description |
 |---|---|---|
-| **value** (`value`) | yes/no | Turns the switch on or off, without it sending anything. |
-| **enabled** (`enabled`) | yes/no | `false` makes it lighter and it can no longer be moved. See [Standard UI components](ui). |
-| **visible** (`visible`) | yes/no | `false` hides it. |
+| **value** (`value`) | Boolean | Turns the switch on or off, without it sending anything. |
+| **enabled** (`enabled`) | Boolean | `false` makes it lighter and it can no longer be moved. See [Standard UI components](ui). |
+| **visible** (`visible`) | Boolean | `false` hides it. |
 
 ### Outputs
 
 | Port | Type | Description |
 |---|---|---|
-| **value** (`value`) | yes/no | When the user moves it: `true` if it is now on, `false` if it is off. |
+| **value** (`value`) | Boolean | When the user moves it: `true` if it is now on, `false` if it is off. |
 | **Exception** (`error`) | object | Like every block; for this component nothing goes through it today. |
 
 ## How it works
@@ -39,9 +39,9 @@ A toggle switch, on or off. When the user moves it, it sends the new state to th
 | `true`, the text `"true"`, the number `1` | on |
 | anything else: `false`, `0`, `"1"`, `"sì"`, `"on"`, `null` | off |
 
-> Beware: the **text** `"1"` and the text `"sì"` turn it **off**. If the value comes from a file or from a text, first pass it through [Cast to yes/no (Boolean())](core.toBool).
+> Beware: the **text** `"1"` and the text `"sì"` turn it **off**. If the value comes from a file or from a text, first pass it through [Cast to Boolean (Boolean())](core.toBool).
 
-**When opened** the state of **On at the start** is shown, but the program does not receive it: the output sends something only when the user moves it. If a schema needs to know the initial state, give it the same value with a [Constant · Variable (yes/no)](core.valueBool) block. With the option «A window opened again shows the last values at once», when you reopen the window the switch shows the last state (of the user or of the schema).
+**When opened** the state of **On at the start** is shown, but the program does not receive it: the output sends something only when the user moves it. If a schema needs to know the initial state, give it the same value with a [Constant · Variable (Boolean)](core.valueBool) block. With the option «A window opened again shows the last values at once», when you reopen the window the switch shows the last state (of the user or of the schema).
 
 **The label is not shown.** The switch draws only the toggle: the text of the **Label** is only for screen readers. For a visible text, put the switch in a [Row](ui.row) with a [Label](ui.label) next to it, or use a [Checkbox](ui.checkbox), which shows its text.
 
@@ -96,5 +96,5 @@ Turning on **Summer**, **Winter** turns off, and vice versa. There is no endless
 
 - [Checkbox](ui.checkbox), with the text visible
 - [Lamp](ui.lamp), to show a state without letting it change
-- [NOT](core.not), [Cast to yes/no (Boolean())](core.toBool)
+- [NOT](core.not), [Cast to Boolean (Boolean())](core.toBool)
 - [Standard UI components](ui)

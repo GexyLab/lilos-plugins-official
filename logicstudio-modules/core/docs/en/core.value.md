@@ -8,10 +8,10 @@
 |---|---|
 | number | [Constant · Variable (number)](core.valueNumber) |
 | text | [Constant · Variable (text)](core.valueText) |
-| yes/no | [Constant · Variable (yes/no)](core.valueBool) |
+| Boolean | [Constant · Variable (Boolean)](core.valueBool) |
 | JSON | [Constant · Variable (JSON)](core.valueJson) |
 
-The new blocks work the same way (the hidden inputs **send** and **set**, the value that goes out at the start if **send** is not linked), but their output **value** has the type of the data (number, text or yes/no; any for JSON) and the setting **Value** is a field suited to the kind: a number, a text on several lines, a **Yes** box, a JSON text. For the rules, the examples and the errors see the pages of the new blocks.
+The new blocks work the same way (the hidden inputs **send** and **set**, the value that goes out at the start if **send** is not linked), but their output **value** has the type of the data (number, text or Boolean; any for JSON) and the setting **Value** is a field suited to the kind: a number, a text on several lines, a **Yes** box, a JSON text. For the rules, the examples and the errors see the pages of the new blocks.
 
 ## Inputs
 
@@ -31,7 +31,7 @@ The new blocks work the same way (the hidden inputs **send** and **set**, the va
 
 | Setting | Values | Default | What it does |
 |---|---|---|---|
-| **Kind** (`kind`) | number, text, yes/no, JSON | number | How to read the text of **Value** and how to convert what arrives on **set**. |
+| **Kind** (`kind`) | number, text, Boolean, JSON | number | How to read the text of **Value** and how to convert what arrives on **set**. |
 | **Value** (`value`) | a text (up to 2000 characters) | `0` | The value to send, written as text. For a variable it is the starting value. |
 
 ## See also

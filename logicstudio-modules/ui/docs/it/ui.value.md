@@ -20,8 +20,8 @@ Mostra un valore che arriva da uno schema: un numero formattato per la lingua de
 | Porta | Tipo | Descrizione |
 |---|---|---|
 | **valore** (`value`) | qualsiasi | Il valore da mostrare. |
-| **abilitato** (`enabled`) | sì/no | `false` lo rende più chiaro. Vedi [Componenti UI standard](ui). |
-| **visibile** (`visible`) | sì/no | `false` lo nasconde. |
+| **abilitato** (`enabled`) | booleano | `false` lo rende più chiaro. Vedi [Componenti UI standard](ui). |
+| **visibile** (`visible`) | booleano | `false` lo nasconde. |
 
 ### Uscite
 

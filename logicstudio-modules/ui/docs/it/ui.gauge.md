@@ -23,8 +23,8 @@ Un numero mostrato su un arco a semicerchio, come una lancetta: l'arco si riempi
 | **valore** (`value`) | numero | Il valore da mostrare. |
 | **min** (`min`) | numero | Cambia il minimo (prende il posto della proprietà **Minimo**). |
 | **max** (`max`) | numero | Cambia il massimo (prende il posto della proprietà **Massimo**). |
-| **abilitato** (`enabled`) | sì/no | `false` lo rende più chiaro. Vedi [Componenti UI standard](ui). |
-| **visibile** (`visible`) | sì/no | `false` lo nasconde. |
+| **abilitato** (`enabled`) | booleano | `false` lo rende più chiaro. Vedi [Componenti UI standard](ui). |
+| **visibile** (`visible`) | booleano | `false` lo nasconde. |
 
 ### Uscite
 

@@ -18,7 +18,7 @@ Solo **PostgreSQL**: riceve le **notifiche** (`NOTIFY`) di un canale finché il 
 |---|---|---|
 | **messaggio** (`message`) | testo | Il testo di ogni notifica; con **I messaggi sono JSON**, il valore letto dal JSON (se il testo è JSON valido). |
 | **notifica** (`data`) | oggetto | Nascosta. Ogni notifica per intero: `{ "channel": "ordini", "payload": …, "pid": 4821 }` (`pid` è il numero del processo del server che l'ha mandata). |
-| **in ascolto** (`listening`) | sì/no | `true` quando l'ascolto è cominciato; `false` quando finisce (con **ferma** o perché la connessione si è chiusa). |
+| **in ascolto** (`listening`) | booleano | `true` quando l'ascolto è cominciato; `false` quando finisce (con **ferma** o perché la connessione si è chiusa). |
 | **Exception** (`error`) | oggetto | Quando l'ascolto non comincia: non è una connessione PostgreSQL, canale non valido, connessione chiusa… |
 
 ## Impostazioni
@@ -26,7 +26,7 @@ Solo **PostgreSQL**: riceve le **notifiche** (`NOTIFY`) di un canale finché il 
 | Impostazione | Valori | Predefinito | Cosa fa |
 |---|---|---|---|
 | **Canale** (`channel`) | testo | `eventi` | Il nome del canale da ascoltare: lettere, cifre, `_` e `$`, che comincia con una lettera o `_`, al massimo 63 caratteri. |
-| **I messaggi sono JSON** (`json`) | sì / no | no | Se è spuntato, il testo di ogni notifica è letto come JSON: **messaggio** manda l'oggetto o la lista. Se il testo non è JSON valido, esce il testo. |
+| **I messaggi sono JSON** (`json`) | booleano | no | Se è spuntato, il testo di ogni notifica è letto come JSON: **messaggio** manda l'oggetto o la lista. Se il testo non è JSON valido, esce il testo. |
 
 ## Porte aggiuntive
 

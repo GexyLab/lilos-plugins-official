@@ -17,8 +17,8 @@ Puts a console of the program inside the window: the lines written by [Print (co
 
 | Port | Type | Description |
 |---|---|---|
-| **enabled** (`enabled`) | yes/no | `false` makes it lighter and questions can no longer be answered. See [Standard UI components](ui). |
-| **visible** (`visible`) | yes/no | `false` hides it. |
+| **enabled** (`enabled`) | Boolean | `false` makes it lighter and questions can no longer be answered. See [Standard UI components](ui). |
+| **visible** (`visible`) | Boolean | `false` hides it. |
 
 ### Outputs
 
@@ -73,7 +73,7 @@ The question appears at the bottom of the console of the window; the user types 
 
 ## Accessibility and keyboard
 
-You reach the answer field with **Tab**; **Enter** answers, **Esc** cancels. Next to the question, a hint says what is needed (text, number, yes/no, a key); if the question has a default value, you see it in gray in the field. For secret questions the field hides what you type.
+You reach the answer field with **Tab**; **Enter** answers, **Esc** cancels. Next to the question, a hint says what is needed (text, number, Boolean, a key); if the question has a default value, you see it in gray in the field. For secret questions the field hides what you type.
 
 ## See also
 

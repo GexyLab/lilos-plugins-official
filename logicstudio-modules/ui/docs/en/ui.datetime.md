@@ -22,8 +22,8 @@ The field always opens empty: for an initial date use the **value (ISO)** input 
 | Port | Type | Description |
 |---|---|---|
 | **value (ISO)** (`value`) | text | Puts a date or a time in the field, without the field sending anything. |
-| **enabled** (`enabled`) | yes/no | `false` makes it lighter and it can no longer be changed. See [Standard UI components](ui). |
-| **visible** (`visible`) | yes/no | `false` hides it. |
+| **enabled** (`enabled`) | Boolean | `false` makes it lighter and it can no longer be changed. See [Standard UI components](ui). |
+| **visible** (`visible`) | Boolean | `false` hides it. |
 
 ### Outputs
 

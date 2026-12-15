@@ -18,7 +18,7 @@ A **polygon** from a list of points: area (the *shoelace* formula), perimeter, c
 | **area** | number | The area, always positive. |
 | **perimeter** | number | The perimeter (the outline is closed: the last vertex goes back to the first). |
 | **centroid** | list | The centroid (the centre of mass of the solid figure). |
-| **convex** | yes/no | **yes** if the polygon is convex (no reflex angle). |
+| **convex** | Boolean | **yes** if the polygon is convex (no reflex angle). |
 | **orientation** | text | `ccw` if the vertices run counter-clockwise, `cw` if clockwise, `none` if the area is zero. |
 | **vertices** (`count`) | number | How many vertices. |
 | **Exception** (`error`) | object | The input is not a list of points, or has fewer than 3 points. |

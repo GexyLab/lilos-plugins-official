@@ -14,7 +14,7 @@ A **grid** of coloured cells: the higher the value, the more intense the colour.
 | **Decimals** | 0 to 10 | empty | The digits after the decimal point in the scale and in the cells. Empty: as many as the scale needs. |
 | **Minimum (empty: automatic)** | number | empty | The value of the lightest colour. Empty: the lowest value of the grid. |
 | **Maximum (empty: automatic)** | number | empty | The value of the most intense colour. Empty: the highest value of the grid. |
-| **Table view, PNG and CSV buttons** | yes/no | yes | The three buttons at the top right. |
+| **Table view, PNG and CSV buttons** | Boolean | yes | The three buttons at the top right. |
 | **Names of the rows (comma separated)** | text (translatable) | empty | For example `Mon, Tue, Wed`. They apply only if the data does not already have its own names. |
 | **Names of the columns (comma separated)** | text (translatable) | empty | For example `8, 10, 12, 14`. As above. |
 
@@ -27,8 +27,8 @@ The Heat map has no **Legend**, **Colours** or **Points kept per series**: inste
 | Port | Type | Description |
 |---|---|---|
 | **grid** (`grid`) | matrix | All the values. Replaces the grid that was there. |
-| **enabled** (`enabled`) | yes/no | `false` makes it lighter and turns it off. |
-| **visible** (`visible`) | yes/no | `false` hides it. |
+| **enabled** (`enabled`) | Boolean | `false` makes it lighter and turns it off. |
+| **visible** (`visible`) | Boolean | `false` hides it. |
 
 There is no **add point** or **clear**: to change a cell send the whole grid (for example after [Set m[r][c]](coll.matSet)); to empty it send `[]`.
 

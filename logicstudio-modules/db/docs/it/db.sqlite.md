@@ -17,7 +17,7 @@ Apre un database **SQLite**: un file della tua home (creato se manca), oppure un
 | Porta | Tipo | Descrizione |
 |---|---|---|
 | **connessione** (`connection`) | oggetto | Il riferimento al database aperto. Vale solo per questo programma. |
-| **connesso** (`connected`) | sì/no | `true` quando il database è aperto, `false` quando viene chiuso con **chiudi**. |
+| **connesso** (`connected`) | booleano | `true` quando il database è aperto, `false` quando viene chiuso con **chiudi**. |
 | **server** (`info`) | oggetto | Nascosta. Per esempio `{ "kind": "sqlite", "label": "SQLite", "name": "~/Documenti/dati.sqlite", "server": "SQLite 3.49.1", "file": "~/Documenti/dati.sqlite" }`; in memoria `name` e `file` sono `:memory:`. |
 | **Exception** (`error`) | oggetto | Quando il database non si apre: file che non c'è in sola lettura, percorso non valido, file protetto, già aperto da un altro programma, troppo grande… |
 
@@ -32,9 +32,9 @@ Questo blocco non ha porte aggiuntive.
 | Impostazione | Valori | Predefinito | Cosa fa |
 |---|---|---|---|
 | **File (~/…)** (`file`) | testo | `~/Documenti/dati.sqlite` | Il file del database, nella tua home: `~/…` oppure `/home/<utente>/…`. Se non c'è, viene creato (la cartella deve esistere). Non conta con **In memoria**. |
-| **In memoria (senza file)** (`memory`) | sì / no | no | Se è spuntato, il database vive solo in memoria finché il programma gira: niente file, niente salvataggio. |
-| **Sola lettura** (`readOnly`) | sì / no | no | Il database si può solo leggere: il file deve esistere, le istruzioni che scrivono danno errore, e il file non viene toccato (né bloccato per gli altri programmi). |
-| **Connetti all'avvio** (`atStart`) | sì / no | sì | Se è spuntato, il database si apre appena il programma parte. Se no, solo con **connetti**. |
+| **In memoria (senza file)** (`memory`) | booleano | no | Se è spuntato, il database vive solo in memoria finché il programma gira: niente file, niente salvataggio. |
+| **Sola lettura** (`readOnly`) | booleano | no | Il database si può solo leggere: il file deve esistere, le istruzioni che scrivono danno errore, e il file non viene toccato (né bloccato per gli altri programmi). |
+| **Connetti all'avvio** (`atStart`) | booleano | sì | Se è spuntato, il database si apre appena il programma parte. Se no, solo con **connetti**. |
 
 ## Come funziona
 
@@ -57,7 +57,7 @@ Questo blocco non ha porte aggiuntive.
 
 - **Una connessione sola**: le istruzioni di un programma vanno una dopo l'altra. Una [SQL · Transazione (BEGIN · COMMIT · ROLLBACK)](db.transaction) tiene occupato il database fino alla conferma o all'annullamento, e un [SQL · Scorri righe (cursor)](db.cursor) fino alla fine delle righe: gli altri blocchi aspettano il loro turno.
 - **Un thread a parte**: SQLite gira (compilato in WebAssembly con `sql.js`) in un thread suo. Se una query supera il tempo massimo di un'operazione, il thread viene fermato **senza bloccare lilOS**, e le modifiche non ancora salvate si perdono.
-- **Valori**: SQLite ha pochi tipi. Numeri e testi escono come sono; i dati binari (`BLOB`) come `{ "$bytes": "base64" }`; le date sono testi (SQLite non ha un tipo data). Sì/no diventano 1 e 0; oggetti e liste diventano testo JSON.
+- **Valori**: SQLite ha pochi tipi. Numeri e testi escono come sono; i dati binari (`BLOB`) come `{ "$bytes": "base64" }`; le date sono testi (SQLite non ha un tipo data). I booleani diventano 1 e 0; oggetti e liste diventano testo JSON.
 - **Parametri**: `:nome` diventa `?`; le stringhe, i nomi tra virgolette (`"…"`, apici inversi, parentesi quadre) e i commenti non vengono toccati.
 - **Più istruzioni**: senza parametri una query può avere più istruzioni (`CREATE TABLE …; INSERT …`); esce l'ultimo risultato.
 - **Scrittura**: [SQL · Inserisci (INSERT)](db.insert) usa `RETURNING *`: escono le righe inserite e **ultimo id** è il primo campo dell'ultima riga (di solito la colonna `INTEGER PRIMARY KEY`).

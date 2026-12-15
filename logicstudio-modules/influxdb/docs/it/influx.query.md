@@ -16,9 +16,9 @@ Esegue una query in **Flux** (InfluxDB 2.x e 1.8+), **InfluxQL** (1.x, 2.x, 3.x)
 
 | Porta | Tipo | Descrizione |
 |---|---|---|
-| **righe** (`rows`) | lista | Le righe del risultato, ognuna un oggetto `{ "colonna": valore }`, con i valori nel loro tipo (numeri, testi, sì/no; i tempi sono testi ISO). |
+| **righe** (`rows`) | lista | Le righe del risultato, ognuna un oggetto `{ "colonna": valore }`, con i valori nel loro tipo (numeri, testi, booleano; i tempi sono testi ISO). |
 | **quante** (`count`) | numero | Nascosta. Quante righe sono uscite. |
-| **troncato** (`truncated`) | sì/no | Nascosta. `true` se c'erano più righe di quelle massime e le altre non sono uscite. |
+| **troncato** (`truncated`) | booleano | Nascosta. `true` se c'erano più righe di quelle massime e le altre non sono uscite. |
 | **Exception** (`error`) | oggetto | Quando la query non riesce: connessione mancante, errore nella query, linguaggio non adatto al server, risultato troppo grande, quota finita… |
 
 Le porte nascoste si mostrano con l'**occhio** nelle **Proprietà**.
@@ -44,7 +44,7 @@ Quando arriva un valore su **esegui**, il blocco manda la query al server nel li
 ### Flux
 
 - Il blocco manda la query a `/api/v2/query` e legge il risultato (CSV annotato) di **tutte le tabelle**, una dopo l'altra, in un'unica lista di righe.
-- I valori hanno il loro tipo: `long` e `double` sono numeri (un intero troppo grande per un numero resta testo, come `+Inf`), `boolean` è sì/no, il resto è testo; i tempi sono testi ISO (`2026-11-11T10:00:00Z`). Un valore vuoto è `null`.
+- I valori hanno il loro tipo: `long` e `double` sono numeri (un intero troppo grande per un numero resta testo, come `+Inf`), `boolean` è booleano, il resto è testo; i tempi sono testi ISO (`2026-11-11T10:00:00Z`). Un valore vuoto è `null`.
 - I **parametri**: davanti alla query (dopo `import` e commenti) il blocco mette `params = { nome: valore, … }`, e tu nella query scrivi `params.nome`. I nomi dei parametri devono essere nomi Flux validi: lettere, cifre e `_`, senza cominciare con una cifra. Un testo viene scritto in modo sicuro, una lista diventa una lista Flux, un oggetto un record.
 - Se la query dà un errore, il messaggio del server arriva su **Exception** come «Errore della query Flux: …».
 - InfluxDB 3 non ha Flux: dà «InfluxDB 3 non usa Flux: scegli SQL o InfluxQL».

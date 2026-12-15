@@ -30,7 +30,7 @@ Talks directly to a USB device, with **control**, **bulk** or **interrupt** tran
 | **PID (hex, e.g. 2341)** (`productId`) | 4 hex digits | empty | The product. |
 | **Serial number (optional)** (`serialNumber`) | text | empty | To choose between two equal devices. |
 | **Interface** (`interface`) | from 0 to 255 | 0 | The interface to take. |
-| **Detach the system driver (Linux)** (`detachDriver`) | yes/no | no | On Linux it takes the interface away from the system (and gives it back on closing). |
+| **Detach the system driver (Linux)** (`detachDriver`) | Boolean | no | On Linux it takes the interface away from the system (and gives it back on closing). |
 | **Transfer** (`kind`) | Control, Bulk, Interrupt | Control | |
 | **Direction** (`direction`) | In (from the device), Out (to the device) | In | |
 | **Endpoint** (`endpoint`) | from 1 to 15 | 1 | The number of the endpoint (without the direction bit). With Bulk and Interrupt. |

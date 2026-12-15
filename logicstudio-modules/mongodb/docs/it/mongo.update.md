@@ -39,7 +39,7 @@ Gli ingressi aggiunti **tengono solo il loro valore**: un valore che arriva lì 
 | **Filtro (JSON, vuoto = tutti i documenti)** (`filter`) | JSON | vuoto | Il filtro, quando l'ingresso **filtro** non ha un valore. Vuoto: tutti i documenti. Si può scrivere anche come nella shell di MongoDB (vedi sotto). |
 | **Modifica (JSON, per esempio {"$set": {"fatto": true}})** (`update`) | JSON | vuoto | La modifica, quando l'ingresso **modifica** non ha un valore. |
 | **Documenti** (`many`) | Il primo che corrisponde (…One), Tutti quelli che corrispondono (…Many) | Il primo che corrisponde | Se il blocco agisce sul primo documento che corrisponde o su tutti. |
-| **Inseriscilo se nessuno corrisponde (upsert)** (`upsert`) | sì / no | no | Se nessun documento corrisponde, ne crea uno nuovo dal filtro e dalla modifica. |
+| **Inseriscilo se nessuno corrisponde (upsert)** (`upsert`) | booleano | no | Se nessun documento corrisponde, ne crea uno nuovo dal filtro e dalla modifica. |
 
 ## Come funziona
 

@@ -56,7 +56,7 @@ Due collegamenti partono dallo stesso Pulsante:
 
 ```
 [Pulsante: Chiama] premuto ──▶ accesa [Spia]
-                   premuto ──▶ valore [Ritardo (setTimeout): 5 s] valore ──▶ invia [Costante · Variabile: sì/no "no"] valore ──▶ accesa [Spia]
+                   premuto ──▶ valore [Ritardo (setTimeout): 5 s] valore ──▶ invia [Costante · Variabile: booleano "no"] valore ──▶ accesa [Spia]
 ```
 
 Al clic la [Spia](ui.lamp) si accende (premuto vale sì) e 5 secondi dopo si spegne. Con due clic a 2 secondi di distanza, la spia si spegne 5 secondi dopo il **primo** clic (al secondo 5) e poi riceve un altro «no» al secondo 7. Se vuoi che resti accesa 5 secondi dopo l'**ultimo** clic, usa [Debounce](core.debounce) al posto di Ritardo.

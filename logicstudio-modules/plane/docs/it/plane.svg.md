@@ -27,7 +27,7 @@ Trasforma una figura, dei punti o una lista di figure in testo **SVG**, pronto p
 | **Raggio dei punti (pixel)** (`pointRadius`) | da 0 a 50 | 3 | Il raggio dei punti, in pixel. |
 | **Margine (pixel)** (`padding`) | da 0 a 1000 | 10 | Il margine attorno al disegno, in pixel. |
 | **Larghezza (pixel)** (`width`) | da 10 a 4000 | 400 | La larghezza del disegno in pixel; l'altezza segue le proporzioni. |
-| **La y va verso l'alto (come in matematica)** (`flipY`) | sì / no | sì | Se attivo, la y va verso l'alto come in matematica (in SVG di norma va verso il basso). |
+| **La y va verso l'alto (come in matematica)** (`flipY`) | booleano | sì | Se attivo, la y va verso l'alto come in matematica (in SVG di norma va verso il basso). |
 
 ## Come funziona
 

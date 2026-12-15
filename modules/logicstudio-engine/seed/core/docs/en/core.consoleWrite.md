@@ -49,7 +49,7 @@ How values are written:
 |---|---|---|
 | text `ciao` | `ciao` | `ciao` |
 | number 21.5 | `21.5` (with the dot) | `21.5` |
-| yes / no | `true` / `false` | `true` / `false` |
+| Boolean | `true` / `false` | `true` / `false` |
 | `null` | nothing (the part stays empty) | nothing |
 | object | on one line: `{"a":1,"b":[1,2]}` | on several lines, indented by two spaces |
 | list | on one line: `[1,2]` | on several lines, indented by two spaces |

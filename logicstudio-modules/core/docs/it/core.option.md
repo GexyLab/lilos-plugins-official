@@ -15,7 +15,7 @@ Legge **un'opzione** degli argomenti della riga di comando, con il suo nome cort
 | Porta | Tipo | Descrizione |
 |---|---|---|
 | **valore** (`value`) | qualsiasi | Il valore dell'opzione (vedi **Tipo**); se non c'è, **Quando non c'è**. |
-| **data** (`present`) | sì/no | Se l'opzione è sulla riga di comando. |
+| **data** (`present`) | booleano | Se l'opzione è sulla riga di comando. |
 | **Exception** (`error`) | oggetto | Un'opzione obbligatoria che manca, un valore che non è un numero, un'opzione senza il suo valore. |
 
 ## Impostazioni
@@ -24,10 +24,10 @@ Legge **un'opzione** degli argomenti della riga di comando, con il suo nome cort
 |---|---|---|---|
 | **Nome corto** (`short`) | una lettera (o vuoto) | vuoto | `o` vale per `-o`. I trattini scritti davanti vengono tolti. |
 | **Nome lungo** (`long`) | un nome (o vuoto) | `output` | `output` vale per `--output`. Serve almeno uno dei due nomi. |
-| **Tipo** (`kind`) | Interruttore, Con un valore, Ripetibile | Con un valore | **Interruttore**: c'è o non c'è (`-v`, `--verbose`), esce sì/no. **Con un valore**: `-o FILE`, `-oFILE`, `--output FILE`, `--output=FILE`; esce l'ultimo dato. **Ripetibile**: come Con un valore, ma escono tutti in una lista (`-I a -I b` → `["a","b"]`). |
-| **Valore** (`type`) | Testo, Numero, Sì/no | Testo | Solo per Con un valore e Ripetibile: come convertire il valore. Un **Numero** accetta la virgola (`2,5`); un **Sì/no** è no per `0`, `false`, `no`, `off` e il vuoto. |
+| **Tipo** (`kind`) | Interruttore, Con un valore, Ripetibile | Con un valore | **Interruttore**: c'è o non c'è (`-v`, `--verbose`), esce booleano. **Con un valore**: `-o FILE`, `-oFILE`, `--output FILE`, `--output=FILE`; esce l'ultimo dato. **Ripetibile**: come Con un valore, ma escono tutti in una lista (`-I a -I b` → `["a","b"]`). |
+| **Valore** (`type`) | Testo, Numero, Booleano | Testo | Solo per Con un valore e Ripetibile: come convertire il valore. Un **Numero** accetta la virgola (`2,5`); un **Booleano** è no per `0`, `false`, `no`, `off` e il vuoto. |
 | **Quando non c'è** (`default`) | testo | vuoto | Il valore se l'opzione manca, convertito come gli altri. Vuoto: esce `null` (un Interruttore: no; un Ripetibile: una lista vuota). Per un Ripetibile si scrivono più valori separati da virgola. |
-| **Obbligatoria** (`required`) | sì/no | no | Se manca, invece dei valori esce un'Exception. |
+| **Obbligatoria** (`required`) | booleano | no | Se manca, invece dei valori esce un'Exception. |
 
 ## Come legge la riga
 

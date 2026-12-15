@@ -17,7 +17,7 @@ Apre una connessione a un server **PostgreSQL** e manda il riferimento, che va c
 | Porta | Tipo | Descrizione |
 |---|---|---|
 | **connessione** (`connection`) | oggetto | Il riferimento alla connessione aperta. Vale solo per questo programma. |
-| **connesso** (`connected`) | sì/no | `true` quando la connessione è aperta, `false` quando viene chiusa con **chiudi**. |
+| **connesso** (`connected`) | booleano | `true` quando la connessione è aperta, `false` quando viene chiusa con **chiudi**. |
 | **server** (`info`) | oggetto | Nascosta. Com'è fatto il server: `{ "kind": "postgres", "label": "PostgreSQL", "name": "db.esempio.it:5432/vendite", "server": "PostgreSQL 16.2 …" }`. |
 | **Exception** (`error`) | oggetto | Quando la connessione non riesce: server che non c'è, password sbagliata, indirizzo non permesso, tempo scaduto… |
 
@@ -38,7 +38,7 @@ Questo blocco non ha porte aggiuntive.
 | **Password** (`password`) | campo password | vuota | La password dell'utente. Quello che scrivi non si vede e viene cifrato dal motore (vedi sotto). |
 | **Connessione cifrata (TLS)** (`tls`) | No (non cifrata), Cifrata (certificato non controllato), Cifrata e controllata | No (non cifrata) | Se e come cifrare la connessione. Il server deve avere SSL attivo per le scelte cifrate. |
 | **Connessioni nel pool** (`poolSize`) | da 1 a 10 | 4 | Quante connessioni al server il blocco tiene aperte al massimo, per le operazioni che arrivano insieme (una transazione ne occupa una). |
-| **Connetti all'avvio** (`atStart`) | sì / no | sì | Se è spuntato, il blocco si collega appena il programma parte. Se no, solo con **connetti**. |
+| **Connetti all'avvio** (`atStart`) | booleano | sì | Se è spuntato, il blocco si collega appena il programma parte. Se no, solo con **connetti**. |
 
 ## Come funziona
 

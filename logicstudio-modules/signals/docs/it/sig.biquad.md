@@ -27,7 +27,7 @@ Un solo filtro del **secondo ordine** (biquad) con le formule dell'«Audio EQ Co
 | **Frequenza (Hz)** (`frequency`) | maggiore di 0 e minore di fs/2 | 100 | La frequenza di taglio, o il centro della banda, del notch, del picco; per gli shelf la frequenza di mezzo. |
 | **Q** (`q`) | da 0,01 a 100 | 0,7071 | Quanto è stretta (o risonante) la risposta. 0,7071 (= 1/√2) dà un filtro piatto come un Butterworth. |
 | **Guadagno (dB)** (`gain`) | numero (positivo alza, negativo abbassa) | 6 | Di quanti dB alza o abbassa. Si vede solo con **picco**, **shelf basso** e **shelf alto**. |
-| **Fase zero (avanti e indietro, filtfilt)** (`zeroPhase`) | sì / no | no | Filtra avanti e indietro: nessun ritardo di fase, ma niente stato tra le finestre. |
+| **Fase zero (avanti e indietro, filtfilt)** (`zeroPhase`) | booleano | no | Filtra avanti e indietro: nessun ritardo di fase, ma niente stato tra le finestre. |
 | **fs delle liste semplici (Hz)** (`listFs`) | numero maggiore di 0 | 1000 | La frequenza di campionamento data a una lista di numeri che arriva su **segnale**. Serve anche per i coefficienti mandati all'avvio. |
 
 ## Come funziona

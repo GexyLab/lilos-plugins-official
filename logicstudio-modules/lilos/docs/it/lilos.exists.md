@@ -15,7 +15,7 @@ Dice se un file o una cartella della tua home c'è, di che tipo è e quanto è g
 
 | Porta | Tipo | Descrizione |
 |---|---|---|
-| **esiste** (`exists`) | sì/no | `true` se il percorso c'è, `false` se non c'è. |
+| **esiste** (`exists`) | booleano | `true` se il percorso c'è, `false` se non c'è. |
 | **se esiste** (`yes`) | impulso | Manda `true` solo se il percorso c'è. |
 | **se non esiste** (`no`) | impulso | Manda `true` solo se il percorso non c'è. |
 | **tipo (file, folder)** (`kind`) | testo | `file` o `folder` (o un altro tipo di lilOS, come `app`); testo vuoto se non esiste. |

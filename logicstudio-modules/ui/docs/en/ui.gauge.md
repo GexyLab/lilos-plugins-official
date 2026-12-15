@@ -23,8 +23,8 @@ A number shown on a semicircular arc, like a needle: the arc fills from left to 
 | **value** (`value`) | number | The value to show. |
 | **min** (`min`) | number | Changes the minimum (it takes the place of the **Minimum** property). |
 | **max** (`max`) | number | Changes the maximum (it takes the place of the **Maximum** property). |
-| **enabled** (`enabled`) | yes/no | `false` makes it lighter. See [Standard UI components](ui). |
-| **visible** (`visible`) | yes/no | `false` hides it. |
+| **enabled** (`enabled`) | Boolean | `false` makes it lighter. See [Standard UI components](ui). |
+| **visible** (`visible`) | Boolean | `false` hides it. |
 
 ### Outputs
 

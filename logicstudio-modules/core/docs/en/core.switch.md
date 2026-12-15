@@ -31,7 +31,7 @@ The comparison is between texts, letter by letter:
 - upper case counts: `Rosso` is not the case `rosso`;
 - spaces count: `"rosso "` is not the case `rosso`;
 - numbers are written with the dot and without useless zeros: 3 finds the case `3`, but not `3.0` nor `03`; 2.5 finds the case `2.5` (not `2,5`);
-- yes/no are written `true` and `false`: to recognize them, name the cases `true` and `false`;
+- Booleans are written `true` and `false`: to recognize them, name the cases `true` and `false`;
 - `null` is the empty text: it finds no case (a case cannot have an empty name) and goes to **otherwise**;
 - objects and lists are written as JSON (for example `[1,2]`).
 

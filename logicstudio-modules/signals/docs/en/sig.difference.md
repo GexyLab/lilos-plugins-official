@@ -26,7 +26,7 @@ The most general linear filter: you write the **b** (input) and **a** (output) c
 |---|---|---|---|
 | **Coefficients b (input)** (`b`) | JSON list, or numbers separated by spaces, commas or semicolons | `[0.5, 0.5]` | The coefficients that multiply the inputs `x[n]`, `x[n−1]`, … |
 | **Coefficients a (output)** (`a`) | as above | `[1]` | The coefficients that multiply past outputs; the first (`a0`) divides everything and cannot be 0. `[1]` means no recursion (FIR). |
-| **Zero phase (forward and backward, filtfilt)** (`zeroPhase`) | yes / no | no | Filters forward and backward: no phase delay, but no state between frames. |
+| **Zero phase (forward and backward, filtfilt)** (`zeroPhase`) | Boolean | no | Filters forward and backward: no phase delay, but no state between frames. |
 | **fs of plain lists (Hz)** (`listFs`) | number more than 0 | 1000 | The sampling rate given to a list of numbers coming in on **signal**. It is also used for the coefficients sent at the start. |
 
 Coefficients are written for example `[1, -0.5]`, or `1 -0.5`, or `1, -0.5`. A single number (`2`) is not enough: write it as a list (`[2]`) or with another value beside it.

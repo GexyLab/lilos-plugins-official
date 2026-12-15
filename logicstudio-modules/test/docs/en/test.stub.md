@@ -26,8 +26,8 @@ Like every block in the module it is **for tests only**: it goes only in the tes
 |---|---|---|---|
 | **What it answers** (`values`) | JSON object `{ "output": value }` | `{}` | The values for each output. It can also be written as lines `output = value`. |
 | **Output for a single value** (`port`) | text | empty (the first) | The output that gets a value arriving on **set** that is not an object of outputs. |
-| **Sends its values at the start** (`atStart`) | yes / no | yes | Sends the values as soon as the test starts. |
-| **Answers every value that arrives** (`reply`) | yes / no | yes | When a value arrives on an input of the real block, it sends the values. |
+| **Sends its values at the start** (`atStart`) | Boolean | yes | Sends the values as soon as the test starts. |
+| **Answers every value that arrives** (`reply`) | Boolean | yes | When a value arrives on an input of the real block, it sends the values. |
 | **Answers after (seconds)** (`delay`) | 0 to 3600 | 0 | Waits this long (test time) before answering. |
 
 ## How it works

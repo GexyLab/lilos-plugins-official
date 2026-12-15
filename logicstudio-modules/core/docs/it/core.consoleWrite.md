@@ -49,7 +49,7 @@ Come vengono scritti i valori:
 |---|---|---|
 | testo `ciao` | `ciao` | `ciao` |
 | numero 21,5 | `21.5` (con il punto) | `21.5` |
-| sì / no | `true` / `false` | `true` / `false` |
+| booleano | `true` / `false` | `true` / `false` |
 | `null` | niente (la parte resta vuota) | niente |
 | oggetto | su una riga: `{"a":1,"b":[1,2]}` | su più righe, rientrato di due spazi |
 | lista | su una riga: `[1,2]` | su più righe, rientrato di due spazi |

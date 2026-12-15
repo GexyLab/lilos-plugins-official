@@ -23,7 +23,7 @@ Changes the prefix of a value: from milli to micro, from none to kilo, from mega
 |---|---|---|---|
 | **From** (`from`) | p, n, µ, m, c, d, (none), da, h, k, M, G, T | (none) | The prefix of the value that arrives. |
 | **To** (`to`) | as **From** | k | The prefix of the result. |
-| **Round** (`round`) | yes / no | no | Rounds the result. |
+| **Round** (`round`) | Boolean | no | Rounds the result. |
 | **Decimals** (`decimals`) | from 0 to 10 | 2 | How many decimals to keep. It shows only with **Round**. |
 
 The prefixes:

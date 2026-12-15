@@ -23,7 +23,7 @@ Converts a duration: seconds and their submultiples, minutes, hours, days, weeks
 |---|---|---|---|
 | **From** (`from`) | the units in the table below | s | The unit the value comes in. |
 | **To** (`to`) | the units in the table below | min | The unit to convert it to. |
-| **Round** (`round`) | yes / no | no | Rounds the result. |
+| **Round** (`round`) | Boolean | no | Rounds the result. |
 | **Decimals** (`decimals`) | from 0 to 10 | 2 | How many decimals to keep. It shows only with **Round**. |
 
 ## How it works

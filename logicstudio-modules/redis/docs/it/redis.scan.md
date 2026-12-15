@@ -17,7 +17,7 @@ Elenca le **chiavi** che corrispondono a un modello (come `utente:*`), anche di 
 | Porta | Tipo | Descrizione |
 |---|---|---|
 | **chiavi** (`keys`) | lista | Le chiavi trovate, come lista di testi, senza ripetizioni e in nessun ordine preciso. |
-| **troncato** (`truncated`) | sì/no | Nascosta. `true` se ci sono altre chiavi oltre il massimo e non sono uscite. |
+| **troncato** (`truncated`) | booleano | Nascosta. `true` se ci sono altre chiavi oltre il massimo e non sono uscite. |
 | **Exception** (`error`) | oggetto | Quando la ricerca non riesce: connessione mancante o chiusa, modello non valido, tempo scaduto… |
 
 Le porte nascoste si mostrano con l'**occhio** nelle **Proprietà**.

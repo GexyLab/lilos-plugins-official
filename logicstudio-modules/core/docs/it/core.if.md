@@ -8,7 +8,7 @@ Manda un valore su **allora** se la condizione è sì, su **altrimenti** se è n
 
 | Porta | Tipo | Descrizione |
 |---|---|---|
-| **condizione** (`condition`) | sì/no | Quale strada prendere. |
+| **condizione** (`condition`) | booleano | Quale strada prendere. |
 | **valore** (`value`) | qualsiasi | Il valore da mandare lungo la strada scelta. Facoltativo. |
 
 ## Uscite
@@ -31,7 +31,7 @@ Cosa manda:
 - l'ultimo valore arrivato su **valore**;
 - se su **valore** non è mai arrivato niente, o l'ultimo valore è `null`, manda un **impulso** (cioè `true`). Così puoi usare il blocco If · Else anche senza valore, solo per far partire una cosa o l'altra.
 
-La condizione viene letta come sì/no: un testo è **no** se, tolti gli spazi e senza badare alle maiuscole, è vuoto, `0`, `false`, `no` o `off` (ogni altro testo è **sì**, anche `"falso"`); un numero è **no** se è 0; `null` è **no**; oggetti e liste sono **sì**. Se la condizione non è ancora arrivata, vale **no**.
+La condizione viene letta come booleano: un testo è **no** se, tolti gli spazi e senza badare alle maiuscole, è vuoto, `0`, `false`, `no` o `off` (ogni altro testo è **sì**, anche `"falso"`); un numero è **no** se è 0; `null` è **no**; oggetti e liste sono **sì**. Se la condizione non è ancora arrivata, vale **no**.
 
 ### Chi fa partire il blocco
 

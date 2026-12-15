@@ -26,8 +26,8 @@ Come tutti i blocchi del modulo è **solo per i test**: va solo nella versione d
 |---|---|---|---|
 | **Cosa risponde** (`values`) | oggetto JSON `{ "uscita": valore }` | `{}` | I valori per ogni uscita. Si può scrivere anche con righe `uscita = valore`. |
 | **Uscita per un valore solo** (`port`) | testo | vuoto (la prima) | L'uscita che riceve un valore che arriva su **imposta** e non è un oggetto di uscite. |
-| **Manda i suoi valori all'avvio** (`atStart`) | sì / no | sì | Manda i valori appena parte il test. |
-| **Risponde a ogni valore che arriva** (`reply`) | sì / no | sì | Quando un valore arriva su un ingresso del blocco reale, manda i valori. |
+| **Manda i suoi valori all'avvio** (`atStart`) | booleano | sì | Manda i valori appena parte il test. |
+| **Risponde a ogni valore che arriva** (`reply`) | booleano | sì | Quando un valore arriva su un ingresso del blocco reale, manda i valori. |
 | **Risponde dopo (secondi)** (`delay`) | da 0 a 3600 | 0 | Aspetta questo tempo (del test) prima di rispondere. |
 
 ## Come funziona

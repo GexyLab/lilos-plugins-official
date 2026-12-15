@@ -26,7 +26,7 @@ Finds a curve that **passes exactly through** the given points, and gives the va
 |---|---|---|---|
 | **Method** (`method`) | Linear / Lagrange polynomial / Natural cubic spline / Cubic spline, not-a-knot (MATLAB spline) / Shape-preserving cubic (pchip): no overshoot / Modified Akima (makima): little wiggle / Nearest point / Previous point (steps) / Next point (steps) | Natural cubic spline | See the **The methods** table below. |
 | **x (when the input is not linked)** (`at`) | a text (number or expression) | `0` | Where to compute when the **at** input is not linked: a number or an expression like `pi/2`. |
-| **Allow x outside the data** (`extrapolate`) | yes / no | no | If turned on, an x outside the interval of the data can be asked for (the first or last piece is extended). |
+| **Allow x outside the data** (`extrapolate`) | Boolean | no | If turned on, an x outside the interval of the data can be asked for (the first or last piece is extended). |
 | **Variable of the function** (`variable`) | a text | `x` | The name of the variable in the text function. |
 
 ### The methods

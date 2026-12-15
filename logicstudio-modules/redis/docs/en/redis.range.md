@@ -20,7 +20,7 @@ Reads the values of a list from **start** to **end** (0 is the first, -1 the las
 |---|---|---|
 | **values** (`values`) | list | The values read, in a list (texts, or converted with **JSON**). Empty if the list is not there or the range is outside. |
 | **list length** (`length`) | number | Hidden. How many items the list has in all. |
-| **truncated** (`truncated`) | yes/no | Hidden. `true` if the range asked for had more values than the module's limit (10000 by default) and only some came out. |
+| **truncated** (`truncated`) | Boolean | Hidden. `true` if the range asked for had more values than the module's limit (10000 by default) and only some came out. |
 | **Exception** (`error`) | object | When the read fails: missing or closed connection, missing key, the key is not a list, a value that is not JSON, time out… |
 
 The hidden ports are shown with the **eye** in the **Properties**.
@@ -36,7 +36,7 @@ This block has no added ports.
 | **Key** (`key`) | text | empty | The key, when the **key** input has no value. At most 10000 characters. |
 | **Start** (`start`) | whole number | 0 | The first item: 0 is the first, -1 the last, -2 the one before the last… |
 | **End (-1 = the last)** (`stop`) | whole number | -1 | The last item to read, included. -1: up to the last. |
-| **JSON (write with JSON.stringify, read with JSON.parse)** (`json`) | yes / no | no | See "The values" below and on the [Redis blocks](redis) page. |
+| **JSON (write with JSON.stringify, read with JSON.parse)** (`json`) | Boolean | no | See "The values" below and on the [Redis blocks](redis) page. |
 
 ## How it works
 
@@ -46,7 +46,7 @@ When a value arrives on **run**, the block asks for the length (`LLEN`) and then
 - A list that is not there gives an empty list and length 0, without an error.
 - The block reads at most the module's limit of values (10000 by default): if the range is bigger, **truncated** is `true`.
 - The list stays as it is: to take its values use [Redis · List: take (LPOP · RPOP · BLPOP)](redis.pop).
-- **The values you read**: without **JSON** the text always comes out. With **JSON** the text is read with `JSON.parse`: numbers, yes/no, objects and lists come back as such; if the text is not JSON there is an error ("Il valore … non è JSON").
+- **The values you read**: without **JSON** the text always comes out. With **JSON** the text is read with `JSON.parse`: numbers, Booleans, objects and lists come back as such; if the text is not JSON there is an error ("Il valore … non è JSON").
 
 ## Examples
 

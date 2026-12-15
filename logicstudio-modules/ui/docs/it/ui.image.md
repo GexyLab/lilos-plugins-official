@@ -19,8 +19,8 @@ Mostra un'immagine presa dalla cartella del progetto (un logo, uno schema d'impi
 | Porta | Tipo | Descrizione |
 |---|---|---|
 | **sorgente** (`source`) | testo | Il percorso di un'altra immagine del progetto, per esempio `risorse/rosso.png`, oppure un'immagine come data URL (`data:image/jpeg;base64,…`, vedi sotto). Un testo vuoto toglie l'immagine. |
-| **abilitato** (`enabled`) | sì/no | `false` la rende più chiara. Vedi [Componenti UI standard](ui). |
-| **visibile** (`visible`) | sì/no | `false` la nasconde. |
+| **abilitato** (`enabled`) | booleano | `false` la rende più chiara. Vedi [Componenti UI standard](ui). |
+| **visibile** (`visible`) | booleano | `false` la nasconde. |
 
 ### Uscite
 

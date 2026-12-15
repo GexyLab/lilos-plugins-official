@@ -19,7 +19,7 @@ Nessuna sul blocco: i valori escono dalla porta dello schema, nella mappa. Quest
 | Impostazione | Valori | Predefinito | Cosa fa |
 |---|---|---|---|
 | **Nome della porta** (`port`) | un testo | `uscita` | Il nome della porta dello schema, come si vede nella mappa e nelle Proprietà dello schema. |
-| **Tipo** (`type`) | qualsiasi, numero, sì/no, testo, oggetto, lista, impulso | qualsiasi | Il tipo della porta: il colore del pallino e il controllo dei tipi nei collegamenti. |
+| **Tipo** (`type`) | qualsiasi, numero, booleano, testo, oggetto, lista, impulso | qualsiasi | Il tipo della porta: il colore del pallino e il controllo dei tipi nei collegamenti. |
 | **Descrizione** (`description`) | un testo | vuoto | Una nota per te, su cosa esce da questa porta. |
 
 ## Come funziona

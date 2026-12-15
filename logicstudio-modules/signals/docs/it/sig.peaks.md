@@ -26,7 +26,7 @@ Trova i **picchi** di uno spettro, di una densità spettrale o di un segnale: i 
 | **Quanti, al massimo** (`count`) | da 1 a 1000 | 5 | Quanti picchi tenere, a partire dal più alto. |
 | **Non più bassi di (dB sotto il più alto)** (`minDb`) | 0 o meno | −60 | Scarta i picchi più bassi di così rispetto al più alto. −60 tiene fino a un millesimo dell'ampiezza del più alto; 0 tiene solo il più alto (e quelli uguali). |
 | **Distanza minima (Hz o s)** (`distance`) | 0 o più | 0 | Due picchi più vicini di così non contano entrambi: resta il più alto. 0 non scarta nulla. |
-| **Salta 0 Hz (continua)** (`skipDC`) | sì / no | sì | Solo per spettri e PSD: non considera il punto a 0 Hz, dove di solito sta la media del segnale. |
+| **Salta 0 Hz (continua)** (`skipDC`) | booleano | sì | Solo per spettri e PSD: non considera il punto a 0 Hz, dove di solito sta la media del segnale. |
 | **fs delle liste semplici (Hz)** (`listFs`) | numero maggiore di 0 | 1000 | La frequenza di campionamento data a una lista semplice di numeri. |
 
 ## Come funziona

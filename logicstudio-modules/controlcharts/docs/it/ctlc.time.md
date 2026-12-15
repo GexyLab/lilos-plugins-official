@@ -10,14 +10,14 @@ L'**uscita di uno o più sistemi nel tempo**: la risposta al gradino, all'impuls
 |---|---|---|---|
 | **Titolo** (`label`) | testo (traducibile) | vuoto | Scritto sopra il grafico; dà anche il nome ai file PNG e CSV. |
 | **Altezza (px)** (`height`) | da 60 a 2000 | 300 | L'altezza del disegno. |
-| **Legenda** (`legend`) | sì/no | sì | Mostra la legenda. |
-| **Pulsanti vista tabella, PNG e CSV** (`tools`) | sì/no | sì | I tre pulsanti in alto a destra. Nell'editor della finestra non si vedono. |
-| **Griglia** (`grid`) | sì/no | sì | Le linee leggere della griglia. |
-| **Zoom con il mouse** (`zoom`) | sì/no | sì | Rotella, trascinamento e doppio clic. Nell'editor della finestra è spento. |
-| **Mostra salita, picco e assestamento** (`characteristics`) | sì/no | sì | Segna le caratteristiche della risposta (vedi sotto). |
+| **Legenda** (`legend`) | booleano | sì | Mostra la legenda. |
+| **Pulsanti vista tabella, PNG e CSV** (`tools`) | booleano | sì | I tre pulsanti in alto a destra. Nell'editor della finestra non si vedono. |
+| **Griglia** (`grid`) | booleano | sì | Le linee leggere della griglia. |
+| **Zoom con il mouse** (`zoom`) | booleano | sì | Rotella, trascinamento e doppio clic. Nell'editor della finestra è spento. |
+| **Mostra salita, picco e assestamento** (`characteristics`) | booleano | sì | Segna le caratteristiche della risposta (vedi sotto). |
 | **Fascia di assestamento (% del valore finale)** (`settle`) | da 0,1 a 50 | 2 | L'ampiezza della fascia attorno al valore finale. Attivo solo con le caratteristiche. |
 | **Collega la x con (un nome comune ai grafici)** (`link`) | testo | vuoto | I grafici della stessa finestra con lo stesso nome condividono zoom, spostamento e cursore. Vuoto: non collegato. |
-| **Cursori A e B (clic sul grafico)** (`cursors`) | sì/no | no | Un clic mette il cursore A, il successivo il B. Vedi «Zoom, grafici collegati e cursori». |
+| **Cursori A e B (clic sul grafico)** (`cursors`) | booleano | no | Un clic mette il cursore A, il successivo il B. Vedi «Zoom, grafici collegati e cursori». |
 
 ## Porte del suo oggetto nello schema
 
@@ -29,7 +29,7 @@ L'**uscita di uno o più sistemi nel tempo**: la risposta al gradino, all'impuls
 | una porta per ogni **sistema** (ingressi aggiunti, fino a 8) | oggetto | La risposta di un sistema; il nome della porta è il nome nella legenda. |
 | **pulisci** (`clear`) | impulso | Toglie tutti i dati. |
 | **vista intera** (`whole`) | impulso | Toglie lo zoom. Nascosta di serie. |
-| **abilitato** (`enabled`), **visibile** (`visible`) | sì/no | `false` lo spegne o lo nasconde. |
+| **abilitato** (`enabled`), **visibile** (`visible`) | booleano | `false` lo spegne o lo nasconde. |
 | **vista x {min, max} (null: intera)** (`viewX`) | oggetto | Imposta la parte della x mostrata: `{min, max}` con numeri o date ISO; `null`: tutta. Nascosta nel blocco finché non è collegata. |
 
 ### Uscite

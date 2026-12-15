@@ -51,8 +51,8 @@ Negli esempi di queste pagine `[Linee: Vendite]` è l'oggetto nello schema della
 | **dati** (`data`) | qualsiasi | Linee, Aree, Colonne, Barre, Torta, Dispersione, Radar, Steli, Barre di errore, Box plot | Sostituisce **tutti** i dati del grafico con quelli ricevuti. |
 | **aggiungi punto** (`add`) | qualsiasi | Linee, Aree, Colonne, Barre, Dispersione | Aggiunge un punto in fondo, senza togliere gli altri. |
 | **pulisci** (`clear`) | impulso | tutti tranne Torta, Mappa di calore e Radar | Toglie tutti i punti (le serie restano, vuote). |
-| **abilitato** (`enabled`) | sì/no | tutti | `false` rende il grafico più chiaro e lo spegne: niente riquadro dei valori, clic, tastiera, pulsanti. `true` lo riaccende. |
-| **visibile** (`visible`) | sì/no | tutti | `false` lo nasconde, `true` lo mostra. |
+| **abilitato** (`enabled`) | booleano | tutti | `false` rende il grafico più chiaro e lo spegne: niente riquadro dei valori, clic, tastiera, pulsanti. `true` lo riaccende. |
+| **visibile** (`visible`) | booleano | tutti | `false` lo nasconde, `true` lo mostra. |
 | **punto scelto** (`picked`) | oggetto | tutti tranne Mini linea | Esce quando chi guarda fa clic su un punto, una colonna, una fetta, una cella… (o preme **Invio** sul grafico). Il nome cambia: **colonna scelta**, **barra scelta**, **fetta scelta**, **classe scelta**, **cella scelta**, **asse scelto**, **scatola scelta**. |
 | **Exception** (`error`) | oggetto | tutti | Come ogni blocco; per i grafici oggi non ci passa niente. |
 
@@ -87,7 +87,7 @@ L'ingresso **aggiungi punto** accetta:
 
 | Valore | Cosa aggiunge |
 |---|---|
-| un numero (o un testo con un numero, o sì/no) | un punto in fondo alla prima serie |
+| un numero (o un testo con un numero, o booleano) | un punto in fondo alla prima serie |
 | una coppia `[x, y]` | il punto (x, y) nella prima serie |
 | `{"y": 5}`, `{"x": "Mar", "y": 5}`, `{"value": 5}` | un punto nella prima serie |
 | `{"x": "Mar", "y": 5, "series": "Sud"}` | un punto nella serie «Sud» (creata se non c'è) |

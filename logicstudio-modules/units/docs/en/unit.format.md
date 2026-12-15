@@ -23,9 +23,9 @@ Makes a text with a number and its unit, like `12.5 km` or `21.5 °C`, with the 
 | Setting | Values | Default | What it does |
 |---|---|---|---|
 | **Decimals** (`decimals`) | from 0 to 10 | 2 | How many decimals to write at most. |
-| **Drop trailing zeros** (`trim`) | yes / no | yes | With **yes** `12.50` becomes `12.5` and `3.00` becomes `3`; with **no** the decimals are always the ones chosen. |
+| **Drop trailing zeros** (`trim`) | Boolean | yes | With **yes** `12.50` becomes `12.5` and `3.00` becomes `3`; with **no** the decimals are always the ones chosen. |
 | **Decimal separator** (`separator`) | `.` (12.5) or `,` (12,5) | `.` | The decimal mark. Thousands are not grouped. |
-| **Choose the prefix** (`auto`) | yes / no | no | Changes the unit's prefix so that the number is between 1 and 1000 (see below). |
+| **Choose the prefix** (`auto`) | Boolean | no | Changes the unit's prefix so that the number is between 1 and 1000 (see below). |
 
 ## How it works
 

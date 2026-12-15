@@ -8,7 +8,7 @@ Warns when a USB device is plugged into or unplugged from the computer where lil
 
 | Port | Type | Description |
 |---|---|---|
-| **on** (`on`) | yes/no | `true` starts watching, `false` stops. |
+| **on** (`on`) | Boolean | `true` starts watching, `false` stops. |
 
 ## Outputs
 
@@ -25,7 +25,7 @@ Warns when a USB device is plugged into or unplugged from the computer where lil
 |---|---|---|---|
 | **Only VID (hex, e.g. 2341)** (`vendorId`) | 4 hex digits | empty | Warns only for the devices of that manufacturer. |
 | **Only PID (hex, e.g. 2341)** (`productId`) | 4 hex digits | empty | Warns only for that product. |
-| **Starts on its own** (`atStart`) | yes/no | yes | Starts watching when the program (or its group) starts. |
+| **Starts on its own** (`atStart`) | Boolean | yes | Starts watching when the program (or its group) starts. |
 
 ## How it works
 

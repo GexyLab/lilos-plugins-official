@@ -53,9 +53,9 @@ Con **quale** = 2, ogni messaggio va nella console degli avvisi. Cambiare **qual
 
 **quale** = `"1"` (testo) → uscita **1**. **quale** = 3,7 → uscita **3**. **quale** = 0 → `Non c'è l'uscita 0` sull'Exception.
 
-### 3. Due strade con un sì/no
+### 3. Due strade con un booleano
 
-Un sì/no letto come numero vale 1 (sì) o 0 (no): **no** dà quindi l'errore `Non c'è l'uscita false`. Per scegliere tra due strade con un sì/no usa [If · Else](core.if).
+Un booleano letto come numero vale 1 (sì) o 0 (no): **no** dà quindi l'errore `Non c'è l'uscita false`. Per scegliere tra due strade con un booleano usa [If · Else](core.if).
 
 ## Errori
 

@@ -11,7 +11,7 @@ Un contenitore che mette le componenti una accanto all'altra, da sinistra a dest
 | **Spazio tra (px)** | da 0 a 64 | 10 | Lo spazio tra una componente e l'altra (anche tra le righe, quando vanno a capo). |
 | **Margine (px)** | da 0 a 64 | 0 | Lo spazio vuoto tutto intorno. |
 | **Allineamento** | tutta la larghezza, inizio, centro, fine | centro | Come stanno le componenti **in verticale** quando hanno altezze diverse: **centro** le centra, **inizio** le allinea in alto, **fine** in basso, **tutta la larghezza** le allunga tutte all'altezza della più alta (in una riga vuol dire «tutta l'altezza»). |
-| **Va a capo se serve** | sì/no | sì | Spento: le componenti restano sempre sulla stessa riga, anche se escono dal bordo. |
+| **Va a capo se serve** | booleano | sì | Spento: le componenti restano sempre sulla stessa riga, anche se escono dal bordo. |
 
 ## Porte del suo oggetto nello schema
 

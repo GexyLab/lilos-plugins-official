@@ -29,7 +29,7 @@ Le porte nascoste si mostrano con l'**occhio** nelle **Proprietà**.
 | Impostazione | Valori | Predefinito | Cosa fa |
 |---|---|---|---|
 | **Indice** (`index`) | testo | vuoto | L'indice del documento, quando l'ingresso **indice** non ha un valore. |
-| **Crealo se non c'è (upsert)** (`upsert`) | sì / no | no | Se è spuntato e il documento non c'è, viene creato con i campi dati. Se no, è un errore. |
+| **Crealo se non c'è (upsert)** (`upsert`) | booleano | no | Se è spuntato e il documento non c'è, viene creato con i campi dati. Se no, è un errore. |
 | **Visibile alle ricerche** (`refresh`) | Tra poco (al prossimo refresh), Aspetta che sia visibile (wait_for), Subito (refresh: costoso) | Tra poco | Quando il cambiamento si vede nelle ricerche. |
 
 ## Porte aggiuntive

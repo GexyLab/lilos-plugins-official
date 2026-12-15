@@ -17,7 +17,7 @@ Calcola come un filtro tratta ogni frequenza: **modulo** (guadagno, anche in dB)
 | **risposta** (`response`) | oggetto | `{ kind: "response", fs, f, mag, db, phase, groupDelay }`: le frequenze `f` (Hz), il modulo `mag` (rapporto), il modulo `db` (dB, mai sotto −300), la fase `phase` (**gradi**, svolta, senza salti di 360°) e il ritardo di gruppo `groupDelay` (**secondi**). Per [Per grafico](sig.toChart) e i grafici. |
 | **poli** (`poles`) | lista | I poli di `H(z)`: una lista di oggetti `{ re, im, abs }` (parte reale, parte immaginaria, modulo). Nascosta di serie: si mostra con l'occhio nelle Proprietà. |
 | **zeri** (`zeros`) | lista | Gli zeri di `H(z)`, nello stesso formato. Nascosta di serie: si mostra con l'occhio nelle Proprietà. |
-| **stabile** (`stable`) | sì/no | Vero se tutti i poli sono dentro il cerchio unitario (`abs < 1`). Un filtro FIR è sempre stabile. Nascosta di serie: si mostra con l'occhio nelle Proprietà. |
+| **stabile** (`stable`) | booleano | Vero se tutti i poli sono dentro il cerchio unitario (`abs < 1`). Un filtro FIR è sempre stabile. Nascosta di serie: si mostra con l'occhio nelle Proprietà. |
 | **Exception** (`error`) | oggetto | Coefficienti non validi. |
 
 ## Impostazioni

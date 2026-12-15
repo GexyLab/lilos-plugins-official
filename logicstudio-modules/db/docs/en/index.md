@@ -111,14 +111,14 @@ An administrator changes them, in the settings of the `db` module, and they coun
 
 | Setting | Default | Values | What it does |
 |---|---|---|---|
-| **Allow databases on this computer and on the local network** | no | yes / no | If ticked, connections may go to `localhost`, `192.168.x.x`, `10.x.x.x` and the other non-public networks. Link-local and multicast addresses and the lilOS databases stay forbidden. |
+| **Allow databases on this computer and on the local network** | no | Boolean | If ticked, connections may go to `localhost`, `192.168.x.x`, `10.x.x.x` and the other non-public networks. Link-local and multicast addresses and the lilOS databases stay forbidden. |
 | **Time limit of an operation (seconds)** | 30 | 1 to 600 | How long a connection or a query may last. When it runs out, the operation stops with an error. |
 | **Rows of a result, at most** | 10000 | 1 to 1000000 | The highest number of rows that a query, a read or a cursor give. If there are more, **cut** (or **more rows**) is true and the others do not come out. |
 | **Size of a result, at most (KB)** | 4096 | 16 to 65536 | How big a result may be (measured as JSON). If it is bigger, an error. |
 | **Open connections per user, at most** | 10 | 1 to 100 | The connections open together from all the programs of a user. |
 | **Operations per minute per user, at most** | 600 | 1 to 100000 | The operations (queries, reads, writes, cursor steps, opening connections...) a user may do in a minute. |
 | **Size of a SQLite file, at most (MB)** | 1024 | 1 to 1024 | How big the file of a SQLite database may be. |
-| **Allow PostgreSQL**, **MySQL and MariaDB**, **SQL Server**, **SQLite**, **Oracle**, **ClickHouse** | yes | yes / no | Which databases may be used. A switched-off kind gives an error at the connection. |
+| **Allow PostgreSQL**, **MySQL and MariaDB**, **SQL Server**, **SQLite**, **Oracle**, **ClickHouse** | yes | Boolean | Which databases may be used. A switched-off kind gives an error at the connection. |
 
 ### Quotas and limits
 

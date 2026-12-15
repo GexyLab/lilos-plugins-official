@@ -33,7 +33,7 @@ Collega un programma agli strumenti MIDI del computer dove gira lilOS: riceve no
 | **Porta di ingresso (nome; vuoto: nessuna)** (`input`) | testo | vuoto | Il nome esatto della porta da cui ricevere. |
 | **Porta di uscita (nome; vuoto: nessuna)** (`output`) | testo | vuoto | Il nome esatto della porta a cui mandare. |
 | **Solo il canale (0 = tutti)** (`channel`) | da 0 a 16 | 0 | Riceve solo i messaggi di quel canale; è anche il canale dei messaggi mandati senza canale. |
-| **Apri all'avvio** (`atStart`) | sì/no | no | Apre le porte quando parte il programma (o il suo gruppo). |
+| **Apri all'avvio** (`atStart`) | booleano | no | Apre le porte quando parte il programma (o il suo gruppo). |
 
 ## Come funziona
 

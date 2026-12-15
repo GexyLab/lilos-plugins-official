@@ -23,7 +23,7 @@ Keeps a value aside and sends it when you ask. It is the "variable" of a schema 
 
 | Setting | Values | Default | What it does |
 |---|---|---|---|
-| **Send when set** (`echo`) | yes / no | no | If checked, every value that arrives on **set** is also sent at once on **value**. |
+| **Send when set** (`echo`) | Boolean | no | If checked, every value that arrives on **set** is also sent at once on **value**. |
 
 ## How it works
 
@@ -86,5 +86,5 @@ This block has no errors of its own.
 
 - The Constant · Variable blocks, one per kind of data (for example [Constant · Variable (number)](core.valueNumber)) for a fixed value
 - [Increment (++)](core.increment) / [Decrement (−−)](core.decrement) for a number that goes up and down
-- [On change (edge)](core.edge) to know when a yes/no changes
+- [On change (edge)](core.edge) to know when a Boolean changes
 - [How a block works](ide/blocks)

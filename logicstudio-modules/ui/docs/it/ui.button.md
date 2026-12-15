@@ -20,8 +20,8 @@ Un pulsante: quando l'utente lo preme, manda un impulso allo schema. Può anche,
 | Porta | Tipo | Descrizione |
 |---|---|---|
 | **testo** (`text`) | testo | Cambia la scritta sul pulsante. |
-| **abilitato** (`enabled`) | sì/no | `false` lo rende più chiaro e non si può più premere. Vedi [Componenti UI standard](ui). |
-| **visibile** (`visible`) | sì/no | `false` lo nasconde. |
+| **abilitato** (`enabled`) | booleano | `false` lo rende più chiaro e non si può più premere. Vedi [Componenti UI standard](ui). |
+| **visibile** (`visible`) | booleano | `false` lo nasconde. |
 
 ### Uscite
 
@@ -34,7 +34,7 @@ Un pulsante: quando l'utente lo preme, manda un impulso allo schema. Può anche,
 
 **premuto.** A ogni clic (o **Invio** / **Spazio** con il pulsante in primo piano) il pulsante manda `true` su **premuto**. Due clic veloci sono due impulsi. Quando la finestra si apre, il pulsante non manda niente.
 
-**testo.** Un valore su **testo** sostituisce la scritta: un numero o un sì/no si vedono come testo (`3`, `true`), un oggetto come JSON, `null` lascia il pulsante senza scritta. L'icona resta. Il testo che arriva dallo schema non viene tradotto.
+**testo.** Un valore su **testo** sostituisce la scritta: un numero o un booleano si vedono come testo (`3`, `true`), un oggetto come JSON, `null` lascia il pulsante senza scritta. L'icona resta. Il testo che arriva dallo schema non viene tradotto.
 
 **Azione al clic.** L'azione la fa la finestra, anche se il pulsante non ha un oggetto in nessuno schema:
 
@@ -65,7 +65,7 @@ Finestra «Pompa»
 [Pulsante: Ferma] premuto ──▶ invia [Costante · Variabile: no]  valore ──▶ accesa [Spia: In funzione]
 ```
 
-I due blocchi [Costante · Variabile (sì/no)](core.valueBool) hanno l'ingresso **invia** collegato (mostralo con l'occhio accanto alla porta, nelle Proprietà): mandano il valore solo quando premi, non all'avvio. **Avvia** accende la spia, **Ferma** la spegne.
+I due blocchi [Costante · Variabile (booleano)](core.valueBool) hanno l'ingresso **invia** collegato (mostralo con l'occhio accanto alla porta, nelle Proprietà): mandano il valore solo quando premi, non all'avvio. **Avvia** accende la spia, **Ferma** la spegne.
 
 Per non poter premere due volte **Avvia**, collega anche lo stato ai pulsanti:
 
@@ -109,6 +109,6 @@ Nel [Template (formatta)](core.format) aggiungi l'ingresso **n**. A ogni clic il
 ## Vedi anche
 
 - [Interruttore](ui.toggle), per uno stato acceso/spento
-- [Incrementa (++)](core.increment), [Costante · Variabile (sì/no)](core.valueBool)
+- [Incrementa (++)](core.increment), [Costante · Variabile (booleano)](core.valueBool)
 - [Finestre](ide/windows)
 - [Componenti UI standard](ui)

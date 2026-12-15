@@ -17,7 +17,7 @@ Reads the value of a text **key**. If the key is not there, the value is empty (
 | Port | Type | Description |
 |---|---|---|
 | **value** (`value`) | any | The value of the key: a text, or (with **JSON**) the already converted value. `null` if the key is not there. |
-| **exists** (`exists`) | yes/no | Hidden. `true` if the key is there (even with the empty text), `false` if it is missing. |
+| **exists** (`exists`) | Boolean | Hidden. `true` if the key is there (even with the empty text), `false` if it is missing. |
 | **Exception** (`error`) | object | When the read fails: missing or closed connection, missing key, the key is of another type, a value that is not JSON, time out… |
 
 The hidden ports are shown with the **eye** in the **Properties**.
@@ -31,13 +31,13 @@ This block has no added ports.
 | Setting | Values | Default | What it does |
 |---|---|---|---|
 | **Key** (`key`) | text | empty | The key, when the **key** input has no value. At most 10000 characters. |
-| **JSON (write with JSON.stringify, read with JSON.parse)** (`json`) | yes / no | no | See "The values" below and on the [Redis blocks](redis) page. |
+| **JSON (write with JSON.stringify, read with JSON.parse)** (`json`) | Boolean | no | See "The values" below and on the [Redis blocks](redis) page. |
 
 ## How it works
 
 When a value arrives on **run**, the block asks Redis `GET key`.
 
-- **The values you read**: without **JSON** the text always comes out. With **JSON** the text is read with `JSON.parse`: numbers, yes/no, objects and lists come back as such; if the text is not JSON there is an error ("Il valore … non è JSON").
+- **The values you read**: without **JSON** the text always comes out. With **JSON** the text is read with `JSON.parse`: numbers, Booleans, objects and lists come back as such; if the text is not JSON there is an error ("Il valore … non è JSON").
 - **A missing key** is not an error: **value** is `null` (even with **JSON**) and **exists** `false`. To tell "missing" from "empty" use **exists**, or [Redis · Exists (EXISTS)](redis.exists).
 - The block reads only **text** keys (string). A key that is a hash, a list… gives "La chiave contiene un altro tipo di valore": for those there are [Redis · Hash: get (HGET · HGETALL)](redis.hget) and [Redis · List: range (LRANGE)](redis.range).
 - The text that comes out cannot be over the maximum size of a result (4096 KB by default).

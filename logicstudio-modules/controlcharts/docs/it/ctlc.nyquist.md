@@ -10,14 +10,14 @@ La risposta in frequenza G(jω) sul **piano complesso**: parte reale in orizzont
 |---|---|---|---|
 | **Titolo** (`label`) | testo (traducibile) | vuoto | Scritto sopra il grafico; dà anche il nome ai file PNG e CSV. |
 | **Altezza (px)** (`height`) | da 60 a 2000 | 300 | L'altezza del disegno. |
-| **Legenda** (`legend`) | sì/no | sì | Mostra la legenda. |
-| **Pulsanti vista tabella, PNG e CSV** (`tools`) | sì/no | sì | I tre pulsanti in alto a destra. Nell'editor della finestra non si vedono. |
-| **Griglia** (`grid`) | sì/no | sì | Le linee leggere della griglia. |
-| **Zoom con il mouse** (`zoom`) | sì/no | sì | Rotella, trascinamento e doppio clic. Nell'editor della finestra è spento. |
+| **Legenda** (`legend`) | booleano | sì | Mostra la legenda. |
+| **Pulsanti vista tabella, PNG e CSV** (`tools`) | booleano | sì | I tre pulsanti in alto a destra. Nell'editor della finestra non si vedono. |
+| **Griglia** (`grid`) | booleano | sì | Le linee leggere della griglia. |
+| **Zoom con il mouse** (`zoom`) | booleano | sì | Rotella, trascinamento e doppio clic. Nell'editor della finestra è spento. |
 | **Frequenza in** (`freqUnit`) | rad/s, Hz | rad/s | L'unità delle frequenze nel riquadro e nelle tabelle. |
-| **Anche le frequenze negative (tratteggiate)** (`mirror`) | sì/no | sì | Disegna il ramo speculare (parte immaginaria con il segno cambiato), che chiude la curva sull'asse reale. |
-| **Segna il punto critico −1** (`critical`) | sì/no | sì | Una croce in −1 + 0j. |
-| **Cerchi del guadagno ad anello chiuso (M)** (`mGrid`) | sì/no | no | Disegna i cerchi M. |
+| **Anche le frequenze negative (tratteggiate)** (`mirror`) | booleano | sì | Disegna il ramo speculare (parte immaginaria con il segno cambiato), che chiude la curva sull'asse reale. |
+| **Segna il punto critico −1** (`critical`) | booleano | sì | Una croce in −1 + 0j. |
+| **Cerchi del guadagno ad anello chiuso (M)** (`mGrid`) | booleano | no | Disegna i cerchi M. |
 | **Cerchi M (dB)** (`mLevels`) | numeri separati da spazi, virgole o punto e virgola | `-20 -10 -6 -4 -2 0 2 4 6 10 20` | I livelli, in dB. Attivo solo con i cerchi M. |
 
 ## Porte del suo oggetto nello schema
@@ -30,7 +30,7 @@ La risposta in frequenza G(jω) sul **piano complesso**: parte reale in orizzont
 | una porta per ogni **sistema** (ingressi aggiunti, fino a 8) | oggetto | La risposta di un sistema; il nome della porta è il nome nella legenda. |
 | **pulisci** (`clear`) | impulso | Toglie tutti i dati. |
 | **vista intera** (`whole`) | impulso | Toglie lo zoom. Nascosta di serie. |
-| **abilitato** (`enabled`), **visibile** (`visible`) | sì/no | `false` lo spegne o lo nasconde. |
+| **abilitato** (`enabled`), **visibile** (`visible`) | booleano | `false` lo spegne o lo nasconde. |
 
 ### Uscite
 

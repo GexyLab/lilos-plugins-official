@@ -27,7 +27,7 @@ Genera un **chirp**: un seno la cui frequenza cambia nel tempo, da una frequenza
 | **Ampiezza** (`amplitude`) | numero | 1 | Il picco del segnale. |
 | **Frequenza di campionamento fs (Hz)** (`fs`) | più di 0 | 1000 | Quanti campioni al secondo. |
 | **Campioni N** (`samples`) | da 1 | 1000 | Quanti campioni ha ogni finestra; con `fs` dà la durata `T = N / fs` dello sweep. |
-| **Il tempo continua (ogni finestra dopo l'ultima)** (`continue`) | sì / no | sì | Cambia solo il `t0` scritto nella finestra (vedi sotto). |
+| **Il tempo continua (ogni finestra dopo l'ultima)** (`continue`) | booleano | sì | Cambia solo il `t0` scritto nella finestra (vedi sotto). |
 
 ## Come funziona
 

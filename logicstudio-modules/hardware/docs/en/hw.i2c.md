@@ -30,7 +30,7 @@ Reads and writes the registers of an I²C device connected to a Linux board, lik
 | **Register** (`register`) | `0x00`…`0xff` | `0x00` | |
 | **Size** (`size`) | Byte, Word (16 bit), Block (bytes) | Byte | |
 | **Bytes to read** (`length`) | from 1 to 32 | 2 | With Block. |
-| **«read» scans the bus (i2cdetect)** (`scan`) | yes/no | no | **read** looks for the devices instead of reading a register. |
+| **«read» scans the bus (i2cdetect)** (`scan`) | Boolean | no | **read** looks for the devices instead of reading a register. |
 
 ## How it works
 

@@ -21,7 +21,7 @@
 
 | Impostazione | Valori | Predefinito | Cosa fa |
 |---|---|---|---|
-| **Tipo** (`kind`) | numero, testo, sì/no, JSON | numero | Il tipo di **Valore se non ne arriva nessuno**. |
+| **Tipo** (`kind`) | numero, testo, booleano, JSON | numero | Il tipo di **Valore se non ne arriva nessuno**. |
 | **Valore se non ne arriva nessuno** (`value`) | testo | `0` | Il valore restituito quando il programma si chiude con **chiudi** e su **valore** non è arrivato niente (o **valore** non è collegato). |
 
 ## Come funziona

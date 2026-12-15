@@ -8,7 +8,7 @@ Measures how loud the sound that reaches the microphone of the computer where li
 
 | Port | Type | Description |
 |---|---|---|
-| **on** (`on`) | yes/no | `true` starts measuring, `false` stops. |
+| **on** (`on`) | Boolean | `true` starts measuring, `false` stops. |
 
 ## Outputs
 
@@ -16,7 +16,7 @@ Measures how loud the sound that reaches the microphone of the computer where li
 |---|---|---|
 | **level (dB)** (`db`) | number | The average level (RMS) of each measure, from -120 (silence) to 0 (the maximum). |
 | **peak (dB)** (`peak`) | number | The peak of each measure. Hidden. |
-| **over the threshold** (`over`) | yes/no | Changes when the level goes over or under the **Threshold**. |
+| **over the threshold** (`over`) | Boolean | Changes when the level goes over or under the **Threshold**. |
 | **got loud** (`loud`) | pulse | The level has just gone over the threshold. |
 | **Exception** (`error`) | object | The microphone is not there, ffmpeg is missing, the measuring stopped… |
 
@@ -27,7 +27,7 @@ Measures how loud the sound that reaches the microphone of the computer where li
 | **Microphone (name; empty: the default one)** (`mic`) | text | empty | The microphone. |
 | **Measures a second** (`hz`) | from 0.5 to 20 | 5 | How many times a second the level arrives. |
 | **Threshold (dB)** (`threshold`) | from -120 to 0 | -30 | |
-| **Starts on its own** (`atStart`) | yes/no | no | Starts measuring when the program (or its group) starts. |
+| **Starts on its own** (`atStart`) | Boolean | no | Starts measuring when the program (or its group) starts. |
 
 ## How it works
 

@@ -9,7 +9,7 @@ A horizontal bar that fills from 0 to 100, with the percentage next to it: to sh
 | Property | Values | Default | Description |
 |---|---|---|---|
 | **Label** | text (translatable) | empty | Text above the bar. |
-| **Show the percentage** | yes/no | yes | Shows the number (for example «42%») to the right of the bar. |
+| **Show the percentage** | Boolean | yes | Shows the number (for example «42%») to the right of the bar. |
 
 ## Ports of its object in the schema
 
@@ -18,8 +18,8 @@ A horizontal bar that fills from 0 to 100, with the percentage next to it: to sh
 | Port | Type | Description |
 |---|---|---|
 | **value (0–100)** (`value`) | number | How full the bar is, as a percentage. |
-| **enabled** (`enabled`) | yes/no | `false` makes it lighter. See [Standard UI components](ui). |
-| **visible** (`visible`) | yes/no | `false` hides it. |
+| **enabled** (`enabled`) | Boolean | `false` makes it lighter. See [Standard UI components](ui). |
+| **visible** (`visible`) | Boolean | `false` hides it. |
 
 ### Outputs
 

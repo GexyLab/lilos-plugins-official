@@ -19,8 +19,8 @@ A button that opens the lilOS window for choosing a file (or a folder), and next
 | Port | Type | Description |
 |---|---|---|
 | **path** (`value`) | text | Shows that path next to the button, without the component sending anything. |
-| **enabled** (`enabled`) | yes/no | `false` makes it lighter and the button can no longer be pressed. See [Standard UI components](ui). |
-| **visible** (`visible`) | yes/no | `false` hides it. |
+| **enabled** (`enabled`) | Boolean | `false` makes it lighter and the button can no longer be pressed. See [Standard UI components](ui). |
+| **visible** (`visible`) | Boolean | `false` hides it. |
 
 ### Outputs
 

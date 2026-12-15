@@ -25,7 +25,7 @@ At every value that arrives, the block converts it and sends the result on **res
 |---|---|
 | a text | the same text |
 | a number | the number written with the dot: 2.5 → `"2.5"`; 1000000 → `"1000000"` |
-| yes / no | `"true"` / `"false"` |
+| Boolean | `"true"` / `"false"` |
 | `null` | `""` (empty text) |
 | an object or a list | the compact JSON: `{"a":1}`, `[1,2]` |
 
@@ -52,7 +52,7 @@ The object `{ nome: "Ada" }` becomes the text `{"nome":"Ada"}`.
 - [Template string](core.format) and [Concat text](core.concat) to build texts
 - [Upper case (toUpperCase)](core.upper), [Lower case (toLowerCase)](core.lower), [Trim spaces (trim)](core.trim), [Replace (replaceAll)](core.replace)
 - [Cast to number (Number())](core.toNumber)
-- [Cast to yes/no (Boolean())](core.toBool)
+- [Cast to Boolean (Boolean())](core.toBool)
 - [Cast to JSON text (JSON.stringify)](core.toJson)
 - [Cast from JSON text (JSON.parse)](core.parseJson)
 - [How a block works](ide/blocks)

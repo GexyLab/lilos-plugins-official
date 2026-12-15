@@ -17,7 +17,7 @@ Apre una connessione a un server **MongoDB** e manda il riferimento, che va coll
 | Porta | Tipo | Descrizione |
 |---|---|---|
 | **connessione** (`connection`) | oggetto | Il riferimento alla connessione aperta. Vale solo per questo programma. |
-| **connesso** (`connected`) | sì/no | `true` quando la connessione è aperta, `false` quando viene chiusa con **chiudi**. |
+| **connesso** (`connected`) | booleano | `true` quando la connessione è aperta, `false` quando viene chiusa con **chiudi**. |
 | **server** (`info`) | oggetto | Nascosta. Com'è fatto il server: `{ "server": "db.esempio.it:27017/vendite", "database": "vendite", "version": "7.0.5", "replicaSet": "rs0", "primary": true, "changeStreams": true }`. `replicaSet` è `null` per un server singolo; `changeStreams` dice se [MongoDB · Osserva modifiche (watch)](mongo.watch) può funzionare. |
 | **Exception** (`error`) | oggetto | Quando la connessione non riesce: indirizzo non valido o non permesso, server che non c'è, accesso negato, tempo scaduto… |
 
@@ -39,7 +39,7 @@ Questo blocco non ha porte aggiuntive.
 | **Password** (`password`) | campo password | vuota | La password dell'utente. Quello che scrivi non si vede e viene cifrato dal motore (vedi sotto). |
 | **Database degli utenti (authSource, vuoto = admin)** (`authSource`) | testo | vuoto | Il database dove sta l'utente. Vuoto: quello dell'indirizzo (URI), altrimenti `admin`. |
 | **Cifratura (TLS)** (`tls`) | Sì, con il certificato controllato; Sì, senza controllare il certificato; No | Sì, con il certificato controllato | Se e come cifrare la connessione. Vedi sotto. |
-| **Connetti all'avvio** (`atStart`) | sì / no | sì | Se è spuntato, il blocco si collega appena il programma parte. Se no, solo con **connetti**. |
+| **Connetti all'avvio** (`atStart`) | booleano | sì | Se è spuntato, il blocco si collega appena il programma parte. Se no, solo con **connetti**. |
 
 ## Come funziona
 
@@ -140,7 +140,7 @@ Gli errori di rete e di quota più comuni (indirizzo non permesso, «Questo è i
 | L'amministratore non permette i database MongoDB | MongoDB è disattivato nelle impostazioni del modulo mongodb. |
 | Accesso negato: utente o password non validi | Il server rifiuta l'utente o la password (o l'**Database degli utenti** è sbagliato). |
 | Permesso negato dal database: … | L'utente esiste ma non ha il permesso richiesto. |
-| Server MongoDB non raggiungibile: … | Nessun server risponde (spento, porta sbagliata, TLS sì/no sbagliato, replica set senza primario…). Dopo i due punti, il motivo del driver. |
+| Server MongoDB non raggiungibile: … | Nessun server risponde (spento, porta sbagliata, TLS booleano sbagliato, replica set senza primario…). Dopo i due punti, il motivo del driver. |
 | Il server indica un membro a un indirizzo non permesso (…): connessione chiusa. … | Il cluster annuncia un membro a un indirizzo vietato (per esempio una rete locale non permessa). |
 | MongoDB non ha risposto in 30 s | Il server non ha risposto entro il tempo massimo di un'operazione. |
 

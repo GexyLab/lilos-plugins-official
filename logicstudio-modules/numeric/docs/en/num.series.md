@@ -17,7 +17,7 @@ Computes a **sum** Σ or a **product** Π of the terms `f(n)`, for n from a star
 | Port | Type | Description |
 |---|---|---|
 | **value** (`value`) | number | The value of the sum or product. It does not come out if the series does not converge. |
-| **converges** (`converges`) | yes/no | `true` if the series converges (or if it is finite), `false` if it diverges; for a series that stops at the limit of terms it can be missing (empty). |
+| **converges** (`converges`) | Boolean | `true` if the series converges (or if it is finite), `false` if it diverges; for a series that stops at the limit of terms it can be missing (empty). |
 | **partial sums** (`partial`) | list | The partial sums (or products), at most as many as **Partial sums kept** says, to see how the value is approached. |
 | **terms used** (`terms`) | number | How many terms were used. |
 | **Exception** (`error`) | object | The error of the block, with one of the messages of the **Errors** section. Hidden by default: show it with the eye in Properties. |

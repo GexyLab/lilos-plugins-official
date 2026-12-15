@@ -1,8 +1,8 @@
-# Cast in sì/no (Boolean())
+# Cast in booleano (Boolean())
 
 `core.toBool` · Valori · [Blocchi di base](core) · versione 1
 
-Trasforma un valore in sì/no.
+Trasforma un valore in booleano.
 
 ## Ingressi
 
@@ -14,7 +14,7 @@ Trasforma un valore in sì/no.
 
 | Porta | Tipo | Descrizione |
 |---|---|---|
-| **risultato** (`result`) | sì/no | Il valore convertito. |
+| **risultato** (`result`) | booleano | Il valore convertito. |
 | **Exception** (`error`) | oggetto | Non esce mai errore: ogni valore si può convertire. |
 
 ## Come funziona
@@ -30,21 +30,21 @@ A ogni valore che arriva, il blocco lo converte e manda il risultato su **risult
 
 ## Esempi
 
-### 1. Un sì/no da un testo
+### 1. Un booleano da un testo
 
 `"on"` → sì, `"OFF"` → no, `" no "` → no, `"1"` → sì, `"falso"` → **sì** (la parola italiana non è riconosciuta).
 
 ### 2. Nascondere una componente da un file
 
 ```
-[readFile: stato.txt] contenuto ──▶ valore [Cast in sì/no (Boolean())] risultato ──▶ visibile [Componente]
+[readFile: stato.txt] contenuto ──▶ valore [Cast in booleano (Boolean())] risultato ──▶ visibile [Componente]
 ```
 
 Se il file contiene `false`, il testo diventa **no** e la componente si nasconde; senza il cast il testo `"false"` non la nasconderebbe.
 
 ## Vedi anche
 
-- [NOT](core.not) per rovesciare un sì/no
+- [NOT](core.not) per rovesciare un booleano
 - I blocchi Costante · Variabile, uno per tipo di dato (per esempio [Costante · Variabile (numero)](core.valueNumber)) per un valore fisso
 - [Cast in numero (Number())](core.toNumber)
 - [Cast in testo (String())](core.toText)

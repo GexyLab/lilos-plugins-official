@@ -26,7 +26,7 @@ Finds the **peaks** of a spectrum, a power spectral density or a signal: the poi
 | **How many, at most** (`count`) | 1 to 1000 | 5 | How many peaks to keep, starting from the highest. |
 | **Not lower than (dB under the highest)** (`minDb`) | 0 or less | −60 | Discards the peaks lower than this relative to the highest. −60 keeps down to a thousandth of the amplitude of the highest; 0 keeps only the highest (and equal ones). |
 | **Minimum distance (Hz or s)** (`distance`) | 0 or more | 0 | Two peaks closer than this do not both count: the higher stays. 0 discards nothing. |
-| **Skip 0 Hz (DC)** (`skipDC`) | yes / no | yes | Only for spectra and PSDs: ignores the point at 0 Hz, where the mean of the signal usually sits. |
+| **Skip 0 Hz (DC)** (`skipDC`) | Boolean | yes | Only for spectra and PSDs: ignores the point at 0 Hz, where the mean of the signal usually sits. |
 | **fs of plain lists (Hz)** (`listFs`) | number above 0 | 1000 | The sampling rate given to a plain list of numbers. |
 
 ## How it works

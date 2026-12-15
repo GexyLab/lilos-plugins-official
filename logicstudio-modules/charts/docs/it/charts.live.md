@@ -10,27 +10,27 @@ Linee che **scorrono**: mostrano gli ultimi secondi (o minuti) dei valori che ar
 |---|---|---|---|
 | **Titolo** | testo (traducibile) | vuoto | Scritto sopra il grafico; dà anche il nome ai file PNG e CSV. |
 | **Altezza (px)** | da 20 a 2000 | 200 | L'altezza del disegno. |
-| **Legenda** | sì/no | sì | Mostra la legenda (da due serie in su). |
+| **Legenda** | booleano | sì | Mostra la legenda (da due serie in su). |
 | **Unità** | testo | vuoto | Sopra l'asse e dopo ogni valore. |
 | **Decimali** | da 0 a 10 | vuoto | Cifre dopo la virgola nel riquadro e nella tabella. |
 | **Minimo (vuoto: automatico)** | numero | vuoto | Il valore in fondo all'asse. Utile per non far «ballare» l'asse. |
 | **Massimo (vuoto: automatico)** | numero | vuoto | Il valore in cima all'asse. |
 | **Punti tenuti per serie** | da 10 a 100000 | 1000 | Al massimo quanti punti per serie (vale anche il limite dell'amministratore). |
 | **Colori** | `standard`, `blue` | `standard` | 8 colori diversi, oppure 6 toni di blu. |
-| **Pulsanti vista tabella, PNG e CSV** | sì/no | sì | I tre pulsanti in alto a destra. |
+| **Pulsanti vista tabella, PNG e CSV** | booleano | sì | I tre pulsanti in alto a destra. |
 | **Tempo mostrato (secondi)** | da 1 a 86400 | 60 | Quanto tempo indietro mostra il grafico: 60 = l'ultimo minuto, 3600 = l'ultima ora. |
 | **Nome dell'asse dei valori** | testo (traducibile) | vuoto | Scritto sull'asse 1 (quello a sinistra, dentro). |
 | **Assi dei valori** | 1, 2, 3, 4 | 1 | Quanti assi dei valori. Vedi «Più assi dei valori»; con più di uno compaiono le proprietà degli assi 2–4. |
-| **Allinea le tacche degli assi** | sì/no | sì | Con 2 o più assi: le tacche degli altri assi seguono quelle dell'asse 1. |
+| **Allinea le tacche degli assi** | booleano | sì | Con 2 o più assi: le tacche degli altri assi seguono quelle dell'asse 1. |
 | **Disposizione degli assi** | Sovrapposti, Pannelli impilati (uno per asse) | Sovrapposti | Con 2 o più assi: tutti nello stesso riquadro, oppure un pannello per asse, tutti con la stessa x. |
 | **Asse 2 (destra)**: nome, unità, minimo, massimo, scala, decimali | come l'asse 1 | vuoto, scala lineare | L'asse 2 sta dentro, a destra. Solo con 2 o più assi. |
 | **Asse 3 (sinistra, esterno)**: nome, unità, minimo, massimo, scala, decimali | come l'asse 1 | vuoto, scala lineare | L'asse 3 sta fuori, a sinistra. Solo con 3 o più assi. |
 | **Asse 4 (destra, esterno)**: nome, unità, minimo, massimo, scala, decimali | come l'asse 1 | vuoto, scala lineare | L'asse 4 sta fuori, a destra. Solo con 4 assi. |
 | **Scala dei valori** | Lineare, Logaritmica | Lineare | Vedi «Scala logaritmica» in [Grafici](logicstudio-charts). |
 | **Etichette degli assi logaritmici** | Prefissi (1k, 10k), Potenze (10³) | Prefissi | Come sono scritti i numeri degli assi con la scala logaritmica. |
-| **Zoom con il mouse** | sì/no | sì | Rotella, trascinamento e doppio clic (vedi «Zoom, grafici collegati e cursori»). |
+| **Zoom con il mouse** | booleano | sì | Rotella, trascinamento e doppio clic (vedi «Zoom, grafici collegati e cursori»). |
 | **Collega la x con (un nome comune ai grafici)** | testo | vuoto | I grafici della stessa finestra con lo stesso nome condividono zoom, spostamento e cursore. Vuoto: non collegato. |
-| **Cursori A e B (clic sul grafico)** | sì/no | no | Un clic mette il cursore A, il successivo il B. Vedi «Zoom, grafici collegati e cursori». |
+| **Cursori A e B (clic sul grafico)** | booleano | no | Un clic mette il cursore A, il successivo il B. Vedi «Zoom, grafici collegati e cursori». |
 
 ## Porte del suo oggetto nello schema
 
@@ -39,8 +39,8 @@ Linee che **scorrono**: mostrano gli ultimi secondi (o minuti) dei valori che ar
 | Porta | Tipo | Descrizione |
 |---|---|---|
 | **pulisci** (`clear`) | impulso | Toglie tutti i punti di tutte le serie. |
-| **abilitato** (`enabled`) | sì/no | `false` lo rende più chiaro e lo spegne. |
-| **visibile** (`visible`) | sì/no | `false` lo nasconde. |
+| **abilitato** (`enabled`) | booleano | `false` lo rende più chiaro e lo spegne. |
+| **visibile** (`visible`) | booleano | `false` lo nasconde. |
 | *serie aggiunte* | numero | Una per serie: ogni numero che arriva è un punto di quella serie, adesso. |
 | **vista x {min, max} (null: intera)** (`viewX`) | oggetto | Imposta la parte della x mostrata: `{min, max}` con numeri o date ISO; `null`: tutta. Nascosta nel blocco finché non è collegata. |
 

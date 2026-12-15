@@ -18,7 +18,7 @@ Where a line meets a plane: the intersection point, the parameter t and whether 
 |---|---|---|
 | **point** (`point`) | list | The intersection point. It **does not go out** if the line is parallel to the plane. |
 | **t (point + t·direction)** (`t`) | number | The parameter: the intersection is point + t·direction. Hidden by default: show it with the eye in Properties. |
-| **parallel** (`parallel`) | yes/no | `true` if the line is parallel to the plane (or lies in it), otherwise `false`. |
+| **parallel** (`parallel`) | Boolean | `true` if the line is parallel to the plane (or lies in it), otherwise `false`. |
 | **Exception** (`error`) | object | The error, if there is one (see **Errors**). Hidden by default: show it with the eye in Properties. |
 
 ## How it works

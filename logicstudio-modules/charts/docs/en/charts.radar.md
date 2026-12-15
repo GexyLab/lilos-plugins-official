@@ -10,13 +10,13 @@ Several qualities of a thing on **axes spreading from the centre**: every series
 |---|---|---|---|
 | **Title** | text (translatable) | empty | Written above the chart; it also names the PNG and CSV files. |
 | **Height (px)** | 20 to 2000 | **240** | The height of the drawing; the radar sits in the largest circle that fits, with the names of the axes around it. |
-| **Legend** | yes/no | yes | Shows the legend (from two series up). |
+| **Legend** | Boolean | yes | Shows the legend (from two series up). |
 | **Unit** | text | empty | After the values in the box. |
 | **Decimals** | 0 to 10 | empty | Digits after the decimal point in the box and in the table. |
 | **Minimum (empty: automatic)** | number | empty | The value at the centre. Empty: 0, or the lowest value if it is negative. |
 | **Maximum (empty: automatic)** | number | empty | The value on the edge. Empty: the highest value, rounded. |
 | **Colours** | `standard`, `blue` | `standard` | 8 different colours, or 6 shades of blue. |
-| **Table view, PNG and CSV buttons** | yes/no | yes | The three buttons at the top right. |
+| **Table view, PNG and CSV buttons** | Boolean | yes | The three buttons at the top right. |
 
 ## Ports of its object in the schema
 
@@ -25,8 +25,8 @@ Several qualities of a thing on **axes spreading from the centre**: every series
 | Port | Type | Description |
 |---|---|---|
 | **data (name → value)** (`data`) | any | The axes and the values. Replaces everything that was there. |
-| **enabled** (`enabled`) | yes/no | `false` makes it lighter and turns it off. |
-| **visible** (`visible`) | yes/no | `false` hides it. |
+| **enabled** (`enabled`) | Boolean | `false` makes it lighter and turns it off. |
+| **visible** (`visible`) | Boolean | `false` hides it. |
 
 The Radar has no **add point** or **clear**: to change it send new data; to empty it send `{}`.
 

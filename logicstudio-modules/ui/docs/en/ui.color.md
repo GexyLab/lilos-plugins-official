@@ -30,8 +30,8 @@ The seven colors, always the same:
 | Port | Type | Description |
 |---|---|---|
 | **color** (`value`) | text | Chooses the color with that code, without the component sending anything. |
-| **enabled** (`enabled`) | yes/no | `false` makes it lighter and it can no longer be chosen. See [Standard UI components](ui). |
-| **visible** (`visible`) | yes/no | `false` hides it. |
+| **enabled** (`enabled`) | Boolean | `false` makes it lighter and it can no longer be chosen. See [Standard UI components](ui). |
+| **visible** (`visible`) | Boolean | `false` hides it. |
 
 ### Outputs
 

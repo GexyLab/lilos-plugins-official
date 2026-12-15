@@ -27,7 +27,7 @@ Moltiplica un segnale per una finestra (Hann, Hamming, Blackman…) che lo fa sc
 | **Finestra** (`window`) | rettangolare (nessuna), Hann, Hamming, Blackman, Blackman-Harris, Flat-top, Bartlett (triangolare), Kaiser, Tukey | Hann | Il tipo di finestra. |
 | **β di Kaiser** (`beta`) | da 0 a 50 | 8,6 | Più è alto, più i lobi laterali sono bassi e più il lobo principale è largo. Si vede solo con la finestra **Kaiser**. |
 | **α di Tukey (parte che scende)** (`alpha`) | da 0 a 1 | 0,5 | La frazione della finestra occupata dalle due salite/discese (0 = rettangolare, 1 = Hann). Si vede solo con la finestra **Tukey**. |
-| **Periodica (per gli spettri)** (`periodic`) | sì / no | sì | Con sì il denominatore è `N` (finestra "DFT-pari", giusta per la FFT); con no è `N − 1` (simmetrica, giusta per progettare filtri). |
+| **Periodica (per gli spettri)** (`periodic`) | booleano | sì | Con sì il denominatore è `N` (finestra "DFT-pari", giusta per la FFT); con no è `N − 1` (simmetrica, giusta per progettare filtri). |
 | **fs delle liste semplici (Hz)** (`listFs`) | numero maggiore di 0 | 1000 | La frequenza di campionamento data a una lista semplice di numeri in ingresso. Un segnale vero porta già la sua fs. |
 
 ## Come funziona

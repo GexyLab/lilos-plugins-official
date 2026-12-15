@@ -22,7 +22,7 @@ Il blocco non ha l'uscita **Exception**: un suo errore va sempre nella console p
 | Impostazione | Valori | Predefinito | Cosa fa |
 |---|---|---|---|
 | **Cattura le exception di** (`scope`) | schema, programma | schema | **schema**: solo quelle dei blocchi del suo schema. **programma**: quelle di tutti gli schemi del progetto. |
-| **Scrivile anche nella console principale** (`console`) | sì / no | no | Se è spuntata, l'eccezione arriva al blocco **e** scrive anche la sua riga rossa nella console principale. |
+| **Scrivile anche nella console principale** (`console`) | booleano | no | Se è spuntata, l'eccezione arriva al blocco **e** scrive anche la sua riga rossa nella console principale. |
 
 ## Come funziona
 

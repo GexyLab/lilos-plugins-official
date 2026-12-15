@@ -226,7 +226,7 @@ Una porta è `{ name, type, label, trigger }`:
 | `type` | Nell'IDE | Valore tipico |
 |---|---|---|
 | `number` | numero | `12.5` |
-| `bool` | sì/no | `true` |
+| `bool` | booleano | `true` |
 | `text` | testo | `"ciao"` |
 | `object` | oggetto | `{ "nome": "Ada" }` |
 | `list` | lista | `[1, 2, 3]` |
@@ -832,7 +832,7 @@ Per una nuova versione: alza `version`, ricostruisci, fai il commit e il tag `v1
 - **`stop()` non gira sempre.** Non gira quando il kernel si spegne, né quando il worker dell'utente si chiude per un errore o per la memoria. Non affidare a `stop()` niente che debba essere salvato.
 - **Un worker tiene i blocchi che ha caricato.** Un worker carica i blocchi dei moduli installati quando parte, e quelli dei moduli arrivati dopo quando parte il programma successivo; ma un blocco che conosce già non viene ricaricato finché il worker è aperto. Dopo aver cambiato `blocks.js` alza la versione e aggiorna il modulo: i programmi che ripartono prendono quella nuova.
 - **La memoria è dell'utente.** Tutti i programmi di un utente stanno nello stesso worker, con la sua quota di memoria (128 MB di serie). Un blocco che tiene liste enormi in `b.memory()` può far fermare tutti i programmi di quell'utente.
-- **I valori viaggiano come JSON.** Gli argomenti e i risultati delle azioni, le righe di console e i valori per le finestre lasciano il worker: usa solo valori JSON (numeri, testi, sì/no, liste, oggetti semplici).
+- **I valori viaggiano come JSON.** Gli argomenti e i risultati delle azioni, le righe di console e i valori per le finestre lasciano il worker: usa solo valori JSON (numeri, testi, booleani, liste, oggetti semplici).
 - **Le librerie esterne vanno nei riconoscimenti.** Metti in `credits.json` le librerie che il modulo usa: la build le scrive in `lsmodule.json` e il Marketplace le mostra.
 - Tieni `en` e `it` in tutte le etichette: i pacchetti di lingua di lilOS non traducono i moduli.
 

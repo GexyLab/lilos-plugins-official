@@ -18,8 +18,8 @@ Legge un **campo** di un hash, oppure tutto l'hash come oggetto se il campo è v
 | Porta | Tipo | Descrizione |
 |---|---|---|
 | **valore** (`value`) | qualsiasi | Con un campo: il suo valore (testo, o convertito con **JSON**), `null` se manca. Senza campo: un oggetto `{ "campo": valore }` con tutti i campi (vuoto se l'hash non c'è). |
-| **esiste** (`exists`) | sì/no | Nascosta. Con un campo: se il campo c'è. Senza campo: se l'hash ha almeno un campo. |
-| **troncato** (`truncated`) | sì/no | Nascosta. `true` se l'hash ha più campi del limite del modulo (10000 di serie) e ne sono usciti solo una parte. |
+| **esiste** (`exists`) | booleano | Nascosta. Con un campo: se il campo c'è. Senza campo: se l'hash ha almeno un campo. |
+| **troncato** (`truncated`) | booleano | Nascosta. `true` se l'hash ha più campi del limite del modulo (10000 di serie) e ne sono usciti solo una parte. |
 | **Exception** (`error`) | oggetto | Quando la lettura non riesce: connessione mancante o chiusa, chiave mancante, la chiave non è un hash, valore che non è JSON, tempo scaduto… |
 
 Le porte nascoste si mostrano con l'**occhio** nelle **Proprietà**.
@@ -34,7 +34,7 @@ Questo blocco non ha porte aggiuntive.
 |---|---|---|---|
 | **Chiave** (`key`) | testo | vuoto | La chiave, quando l'ingresso **chiave** non ha un valore. Al massimo 10000 caratteri. |
 | **Campo (vuoto = tutti, HGETALL)** (`field`) | testo | vuoto | Il campo da leggere, quando l'ingresso **campo** non ha un valore. Vuoto: tutti i campi. |
-| **JSON (scrivi con JSON.stringify, leggi con JSON.parse)** (`json`) | sì / no | no | Vedi «I valori» sotto e nella pagina [Blocchi Redis](redis). |
+| **JSON (scrivi con JSON.stringify, leggi con JSON.parse)** (`json`) | booleano | no | Vedi «I valori» sotto e nella pagina [Blocchi Redis](redis). |
 
 ## Come funziona
 

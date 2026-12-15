@@ -19,7 +19,7 @@ Registra dal microfono del computer dove gira lilOS in un file della tua home.
 | **file salvato** (`saved`) | testo | Dove è stata salvata la registrazione. |
 | **dimensione (byte)** (`size`) | numero | Quanto è grande il file. |
 | **secondi** (`seconds`) | numero | Quanto è durata. |
-| **registra** (`recording`) | sì/no | `true` quando comincia, `false` quando finisce. |
+| **registra** (`recording`) | booleano | `true` quando comincia, `false` quando finisce. |
 | **Exception** (`error`) | oggetto | Il microfono non c'è, il formato non va, il file non si scrive… |
 
 ## Impostazioni

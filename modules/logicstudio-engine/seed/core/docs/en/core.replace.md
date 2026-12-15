@@ -28,7 +28,7 @@ Replaces every time a word or a phrase appears with another.
 
 At every value that arrives, the block replaces **every** time **Find** appears with **Replace with** and sends the text on **result**.
 
-The value that arrives is first written as text: a number with the dot (2.5 → `2.5`), yes/no as `true`/`false`, `null` as an empty text, objects and lists as JSON (the list `[1,2,3]` becomes the text `[1,2,3]`).
+The value that arrives is first written as text: a number with the dot (2.5 → `2.5`), Booleans as `true`/`false`, `null` as an empty text, objects and lists as JSON (the list `[1,2,3]` becomes the text `[1,2,3]`).
 
 - It looks for the text **exactly** as it is written: upper case counts and there are no special characters or "wildcards". With Find `.` and Replace with empty, `a.b.c` → `abc`.
 - With **Replace with** empty, the text found is removed.

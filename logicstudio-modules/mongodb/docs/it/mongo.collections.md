@@ -17,7 +17,7 @@ Elenca le **raccolte** del database della connessione: i nomi, e di che tipo son
 |---|---|---|
 | **nomi** (`names`) | lista | I nomi delle raccolte, in ordine alfabetico, come lista di testi. |
 | **raccolte** (`collections`) | lista | Nascosta. Le raccolte come oggetti: `{ "name": "ordini", "type": "collection" }` (il tipo può essere anche `view` o `timeseries`). |
-| **troncato** (`truncated`) | sì/no | Nascosta. `true` se le raccolte sono più del limite del modulo (10000 di serie) e le altre non sono uscite. |
+| **troncato** (`truncated`) | booleano | Nascosta. `true` se le raccolte sono più del limite del modulo (10000 di serie) e le altre non sono uscite. |
 | **Exception** (`error`) | oggetto | Quando la lettura non riesce: connessione mancante o chiusa, permesso negato, tempo scaduto… |
 
 Le porte nascoste si mostrano con l'**occhio** nelle **Proprietà**.

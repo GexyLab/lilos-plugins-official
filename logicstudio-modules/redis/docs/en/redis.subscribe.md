@@ -20,7 +20,7 @@ Sends every **message** published on one or more channels (or on patterns such a
 | **message** (`message`) | any | The message: a text, or (with **JSON**) the converted value (if the message is not JSON it stays a text). |
 | **channel** (`channel`) | text | The channel it was published on. |
 | **pattern** (`pattern`) | text | Hidden. With patterns, the pattern that matched (for example `notizie.*`). Without patterns nothing comes out. |
-| **listening** (`listening`) | yes/no | Hidden. `true` when the block has started listening, `false` when it stops (with **stop**, because of an error or because the connection closed). |
+| **listening** (`listening`) | Boolean | Hidden. `true` when the block has started listening, `false` when it stops (with **stop**, because of an error or because the connection closed). |
 | **lost** (`dropped`) | number | Hidden. How many messages were lost because the program did not read them fast enough. |
 | **Exception** (`error`) | object | When listening does not start or is interrupted: missing or closed connection, no channel, too many channels or subscriptions, the subscription's connection dropped… |
 
@@ -35,9 +35,9 @@ This block has no added ports.
 | Setting | Values | Default | What it does |
 |---|---|---|---|
 | **Channels (separated by commas)** (`channels`) | text | empty | The channels to listen to, for example `allarmi, avvisi`. Up to 32. With patterns: `stanza:*, notizie.*`. |
-| **Patterns, such as news.* (PSUBSCRIBE)** (`pattern`) | yes / no | no | If ticked, the channels are patterns: `*` stands for any text, `?` for one character, `[ab]` for one of the two. |
-| **JSON (write with JSON.stringify, read with JSON.parse)** (`json`) | yes / no | no | See "The values" below and on the [Redis blocks](redis) page. |
-| **Listen as soon as the connection arrives** (`auto`) | yes / no | yes | If ticked, when the connection arrives the block starts listening. If not, only with **listen**. |
+| **Patterns, such as news.* (PSUBSCRIBE)** (`pattern`) | Boolean | no | If ticked, the channels are patterns: `*` stands for any text, `?` for one character, `[ab]` for one of the two. |
+| **JSON (write with JSON.stringify, read with JSON.parse)** (`json`) | Boolean | no | See "The values" below and on the [Redis blocks](redis) page. |
+| **Listen as soon as the connection arrives** (`auto`) | Boolean | yes | If ticked, when the connection arrives the block starts listening. If not, only with **listen**. |
 
 ## How it works
 

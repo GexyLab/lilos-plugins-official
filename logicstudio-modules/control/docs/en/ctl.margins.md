@@ -18,7 +18,7 @@ Says **how far a loop is from instability**. Given the open-loop system `L(s)`, 
 | **phase margin (°)** (`pm`) | number | By how many degrees more phase lag is allowed before instability. It is `Infinity` if the magnitude never crosses 0 dB. |
 | **phase crossover (rad/s)** (`wcg`) | number | The angular frequency where the phase is −180°. `null` if there is none. Hidden by default: show it with the eye in Properties. |
 | **gain crossover (rad/s)** (`wcp`) | number | The angular frequency where the magnitude is 0 dB. `null` if there is none. Hidden by default. |
-| **closed loop stable** (`stable`) | yes/no | `true` if all the poles of the closed loop with negative unity feedback are stable. |
+| **closed loop stable** (`stable`) | Boolean | `true` if all the poles of the closed loop with negative unity feedback are stable. |
 
 ## Settings
 

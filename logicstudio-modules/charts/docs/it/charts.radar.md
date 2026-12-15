@@ -10,13 +10,13 @@ Più qualità di una cosa su **assi a raggiera**, che partono dal centro: ogni s
 |---|---|---|---|
 | **Titolo** | testo (traducibile) | vuoto | Scritto sopra il grafico; dà anche il nome ai file PNG e CSV. |
 | **Altezza (px)** | da 20 a 2000 | **240** | L'altezza del disegno; il radar sta nel cerchio più grande che ci entra, con i nomi degli assi attorno. |
-| **Legenda** | sì/no | sì | Mostra la legenda (da due serie in su). |
+| **Legenda** | booleano | sì | Mostra la legenda (da due serie in su). |
 | **Unità** | testo | vuoto | Dopo i valori nel riquadro. |
 | **Decimali** | da 0 a 10 | vuoto | Cifre dopo la virgola nel riquadro e nella tabella. |
 | **Minimo (vuoto: automatico)** | numero | vuoto | Il valore al centro. Vuoto: 0, o il valore più basso se è negativo. |
 | **Massimo (vuoto: automatico)** | numero | vuoto | Il valore sul bordo. Vuoto: il valore più alto, arrotondato. |
 | **Colori** | `standard`, `blue` | `standard` | 8 colori diversi, oppure 6 toni di blu. |
-| **Pulsanti vista tabella, PNG e CSV** | sì/no | sì | I tre pulsanti in alto a destra. |
+| **Pulsanti vista tabella, PNG e CSV** | booleano | sì | I tre pulsanti in alto a destra. |
 
 ## Porte del suo oggetto nello schema
 
@@ -25,8 +25,8 @@ Più qualità di una cosa su **assi a raggiera**, che partono dal centro: ogni s
 | Porta | Tipo | Descrizione |
 |---|---|---|
 | **dati (nome → valore)** (`data`) | qualsiasi | Gli assi e i valori. Sostituisce tutto quello che c'era. |
-| **abilitato** (`enabled`) | sì/no | `false` lo rende più chiaro e lo spegne. |
-| **visibile** (`visible`) | sì/no | `false` lo nasconde. |
+| **abilitato** (`enabled`) | booleano | `false` lo rende più chiaro e lo spegne. |
+| **visibile** (`visible`) | booleano | `false` lo nasconde. |
 
 Il Radar non ha **aggiungi punto** né **pulisci**: per cambiarlo manda dati nuovi; per svuotarlo manda `{}`.
 

@@ -24,7 +24,7 @@ Reads a text like `"12.5 km"` or `"20°C"` and gets the **number**, the **unit**
 | Setting | Values | Default | What it does |
 |---|---|---|---|
 | **Convert to** (`to`) | a unit, or empty | empty | If set, the value is converted to this unit (as [Convert (from · to)](unit.convert) does) and **unit** sends this one. |
-| **The unit is required** (`need`) | yes / no | yes | With **no**, a text with the number alone (`"42"`) is fine: **unit** and **quantity** send an empty text. |
+| **The unit is required** (`need`) | Boolean | yes | With **no**, a text with the number alone (`"42"`) is fine: **unit** and **quantity** send an empty text. |
 
 ## How it works
 

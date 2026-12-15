@@ -15,7 +15,7 @@ Scrive una funzione in modo più semplice: somma i termini uguali (`2x + 3x` div
 | Porta | Tipo | Descrizione |
 |---|---|---|
 | **f (semplificata)** (`f`) | testo | La funzione scritta in modo semplice, come testo, pronta per gli altri blocchi. |
-| **cambiata** (`changed`) | sì/no | `true` se il testo è diverso da quello di partenza (scritto in forma ordinata), `false` se non c'era niente da semplificare. |
+| **cambiata** (`changed`) | booleano | `true` se il testo è diverso da quello di partenza (scritto in forma ordinata), `false` se non c'era niente da semplificare. |
 | **Exception** (`error`) | oggetto | L'errore del blocco, con uno dei messaggi della sezione **Errori**. Nascosta di serie: si mostra con l'occhio nelle Proprietà. |
 
 ## Impostazioni

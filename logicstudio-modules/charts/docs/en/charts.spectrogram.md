@@ -21,20 +21,20 @@ The chart **does not compute** the spectrum: it receives it already computed, fo
 |---|---|---|---|
 | **Title** | text (translatable) | empty | Written above the chart; it also names the PNG and CSV files. |
 | **Height (px)** | 20 to 2000 | 320 | The height of the drawing. With the waveform, this takes about 28% of the height. |
-| **Table view, PNG and CSV buttons** | yes/no | yes | The three buttons at the top right. |
+| **Table view, PNG and CSV buttons** | Boolean | yes | The three buttons at the top right. |
 | **Frequency scale** | Linear, Logarithmic, Mel (as we hear) | Linear | How the frequencies are laid out on the vertical axis. |
 | **Range shown (dB under the maximum)** | 10 to 300 | 80 | How many dB under the maximum have a colour; below that, the darkest colour. |
 | **Maximum (dB, empty: automatic)** | number | empty | The dB value that gets the lightest colour. Empty: the highest value of the data. |
 | **Colours** | Magma, Viridis, Cividis, Turbo, Cool–warm, Hot, Grey | Magma | The colour map. |
-| **Colour bar** | yes/no | yes | The bar on the right with the dB. |
-| **Waveform above (when the signal is linked)** | yes/no | yes | Draws the signal above the spectrogram, if it has arrived. |
+| **Colour bar** | Boolean | yes | The bar on the right with the dB. |
+| **Waveform above (when the signal is linked)** | Boolean | yes | Draws the signal above the spectrogram, if it has arrived. |
 | **Lowest frequency (Hz, empty: all)** | number from 0 | empty | Cuts the frequencies below this value. |
 | **Highest frequency (Hz, empty: all)** | number | empty | Cuts the frequencies above this value. |
-| **Real time: new columns at the right, scrolling** | yes/no | no | See "Real time". |
+| **Real time: new columns at the right, scrolling** | Boolean | no | See "Real time". |
 | **Time shown in real time (s)** | 0.1 to 3600 | 10 | How many seconds you see. Only active with real time. |
-| **Zoom with the mouse** | yes/no | yes | Wheel, drag and double click (see below). |
+| **Zoom with the mouse** | Boolean | yes | Wheel, drag and double click (see below). |
 | **Link the x with (a name shared by the charts)** | text | empty | Charts in the same window with the same name share zoom, pan and cursor. Empty: not linked. |
-| **Cursors A and B (click on the chart)** | yes/no | no | A click places cursor A, the next one cursor B. See "Zoom, linked charts and cursors". |
+| **Cursors A and B (click on the chart)** | Boolean | no | A click places cursor A, the next one cursor B. See "Zoom, linked charts and cursors". |
 
 The Spectrogram has no **Legend**, **Unit**, **Decimals** or **Points kept**.
 
@@ -48,8 +48,8 @@ The Spectrogram has no **Legend**, **Unit**, **Decimals** or **Points kept**.
 | **signal (the waveform above)** (`signal`) | any | The signal to draw above: `{ fs, t0, samples }` or a list of numbers. |
 | **clear** (`clear`) | pulse | Removes the spectrogram and the signal. |
 | **whole view** (`whole`) | pulse | Removes the zoom. Hidden by default: show it with the eye in Properties. |
-| **enabled** (`enabled`) | yes/no | `false` makes it lighter and turns it off. |
-| **visible** (`visible`) | yes/no | `false` hides it. |
+| **enabled** (`enabled`) | Boolean | `false` makes it lighter and turns it off. |
+| **visible** (`visible`) | Boolean | `false` hides it. |
 | **x view {min, max} (null: whole)** (`viewX`) | object | Sets the part of x shown: `{min, max}` with numbers or ISO dates; `null`: all of it. Hidden in the block until it is linked. |
 
 ### Outputs

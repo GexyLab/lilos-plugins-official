@@ -17,7 +17,7 @@ Shows **how the closed-loop poles move** as the gain `k` grows from 0 towards in
 |---|---|---|
 | **locus** (`locus`) | object | `{ kind: 'locus', branches, gains, poles, zeros, Ts }`. `branches` is a list of **branches**, one for each pole of `G`; each branch is the list of the points `{ re, im }` of that root, one for each value of `gains`. `gains` are the values of `k` (the first is always 0, then they grow). `poles` and `zeros` are the poles and zeros of `G`; `Ts` the sampling time. It links to the [Root locus](ctlc.rlocus) chart. |
 | **closed-loop poles at k** (`poles`) | list | Only if `k` has a value: the closed-loop poles at that gain, as a list of `{ re, im }` (12 significant digits). Hidden by default. |
-| **stable at k** (`stable`) | yes/no | Only if `k` has a value: `true` if all those poles are stable (real part below 0 in continuous time, modulus below 1 in discrete time, with no tolerance). Hidden by default. |
+| **stable at k** (`stable`) | Boolean | Only if `k` has a value: `true` if all those poles are stable (real part below 0 in continuous time, modulus below 1 in discrete time, with no tolerance). Hidden by default. |
 
 ## Settings
 

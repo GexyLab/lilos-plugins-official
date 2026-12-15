@@ -21,7 +21,7 @@ Removes the spaces at the start and at the end of a text.
 
 At every value that arrives, the block sends it on **result** without the spaces at the start and at the end.
 
-The value that arrives is first written as text: a number with the dot (2.5 → `2.5`), yes/no as `true`/`false`, `null` as an empty text, objects and lists as JSON (the list `[1,2,3]` becomes the text `[1,2,3]`).
+The value that arrives is first written as text: a number with the dot (2.5 → `2.5`), Booleans as `true`/`false`, `null` as an empty text, objects and lists as JSON (the list `[1,2,3]` becomes the text `[1,2,3]`).
 
 - It removes spaces, tabs, new lines and special spaces (like the non-breaking space), at the sides only.
 - The spaces in the middle stay: `"  hello world  "` → `"hello world"`.

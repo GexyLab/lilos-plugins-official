@@ -24,7 +24,7 @@ Converts a value from one unit to another, with the two units arriving **as text
 
 | Setting | Values | Default | What it does |
 |---|---|---|---|
-| **Round** (`round`) | yes / no | no | Rounds the result. |
+| **Round** (`round`) | Boolean | no | Rounds the result. |
 | **Decimals** (`decimals`) | from 0 to 10 | 2 | How many decimals to keep. It shows only with **Round**. |
 
 ## How it works

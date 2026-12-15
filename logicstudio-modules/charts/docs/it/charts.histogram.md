@@ -10,12 +10,12 @@ Divide i valori di una misura in **classi** (intervalli uguali, per esempio da 1
 |---|---|---|---|
 | **Titolo** | testo (traducibile) | vuoto | Scritto sopra il grafico; dà anche il nome ai file PNG e CSV. |
 | **Altezza (px)** | da 20 a 2000 | 200 | L'altezza del disegno. |
-| **Legenda** | sì/no | sì | Mostra la legenda (solo con più serie, vedi sotto). |
+| **Legenda** | booleano | sì | Mostra la legenda (solo con più serie, vedi sotto). |
 | **Unità** | testo | vuoto | L'unità dei valori: compare nel titolo del riquadro di una classe («20 – 22 °C»). L'asse verticale conta i valori e non ha unità. |
 | **Decimali** | da 0 a 10 | vuoto | Le cifre dei limiti delle classi nel riquadro (almeno quelle che servono alla larghezza delle classi, al massimo 6). |
 | **Punti tenuti per serie** | da 10 a 100000 | 1000 | Quanti valori si contano al massimo: oltre, vanno via i più vecchi (vale anche il limite dell'amministratore). |
 | **Colori** | `standard`, `blue` | `standard` | 8 colori diversi, oppure 6 toni di blu. |
-| **Pulsanti vista tabella, PNG e CSV** | sì/no | sì | I tre pulsanti in alto a destra. |
+| **Pulsanti vista tabella, PNG e CSV** | booleano | sì | I tre pulsanti in alto a destra. |
 | **Scala dei valori** | Lineare, Logaritmica | Lineare | Vedi «Scala logaritmica» sotto. |
 | **Etichette degli assi logaritmici** | Prefissi (1k, 10k), Potenze (10³) | Prefissi | Come sono scritti i numeri degli assi con la scala logaritmica. |
 | **Classi (0: automatiche)** | da 0 a 200 | 0 | Quante classi fare. 0 le sceglie da solo. |
@@ -30,8 +30,8 @@ Divide i valori di una misura in **classi** (intervalli uguali, per esempio da 1
 | **valori** (`values`) | lista | Tutti i valori da contare. Sostituisce quelli che c'erano. |
 | **aggiungi valore** (`add`) | numero | Un valore in più da contare. |
 | **pulisci** (`clear`) | impulso | Toglie tutti i valori. |
-| **abilitato** (`enabled`) | sì/no | `false` lo rende più chiaro e lo spegne. |
-| **visibile** (`visible`) | sì/no | `false` lo nasconde. |
+| **abilitato** (`enabled`) | booleano | `false` lo rende più chiaro e lo spegne. |
+| **visibile** (`visible`) | booleano | `false` lo nasconde. |
 
 ### Uscite
 

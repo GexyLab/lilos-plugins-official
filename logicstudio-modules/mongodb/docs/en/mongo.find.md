@@ -22,7 +22,7 @@ Reads the documents of a collection that match the **filter**, with the fields, 
 | **documents** (`documents`) | list | The documents read, each an object in Extended JSON. |
 | **first** (`first`) | object | Hidden. The first document, or `null` if there are none. |
 | **count** (`count`) | number | How many documents came out (not how many the collection has: for that there is [MongoDB · Count (countDocuments)](mongo.count)). |
-| **truncated** (`truncated`) | yes/no | Hidden. `true` if there are more documents beyond the module's limit (10000 by default) and they did not come out. |
+| **truncated** (`truncated`) | Boolean | Hidden. `true` if there are more documents beyond the module's limit (10000 by default) and they did not come out. |
 | **Exception** (`error`) | object | When the read fails: missing or closed connection, invalid filter, invalid collection name, time out, result too large… |
 
 The hidden ports are shown with the **eye** in the **Properties**.

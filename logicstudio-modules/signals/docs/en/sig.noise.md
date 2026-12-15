@@ -27,7 +27,7 @@ Generates random noise: white (Gaussian or uniform), pink or brown. Use it to tr
 | **Seed (0 = different every time)** (`seed`) | 0 or more, whole | 0 | With a number above 0 the noise is the same at every start; with 0 it is different at every start. |
 | **Sampling rate fs (Hz)** (`fs`) | more than 0 | 1000 | How many samples per second. |
 | **Samples N** (`samples`) | from 1 | 1000 | How many samples each frame has. |
-| **Time goes on (each frame after the last)** (`continue`) | yes / no | yes | With yes, the `t0` of each frame restarts where the previous one ended; with no, every frame has `t0 = 0`. |
+| **Time goes on (each frame after the last)** (`continue`) | Boolean | yes | With yes, the `t0` of each frame restarts where the previous one ended; with no, every frame has `t0 = 0`. |
 
 ## How it works
 

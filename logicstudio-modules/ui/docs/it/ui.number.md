@@ -23,8 +23,8 @@ Il campo si apre sempre vuoto: per un numero iniziale usa l'ingresso **valore** 
 | Porta | Tipo | Descrizione |
 |---|---|---|
 | **valore** (`value`) | numero | Mette un numero nel campo, senza che il campo mandi niente. |
-| **abilitato** (`enabled`) | sì/no | `false` lo rende più chiaro e non si può più scrivere. Vedi [Componenti UI standard](ui). |
-| **visibile** (`visible`) | sì/no | `false` lo nasconde. |
+| **abilitato** (`enabled`) | booleano | `false` lo rende più chiaro e non si può più scrivere. Vedi [Componenti UI standard](ui). |
+| **visibile** (`visible`) | booleano | `false` lo nasconde. |
 
 ### Uscite
 

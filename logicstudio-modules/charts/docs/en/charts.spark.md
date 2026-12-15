@@ -27,8 +27,8 @@ The Sparkline has no legend, tools (table, PNG, CSV) or administrator's points l
 |---|---|---|
 | **value** (`value`) | number | A new value: it is added at the end of the line and becomes the written value. |
 | **clear** (`clear`) | pulse | Removes all the values; the written value goes back to "—". |
-| **enabled** (`enabled`) | yes/no | `false` makes it lighter. |
-| **visible** (`visible`) | yes/no | `false` hides it. |
+| **enabled** (`enabled`) | Boolean | `false` makes it lighter. |
+| **visible** (`visible`) | Boolean | `false` hides it. |
 
 ### Outputs
 

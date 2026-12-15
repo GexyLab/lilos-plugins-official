@@ -15,7 +15,7 @@ Dice se un valore è nella lista e in quale posizione si trova la prima volta.
 
 | Porta | Tipo | Descrizione |
 |---|---|---|
-| **trovato** (`found`) | sì/no | `true` se il valore è nella lista, altrimenti `false`. |
+| **trovato** (`found`) | booleano | `true` se il valore è nella lista, altrimenti `false`. |
 | **posizione (-1 se manca)** (`index`) | numero | La posizione (da 0) del primo elemento uguale; -1 se non c'è. |
 | **Exception** (`error`) | oggetto | Quando il valore su **lista** non è una lista. |
 
@@ -25,7 +25,7 @@ Il blocco aspetta di avere **lista** e **valore**; poi, a ogni valore nuovo, man
 
 Quando un elemento è «uguale» al valore cercato:
 
-- **Numeri, testi, sì/no, `null`: devono essere identici**, tipo compreso. `2` e `"2"` sono diversi; `"Ciao"` e `"ciao"` sono diversi; `true` e `"true"` sono diversi. Non ci sono conversioni.
+- **Numeri, testi, booleani, `null`: devono essere identici**, tipo compreso. `2` e `"2"` sono diversi; `"Ciao"` e `"ciao"` sono diversi; `true` e `"true"` sono diversi. Non ci sono conversioni.
 - **Liste e oggetti**: sono uguali se hanno lo stesso contenuto. `[1, 2]` trova l'elemento `[1, 2]`. Per gli oggetti conta anche l'**ordine dei campi**: `{"a":1,"b":2}` e `{"b":2,"a":1}` risultano diversi.
 - Se il valore compare più volte, **posizione** è quella della prima volta: cercando `"a"` in `["a","b","a"]` esce 0.
 - Su una lista vuota escono `false` e -1.

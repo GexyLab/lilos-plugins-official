@@ -21,7 +21,7 @@
 
 | Setting | Values | Default | What it does |
 |---|---|---|---|
-| **Kind** (`kind`) | number, text, yes/no, JSON | number | The type of **Value when none arrives**. |
+| **Kind** (`kind`) | number, text, Boolean, JSON | number | The type of **Value when none arrives**. |
 | **Value when none arrives** (`value`) | text | `0` | The value returned when the program closes with **close** and nothing has arrived on **value** (or **value** is not linked). |
 
 ## How it works

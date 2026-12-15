@@ -17,7 +17,7 @@ Opens a connection to a **ClickHouse** server and sends the reference, to be lin
 | Port | Type | Description |
 |---|---|---|
 | **connection** (`connection`) | object | The reference to the open connection. It only works for this program. |
-| **connected** (`connected`) | yes/no | `true` when the connection is open, `false` when it is closed with **close**. |
+| **connected** (`connected`) | Boolean | `true` when the connection is open, `false` when it is closed with **close**. |
 | **server** (`info`) | object | Hidden. What the server is: `{ "kind": "clickhouse", "label": "ClickHouse", "name": "ch.esempio.it:8123/misure", "server": "ClickHouse 24.8.1.1" }`. |
 | **Exception** (`error`) | object | When the connection fails: no such server, wrong password, address not allowed, time out... |
 
@@ -37,7 +37,7 @@ This block has no added ports.
 | **User** (`user`) | text | `default` | The user. |
 | **Password** (`password`) | password field | empty | The user's password (it may be empty: the `default` user usually has none). What you type is not shown and is sealed by the engine. |
 | **Encrypted connection (TLS)** (`tls`) | No (not encrypted), Encrypted (certificate not checked), Encrypted and checked | No (not encrypted) | Whether and how to encrypt the connection: "No" uses HTTP, the other two HTTPS. |
-| **Connect at start** (`atStart`) | yes / no | yes | If ticked, the block connects as soon as the program starts. If not, only with **connect**. |
+| **Connect at start** (`atStart`) | Boolean | yes | If ticked, the block connects as soon as the program starts. If not, only with **connect**. |
 
 This block has no **Connections in the pool**: each statement is an HTTP request of its own.
 
@@ -54,7 +54,7 @@ This block has no **Connections in the pool**: each statement is an HTTP request
 
 - **No transactions**: ClickHouse does not undo changes. The [SQL · Transaction (BEGIN · COMMIT · ROLLBACK)](db.transaction) block with a ClickHouse connection gives the error "ClickHouse non annulla le modifiche: le transazioni non sono supportate" (ClickHouse does not roll back changes: transactions are not supported).
 - **Very big inserts**: an [SQL · Insert (INSERT)](db.insert) with many rows is split into several statements (at most 1000 parameters each, for example 250 rows of 4 columns). With the other databases the statements run in a transaction; ClickHouse has none, so if a statement in the middle fails, the rows of the statements before it **stay inserted**.
-- **Parameters**: `:name` becomes the server's parameter `{p1:Type}`, with the type chosen from the value: integer (`Int64`), decimal (`Float64`), yes/no (`Bool`), text (`String`), binary (as hexadecimal text, `unhex`). A text stays a `String`: for a date use `toDateTime(:quando)` (or `parseDateTimeBestEffort(:quando)`) in the SQL.
+- **Parameters**: `:name` becomes the server's parameter `{p1:Type}`, with the type chosen from the value: integer (`Int64`), decimal (`Float64`), Boolean (`Bool`), text (`String`), binary (as hexadecimal text, `unhex`). A text stays a `String`: for a date use `toDateTime(:quando)` (or `parseDateTimeBestEffort(:quando)`) in the SQL.
 - **Values**: 64-bit and bigger integers come out as numbers when they are exact, as text otherwise; the rest as ClickHouse writes it in JSON (dates and times as text).
 - **Rows read as they come**: the response arrives row by row and reading stops after the module's maximum rows (plus one, to say **cut**). A response over 64 MB stops with "Risposta di ClickHouse troppo grande".
 - **FORMAT**: if the query ends with `FORMAT …` (for example `FORMAT CSV`), the response text comes out as it is in a single row `{ "result": "…" }`.

@@ -18,7 +18,7 @@ Reads, sets or removes the **expiry** of a key. **Seconds left** is -1 if the ke
 | Port | Type | Description |
 |---|---|---|
 | **seconds left** (`ttl`) | number | How many seconds are left before the expiry, after the operation. -1: no expiry. -2: the key is not there. |
-| **done** (`ok`) | yes/no | Hidden. With "Set it" and "Remove it": `true` if the server did it (`false` if the key is not there, or had no expiry to remove). With "Read it" it is always `true`. |
+| **done** (`ok`) | Boolean | Hidden. With "Set it" and "Remove it": `true` if the server did it (`false` if the key is not there, or had no expiry to remove). With "Read it" it is always `true`. |
 | **Exception** (`error`) | object | When the operation fails: missing or closed connection, missing key, invalid seconds, time out… |
 
 The hidden ports are shown with the **eye** in the **Properties**.

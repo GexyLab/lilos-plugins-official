@@ -29,7 +29,7 @@ Hidden ports are shown with the **eye** in the **Properties**.
 | Setting | Values | Default | What it does |
 |---|---|---|---|
 | **Index** (`index`) | text | empty | The document's index, when the **index** input has no value. |
-| **Create it when missing (upsert)** (`upsert`) | yes / no | no | If ticked and the document is not there, it is created with the given fields. If not, it is an error. |
+| **Create it when missing (upsert)** (`upsert`) | Boolean | no | If ticked and the document is not there, it is created with the given fields. If not, it is an error. |
 | **Visible to searches** (`refresh`) | Soon (as the index refreshes), Wait until visible (wait_for), At once (refresh: costly) | Soon | When the change shows up in searches. |
 
 ## Added ports

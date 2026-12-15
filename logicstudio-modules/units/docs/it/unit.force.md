@@ -23,7 +23,7 @@ Converte una forza: newton, kilonewton, dine, chilogrammi forza, libbre forza.
 |---|---|---|---|
 | **Da** (`from`) | le unità della tabella sotto | N | L'unità in cui arriva il valore. |
 | **A** (`to`) | le unità della tabella sotto | kgf | L'unità in cui va convertito. |
-| **Arrotonda** (`round`) | sì / no | no | Arrotonda il risultato. |
+| **Arrotonda** (`round`) | booleano | no | Arrotonda il risultato. |
 | **Decimali** (`decimals`) | da 0 a 10 | 2 | Quanti decimali tenere. Si vede solo con **Arrotonda**. |
 
 ## Come funziona

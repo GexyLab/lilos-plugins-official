@@ -16,7 +16,7 @@ The limit of a function as x tends to a point or to infinity, computed **numeric
 | Port | Type | Description |
 |---|---|---|
 | **limit** (`value`) | number | The limit. A number if the limit is finite; the infinite number (+∞ or −∞) if the function grows without bound (with **exists** false); nothing if there is no limit or it cannot be settled. |
-| **exists** (`exists`) | yes/no | `true` only if the limit is a **finite number**. For an infinite limit it is `false` (the value +∞ or −∞ still comes out on **limit**). |
+| **exists** (`exists`) | Boolean | `true` only if the limit is a **finite number**. For an infinite limit it is `false` (the value +∞ or −∞ still comes out on **limit**). |
 | **from the left** (`left`) | number | The limit from the left (x → x₀⁻): a number, ±∞, or nothing. Only for a finite x₀. Hidden by default: show it with the eye in the Properties. |
 | **from the right** (`right`) | number | The limit from the right (x → x₀⁺), like **from the left**. Hidden by default: show it with the eye in the Properties. |
 | **Exception** (`error`) | object | The error of the block, with one of the messages in the **Errors** section. Hidden by default: show it with the eye in the Properties. |

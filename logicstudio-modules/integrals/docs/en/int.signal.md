@@ -26,7 +26,7 @@ Adds up over time a value that arrives live, for example from a sensor: from a f
 | **Time unit** (`per`) | second / minute / hour | second | The time unit of the signal: a value in L/min wants **minute**. |
 | **Method** (`method`) | Trapezoids (mean of the last two values) / Rectangles (the last value holds until the next) | Trapezoids | How to add up between a value and the next. |
 | **Start value** (`start`) | number | 0 | Where the integral starts, and the value it goes back to with **reset**. |
-| **Keep between a minimum and a maximum (anti-windup)** (`limit`) | yes / no | no | Keeps the integral inside an interval. |
+| **Keep between a minimum and a maximum (anti-windup)** (`limit`) | Boolean | no | Keeps the integral inside an interval. |
 | **Minimum** (`min`) | number | 0 | The lowest value of the integral. It shows only with **anti-windup**. |
 | **Maximum** (`max`) | number | 100 | The highest value of the integral. It shows only with **anti-windup**. |
 

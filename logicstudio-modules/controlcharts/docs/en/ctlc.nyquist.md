@@ -10,14 +10,14 @@ The frequency response G(jω) on the **complex plane**: real part horizontal, im
 |---|---|---|---|
 | **Title** (`label`) | text (translatable) | empty | Written above the chart; it also names the PNG and CSV files. |
 | **Height (px)** (`height`) | 60 to 2000 | 300 | The height of the drawing. |
-| **Legend** (`legend`) | yes/no | yes | Shows the legend. |
-| **Table view, PNG and CSV buttons** (`tools`) | yes/no | yes | The three buttons at the top right. They are not shown in the window editor. |
-| **Grid** (`grid`) | yes/no | yes | The light lines of the grid. |
-| **Zoom with the mouse** (`zoom`) | yes/no | yes | Wheel, drag and double click. It is off in the window editor. |
+| **Legend** (`legend`) | Boolean | yes | Shows the legend. |
+| **Table view, PNG and CSV buttons** (`tools`) | Boolean | yes | The three buttons at the top right. They are not shown in the window editor. |
+| **Grid** (`grid`) | Boolean | yes | The light lines of the grid. |
+| **Zoom with the mouse** (`zoom`) | Boolean | yes | Wheel, drag and double click. It is off in the window editor. |
 | **Frequency in** (`freqUnit`) | rad/s, Hz | rad/s | The unit of the frequencies in the box and in the tables. |
-| **Negative frequencies too (dashed)** (`mirror`) | yes/no | yes | Draws the mirror branch (imaginary part with the sign changed), which closes the curve on the real axis. |
-| **Mark the critical point −1** (`critical`) | yes/no | yes | A cross at −1 + 0j. |
-| **Closed-loop gain circles (M)** (`mGrid`) | yes/no | no | Draws the M circles. |
+| **Negative frequencies too (dashed)** (`mirror`) | Boolean | yes | Draws the mirror branch (imaginary part with the sign changed), which closes the curve on the real axis. |
+| **Mark the critical point −1** (`critical`) | Boolean | yes | A cross at −1 + 0j. |
+| **Closed-loop gain circles (M)** (`mGrid`) | Boolean | no | Draws the M circles. |
 | **M circles (dB)** (`mLevels`) | numbers separated by spaces, commas or semicolons | `-20 -10 -6 -4 -2 0 2 4 6 10 20` | The levels, in dB. Active only with the M circles. |
 
 ## Ports of its object in the schema
@@ -30,7 +30,7 @@ The frequency response G(jω) on the **complex plane**: real part horizontal, im
 | one port for each **system** (added inputs, up to 8) | object | The response of one system; the name of the port is the name in the legend. |
 | **clear** (`clear`) | pulse | Removes all the data. |
 | **whole view** (`whole`) | pulse | Takes the zoom away. Hidden by default. |
-| **enabled** (`enabled`), **visible** (`visible`) | yes/no | `false` turns it off or hides it. |
+| **enabled** (`enabled`), **visible** (`visible`) | Boolean | `false` turns it off or hides it. |
 
 ### Outputs
 

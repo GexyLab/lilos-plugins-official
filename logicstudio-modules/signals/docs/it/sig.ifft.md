@@ -21,7 +21,7 @@ Fa il percorso inverso della [FFT](sig.fft): da uno **spettro** rifà il **segna
 
 | Impostazione | Valori | Predefinito | Cosa fa |
 |---|---|---|---|
-| **Segnale reale (togli la parte immaginaria)** (`real`) | sì / no | sì | Sì: manda solo la parte reale. No: manda anche la parte immaginaria `im`, per i segnali complessi. |
+| **Segnale reale (togli la parte immaginaria)** (`real`) | booleano | sì | Sì: manda solo la parte reale. No: manda anche la parte immaginaria `im`, per i segnali complessi. |
 
 ## Come funziona
 

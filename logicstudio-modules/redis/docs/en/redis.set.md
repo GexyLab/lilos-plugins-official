@@ -18,7 +18,7 @@ Writes the value of a **key**, with an expiry if you want and, if you want, only
 
 | Port | Type | Description |
 |---|---|---|
-| **written** (`ok`) | yes/no | `true` if the value was written; `false` if **When** prevented it (NX with a key that is there, XX with a key that is missing). |
+| **written** (`ok`) | Boolean | `true` if the value was written; `false` if **When** prevented it (NX with a key that is there, XX with a key that is missing). |
 | **Exception** (`error`) | object | When the write fails: missing or closed connection, missing key, invalid expiry, time out… |
 
 The hidden ports are shown with the **eye** in the **Properties**.
@@ -34,13 +34,13 @@ This block has no added ports.
 | **Key** (`key`) | text | empty | The key, when the **key** input has no value. At most 10000 characters. |
 | **Expires in seconds (EX, 0 = never)** (`seconds`) | whole number from 0 | 0 | After how many seconds the key disappears by itself. 0: never. At most 100 years. |
 | **When** (`mode`) | Always, Only if the key does not exist (NX), Only if the key exists (XX) | Always | With NX the block does not overwrite; with XX it does not create. |
-| **JSON (write with JSON.stringify, read with JSON.parse)** (`json`) | yes / no | no | See "The values" below and on the [Redis blocks](redis) page. |
+| **JSON (write with JSON.stringify, read with JSON.parse)** (`json`) | Boolean | no | See "The values" below and on the [Redis blocks](redis) page. |
 
 ## How it works
 
 When a value arrives on **run**, the block writes the key with `SET key value [EX seconds] [NX | XX]`.
 
-- **The values you write**: without the **JSON** option a text stays a text, numbers and yes/no become text (`5`, `true`), `null` the empty text, an object or a list are written as JSON text. With **JSON** ticked, any value (a text too) is written with `JSON.stringify`.
+- **The values you write**: without the **JSON** option a text stays a text, numbers and Booleans become text (`5`, `true`), `null` the empty text, an object or a list are written as JSON text. With **JSON** ticked, any value (a text too) is written with `JSON.stringify`.
 - A binary value `{ "$bytes": "base64" }` from the other blocks is written as binary data.
 - **Expiry**: with a number of seconds greater than 0 the key disappears by itself. Writing the key again **removes** the expiry it had, unless you set it again.
 - **When**: "Only if the key does not exist" (NX) is the way to take a "lock" or to write a value only once: **written** tells whether you made it.

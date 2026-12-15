@@ -24,7 +24,7 @@ A ogni valore che arriva, il blocco lo converte e manda il risultato su **risult
 | Valore che arriva | Risultato |
 |---|---|
 | un numero | lo stesso numero |
-| sì / no | 1 / 0 |
+| booleano | 1 / 0 |
 | un testo con un numero | il numero; gli spazi ai lati non contano e la **prima** virgola vale come punto: `" 7 "` → 7, `"2,5"` → 2,5, `"1e3"` → 1000, `"0x10"` → 16, `"Infinity"` → infinito |
 | un testo vuoto o di soli spazi | 0 |
 | `null` | 0 |
@@ -64,7 +64,7 @@ Redis manda il testo `1204`: dopo il cast arriva il numero 1204.
 - I blocchi Costante · Variabile, uno per tipo di dato (per esempio [Costante · Variabile (numero)](core.valueNumber)) per un valore fisso
 - [Confronto (== ≠ < >)](core.compare)
 - [Cast in testo (String())](core.toText)
-- [Cast in sì/no (Boolean())](core.toBool)
+- [Cast in booleano (Boolean())](core.toBool)
 - [Cast in testo JSON (JSON.stringify)](core.toJson)
 - [Cast da testo JSON (JSON.parse)](core.parseJson)
 - [Come funziona un blocco](ide/blocks)

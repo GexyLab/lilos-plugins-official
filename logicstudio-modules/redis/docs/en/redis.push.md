@@ -32,8 +32,8 @@ This block has no added ports.
 |---|---|---|---|
 | **Key** (`key`) | text | empty | The key, when the **key** input has no value. At most 10000 characters. |
 | **Side** (`side`) | Start (left: L…), End (right: R…) | End (right: R…) | Where to add: `LPUSH` at the start, `RPUSH` at the end. |
-| **A list adds each of its items** (`each`) | yes / no | no | If ticked and **value** is a list, each item becomes an item of the Redis list. If not, the list is a single item (written as JSON text). |
-| **JSON (write with JSON.stringify, read with JSON.parse)** (`json`) | yes / no | no | See "The values" below and on the [Redis blocks](redis) page. |
+| **A list adds each of its items** (`each`) | Boolean | no | If ticked and **value** is a list, each item becomes an item of the Redis list. If not, the list is a single item (written as JSON text). |
+| **JSON (write with JSON.stringify, read with JSON.parse)** (`json`) | Boolean | no | See "The values" below and on the [Redis blocks](redis) page. |
 
 ## How it works
 
@@ -42,7 +42,7 @@ When a value arrives on **run**, the block adds with `RPUSH key value` (or `LPUS
 - **Queue**: add at the **end** (right) and take from the **start** (left) with [Redis · List: take (LPOP · RPOP · BLPOP)](redis.pop): the first to arrive is the first to leave. Add at the **start** and take from the start to get a **stack** (the last to arrive leaves first).
 - With **A list adds each of its items** you can add several values at once (at most 10000); with `LPUSH` the items end up in the list in reverse order, as in Redis.
 - An empty list with that option gives an error.
-- **The values you write**: without the **JSON** option a text stays a text, numbers and yes/no become text (`5`, `true`), `null` the empty text, an object or a list are written as JSON text. With **JSON** ticked, any value (a text too) is written with `JSON.stringify`.
+- **The values you write**: without the **JSON** option a text stays a text, numbers and Booleans become text (`5`, `true`), `null` the empty text, an object or a list are written as JSON text. With **JSON** ticked, any value (a text too) is written with `JSON.stringify`.
 
 ## Examples
 

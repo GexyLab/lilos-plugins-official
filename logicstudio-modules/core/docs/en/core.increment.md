@@ -78,7 +78,7 @@ Show **set** and link a number field to it: if the user writes 40, the count bec
 ## See also
 
 - [Decrement (−−)](core.decrement) for a count that goes down
-- [On change (edge)](core.edge) to count the changes of a yes/no
+- [On change (edge)](core.edge) to count the changes of a Boolean
 - [Store (set · get)](core.store) to keep any value
 - [Add (+)](core.add) to add numbers that arrive
 - [Range](coll.range) for a list of numbers in a row

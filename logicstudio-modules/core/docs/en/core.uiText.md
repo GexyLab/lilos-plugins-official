@@ -12,7 +12,7 @@ A text in a window, with the size, colour and style you want: a big title, a red
 | **Size (px)** | 8 to 96 | 14 | |
 | **Colour** | a colour, or empty | empty | Empty: the text colour of the theme. |
 | **Background** | a colour, or empty | empty | A coloured box behind the text. |
-| **Bold**, **Italic**, **Underlined** | yes/no | no | |
+| **Bold**, **Italic**, **Underlined** | Boolean | no | |
 | **Alignment** | left, centre, right | left | Within the width of the component. |
 | **Width (px)** | 0 to 4000 | 0 | 0: all there is (in a Column, the width of the column). |
 
@@ -26,8 +26,8 @@ Colours are written `#rrggbb`, `#rrggbbaa`, `rgb()`, `hsl()` or with a name (`re
 |---|---|---|
 | **text** (`text`) | text | Replaces the text shown. |
 | **colour** (`color`) | text | A new colour for the text; a value that is not a colour goes back to the theme's. |
-| **enabled** (`enabled`) | yes/no | `false` makes it fainter. |
-| **visible** (`visible`) | yes/no | `false` hides it. |
+| **enabled** (`enabled`) | Boolean | `false` makes it fainter. |
+| **visible** (`visible`) | Boolean | `false` hides it. |
 
 ### Outputs
 

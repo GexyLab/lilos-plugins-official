@@ -20,8 +20,8 @@ Un elenco di voci sempre aperto, in un riquadro che scorre: l'utente fa clic su 
 |---|---|---|
 | **voci** (`items`) | lista | Sostituisce le voci. |
 | **scelto** (`value`) | qualsiasi | Evidenzia la voce con quel valore, senza che l'elenco mandi niente. |
-| **abilitato** (`enabled`) | sì/no | `false` lo rende più chiaro e non si può più scegliere. Vedi [Componenti UI standard](ui). |
-| **visibile** (`visible`) | sì/no | `false` lo nasconde. |
+| **abilitato** (`enabled`) | booleano | `false` lo rende più chiaro e non si può più scegliere. Vedi [Componenti UI standard](ui). |
+| **visibile** (`visible`) | booleano | `false` lo nasconde. |
 
 ### Uscite
 

@@ -10,12 +10,12 @@ A circle divided into slices, one for each part of a total: to see how much each
 |---|---|---|---|
 | **Title** | text (translatable) | empty | Written above the chart; it also names the PNG and CSV files. |
 | **Height (px)** | 20 to 2000 | 200 | The height of the drawing; the circle sits in the largest square that fits. |
-| **Legend** | yes/no | yes | The legend with the name of each slice (from two slices up). |
+| **Legend** | Boolean | yes | The legend with the name of each slice (from two slices up). |
 | **Unit** | text | empty | After the values in the box and in the total of the donut. |
 | **Decimals** | 0 to 10 | empty | Digits after the decimal point of the values (the percentages on the slices are always whole). |
 | **Colours** | `standard`, `blue` | `standard` | 8 different colours, or 6 shades of blue. "Other" is always grey. |
-| **Table view, PNG and CSV buttons** | yes/no | yes | The three buttons at the top right. |
-| **Donut** | yes/no | no | A hole in the middle, with the total and the word "total". |
+| **Table view, PNG and CSV buttons** | Boolean | yes | The three buttons at the top right. |
+| **Donut** | Boolean | no | A hole in the middle, with the total and the word "total". |
 
 ## Ports of its object in the schema
 
@@ -24,8 +24,8 @@ A circle divided into slices, one for each part of a total: to see how much each
 | Port | Type | Description |
 |---|---|---|
 | **data (name → value)** (`data`) | any | The slices. Replaces everything that was there. |
-| **enabled** (`enabled`) | yes/no | `false` makes it lighter and turns it off. |
-| **visible** (`visible`) | yes/no | `false` hides it. |
+| **enabled** (`enabled`) | Boolean | `false` makes it lighter and turns it off. |
+| **visible** (`visible`) | Boolean | `false` hides it. |
 
 The Pie has no **add point** or **clear**: to change it send new data; to empty it send an empty object `{}`.
 

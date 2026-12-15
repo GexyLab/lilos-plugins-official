@@ -25,7 +25,7 @@ Per le regole, gli esempi e gli errori vedi le pagine dei nuovi blocchi.
 
 | Porta | Tipo | Descrizione |
 |---|---|---|
-| **risultato** (`result`) | qualsiasi | Un testo, un numero (per **lunghezza**) o un sì/no (per **contiene**). |
+| **risultato** (`result`) | qualsiasi | Un testo, un numero (per **lunghezza**) o un booleano (per **contiene**). |
 | **Exception** (`error`) | oggetto | In pratica questo blocco non manda mai niente qui. |
 
 ## Impostazioni

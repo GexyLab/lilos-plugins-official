@@ -2,13 +2,13 @@
 
 `core.edge` · Logic · [Core blocks](core) · version 1
 
-Watches a yes/no that arrives several times and sends a pulse only when it **changes**: on **becomes true** when it goes from no to yes, on **becomes false** when it goes from yes to no.
+Watches a Boolean that arrives several times and sends a pulse only when it **changes**: on **becomes true** when it goes from no to yes, on **becomes false** when it goes from yes to no.
 
 ## Inputs
 
 | Port | Type | Description |
 |---|---|---|
-| **value** (`value`) | yes/no | The yes/no to watch. |
+| **value** (`value`) | Boolean | The Boolean to watch. |
 
 ## Outputs
 
@@ -20,7 +20,7 @@ Watches a yes/no that arrives several times and sends a pulse only when it **cha
 
 ## How it works
 
-The block remembers the last value received (read as yes/no). At every new value:
+The block remembers the last value received (read as Boolean). At every new value:
 
 - if it is the same as the previous one, it sends nothing;
 - if it went from no to yes, it sends a pulse on **becomes true**;
@@ -29,7 +29,7 @@ The block remembers the last value received (read as yes/no). At every new value
 Things to know:
 
 - The **first** value that arrives sends nothing: the block does not know yet how it was before. If you want a first yes to count as a change, give the input the initial value `false` in the **Properties**.
-- Values are read as yes/no: a text is **no** if, once spaces are removed and ignoring case, it is empty, `0`, `false`, `no` or `off` (any other text is **yes**, even `"falso"`); a number is **no** if it is 0; `null` is **no**; objects and lists are **yes**. So `true`, `1` and `"sì"` are the same value: going from `true` to `"sì"` is not a change.
+- Values are read as Boolean: a text is **no** if, once spaces are removed and ignoring case, it is empty, `0`, `false`, `no` or `off` (any other text is **yes**, even `"falso"`); a number is **no** if it is 0; `null` is **no**; objects and lists are **yes**. So `true`, `1` and `"sì"` are the same value: going from `true` to `"sì"` is not a change.
 - The memory of the last value starts from zero at every start of the program.
 
 ## Examples
@@ -71,7 +71,7 @@ This block has no errors of its own.
 
 ## See also
 
-- [Compare (== != < >)](core.compare) to get the yes/no to watch
+- [Compare (== != < >)](core.compare) to get the Boolean to watch
 - [Increment (++)](core.increment) to count the changes
 - [Debounce](core.debounce) to ignore changes that are too fast
 - [How a block works](ide/blocks)

@@ -18,7 +18,7 @@ Toglie un valore dall'**inizio** o dalla **fine** di una lista e lo manda. Può 
 |---|---|---|
 | **valore** (`value`) | qualsiasi | Il valore tolto (testo, o convertito con **JSON**). `null` se la lista è vuota. Con **Quanti** maggiore di 0, il primo dei valori tolti. |
 | **valori** (`values`) | lista | Nascosta. I valori tolti, in lista (vuota se non c'era niente). |
-| **vuota** (`empty`) | sì/no | Nascosta. `true` se non è stato tolto niente (lista vuota o finita l'attesa). |
+| **vuota** (`empty`) | booleano | Nascosta. `true` se non è stato tolto niente (lista vuota o finita l'attesa). |
 | **Exception** (`error`) | oggetto | Quando l'operazione non riesce: connessione mancante o chiusa, chiave mancante, la chiave non è una lista, valore che non è JSON, tempo scaduto… |
 
 Le porte nascoste si mostrano con l'**occhio** nelle **Proprietà**.
@@ -34,9 +34,9 @@ Questo blocco non ha porte aggiuntive.
 | **Chiave** (`key`) | testo | vuoto | La chiave, quando l'ingresso **chiave** non ha un valore. Al massimo 10000 caratteri. |
 | **Lato** (`side`) | Inizio (sinistra: L…), Fine (destra: R…) | Inizio (sinistra: L…) | Da dove togliere: `LPOP` dall'inizio, `RPOP` dalla fine. |
 | **Quanti (0 = uno)** (`count`) | numero intero da 0 | 0 | Quanti valori togliere in una volta. 0: uno. Serve Redis 6.2 o successivo. Non vale con l'attesa. |
-| **Aspetta un valore se la lista è vuota (BLPOP · BRPOP)** (`block`) | sì / no | no | Se è spuntato, con la lista vuota il blocco aspetta che qualcuno aggiunga un valore. |
+| **Aspetta un valore se la lista è vuota (BLPOP · BRPOP)** (`block`) | booleano | no | Se è spuntato, con la lista vuota il blocco aspetta che qualcuno aggiunga un valore. |
 | **Aspetta al massimo (secondi, fino a 25)** (`timeout`) | da 0.1 a 25 | 5 | Quanto aspettare, con l'attesa. Scaduto il tempo, **vuota** è vero. |
-| **JSON (scrivi con JSON.stringify, leggi con JSON.parse)** (`json`) | sì / no | no | Vedi «I valori» sotto e nella pagina [Blocchi Redis](redis). |
+| **JSON (scrivi con JSON.stringify, leggi con JSON.parse)** (`json`) | booleano | no | Vedi «I valori» sotto e nella pagina [Blocchi Redis](redis). |
 
 ## Come funziona
 
@@ -46,7 +46,7 @@ Quando arriva un valore su **esegui**, il blocco toglie dalla lista con `LPOP ch
 - **Con l'attesa** (`BLPOP` / `BRPOP`): se la lista è vuota il blocco aspetta fino al tempo scelto (al massimo 25 secondi) che arrivi un valore, e lo toglie appena arriva. Per l'attesa il kernel apre una **connessione sua**, che conta nelle connessioni aperte dell'utente e si chiude alla fine; così le altre operazioni non aspettano. Con l'attesa si toglie un valore solo.
 - **Un'attesa alla volta**: il blocco, come ogni blocco, tratta i valori uno alla volta; un altro **esegui** durante l'attesa aspetta il suo turno. Per un lavoratore che aspetta sempre, collega **vuota** (quando scade l'attesa) a un [Ritardo (setTimeout)](core.delay) e poi di nuovo a **esegui**, oppure usa [Redis · Iscriviti (SUBSCRIBE · PSUBSCRIBE)](redis.subscribe) con [Redis · Pubblica (PUBLISH)](redis.publish).
 - Il tempo massimo del blocco (30 secondi di serie) conta anche con l'attesa: tienila sotto.
-- **I valori che leggi**: senza **JSON** esce sempre il testo. Con **JSON** il testo è letto con `JSON.parse`: numeri, sì/no, oggetti e liste tornano tali; se il testo non è JSON c'è un errore («Il valore … non è JSON»).
+- **I valori che leggi**: senza **JSON** esce sempre il testo. Con **JSON** il testo è letto con `JSON.parse`: numeri, booleani, oggetti e liste tornano tali; se il testo non è JSON c'è un errore («Il valore … non è JSON»).
 
 ## Esempi
 

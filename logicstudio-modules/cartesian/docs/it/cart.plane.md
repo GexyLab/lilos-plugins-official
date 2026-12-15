@@ -10,29 +10,29 @@ Punti (x, y) su un piano cartesiano con l'origine 0: su tutti e quattro i quadra
 |---|---|---|---|
 | **Titolo** | testo (traducibile) | vuoto | Scritto sopra il grafico; dà anche il nome ai file PNG e CSV. |
 | **Altezza (px)** | da 60 a 2000 | 300 | L'altezza del disegno. |
-| **Legenda** | sì/no | sì | Mostra la legenda (da due stream in su). Uno stream con un gradiente ha una barra con i due colori. |
-| **Pulsanti vista tabella, PNG e CSV** | sì/no | sì | I tre pulsanti in alto a destra. |
+| **Legenda** | booleano | sì | Mostra la legenda (da due stream in su). Uno stream con un gradiente ha una barra con i due colori. |
+| **Pulsanti vista tabella, PNG e CSV** | booleano | sì | I tre pulsanti in alto a destra. |
 | **Quadranti** | Tutti e quattro, I, I e II, I e IV, Automatici | Tutti e quattro | Quali parti del piano si vedono (vedi sotto). |
-| **Scala bloccata** | sì/no | no | Sì: gli assi vanno fino a Massimo x e Massimo y. No: si adattano ai punti. |
+| **Scala bloccata** | booleano | no | Sì: gli assi vanno fino a Massimo x e Massimo y. No: si adattano ai punti. |
 | **Massimo x** | numero maggiore di 0 | 10 | Il massimo dell'asse x (uguale nei due versi: da −10 a 10). Attivo solo con la scala bloccata. |
 | **Massimo y** | numero maggiore di 0 | 10 | Il massimo dell'asse y. Attivo solo con la scala bloccata. |
-| **Segna i punti fuori scala** | sì/no | no | Con la scala bloccata: un piccolo triangolo sul bordo, del colore dello stream, dalla parte dove un punto è uscito. |
-| **Stessa scala sui due assi (1:1)** | sì/no | no | Un'unità è lunga uguale su x e su y: un cerchio resta un cerchio. L'asse con meno spazio si allarga. Non vale se un asse è logaritmico. |
+| **Segna i punti fuori scala** | booleano | no | Con la scala bloccata: un piccolo triangolo sul bordo, del colore dello stream, dalla parte dove un punto è uscito. |
+| **Stessa scala sui due assi (1:1)** | booleano | no | Un'unità è lunga uguale su x e su y: un cerchio resta un cerchio. L'asse con meno spazio si allarga. Non vale se un asse è logaritmico. |
 | **Scala dell'asse x**, **Scala dell'asse y** | Lineare, Logaritmica | Lineare | Un asse logaritmico: a passi uguali corrispondono rapporti uguali (×10 a ogni decade). Vedi «Assi logaritmici». |
 | **Minimo x (asse logaritmico)**, **Minimo y (asse logaritmico)** | numero maggiore di 0 | vuoto | L'inizio di un asse logaritmico con la scala bloccata. Attivi solo con la scala dell'asse su Logaritmica. |
 | **Etichette degli assi logaritmici** | Prefissi (1k, 10k), Potenze (10³) | Prefissi | Come sono scritti i numeri degli assi logaritmici. |
 | **Nome dell'asse x**, **Nome dell'asse y** | testo (traducibile) | `x`, `y` | Scritti accanto alla punta degli assi. |
 | **Unità di x**, **Unità di y** | testo | vuoto | Dopo il nome dell'asse, tra parentesi, e dopo i valori nel riquadro. |
 | **Decimali** | da 0 a 10 | vuoto | Cifre dopo la virgola nel riquadro e nella tabella. |
-| **Griglia** | sì/no | sì | Le linee leggere della griglia. |
-| **Zoom con il mouse** | sì/no | sì | Rotella, trascinamento e doppio clic (vedi sotto). No: la rotella scorre la finestra come sempre. |
+| **Griglia** | booleano | sì | Le linee leggere della griglia. |
+| **Zoom con il mouse** | booleano | sì | Rotella, trascinamento e doppio clic (vedi sotto). No: la rotella scorre la finestra come sempre. |
 | **Punti tenuti per stream** | da 10 a 100000 | 1000 | Oltre, va via il punto arrivato per primo (vale anche il limite dell'amministratore). |
 
 ### Le impostazioni di uno stream (⚙ accanto alla sua porta)
 
 | Impostazione | Valori | Predefinito | Descrizione |
 |---|---|---|---|
-| **Punti** | sì/no | sì | Disegna i punti. |
+| **Punti** | booleano | sì | Disegna i punti. |
 | **Dimensione dei punti (px)** | da 1 a 12 | 3 | Il raggio di un punto. |
 | **Linea** | Nessuna, Dritta, Interpolata | Dritta | Nessuna: solo punti. Dritta: segmenti da un punto all'altro. Interpolata: una curva morbida che passa per tutti i punti (Catmull-Rom centripeta: niente riccioli, va bene anche per traiettorie). |
 | **Spessore della linea (px)** | da 0,5 a 12 | 2 | |
@@ -44,7 +44,7 @@ Punti (x, y) su un piano cartesiano con l'origine 0: su tutti e quattro i quadra
 | **Forma** | Cerchio dallo 0, Orizzontale dagli assi, Verticale dagli assi, Orizzontale da bordo a bordo, Verticale da bordo a bordo | Cerchio | Con Gradiente sulla posizione: la forma del campo di colore. |
 | **Colore a 0**, **Colore al massimo** | colore | blu, rosso | I due colori del gradiente. |
 | **Gradiente su** | Punti, Linea, Entrambi | Entrambi | Dove va il gradiente; l'altra parte prende il colore uniforme della tavolozza. |
-| **Mostra sullo sfondo** | sì/no | no | Con Gradiente sulla posizione: il campo si vede tenue dietro i punti (se più stream lo accendono, vale quello del primo). |
+| **Mostra sullo sfondo** | booleano | no | Con Gradiente sulla posizione: il campo si vede tenue dietro i punti (se più stream lo accendono, vale quello del primo). |
 
 Le Proprietà mostrano solo le impostazioni che servono: per esempio **Forma** compare solo con Gradiente sulla posizione, e **Massimo x** è grigio quando la scala non è bloccata.
 
@@ -56,12 +56,12 @@ Le Proprietà mostrano solo le impostazioni che servono: per esempio **Forma** c
 |---|---|---|
 | **dati (tutti gli stream)** (`data`) | qualsiasi | Sostituisce tutti i punti di tutti gli stream (stesse forme di [Dispersione](charts.scatter)). Uno stream chiamato come una porta prende il suo stile. |
 | **pulisci** (`clear`) | impulso | Toglie tutti i punti (gli stream restano, vuoti). |
-| **scala bloccata** (`locked`) | sì/no | Blocca o sblocca la scala mentre il progetto gira. |
+| **scala bloccata** (`locked`) | booleano | Blocca o sblocca la scala mentre il progetto gira. |
 | **massimo x** (`maxX`), **massimo y** (`maxY`) | numero | Cambia il massimo dell'asse (deve essere più di 0). |
 | **vista intera** (`whole`) | impulso | Toglie lo zoom. |
 | una porta per ogni **stream** | qualsiasi | Vedi «Cosa mandare a uno stream». |
-| **abilitato** (`enabled`) | sì/no | `false` lo rende più chiaro e lo spegne. |
-| **visibile** (`visible`) | sì/no | `false` lo nasconde. |
+| **abilitato** (`enabled`) | booleano | `false` lo rende più chiaro e lo spegne. |
+| **visibile** (`visible`) | booleano | `false` lo nasconde. |
 
 ### Uscite
 

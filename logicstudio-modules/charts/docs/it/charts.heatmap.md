@@ -14,7 +14,7 @@ Una **griglia** di caselle colorate: più il valore è alto, più il colore è i
 | **Decimali** | da 0 a 10 | vuoto | Le cifre dopo la virgola nella scala e nelle caselle. Vuoto: quante ne servono alla scala. |
 | **Minimo (vuoto: automatico)** | numero | vuoto | Il valore del colore più chiaro. Vuoto: il valore più basso della griglia. |
 | **Massimo (vuoto: automatico)** | numero | vuoto | Il valore del colore più intenso. Vuoto: il valore più alto della griglia. |
-| **Pulsanti vista tabella, PNG e CSV** | sì/no | sì | I tre pulsanti in alto a destra. |
+| **Pulsanti vista tabella, PNG e CSV** | booleano | sì | I tre pulsanti in alto a destra. |
 | **Nomi delle righe (separati da virgola)** | testo (traducibile) | vuoto | Per esempio `Lun, Mar, Mer`. Valgono solo se i dati non hanno già i loro nomi. |
 | **Nomi delle colonne (separati da virgola)** | testo (traducibile) | vuoto | Per esempio `8, 10, 12, 14`. Come sopra. |
 
@@ -27,8 +27,8 @@ La Mappa di calore non ha **Legenda**, **Colori** né **Punti tenuti per serie**
 | Porta | Tipo | Descrizione |
 |---|---|---|
 | **griglia** (`grid`) | matrice | Tutti i valori. Sostituisce la griglia che c'era. |
-| **abilitato** (`enabled`) | sì/no | `false` lo rende più chiaro e lo spegne. |
-| **visibile** (`visible`) | sì/no | `false` lo nasconde. |
+| **abilitato** (`enabled`) | booleano | `false` lo rende più chiaro e lo spegne. |
+| **visibile** (`visible`) | booleano | `false` lo nasconde. |
 
 Non ci sono **aggiungi punto** né **pulisci**: per cambiare una casella manda la griglia intera (per esempio dopo [Scrivi m[r][c]](coll.matSet)); per svuotarla manda `[]`.
 

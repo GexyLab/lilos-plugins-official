@@ -42,6 +42,6 @@ Il testo `ciao` diventa `"ciao"` (con le virgolette): è la forma JSON di un tes
 - [Template (formatta)](core.format) per costruire testi
 - [Cast in numero (Number())](core.toNumber)
 - [Cast in testo (String())](core.toText)
-- [Cast in sì/no (Boolean())](core.toBool)
+- [Cast in booleano (Boolean())](core.toBool)
 - [Cast da testo JSON (JSON.parse)](core.parseJson)
 - [Come funziona un blocco](ide/blocks)

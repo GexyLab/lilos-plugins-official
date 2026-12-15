@@ -10,23 +10,23 @@ Le **frecce** di un campo di vettori (u, v) nel piano: una velocità, una forza,
 |---|---|---|---|
 | **Titolo** (`label`) | testo (traducibile) | vuoto | Scritto sopra il grafico; dà anche il nome ai file PNG e CSV. |
 | **Altezza (px)** (`height`) | da 60 a 2000 | 320 | L'altezza del disegno. |
-| **Legenda** (`legend`) | sì/no | sì | Mostra la legenda. |
-| **Pulsanti vista tabella, PNG e CSV** (`tools`) | sì/no | sì | I tre pulsanti in alto a destra. Nell'editor della finestra non si vedono. |
+| **Legenda** (`legend`) | booleano | sì | Mostra la legenda. |
+| **Pulsanti vista tabella, PNG e CSV** (`tools`) | booleano | sì | I tre pulsanti in alto a destra. Nell'editor della finestra non si vedono. |
 | **Colori** (`colormap`) | Viridis, Turbo, Cividis, Magma, Freddo–caldo, Caldo, Grigio | Viridis | La mappa di colori. |
-| **Barra dei colori** (`colorbar`) | sì/no | sì | La barra con la scala dei colori, a destra. |
+| **Barra dei colori** (`colorbar`) | booleano | sì | La barra con la scala dei colori, a destra. |
 | **Valore del primo colore (vuoto: il più piccolo)** (`min`), **Valore dell'ultimo colore (vuoto: il più grande)** (`max`) | numeri | vuoti | Gli estremi della scala dei colori. |
 | **Nome dell'asse x** (`xLabel`), **Nome dell'asse y** (`yLabel`) | testo (traducibile) | `x`, `y` | Scritti accanto agli assi. |
 | **Unità di x** (`xUnit`), **Unità di y** (`yUnit`), **Unità dei valori** (`unit`) | testo | vuoto | Dopo il nome dell'asse e dopo i valori nel riquadro; l'ultima accompagna anche la barra dei colori. |
 | **Decimali** (`decimals`) | da 0 a 10 | vuoto | Cifre dopo la virgola nel riquadro e nella tabella. |
 | **Scala dell'asse x** (`xScale`), **Scala dell'asse y** (`yScale`) | Lineare, Logaritmica | Lineare | Un asse logaritmico: i nodi con quel valore ≤ 0 non contano per l'intervallo. |
 | **Etichette degli assi logaritmici** (`logLabels`) | Prefissi (1k, 10k), Potenze (10³) | Prefissi | Come sono scritti i numeri degli assi logaritmici. |
-| **Stessa scala sui due assi (1:1)** (`square`) | sì/no | no | Un'unità è lunga uguale su x e su y. |
-| **Griglia** (`grid`) | sì/no | no | Le linee leggere della griglia. |
-| **Zoom con il mouse** (`zoom`) | sì/no | sì | Rotella, trascinamento e doppio clic. Nell'editor della finestra è spento. |
+| **Stessa scala sui due assi (1:1)** (`square`) | booleano | no | Un'unità è lunga uguale su x e su y. |
+| **Griglia** (`grid`) | booleano | no | Le linee leggere della griglia. |
+| **Zoom con il mouse** (`zoom`) | booleano | sì | Rotella, trascinamento e doppio clic. Nell'editor della finestra è spento. |
 | **Lunghezza delle frecce (× automatica)** (`arrowScale`) | da 0,1 a 10 | 1 | Quanto sono lunghe le frecce rispetto alla misura automatica. |
 | **Spazio tra le frecce (px)** (`spacing`) | da 8 a 200 | 28 | La distanza, in pixel, tra una freccia e la successiva. |
 | **Colore di frecce e linee** (`colorBy`) | Automatico, Quello della serie, Secondo l'intensità (modulo) | Automatico | Secondo l'intensità: il colore della mappa dà il modulo (da 0 al massimo). Automatico: il colore della serie, ma secondo l'intensità se non ci sono griglie sotto. |
-| **Colori delle griglie sotto le frecce** (`background`) | sì/no | sì | Mostra, tenui, i colori delle griglie dietro le frecce. |
+| **Colori delle griglie sotto le frecce** (`background`) | booleano | sì | Mostra, tenui, i colori delle griglie dietro le frecce. |
 
 ## Porte del suo oggetto nello schema
 
@@ -38,7 +38,7 @@ Le **frecce** di un campo di vettori (u, v) nel piano: una velocità, una forza,
 | una porta per ogni **campo o griglia** (ingressi aggiunti, fino a 8) | qualsiasi | Un campo o una griglia sotto; il nome della porta è il nome nella legenda. Il testo vuoto toglie i dati. |
 | **pulisci** (`clear`) | impulso | Toglie tutti i dati. |
 | **vista intera** (`whole`) | impulso | Toglie lo zoom. Nascosta di serie. |
-| **abilitato** (`enabled`), **visibile** (`visible`) | sì/no | `false` lo spegne o lo nasconde. |
+| **abilitato** (`enabled`), **visibile** (`visible`) | booleano | `false` lo spegne o lo nasconde. |
 
 ### Uscite
 

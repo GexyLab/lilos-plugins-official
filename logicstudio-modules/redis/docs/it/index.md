@@ -90,9 +90,9 @@ I database che lilOS usa per sé (gli indirizzi scritti nella configurazione del
 
 Redis conserva **testo**. I blocchi si comportano così:
 
-- Un **testo** resta un testo; un numero o un sì/no diventano testo (`5`, `true`); `null` il testo vuoto; un oggetto o una lista sono scritti come testo JSON.
+- Un **testo** resta un testo; un numero o un booleano diventano testo (`5`, `true`); `null` il testo vuoto; un oggetto o una lista sono scritti come testo JSON.
 - I dati binari `{ "$bytes": "base64" }` (come negli altri moduli database) sono scritti come dati binari.
-- Con l'opzione **JSON** dei blocchi che leggono e scrivono, il valore è scritto con `JSON.stringify` e riletto con `JSON.parse`: oggetti, liste, numeri e sì/no tornano tali. Se il testo letto non è JSON, il blocco dà l'errore «Il valore … non è JSON: togli l'opzione JSON per leggerlo come testo». In [Redis · Iscriviti (SUBSCRIBE · PSUBSCRIBE)](redis.subscribe) un messaggio che non è JSON resta un testo, senza errore.
+- Con l'opzione **JSON** dei blocchi che leggono e scrivono, il valore è scritto con `JSON.stringify` e riletto con `JSON.parse`: oggetti, liste, numeri e booleani tornano tali. Se il testo letto non è JSON, il blocco dà l'errore «Il valore … non è JSON: togli l'opzione JSON per leggerlo come testo». In [Redis · Iscriviti (SUBSCRIBE · PSUBSCRIBE)](redis.subscribe) un messaggio che non è JSON resta un testo, senza errore.
 - Le risposte di [Redis · Comando (call)](redis.command) diventano valori di Logic Studio (testi, numeri, `null`, liste).
 
 ### Impostazioni del modulo
@@ -101,14 +101,14 @@ Le cambia un amministratore, nelle impostazioni del modulo `redis`, e valgono da
 
 | Impostazione | Predefinito | Valori | Cosa fa |
 |---|---|---|---|
-| **Permetti i database su questo computer e sulla rete locale** | no | sì / no | Se è spuntata, le connessioni possono andare a `localhost`, `192.168.x.x`, `10.x.x.x` e alle altre reti non pubbliche. Gli indirizzi link-local e multicast e i database di lilOS restano vietati. |
+| **Permetti i database su questo computer e sulla rete locale** | no | booleano | Se è spuntata, le connessioni possono andare a `localhost`, `192.168.x.x`, `10.x.x.x` e alle altre reti non pubbliche. Gli indirizzi link-local e multicast e i database di lilOS restano vietati. |
 | **Tempo massimo di un'operazione (secondi)** | 30 | da 1 a 600 | Quanto può durare una connessione o un comando. Allo scadere l'operazione si ferma con un errore. |
 | **Valori in un risultato, al massimo (chiavi, elementi di una lista, campi di un hash)** | 10000 | da 1 a 1000000 | Il numero più alto di valori che [Redis · Cerca chiavi (SCAN)](redis.scan), [Redis · Lista: intervallo (LRANGE)](redis.range), [Redis · Hash: leggi (HGET · HGETALL)](redis.hget) e [Redis · Lista: togli (LPOP · RPOP · BLPOP)](redis.pop) (con **Quanti**) danno. Se ce ne sono di più, **troncato** è vero e gli altri non escono. |
 | **Dimensione massima di un risultato (KB)** | 4096 | da 16 a 65536 | Quanto può essere grande un risultato (misurato come JSON). Se è più grande, errore. |
 | **Connessioni aperte per utente, al massimo (ogni iscrizione conta come una)** | 10 | da 1 a 100 | Le connessioni aperte insieme da tutti i programmi di un utente, comprese quelle delle iscrizioni e delle attese. |
 | **Operazioni al minuto per utente, al massimo** | 600 | da 1 a 100000 | Le operazioni (connessioni, comandi, apertura di un'iscrizione…) che un utente può fare in un minuto. |
-| **Permetti i database Redis** | sì | sì / no | Se è tolta, la connessione dà «L'amministratore non permette i database Redis». |
-| **Permetti il blocco «Comando» (qualsiasi comando tranne quelli di amministrazione)** | sì | sì / no | Se è tolta, [Redis · Comando (call)](redis.command) dà «L'amministratore ha disattivato il blocco Comando (impostazioni del modulo)». |
+| **Permetti i database Redis** | sì | booleano | Se è tolta, la connessione dà «L'amministratore non permette i database Redis». |
+| **Permetti il blocco «Comando» (qualsiasi comando tranne quelli di amministrazione)** | sì | booleano | Se è tolta, [Redis · Comando (call)](redis.command) dà «L'amministratore ha disattivato il blocco Comando (impostazioni del modulo)». |
 
 ### Quote e limiti
 

@@ -26,8 +26,8 @@ Deletes **all the documents** that a query finds in an index. An empty query, or
 |---|---|---|---|
 | **Index** (`index`) | text | empty | The index (just one) to delete from, when the **index** input has no value. |
 | **Query (JSON)** (`query`) | multi-line JSON text | empty | Which documents to delete, in Query DSL: `{ "range": { "data": { "lt": "2026-01-01" } } }`. If it has the keys of a body (`{ "query": … }`), its `query` counts. |
-| **All the documents (also without a query)** (`all`) | yes / no | no | Without this box, a query that takes everything is an error. Ticked, **all** the documents of the index are deleted. |
-| **Visible at once (refresh)** (`refresh`) | yes / no | no | If ticked, after the deletion the index is refreshed and the deletion shows up in searches at once. It costs the cluster. |
+| **All the documents (also without a query)** (`all`) | Boolean | no | Without this box, a query that takes everything is an error. Ticked, **all** the documents of the index are deleted. |
+| **Visible at once (refresh)** (`refresh`) | Boolean | no | If ticked, after the deletion the index is refreshed and the deletion shows up in searches at once. It costs the cluster. |
 
 ## Added ports
 

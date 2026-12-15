@@ -33,7 +33,7 @@ The added inputs **only keep their value**: a value arriving there does not star
 | Setting | Values | Default | What it does |
 |---|---|---|---|
 | **Key** (`key`) | text | empty | The key, when the **key** input has no value. At most 10000 characters. |
-| **JSON (write with JSON.stringify, read with JSON.parse)** (`json`) | yes / no | no | See "The values" below and on the [Redis blocks](redis) page. |
+| **JSON (write with JSON.stringify, read with JSON.parse)** (`json`) | Boolean | no | See "The values" below and on the [Redis blocks](redis) page. |
 
 ## How it works
 
@@ -42,7 +42,7 @@ When a value arrives on **run**, the block writes the fields with `HSET key fiel
 - The fields are those of the object on the **fields** input, plus the added inputs that have a value (if a field is in both, the added input wins). An added input that has not received a value yet does not count.
 - With no fields at all there is an error.
 - The other fields of the hash stay as they are: only the ones given are written.
-- **The values you write**: without the **JSON** option a text stays a text, numbers and yes/no become text (`5`, `true`), `null` the empty text, an object or a list are written as JSON text. With **JSON** ticked, any value (a text too) is written with `JSON.stringify`.
+- **The values you write**: without the **JSON** option a text stays a text, numbers and Booleans become text (`5`, `true`), `null` the empty text, an object or a list are written as JSON text. With **JSON** ticked, any value (a text too) is written with `JSON.stringify`.
 
 ## Examples
 

@@ -17,7 +17,7 @@ Opens a connection to a **PostgreSQL** server and sends the reference, to be lin
 | Port | Type | Description |
 |---|---|---|
 | **connection** (`connection`) | object | The reference to the open connection. It only works for this program. |
-| **connected** (`connected`) | yes/no | `true` when the connection is open, `false` when it is closed with **close**. |
+| **connected** (`connected`) | Boolean | `true` when the connection is open, `false` when it is closed with **close**. |
 | **server** (`info`) | object | Hidden. What the server is: `{ "kind": "postgres", "label": "PostgreSQL", "name": "db.esempio.it:5432/vendite", "server": "PostgreSQL 16.2 …" }`. |
 | **Exception** (`error`) | object | When the connection fails: no such server, wrong password, address not allowed, time out... |
 
@@ -38,7 +38,7 @@ This block has no added ports.
 | **Password** (`password`) | password field | empty | The user's password. What you type is not shown and is sealed by the engine (see below). |
 | **Encrypted connection (TLS)** (`tls`) | No (not encrypted), Encrypted (certificate not checked), Encrypted and checked | No (not encrypted) | Whether and how to encrypt the connection. The server must have SSL on for the encrypted choices. |
 | **Connections in the pool** (`poolSize`) | 1 to 10 | 4 | How many connections to the server the block keeps open at most, for operations that arrive together (a transaction takes one). |
-| **Connect at start** (`atStart`) | yes / no | yes | If ticked, the block connects as soon as the program starts. If not, only with **connect**. |
+| **Connect at start** (`atStart`) | Boolean | yes | If ticked, the block connects as soon as the program starts. If not, only with **connect**. |
 
 ## How it works
 

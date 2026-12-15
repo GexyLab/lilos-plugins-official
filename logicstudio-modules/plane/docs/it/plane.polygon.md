@@ -18,7 +18,7 @@ Un **poligono** da una lista di punti: area (formula dei lacci, *shoelace*), per
 | **area** | numero | L'area, sempre positiva. |
 | **perimetro** (`perimeter`) | numero | Il perimetro (il contorno è chiuso: l'ultimo vertice torna al primo). |
 | **baricentro** (`centroid`) | lista | Il baricentro (il centro di massa della figura piena). |
-| **convesso** (`convex`) | sì/no | **sì** se il poligono è convesso (nessun angolo rientrante). |
+| **convesso** (`convex`) | booleano | **sì** se il poligono è convesso (nessun angolo rientrante). |
 | **orientamento** (`orientation`) | testo | `ccw` se i vertici vanno in senso antiorario, `cw` se in senso orario, `none` se l'area è zero. |
 | **vertici** (`count`) | numero | Quanti vertici. |
 | **Exception** (`error`) | oggetto | L'ingresso non è una lista di punti, o ha meno di 3 punti. |

@@ -22,7 +22,7 @@ Makes a differential equation (or a system) **run in time** while the schema run
 | **t** (`t`) | number | The simulated time, which starts from 0. |
 | **y (first variable)** (`y`) | number | The value of the first variable. |
 | **state** (`state`) | list | The value of all the variables, in a list in the order of **Variables**. |
-| **running** (`running`) | yes/no | `true` when it starts, `false` when it stops (with **stop**, at **t maximum** or because of an error). |
+| **running** (`running`) | Boolean | `true` when it starts, `false` when it stops (with **stop**, at **t maximum** or because of an error). |
 | **Exception** (`error`) | object | The error of the block, with one of the messages of the **Errors** section. Hidden by default: show it with the eye in Properties. |
 
 ## Added ports
@@ -42,7 +42,7 @@ With **Add input** (in Properties) you add more **equations**: every added input
 | **Send every (ms)** (`tick`) | number (from 20 to 60000) | `100` | Every how many milliseconds to send the new value (from 20 to 60000). |
 | **Speed (simulated time per real second)** (`speed`) | number (from 0.001 to 100000) | `1` | How much simulated time passes for every real second: 1 is real time, 10 goes ten times faster. |
 | **Stop at t (0: never)** (`tMax`) | number (from 0) | `0` | The simulated time to stop at (0: never). |
-| **Start by itself when the program starts** (`auto`) | yes / no | no | If turned on, the simulation starts by itself when the schema starts (only if **start** is not linked). |
+| **Start by itself when the program starts** (`auto`) | Boolean | no | If turned on, the simulation starts by itself when the schema starts (only if **start** is not linked). |
 
 «Start by itself when the program starts» is read only when the block starts: it cannot be linked (see [Linked settings](ide/linked-settings)).
 

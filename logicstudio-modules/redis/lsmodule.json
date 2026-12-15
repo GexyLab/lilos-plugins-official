@@ -1,6 +1,6 @@
 {
   "name": "redis",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "label": {
     "en": "Redis blocks",
     "it": "Blocchi Redis"

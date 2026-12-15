@@ -16,8 +16,8 @@ The battery of the computer where lilOS runs (a laptop, a Raspberry Pi with a UP
 |---|---|---|
 | **battery** (`battery`) | object | Everything (see below). |
 | **charge (%)** (`percent`) | number | From 0 to 100, or `null` without a battery. |
-| **charging** (`charging`) | yes/no | Whether it is charging. |
-| **plugged in** (`plugged`) | yes/no | Whether the computer is connected to the power. |
+| **charging** (`charging`) | Boolean | Whether it is charging. |
+| **plugged in** (`plugged`) | Boolean | Whether the computer is connected to the power. |
 | **got low** (`low`) | pulse | The charge has just gone under **Low under (%)**, without charging. |
 | **Exception** (`error`) | object | Missing permission, library that does not load. |
 

@@ -10,23 +10,23 @@ The **lines of constant value** of a quantity of two variables, seen from above:
 |---|---|---|---|
 | **Title** (`label`) | text (translatable) | empty | Written above the chart; it also names the PNG and CSV files. |
 | **Height (px)** (`height`) | 60 to 2000 | 320 | The height of the drawing. |
-| **Legend** (`legend`) | yes/no | yes | Shows the legend. |
-| **Table view, PNG and CSV buttons** (`tools`) | yes/no | yes | The three buttons at the top right. They do not show in the window editor. |
+| **Legend** (`legend`) | Boolean | yes | Shows the legend. |
+| **Table view, PNG and CSV buttons** (`tools`) | Boolean | yes | The three buttons at the top right. They do not show in the window editor. |
 | **Colours** (`colormap`) | Viridis, Turbo, Cividis, Magma, Cool–warm, Hot, Grey | Viridis | The colour map. |
-| **Colour bar** (`colorbar`) | yes/no | yes | The bar with the colour scale, on the right. |
+| **Colour bar** (`colorbar`) | Boolean | yes | The bar with the colour scale, on the right. |
 | **Value of the first colour (empty: the smallest)** (`min`), **Value of the last colour (empty: the largest)** (`max`) | numbers | empty | The ends of the colour scale. |
 | **Name of the x axis** (`xLabel`), **Name of the y axis** (`yLabel`) | text (translatable) | `x`, `y` | Written beside the axes. |
 | **Unit of x** (`xUnit`), **Unit of y** (`yUnit`), **Unit of the values** (`unit`) | text | empty | After the axis name and after the values in the box; the last one also goes with the colour bar. |
 | **Decimals** (`decimals`) | 0 to 10 | empty | Digits after the point in the box and in the table. |
 | **Scale of the x axis** (`xScale`), **Scale of the y axis** (`yScale`) | Linear, Logarithmic | Linear | A logarithmic axis: nodes with that value ≤ 0 do not count for the range. |
 | **Labels of the log axes** (`logLabels`) | Prefixes (1k, 10k), Powers (10³) | Prefixes | How the numbers of the logarithmic axes are written. |
-| **Same scale on both axes (1:1)** (`square`) | yes/no | no | One unit is as long on x as on y. |
-| **Grid** (`grid`) | yes/no | no | The light grid lines. |
-| **Zoom with the mouse** (`zoom`) | yes/no | yes | Wheel, drag and double click. It is off in the window editor. |
+| **Same scale on both axes (1:1)** (`square`) | Boolean | no | One unit is as long on x as on y. |
+| **Grid** (`grid`) | Boolean | no | The light grid lines. |
+| **Zoom with the mouse** (`zoom`) | Boolean | yes | Wheel, drag and double click. It is off in the window editor. |
 | **Levels (a number of them, or the values)** (`levels`) | a number, or values separated by spaces or semicolons | 10 | One number: how many round levels (1 to 60). Several numbers: exactly those values. |
-| **Lines** (`lines`) | yes/no | yes | Draws the level lines, in the colour of their level (dark over the filled bands). |
-| **Filled bands (contourf)** (`filled`) | yes/no | no | Fills the space between two levels with the colour of the band. |
-| **Values on the lines** (`labels`) | yes/no | no | Writes the value of the level on each line (up to three times per level, never too close). |
+| **Lines** (`lines`) | Boolean | yes | Draws the level lines, in the colour of their level (dark over the filled bands). |
+| **Filled bands (contourf)** (`filled`) | Boolean | no | Fills the space between two levels with the colour of the band. |
+| **Values on the lines** (`labels`) | Boolean | no | Writes the value of the level on each line (up to three times per level, never too close). |
 
 ## Ports of its object in the schema
 
@@ -38,7 +38,7 @@ The **lines of constant value** of a quantity of two variables, seen from above:
 | one port for each **grid or field** (added inputs, up to 8) | any | A grid or a field; the port's name is the name in the legend. The empty text removes the data. |
 | **clear** (`clear`) | pulse | Removes all the data. |
 | **whole view** (`whole`) | pulse | Removes the zoom. Hidden by default. |
-| **enabled** (`enabled`), **visible** (`visible`) | yes/no | `false` turns it off or hides it. |
+| **enabled** (`enabled`), **visible** (`visible`) | Boolean | `false` turns it off or hides it. |
 
 ### Outputs
 

@@ -8,26 +8,26 @@ Manda **sì** se almeno uno degli ingressi che hanno un valore è **sì**.
 
 | Porta | Tipo | Descrizione |
 |---|---|---|
-| **a** | sì/no | La prima condizione. |
-| **b** | sì/no | La seconda condizione. |
+| **a** | booleano | La prima condizione. |
+| **b** | booleano | La seconda condizione. |
 
 ## Uscite
 
 | Porta | Tipo | Descrizione |
 |---|---|---|
-| **risultato** (`result`) | sì/no | **sì** se almeno un ingresso con un valore è sì, altrimenti **no**. |
+| **risultato** (`result`) | booleano | **sì** se almeno un ingresso con un valore è sì, altrimenti **no**. |
 | **Exception** (`error`) | oggetto | In pratica questo blocco non manda mai niente qui. |
 
 ## Porte aggiuntive
 
-Nelle **Proprietà**, sezione **Porte**, puoi aggiungere fino a 16 ingressi in più (meno, se un amministratore ha abbassato il limite delle porte aggiunte), di tipo sì/no, chiamati con le lettere che seguono: **c**, **d**, **e**… fino a **r**. Si vedono in corsivo sul blocco. Vedi [Come funziona un blocco](ide/blocks).
+Nelle **Proprietà**, sezione **Porte**, puoi aggiungere fino a 16 ingressi in più (meno, se un amministratore ha abbassato il limite delle porte aggiunte), di tipo booleano, chiamati con le lettere che seguono: **c**, **d**, **e**… fino a **r**. Si vedono in corsivo sul blocco. Vedi [Come funziona un blocco](ide/blocks).
 
 ## Come funziona
 
 Ogni volta che arriva un valore su un ingresso, il blocco rifà il conto con l'ultimo valore di ogni ingresso e manda il risultato su **risultato**, anche se non è cambiato.
 
 - Gli ingressi che non hanno ancora ricevuto niente non contano: con solo **a** = no il risultato è **no**.
-- Ogni valore viene letto come sì/no:
+- Ogni valore viene letto come booleano:
   - un testo è **no** se, tolti gli spazi e senza badare alle maiuscole, è vuoto, `0`, `false`, `no` o `off`; ogni altro testo è **sì** (anche `"falso"`);
   - un numero è **no** se è 0, **sì** altrimenti;
   - `null` è **no**; oggetti e liste sono **sì**, anche vuoti.

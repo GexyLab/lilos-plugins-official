@@ -24,7 +24,7 @@ Legge un testo come `"12,5 km"` o `"20°C"` e ne ricava il **numero**, l'**unit�
 | Impostazione | Valori | Predefinito | Cosa fa |
 |---|---|---|---|
 | **Converti in** (`to`) | un'unità, o vuoto | vuoto | Se c'è, il valore è convertito in questa unità (come fa [Converti (da · a)](unit.convert)) e **unità** manda questa. |
-| **L'unità è obbligatoria** (`need`) | sì / no | sì | Con **no**, un testo con il solo numero (`"42"`) va bene: **unità** e **grandezza** mandano un testo vuoto. |
+| **L'unità è obbligatoria** (`need`) | booleano | sì | Con **no**, un testo con il solo numero (`"42"`) va bene: **unità** e **grandezza** mandano un testo vuoto. |
 
 ## Come funziona
 

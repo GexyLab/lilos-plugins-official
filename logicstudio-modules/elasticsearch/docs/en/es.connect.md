@@ -17,7 +17,7 @@ Opens a connection to an **Elasticsearch** (7 and 8) or **OpenSearch** (1 and 2)
 | Port | Type | Description |
 |---|---|---|
 | **connection** (`connection`) | object | The handle of the open connection. Good only for this program. |
-| **connected** (`connected`) | yes/no | `true` when the connection is open, `false` when it is closed with **close**. |
+| **connected** (`connected`) | Boolean | `true` when the connection is open, `false` when it is closed with **close**. |
 | **server info** (`info`) | object | Hidden. What the cluster is like: `{ "product": "Elasticsearch", "version": "8.13.0", "cluster": "my-cluster", "node": "node-1", "uuid": "…", "url": "https://localhost:9200" }`. `product` is "Elasticsearch" or "OpenSearch". |
 | **Exception** (`error`) | object | When the connection fails: no such cluster, wrong password, address not allowed, time out… |
 
@@ -36,7 +36,7 @@ This block has no added ports.
 | **User** (`user`) | text | `elastic` | The user, only for "User and password". |
 | **Password or API key (encoded)** (`password`) | password field | empty | The password, or the API key already **encoded** (the `encoded` text Elasticsearch gives when it creates it). What you type is not shown and is encrypted by the engine (see below). |
 | **Certificate (https)** (`tls`) | Checked, Not checked (still encrypted) | Checked | Only for `https://`. "Not checked" accepts expired or self-signed certificates too: the connection is encrypted but you cannot be sure you are talking to the right server. |
-| **Connect at start** (`atStart`) | yes / no | yes | If ticked, the block connects as soon as the program starts. If not, only with **connect**. |
+| **Connect at start** (`atStart`) | Boolean | yes | If ticked, the block connects as soon as the program starts. If not, only with **connect**. |
 
 ## How it works
 

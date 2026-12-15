@@ -17,7 +17,7 @@ Apre una connessione a un cluster **Elasticsearch** (7 e 8) o **OpenSearch** (1 
 | Porta | Tipo | Descrizione |
 |---|---|---|
 | **connessione** (`connection`) | oggetto | Il riferimento alla connessione aperta. Vale solo per questo programma. |
-| **connesso** (`connected`) | sì/no | `true` quando la connessione è aperta, `false` quando viene chiusa con **chiudi**. |
+| **connesso** (`connected`) | booleano | `true` quando la connessione è aperta, `false` quando viene chiusa con **chiudi**. |
 | **informazioni sul server** (`info`) | oggetto | Nascosta. Com'è fatto il cluster: `{ "product": "Elasticsearch", "version": "8.13.0", "cluster": "mio-cluster", "node": "nodo-1", "uuid": "…", "url": "https://localhost:9200" }`. `product` è «Elasticsearch» o «OpenSearch». |
 | **Exception** (`error`) | oggetto | Quando la connessione non riesce: cluster che non c'è, password sbagliata, indirizzo non permesso, tempo scaduto… |
 
@@ -36,7 +36,7 @@ Questo blocco non ha porte aggiuntive.
 | **Utente** (`user`) | testo | `elastic` | L'utente, solo per «Utente e password». |
 | **Password o chiave API (codificata)** (`password`) | campo password | vuoto | La password, o la chiave API già **codificata** (il testo `encoded` che Elasticsearch dà quando la crea). Quello che scrivi non si vede e viene cifrato dal motore (vedi sotto). |
 | **Certificato (https)** (`tls`) | Controllato, Non controllato (cifrato comunque) | Controllato | Solo per `https://`. «Non controllato» accetta anche certificati scaduti o autofirmati: la connessione è cifrata ma non si è sicuri di parlare col server giusto. |
-| **Connetti all'avvio** (`atStart`) | sì / no | sì | Se è spuntato, il blocco si collega appena il programma parte. Se no, solo con **connetti**. |
+| **Connetti all'avvio** (`atStart`) | booleano | sì | Se è spuntato, il blocco si collega appena il programma parte. Se no, solo con **connetti**. |
 
 ## Come funziona
 

@@ -19,7 +19,7 @@ Trova i **poli** e gli **zeri** di un sistema, il **guadagno statico** e dice se
 | **zeri** (`zeros`) | lista | Gli zeri, nello stesso formato. Nascosta di serie. |
 | **smorzamento dei poli** (`damping`) | lista | Per ogni polo `{ re, im, zeta, wn }`: lo smorzamento `ζ` e la pulsazione naturale `ωn` (rad/s). Nascosta di serie. |
 | **guadagno statico** (`dcGain`) | numero | Il valore di `H` a frequenza 0 (`s = 0`, o `z = 1` per un sistema discreto). Nascosta di serie. |
-| **stabile** (`stable`) | sì/no | `true` se tutti i poli sono stabili. |
+| **stabile** (`stable`) | booleano | `true` se tutti i poli sono stabili. |
 
 ## Impostazioni
 

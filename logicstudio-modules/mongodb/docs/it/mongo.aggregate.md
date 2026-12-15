@@ -20,7 +20,7 @@ Esegue una **pipeline di aggregazione**: una lista di passi (`$match`, `$group`,
 | **documenti** (`documents`) | lista | I documenti del risultato, ognuno un oggetto in Extended JSON. |
 | **primo** (`first`) | oggetto | Nascosta. Il primo documento, oppure `null` se non ce ne sono. |
 | **quanti** (`count`) | numero | Quanti documenti sono usciti. |
-| **troncato** (`truncated`) | sì/no | Nascosta. `true` se il risultato aveva più documenti del limite del modulo (10000 di serie) e gli altri non sono usciti. |
+| **troncato** (`truncated`) | booleano | Nascosta. `true` se il risultato aveva più documenti del limite del modulo (10000 di serie) e gli altri non sono usciti. |
 | **Exception** (`error`) | oggetto | Quando l'aggregazione non riesce: connessione mancante o chiusa, pipeline non valida, passo sbagliato per il server, tempo scaduto, risultato troppo grande… |
 
 Le porte nascoste si mostrano con l'**occhio** nelle **Proprietà**.

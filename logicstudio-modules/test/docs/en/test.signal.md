@@ -34,7 +34,7 @@ Like every block in the module it is **for tests only**: it goes only in the tes
 | **Time on (%)** (`duty`) | 0 to 100 | 50 | For **Pulses**: the part of the period when the signal is high. Shown only with the Pulses shape. |
 | **A value every (seconds)** (`every`) | 0.01 to 3600 | 0.5 | How often it sends a value. |
 | **For (seconds, 0: always)** (`duration`) | 0 or more | 0 | After how long the signal stops. |
-| **Starts on its own** (`atStart`) | yes / no | yes | Starts as soon as the test starts, without waiting for **on**. |
+| **Starts on its own** (`atStart`) | Boolean | yes | Starts as soon as the test starts, without waiting for **on**. |
 | **Output of the real block** (`port`) | text | empty (the first) | Which output of the real block gets the value. |
 
 ## How it works

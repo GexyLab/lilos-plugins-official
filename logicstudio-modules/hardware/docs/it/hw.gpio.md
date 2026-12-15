@@ -9,15 +9,15 @@ Una linea GPIO di una scheda Linux, come un Raspberry Pi: leggere un pulsante o 
 | Porta | Tipo | Descrizione |
 |---|---|---|
 | **leggi** (`read`) | impulso | (Uso Ingresso: leggi) Legge la linea. |
-| **scrivi** (`write`) | sì/no | (Uso Uscita: scrivi) `true` accende la linea, `false` la spegne. |
+| **scrivi** (`write`) | booleano | (Uso Uscita: scrivi) `true` accende la linea, `false` la spegne. |
 | **PWM duty (0-1)** (`duty`) | numero | (Uso PWM) Il duty cycle, da 0 (spenta) a 1 (sempre accesa). Nascosto. |
-| **sorveglia i fronti** (`on`) | sì/no | (Uso Ingresso: fronti) `true` comincia a sorvegliare, `false` smette. Nascosto. |
+| **sorveglia i fronti** (`on`) | booleano | (Uso Ingresso: fronti) `true` comincia a sorvegliare, `false` smette. Nascosto. |
 
 ## Uscite
 
 | Porta | Tipo | Descrizione |
 |---|---|---|
-| **valore** (`value`) | sì/no | Il valore letto, scritto, o dopo un fronte. |
+| **valore** (`value`) | booleano | Il valore letto, scritto, o dopo un fronte. |
 | **fronte di salita** (`rising`) | impulso | (Fronti) La linea è passata da spenta ad accesa. |
 | **fronte di discesa** (`falling`) | impulso | (Fronti) La linea è passata da accesa a spenta. |
 | **Exception** (`error`) | oggetto | Non è Linux, mancano i programmi, la linea è usata, mancano i permessi… |
@@ -34,7 +34,7 @@ Una linea GPIO di una scheda Linux, come un Raspberry Pi: leggere un pulsante o 
 | **Chip PWM** (`pwmChip`) | da 0 a 63 | 0 | Il chip di `/sys/class/pwm/pwmchipN`. |
 | **Canale PWM** (`channel`) | da 0 a 63 | 0 | |
 | **Frequenza PWM (Hz)** (`frequency`) | da 1 a 1000000 | 1000 | |
-| **Parte da solo (fronti)** (`atStart`) | sì/no | sì | Con Ingresso: fronti, comincia a sorvegliare quando parte il programma. |
+| **Parte da solo (fronti)** (`atStart`) | booleano | sì | Con Ingresso: fronti, comincia a sorvegliare quando parte il programma. |
 
 «Uso» si legge solo quando il blocco parte: non si collega (vedi [Impostazioni collegabili](ide/linked-settings)).
 

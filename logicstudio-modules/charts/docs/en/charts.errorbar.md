@@ -10,20 +10,20 @@ A dot for each measure, with a **vertical bar** saying how uncertain it is: from
 |---|---|---|---|
 | **Title** | text (translatable) | empty | Written above the chart; it also names the PNG and CSV files. |
 | **Height (px)** | 20 to 2000 | 200 | The height of the drawing, in pixels. |
-| **Legend** | yes/no | yes | Shows the legend (only from two series up). |
+| **Legend** | Boolean | yes | Shows the legend (only from two series up). |
 | **Unit** | text | empty | Written above the axis and after every value. |
 | **Decimals** | 0 to 10 | empty | The digits after the decimal point in the values box and in the table. |
 | **Minimum (empty: automatic)** | number | empty | The value at the bottom of the axis. With the logarithmic scale it counts only when greater than 0. |
 | **Maximum (empty: automatic)** | number | empty | The value at the top of the axis. With the logarithmic scale it counts only when greater than 0. |
 | **Colours** | `standard`, `blue` | `standard` | 8 different colours, or 6 shades of blue. |
-| **Table view, PNG and CSV buttons** | yes/no | yes | The three buttons at the top right. |
+| **Table view, PNG and CSV buttons** | Boolean | yes | The three buttons at the top right. |
 | **Scale of the values** | Linear, Logarithmic | Linear | See "Logarithmic scale". |
 | **Labels of the log axes** | Prefixes (1k, 10k), Powers (10³) | Prefixes | How the numbers of the axis are written with the logarithmic scale. |
-| **Join the points** | yes/no | no | A line through the dots, in x order. |
-| **Caps at the ends** | yes/no | yes | A small horizontal dash at the top and bottom of each bar. |
+| **Join the points** | Boolean | no | A line through the dots, in x order. |
+| **Caps at the ends** | Boolean | yes | A small horizontal dash at the top and bottom of each bar. |
 | **Name of the x axis** | text (translatable) | empty | Written on the x axis and in the table. |
 | **Link the x with (a name shared by the charts)** | text | empty | Charts in the same window with the same name share zoom, pan and cursor. Empty: not linked. |
-| **Cursors A and B (click on the chart)** | yes/no | no | A click places cursor A, the next one cursor B. See "Zoom, linked charts and cursors". |
+| **Cursors A and B (click on the chart)** | Boolean | no | A click places cursor A, the next one cursor B. See "Zoom, linked charts and cursors". |
 
 ## Ports of its object in the schema
 
@@ -33,8 +33,8 @@ A dot for each measure, with a **vertical bar** saying how uncertain it is: from
 |---|---|---|
 | **points {x, y, err}** (`data`) | any | Replaces all the data. Accepted shapes: see below. |
 | **clear** (`clear`) | pulse | Removes all the data. |
-| **enabled** (`enabled`) | yes/no | `false` makes it lighter and turns it off. |
-| **visible** (`visible`) | yes/no | `false` hides it. |
+| **enabled** (`enabled`) | Boolean | `false` makes it lighter and turns it off. |
+| **visible** (`visible`) | Boolean | `false` hides it. |
 | **x view {min, max} (null: whole)** (`viewX`) | object | Sets the part of x shown: `{min, max}` with numbers or ISO dates; `null`: all of it. Hidden in the block until it is linked. |
 
 ### Outputs

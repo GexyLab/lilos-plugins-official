@@ -18,7 +18,7 @@ Dove due oggetti si **incontrano**: due rette, due segmenti, una retta e un cerc
 | **punti [[x, y], …]** (`points`) | lista | La lista dei punti in comune, ciascuno una lista `[x, y]` (vuota se non ce ne sono). |
 | **primo punto** (`point`) | lista | Il primo punto, una lista `[x, y]`. Non esce se non ce ne sono. |
 | **quanti** (`count`) | numero | Quanti punti: 0, 1 o 2. |
-| **trovato** (`found`) | sì/no | **sì** se c'è almeno un punto, **no** altrimenti. |
+| **trovato** (`found`) | booleano | **sì** se c'è almeno un punto, **no** altrimenti. |
 | **nessuna** (`none`) | impulso | Un impulso quando i due oggetti **non** si incontrano. |
 | **Exception** (`error`) | oggetto | Un oggetto non è del tipo atteso, o i due oggetti coincidono (infiniti punti in comune). |
 

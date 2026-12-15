@@ -22,7 +22,7 @@ Searches the documents of one or more indices with a **query** (Query DSL, in JS
 | **documents** (`hits`) | list | The documents found: each is an object with the document's fields plus `_id`, the id. |
 | **total** (`total`) | number | How many documents the search found in all (not only the ones that came out). Elasticsearch counts exactly up to 10000: beyond that, the number may be approximate, unless the search body has `"track_total_hits": true`. |
 | **aggregations** (`aggregations`) | object | Hidden. The result of the search's aggregations (`aggs`), or `null`. |
-| **truncated** (`truncated`) | yes/no | Hidden. `true` if you asked for more documents than the module allows (10000 by default). |
+| **truncated** (`truncated`) | Boolean | Hidden. `true` if you asked for more documents than the module allows (10000 by default). |
 | **Exception** (`error`) | object | When the search fails: missing connection, invalid index, wrong query, result too large… |
 
 Hidden ports are shown with the **eye** in the **Properties**.

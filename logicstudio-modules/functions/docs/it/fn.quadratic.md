@@ -19,7 +19,7 @@ Risolve l'equazione `ax² + bx + c = 0`: le due soluzioni (anche complesse), il 
 | **x₁** (`x1`) | numero | La soluzione più piccola. Esce solo se Δ ≥ 0 (soluzioni reali). |
 | **x₂** (`x2`) | numero | La soluzione più grande (uguale a **x₁** se Δ = 0). Esce solo se Δ ≥ 0. |
 | **Δ (discriminante)** (`delta`) | numero | Il discriminante b² − 4ac. |
-| **radici complesse** (`complex`) | sì/no | `true` se Δ < 0 (le soluzioni sono complesse). Nascosta di serie: si mostra con l'occhio nelle Proprietà. |
+| **radici complesse** (`complex`) | booleano | `true` se Δ < 0 (le soluzioni sono complesse). Nascosta di serie: si mostra con l'occhio nelle Proprietà. |
 | **radici {re, im}** (`roots`) | lista | Le due soluzioni come lista di oggetti `{re, im}` (parte reale e parte immaginaria). Per Δ < 0 sono due numeri complessi coniugati. Nascosta di serie: si mostra con l'occhio nelle Proprietà. |
 | **vertice x** (`vertexX`) | numero | La x del vertice, −b / 2a. Nascosta di serie: si mostra con l'occhio nelle Proprietà. |
 | **vertice y** (`vertexY`) | numero | La y del vertice. Nascosta di serie: si mostra con l'occhio nelle Proprietà. |

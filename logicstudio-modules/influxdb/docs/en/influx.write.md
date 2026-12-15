@@ -11,7 +11,7 @@ Writes a **point** (measurement, tags, fields, time) into an InfluxDB bucket, or
 | **run** (`run`) | pulse | Any value arriving here starts the write. |
 | **connection** (`connection`) | object | The handle from the **connection** output of [InfluxDB · Connection (connect)](influx.connect). It does not start the block. |
 | **measurement** (`measurement`) | text | The measurement name. If it has a non-empty value, it takes the place of the **Measurement** setting. It does not start the block. |
-| **fields** (`fields`) | any | The values to write: an object `{ "temp": 21.5, "humidity": 40 }`. A single value (a number, a text, yes/no) becomes the field `value`. It does not start the block. |
+| **fields** (`fields`) | any | The values to write: an object `{ "temp": 21.5, "humidity": 40 }`. A single value (a number, a text, Boolean) becomes the field `value`. It does not start the block. |
 | **tags** (`tags`) | object | Hidden. More tags, as an object `{ "room": "kitchen" }`. They add to those in the settings. It does not start the block. |
 | **time** (`time`) | any | Hidden. The moment of the point: an ISO date (`2026-11-11T10:00:00Z`, nanoseconds allowed) or milliseconds since 1970. Empty: the server sets it. It does not start the block. |
 | **points (list)** (`points`) | list | Hidden. A list of points `{ "measurement": …, "tags": {…}, "fields": {…}, "time": … }`, written with a single request. It does not start the block. |
@@ -34,7 +34,7 @@ Hidden ports are shown with the **eye** in the **Properties**.
 | **Tags (JSON)** (`tags`) | a JSON object | `{}` | The tags of all points, for example `{"sensor": "greenhouse"}`. |
 | **Bucket (empty: the connection's)** (`bucket`) | text | empty | The bucket to write to. Empty: the connection's. |
 | **Time precision** (`precision`) | Nanoseconds, Microseconds, Milliseconds, Seconds | Milliseconds | The unit of the times sent to the server. The finer it is, the more close points stay distinct. |
-| **Whole numbers as integers (i)** (`integers`) | yes / no | no | If ticked, a whole number (`5`) goes as an integer (`5i`). If not, every number is a float. |
+| **Whole numbers as integers (i)** (`integers`) | Boolean | no | If ticked, a whole number (`5`) goes as an integer (`5i`). If not, every number is a float. |
 
 ## Added ports
 
@@ -55,7 +55,7 @@ When a value arrives on **run**:
 
 - **Measurement**: always needed, cannot start with `#` nor contain a line break. Commas and spaces are escaped automatically.
 - **Tags**: names and values are text; a tag with no value (or `null`, or empty) is skipped; an object or a list becomes JSON text. Tags are written in alphabetical order (the order InfluxDB likes best).
-- **Fields**: at least one field with a value is needed. Numbers are floats (`21.5`); with **Whole numbers as integers** whole numbers go as `5i`. Texts are texts, yes/no are `true`/`false`, objects and lists become JSON text, `null` is skipped. `NaN` and infinity cannot be written.
+- **Fields**: at least one field with a value is needed. Numbers are floats (`21.5`); with **Whole numbers as integers** whole numbers go as `5i`. Texts are texts, Booleans are `true`/`false`, objects and lists become JSON text, `null` is skipped. `NaN` and infinity cannot be written.
 - **Time**: a number (or a text of digits only) is in **milliseconds**; a text is an ISO date (with more digits after the seconds, up to nanoseconds). The time is converted to the chosen **Precision**. With no time, the point gets the server's time.
 - A point with the same measurement, the same tags and the same time as one already written **replaces it**: that is how InfluxDB works.
 

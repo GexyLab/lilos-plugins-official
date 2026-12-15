@@ -10,8 +10,8 @@ Dei **valori secondo la direzione**: ogni valore è la distanza dal centro, lung
 |---|---|---|---|
 | **Titolo** (`label`) | testo (traducibile) | vuoto | Scritto sopra il grafico; dà anche il nome ai file PNG e CSV. |
 | **Altezza (px)** (`height`) | da 60 a 2000 | 320 | L'altezza del disegno. |
-| **Legenda** (`legend`) | sì/no | sì | Mostra la legenda. |
-| **Pulsanti vista tabella, PNG e CSV** (`tools`) | sì/no | sì | I tre pulsanti in alto a destra. Nell'editor della finestra non si vedono. |
+| **Legenda** (`legend`) | booleano | sì | Mostra la legenda. |
+| **Pulsanti vista tabella, PNG e CSV** (`tools`) | booleano | sì | I tre pulsanti in alto a destra. Nell'editor della finestra non si vedono. |
 | **Angoli dei dati in** (`angleUnit`) | Gradi, Radianti | Gradi | L'unità degli angoli nei dati (sul grafico sono sempre gradi). |
 | **Dove sta 0°** (`zero`) | Dai dati (altrimenti a destra), A destra (matematica), In alto (antenne, bussola) | Dai dati | **Dai dati**: se i dati lo dicono (come il diagramma di un array: in alto) si fa come dicono, altrimenti 0° è a destra. |
 | **Gli angoli crescono** (`direction`) | Dai dati (altrimenti antiorario), In senso antiorario, In senso orario | Dai dati | Come sopra: i dati possono dire «orario»; altrimenti antiorario. |
@@ -21,11 +21,11 @@ Dei **valori secondo la direzione**: ogni valore è la distanza dal centro, lung
 | **dB al centro** (`floor`) | numero minore o uguale a 0 | −40 | Il valore in dB del centro del grafico. Attivo solo con la scala Decibel o Dai dati. |
 | **Valore al centro (vuoto: 0)** (`rMin`) | numero | vuoto | Con la scala lineare: il valore del centro. Attivo solo con la scala Lineare o Dai dati. |
 | **Valore al bordo (vuoto: il più grande)** (`rMax`) | numero | vuoto | Il valore del cerchio esterno (in dB: il massimo arrotondato per eccesso ai 10 dB, se vuoto). |
-| **Il valore più grande diventa 0 dB (o 1)** (`normalize`) | sì/no | no | Divide ogni serie per il suo massimo: 0 dB in cima (o 1 in lineare). |
-| **Pieno** (`fill`) | sì/no | no | Riempie, tenue, la figura di ogni serie. |
+| **Il valore più grande diventa 0 dB (o 1)** (`normalize`) | booleano | no | Divide ogni serie per il suo massimo: 0 dB in cima (o 1 in lineare). |
+| **Pieno** (`fill`) | booleano | no | Riempie, tenue, la figura di ogni serie. |
 | **Punti** (`markers`) | Quando sono pochi, Sempre, Mai | Quando sono pochi | Un puntino su ogni valore; «quando sono pochi»: fino a 40 per serie. |
-| **Mostra la larghezza a −3 dB del lobo principale** (`beamwidth`) | sì/no | no | Due raggi tratteggiati e il numero in gradi a destra (per la prima serie). |
-| **Mostra il lobo laterale più alto** (`sidelobe`) | sì/no | no | Un punto sul lobo laterale più alto, con il suo livello rispetto al principale e il suo angolo (per la prima serie). |
+| **Mostra la larghezza a −3 dB del lobo principale** (`beamwidth`) | booleano | no | Due raggi tratteggiati e il numero in gradi a destra (per la prima serie). |
+| **Mostra il lobo laterale più alto** (`sidelobe`) | booleano | no | Un punto sul lobo laterale più alto, con il suo livello rispetto al principale e il suo angolo (per la prima serie). |
 | **Unità dei valori** (`unit`) | testo | vuoto | Dopo i valori nel riquadro (in dB c'è «dB»). |
 | **Decimali** (`decimals`) | da 0 a 10 | vuoto | Cifre dopo la virgola nel riquadro. |
 
@@ -39,7 +39,7 @@ Dei **valori secondo la direzione**: ogni valore è la distanza dal centro, lung
 | una porta per ogni **serie** (ingressi aggiunti, fino a 8) | qualsiasi | Una serie; il nome della porta è il nome nella legenda. Il testo vuoto la toglie. |
 | **pulisci** (`clear`) | impulso | Toglie tutti i dati. |
 | **vista intera** (`whole`) | impulso | Nascosta di serie. |
-| **abilitato** (`enabled`), **visibile** (`visible`) | sì/no | `false` lo spegne o lo nasconde. |
+| **abilitato** (`enabled`), **visibile** (`visible`) | booleano | `false` lo spegne o lo nasconde. |
 
 ### Uscite
 

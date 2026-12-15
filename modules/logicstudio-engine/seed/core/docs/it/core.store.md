@@ -23,7 +23,7 @@ Tiene da parte un valore e lo manda quando glielo chiedi. È la «variabile» di
 
 | Impostazione | Valori | Predefinito | Cosa fa |
 |---|---|---|---|
-| **Invia quando cambia** (`echo`) | sì / no | no | Se è spuntata, ogni valore che arriva su **imposta** viene anche mandato subito su **valore**. |
+| **Invia quando cambia** (`echo`) | booleano | no | Se è spuntata, ogni valore che arriva su **imposta** viene anche mandato subito su **valore**. |
 
 ## Come funziona
 
@@ -86,5 +86,5 @@ Questo blocco non ha errori suoi.
 
 - I blocchi Costante · Variabile, uno per tipo di dato (per esempio [Costante · Variabile (numero)](core.valueNumber)) per un valore fisso
 - [Incrementa (++)](core.increment) / [Decrementa (−−)](core.decrement) per un numero che sale e scende
-- [Al cambio (fronte ↑↓)](core.edge) per sapere quando un sì/no cambia
+- [Al cambio (fronte ↑↓)](core.edge) per sapere quando un booleano cambia
 - [Come funziona un blocco](ide/blocks)

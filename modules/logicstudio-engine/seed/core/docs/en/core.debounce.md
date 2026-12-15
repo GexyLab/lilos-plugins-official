@@ -84,5 +84,5 @@ Dragging the [Slider](ui.slider) from 10 to 80 dozens of values come out; the fi
 ## See also
 
 - [Delay (setTimeout)](core.delay) and [Throttle](core.throttle)
-- [On change (edge)](core.edge) to react only when a yes/no changes
+- [On change (edge)](core.edge) to react only when a Boolean changes
 - [How a block works](ide/blocks)

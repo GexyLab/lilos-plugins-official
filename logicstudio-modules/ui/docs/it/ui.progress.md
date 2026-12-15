@@ -9,7 +9,7 @@ Una barra orizzontale che si riempie da 0 a 100, con la percentuale accanto: per
 | Proprietà | Valori | Predefinito | Descrizione |
 |---|---|---|---|
 | **Etichetta** | testo (traducibile) | vuoto | Scritta sopra la barra. |
-| **Mostra la percentuale** | sì/no | sì | Mostra il numero (per esempio «42%») a destra della barra. |
+| **Mostra la percentuale** | booleano | sì | Mostra il numero (per esempio «42%») a destra della barra. |
 
 ## Porte del suo oggetto nello schema
 
@@ -18,8 +18,8 @@ Una barra orizzontale che si riempie da 0 a 100, con la percentuale accanto: per
 | Porta | Tipo | Descrizione |
 |---|---|---|
 | **valore (0–100)** (`value`) | numero | Quanto è piena la barra, in percentuale. |
-| **abilitato** (`enabled`) | sì/no | `false` la rende più chiara. Vedi [Componenti UI standard](ui). |
-| **visibile** (`visible`) | sì/no | `false` la nasconde. |
+| **abilitato** (`enabled`) | booleano | `false` la rende più chiara. Vedi [Componenti UI standard](ui). |
+| **visibile** (`visible`) | booleano | `false` la nasconde. |
 
 ### Uscite
 

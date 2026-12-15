@@ -17,10 +17,10 @@ Un pallino che si accende e si spegne, come la spia di un quadro elettrico, con 
 
 | Porta | Tipo | Descrizione |
 |---|---|---|
-| **accesa** (`on`) | sì/no | Accende o spegne la spia. |
+| **accesa** (`on`) | booleano | Accende o spegne la spia. |
 | **colore** (`color`) | testo | Cambia il colore: `green`, `red`, `yellow` o `blue` (i nomi inglesi). |
-| **abilitato** (`enabled`) | sì/no | `false` la rende più chiara. Vedi [Componenti UI standard](ui). |
-| **visibile** (`visible`) | sì/no | `false` la nasconde. |
+| **abilitato** (`enabled`) | booleano | `false` la rende più chiara. Vedi [Componenti UI standard](ui). |
+| **visibile** (`visible`) | booleano | `false` la nasconde. |
 
 ### Uscite
 
@@ -40,7 +40,7 @@ All'apertura la spia è **spenta**, qualunque cosa le proprietà dicano: si acce
 | `false`, `0`, `""`, `null` | spenta |
 | il testo `"false"` | spenta |
 
-> Attenzione: il **testo** `"0"` e il testo `"no"` la **accendono**. Se il valore viene da un file o da un testo, passalo prima da [Cast in sì/no (Boolean())](core.toBool).
+> Attenzione: il **testo** `"0"` e il testo `"no"` la **accendono**. Se il valore viene da un file o da un testo, passalo prima da [Cast in booleano (Boolean())](core.toBool).
 
 **colore** — il nome di uno dei quattro colori, **in inglese**: `green` (verde), `red` (rosso), `yellow` (giallo), `blue` (blu). Il cambio di colore non accende né spegne la spia. Con un nome diverso (per esempio `rosso` o `#ff0000`) la spia accesa resta grigia, senza luce: sembra spenta.
 
@@ -82,7 +82,7 @@ Aggiungi al blocco [Switch · Case](core.switch) le uscite **ok**, **avviso**, *
        errore ──▶ invia [Costante · Variabile: red]    valore ──▶ colore
 ```
 
-Il file `stato.txt` contiene una parola: `ok`, `avviso` o `errore`. Il primo blocco [Costante · Variabile (sì/no)](core.valueBool) (niente su **invia**) accende la spia all'avvio; gli altri tre, blocchi [Costante · Variabile (testo)](core.valueText), hanno l'ingresso **invia** collegato (mostralo con l'occhio accanto alla porta, nelle Proprietà), quindi mandano il colore solo quando serve. Finché il file non è letto, la spia è accesa nel suo colore delle Proprietà.
+Il file `stato.txt` contiene una parola: `ok`, `avviso` o `errore`. Il primo blocco [Costante · Variabile (booleano)](core.valueBool) (niente su **invia**) accende la spia all'avvio; gli altri tre, blocchi [Costante · Variabile (testo)](core.valueText), hanno l'ingresso **invia** collegato (mostralo con l'occhio accanto alla porta, nelle Proprietà), quindi mandano il colore solo quando serve. Finché il file non è letto, la spia è accesa nel suo colore delle Proprietà.
 
 ## Accessibilità
 

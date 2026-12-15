@@ -27,7 +27,7 @@ Per leggere **una** opzione con precisione (con il suo nome corto e lungo, se vu
 | Impostazione | Valori | Predefinito | Cosa fa |
 |---|---|---|---|
 | **Opzioni senza valore** (`flags`) | nomi separati da virgola, senza trattini | vuoto | Le opzioni che sono solo interruttori: dopo di loro l'argomento seguente **non** è il loro valore. Per esempio `v, verbose`. |
-| **I numeri come numeri** (`numbers`) | sì/no | sì | Un valore che è un numero (`8080`, `-3`, `2.5`, `1e3`) esce come numero; spento, tutto resta testo. Vale per le opzioni e per i posizionali, mai per **tutti**. |
+| **I numeri come numeri** (`numbers`) | booleano | sì | Un valore che è un numero (`8080`, `-3`, `2.5`, `1e3`) esce come numero; spento, tutto resta testo. Vale per le opzioni e per i posizionali, mai per **tutti**. |
 
 ## Come legge le opzioni
 

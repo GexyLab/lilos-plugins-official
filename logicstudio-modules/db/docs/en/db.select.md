@@ -19,7 +19,7 @@ Reads the rows of a table **without writing SQL**: you choose the table, the col
 |---|---|---|
 | **rows** (`rows`) | list | The rows read, each an object `{ "column": value }`. |
 | **first row** (`first`) | object | The first row, or `null` if there are none. |
-| **more rows** (`truncated`) | yes/no | Hidden. `true` if the table has more rows besides those read (that is, beyond **Rows, at most**). |
+| **more rows** (`truncated`) | Boolean | Hidden. `true` if the table has more rows besides those read (that is, beyond **Rows, at most**). |
 | **Exception** (`error`) | object | When the read fails: missing or closed connection, invalid name, a table that does not exist, time out... |
 
 The hidden ports are shown with the **eye** in the **Properties**.

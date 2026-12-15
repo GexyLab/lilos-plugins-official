@@ -12,7 +12,7 @@ Un testo in una finestra, con la dimensione, il colore e lo stile che vuoi: un t
 | **Dimensione (px)** | da 8 a 96 | 14 | |
 | **Colore** | un colore, o vuoto | vuoto | Vuoto: il colore del testo del tema. |
 | **Sfondo** | un colore, o vuoto | vuoto | Un riquadro colorato dietro il testo. |
-| **Grassetto**, **Corsivo**, **Sottolineato** | sì/no | no | |
+| **Grassetto**, **Corsivo**, **Sottolineato** | booleano | no | |
 | **Allineamento** | a sinistra, al centro, a destra | a sinistra | Nella larghezza della componente. |
 | **Larghezza (px)** | da 0 a 4000 | 0 | 0: tutta quella che c'è (in una Colonna, la larghezza della colonna). |
 
@@ -26,8 +26,8 @@ I colori si scrivono `#rrggbb`, `#rrggbbaa`, `rgb()`, `hsl()` o con un nome (`re
 |---|---|---|
 | **testo** (`text`) | testo | Sostituisce il testo mostrato. |
 | **colore** (`color`) | testo | Un colore nuovo per il testo; un valore che non è un colore torna a quello del tema. |
-| **abilitato** (`enabled`) | sì/no | `false` lo rende più chiaro. |
-| **visibile** (`visible`) | sì/no | `false` lo nasconde. |
+| **abilitato** (`enabled`) | booleano | `false` lo rende più chiaro. |
+| **visibile** (`visible`) | booleano | `false` lo nasconde. |
 
 ### Uscite
 

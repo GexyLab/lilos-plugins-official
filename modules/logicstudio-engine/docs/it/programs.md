@@ -159,7 +159,7 @@ Il blocco [Input (readline)](core.consoleRead) fa una domanda e aspetta la rispo
 |---|---|---|
 | testo | Qualsiasi testo (al massimo 4000 caratteri) | — |
 | numero | `12`, `-3`, `2,5`, `2.5`, `1e3` | «Serve un numero. Riprova.» |
-| sì/no | sì, si, s, yes, y, true, 1, vero, on · no, n, false, 0, falso, off (maiuscole o minuscole) | «Serve sì o no. Riprova.» |
+| booleano | sì, si, s, yes, y, true, 1, vero, on · no, n, false, 0, falso, off (maiuscole o minuscole) | «Serve sì o no. Riprova.» |
 | tasto | Il primo carattere di quello che scrivi | «Serve un tasto. Riprova.» |
 
 - Se la risposta non va bene, la domanda si ripete. Se nel blocco hai tolto **Richiedi se il dato non va bene**, il blocco manda invece **annullato**.

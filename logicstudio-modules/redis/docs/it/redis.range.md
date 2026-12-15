@@ -20,7 +20,7 @@ Legge i valori di una lista da **inizio** a **fine** (0 è il primo, -1 l'ultimo
 |---|---|---|
 | **valori** (`values`) | lista | I valori letti, in lista (testi, o convertiti con **JSON**). Vuota se la lista non c'è o l'intervallo è fuori. |
 | **lunghezza della lista** (`length`) | numero | Nascosta. Quanti elementi ha in tutto la lista. |
-| **troncato** (`truncated`) | sì/no | Nascosta. `true` se l'intervallo chiesto aveva più valori del limite del modulo (10000 di serie) e ne sono usciti solo una parte. |
+| **troncato** (`truncated`) | booleano | Nascosta. `true` se l'intervallo chiesto aveva più valori del limite del modulo (10000 di serie) e ne sono usciti solo una parte. |
 | **Exception** (`error`) | oggetto | Quando la lettura non riesce: connessione mancante o chiusa, chiave mancante, la chiave non è una lista, valore che non è JSON, tempo scaduto… |
 
 Le porte nascoste si mostrano con l'**occhio** nelle **Proprietà**.
@@ -36,7 +36,7 @@ Questo blocco non ha porte aggiuntive.
 | **Chiave** (`key`) | testo | vuoto | La chiave, quando l'ingresso **chiave** non ha un valore. Al massimo 10000 caratteri. |
 | **Inizio** (`start`) | numero intero | 0 | Il primo elemento: 0 è il primo, -1 l'ultimo, -2 il penultimo… |
 | **Fine (-1 = l'ultimo)** (`stop`) | numero intero | -1 | L'ultimo elemento da leggere, compreso. -1: fino all'ultimo. |
-| **JSON (scrivi con JSON.stringify, leggi con JSON.parse)** (`json`) | sì / no | no | Vedi «I valori» sotto e nella pagina [Blocchi Redis](redis). |
+| **JSON (scrivi con JSON.stringify, leggi con JSON.parse)** (`json`) | booleano | no | Vedi «I valori» sotto e nella pagina [Blocchi Redis](redis). |
 
 ## Come funziona
 
@@ -46,7 +46,7 @@ Quando arriva un valore su **esegui**, il blocco chiede la lunghezza (`LLEN`) e 
 - Una lista che non c'è dà una lista vuota e lunghezza 0, senza errore.
 - Il blocco legge al massimo i valori del limite del modulo (10000 di serie): se l'intervallo è più grande, **troncato** è `true`.
 - La lista resta com'è: per prenderne i valori usa [Redis · Lista: togli (LPOP · RPOP · BLPOP)](redis.pop).
-- **I valori che leggi**: senza **JSON** esce sempre il testo. Con **JSON** il testo è letto con `JSON.parse`: numeri, sì/no, oggetti e liste tornano tali; se il testo non è JSON c'è un errore («Il valore … non è JSON»).
+- **I valori che leggi**: senza **JSON** esce sempre il testo. Con **JSON** il testo è letto con `JSON.parse`: numeri, booleani, oggetti e liste tornano tali; se il testo non è JSON c'è un errore («Il valore … non è JSON»).
 
 ## Esempi
 

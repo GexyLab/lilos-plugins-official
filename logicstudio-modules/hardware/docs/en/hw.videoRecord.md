@@ -19,7 +19,7 @@ Records a video with a webcam of the computer where lilOS runs, also with the au
 | **file saved** (`saved`) | text | Where the video was saved, for example `~/video-2026-11-11_14-30-05.mp4`. |
 | **size (bytes)** (`size`) | number | How big the file is. |
 | **seconds** (`seconds`) | number | How long the recording lasted. |
-| **recording** (`recording`) | yes/no | `true` when it starts, `false` when it ends. |
+| **recording** (`recording`) | Boolean | `true` when it starts, `false` when it ends. |
 | **Exception** (`error`) | object | The webcam is not there, is in use, the file cannot be written, the recording does not succeed… |
 
 ## Settings

@@ -17,7 +17,7 @@ Opens a connection to an **InfluxDB** server (2.x, 3.x, 1.8 and later) and sends
 | Port | Type | Description |
 |---|---|---|
 | **connection** (`connection`) | object | The handle of the open connection. Good only for this program. |
-| **connected** (`connected`) | yes/no | `true` when the connection is open, `false` when it is closed with **close**. |
+| **connected** (`connected`) | Boolean | `true` when the connection is open, `false` when it is closed with **close**. |
 | **server info** (`info`) | object | Hidden. What the server is like: `{ "version": "2.7.10", "major": 2, "build": "OSS", "url": "http://localhost:8086", "org": "casa", "bucket": "sensori" }`. `major` is `null` if the version cannot be told. |
 | **Exception** (`error`) | object | When the connection fails: no such server, wrong token, address not allowed, time out… |
 
@@ -38,7 +38,7 @@ This block has no added ports.
 | **User (1.x)** (`user`) | text | empty | The user, only for "User and password". |
 | **Token (password for 1.x)** (`password`) | password field | empty | The token (or the 1.x password). What you type is not shown and is encrypted by the engine (see below). |
 | **Certificate (https)** (`tls`) | Checked, Not checked (still encrypted) | Checked | Only for `https://`. "Not checked" accepts expired or self-signed certificates too: the connection is encrypted but you cannot be sure you are talking to the right server. |
-| **Connect at start** (`atStart`) | yes / no | yes | If ticked, the block connects as soon as the program starts. If not, only with **connect**. |
+| **Connect at start** (`atStart`) | Boolean | yes | If ticked, the block connects as soon as the program starts. If not, only with **connect**. |
 
 ## How it works
 

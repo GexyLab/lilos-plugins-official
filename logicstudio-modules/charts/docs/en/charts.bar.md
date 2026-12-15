@@ -10,17 +10,17 @@ Horizontal bars, one row per category: like [Columns](charts.column), but turned
 |---|---|---|---|
 | **Title** | text (translatable) | empty | Written above the chart; it also names the PNG and CSV files. |
 | **Height (px)** | 20 to 2000 | 200 | The height of the drawing: the rows share it. |
-| **Legend** | yes/no | yes | Shows the legend (from two series up). |
+| **Legend** | Boolean | yes | Shows the legend (from two series up). |
 | **Unit** | text | empty | At the top right above the axis and after every value. |
 | **Decimals** | 0 to 10 | empty | Digits after the decimal point in the written values, in the box and in the table. |
 | **Minimum (empty: automatic)** | number | empty | The value at the start (left) of the axis. |
 | **Maximum (empty: automatic)** | number | empty | The value at the end (right) of the axis. |
 | **Points kept per series** | 10 to 100000 | 1000 | How many values each series keeps (the administrator's limit also applies). |
 | **Colours** | `standard`, `blue` | `standard` | 8 different colours, or 6 shades of blue. |
-| **Table view, PNG and CSV buttons** | yes/no | yes | The three buttons at the top right. |
+| **Table view, PNG and CSV buttons** | Boolean | yes | The three buttons at the top right. |
 | **Scale of the values** | Linear, Logarithmic | Linear | The scale of the value axis, which here is horizontal. See "Logarithmic scale" below. |
 | **Labels of the log axes** | Prefixes (1k, 10k), Powers (10³) | Prefixes | How the numbers of the axes are written with the logarithmic scale. |
-| **Stacked** | yes/no | no | The bars of the series one after the other on the same row instead of one under the other. |
+| **Stacked** | Boolean | no | The bars of the series one after the other on the same row instead of one under the other. |
 | **Order** | `none`, `asc`, `desc` | `none` | `none`: the order of the data; `asc`: from the smallest total (at the top) to the largest; `desc`: from the largest to the smallest. |
 
 ## Ports of its object in the schema
@@ -32,8 +32,8 @@ Horizontal bars, one row per category: like [Columns](charts.column), but turned
 | **data (list or object)** (`data`) | any | Replaces all the data. The shapes are those of [Columns](charts.column). |
 | **add point** (`add`) | any | Adds (or changes) the value of a category. |
 | **clear** (`clear`) | pulse | Removes all the values and all the categories. |
-| **enabled** (`enabled`) | yes/no | `false` makes it lighter and turns it off. |
-| **visible** (`visible`) | yes/no | `false` hides it. |
+| **enabled** (`enabled`) | Boolean | `false` makes it lighter and turns it off. |
+| **visible** (`visible`) | Boolean | `false` hides it. |
 
 ### Outputs
 

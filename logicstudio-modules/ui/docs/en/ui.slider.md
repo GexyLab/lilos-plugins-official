@@ -24,8 +24,8 @@ A bar with a knob to drag: the user chooses a number between a minimum and a max
 | **value** (`value`) | number | Moves the slider, without it sending anything. |
 | **min** (`min`) | number | Changes the minimum. |
 | **max** (`max`) | number | Changes the maximum. |
-| **enabled** (`enabled`) | yes/no | `false` makes it lighter and it can no longer be moved. See [Standard UI components](ui). |
-| **visible** (`visible`) | yes/no | `false` hides it. |
+| **enabled** (`enabled`) | Boolean | `false` makes it lighter and it can no longer be moved. See [Standard UI components](ui). |
+| **visible** (`visible`) | Boolean | `false` hides it. |
 
 ### Outputs
 

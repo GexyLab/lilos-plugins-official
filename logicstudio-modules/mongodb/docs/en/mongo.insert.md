@@ -43,7 +43,7 @@ When a value arrives on **run**, the block builds the document and inserts it wi
 - **The document**: the object on the **document or list** input, plus the added inputs that have a value (if a field is in both, the added input wins). Without the input, the document is made of the added inputs only.
 - **A list** of documents: each one is inserted, **in order**, and if one fails (a duplicate key, for example) the following ones are not inserted, while the previous ones stay. With a list **no added inputs are needed**: if there are any with a value, there is an error.
 - An empty list inserts nothing and sends an empty **ids** and **count** 0.
-- **The values**: a text stays a text, numbers and yes/no stay as they are. An object is read as Extended JSON: `{"$oid": "…"}` is an ObjectId, `{"$date": "…"}` a date (otherwise a date would stay a text). A `{ "$bytes": "…" }` from the other blocks becomes binary data.
+- **The values**: a text stays a text, numbers and Booleans stay as they are. An object is read as Extended JSON: `{"$oid": "…"}` is an ObjectId, `{"$date": "…"}` a date (otherwise a date would stay a text). A `{ "$bytes": "…" }` from the other blocks becomes binary data.
 - A document without `_id` gets a new one (an ObjectId), which comes out on **ids**.
 - At most as many documents per call as the maximum documents of a result (10000 by default).
 

@@ -25,7 +25,7 @@ Takes a signal and "plays" it **one sample at a time**, at a pace you choose, se
 | Setting | Values | Default | What it does |
 |---|---|---|---|
 | **Samples per second (0 = fs of the signal)** (`rate`) | from 0 to 100 | 10 | How many samples come out each second. With 0 the pace is the fs of the signal (useful only if it is 100 or less). |
-| **Start again at the end** (`loop`) | yes / no | no | With yes, after the last sample it starts again from the first, endlessly, until **stop** or another signal arrives. |
+| **Start again at the end** (`loop`) | Boolean | no | With yes, after the last sample it starts again from the first, endlessly, until **stop** or another signal arrives. |
 | **fs of plain lists (Hz)** (`listFs`) | more than 0 | 1000 | If a plain list of numbers arrives, it takes it as a signal with this sampling rate. |
 
 ## How it works

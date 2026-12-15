@@ -21,7 +21,7 @@ La **retta** per due punti: i coefficienti `a`, `b`, `c`, la pendenza, l'interce
 | **c** | numero | Il coefficiente **c**. |
 | **pendenza m** (`slope`) | numero | La pendenza **m** di `y = m·x + q`, oppure `null` se la retta è verticale. |
 | **intercetta q** (`intercept`) | numero | L'intercetta **q** (dove la retta taglia l'asse y), oppure `null` se la retta è verticale. |
-| **verticale** (`vertical`) | sì/no | **sì** se la retta è verticale. |
+| **verticale** (`vertical`) | booleano | **sì** se la retta è verticale. |
 | **equazione** (`equation`) | testo | L'equazione come testo: `y = 2x + 1`, oppure `x = 3` per una retta verticale. |
 | **Exception** (`error`) | oggetto | Un valore non è un punto, o i due punti coincidono. |
 

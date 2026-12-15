@@ -9,15 +9,15 @@ A GPIO line of a Linux board, like a Raspberry Pi: reading a button or a sensor,
 | Port | Type | Description |
 |---|---|---|
 | **read** (`read`) | pulse | (Use Input: read) Reads the line. |
-| **write** (`write`) | yes/no | (Use Output: write) `true` turns the line on, `false` turns it off. |
+| **write** (`write`) | Boolean | (Use Output: write) `true` turns the line on, `false` turns it off. |
 | **PWM duty (0-1)** (`duty`) | number | (Use PWM) The duty cycle, from 0 (off) to 1 (always on). Hidden. |
-| **watch edges** (`on`) | yes/no | (Use Input: edges) `true` starts watching, `false` stops. Hidden. |
+| **watch edges** (`on`) | Boolean | (Use Input: edges) `true` starts watching, `false` stops. Hidden. |
 
 ## Outputs
 
 | Port | Type | Description |
 |---|---|---|
-| **value** (`value`) | yes/no | The value read, written, or after an edge. |
+| **value** (`value`) | Boolean | The value read, written, or after an edge. |
 | **rising edge** (`rising`) | pulse | (Edges) The line went from off to on. |
 | **falling edge** (`falling`) | pulse | (Edges) The line went from on to off. |
 | **Exception** (`error`) | object | It is not Linux, the programs are missing, the line is in use, the permissions are missing… |
@@ -34,7 +34,7 @@ A GPIO line of a Linux board, like a Raspberry Pi: reading a button or a sensor,
 | **PWM chip** (`pwmChip`) | from 0 to 63 | 0 | The chip of `/sys/class/pwm/pwmchipN`. |
 | **PWM channel** (`channel`) | from 0 to 63 | 0 | |
 | **PWM frequency (Hz)** (`frequency`) | from 1 to 1000000 | 1000 | |
-| **Starts on its own (edges)** (`atStart`) | yes/no | yes | With Input: edges, starts watching when the program starts. |
+| **Starts on its own (edges)** (`atStart`) | Boolean | yes | With Input: edges, starts watching when the program starts. |
 
 «Use» is read only when the block starts: it cannot be linked (see [Linked settings](ide/linked-settings)).
 

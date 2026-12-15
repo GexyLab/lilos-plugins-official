@@ -8,14 +8,14 @@ Sends the images of a webcam of the computer where lilOS runs, a few a second, a
 
 | Port | Type | Description |
 |---|---|---|
-| **on** (`on`) | yes/no | `true` turns the webcam on, `false` turns it off. |
+| **on** (`on`) | Boolean | `true` turns the webcam on, `false` turns it off. |
 
 ## Outputs
 
 | Port | Type | Description |
 |---|---|---|
 | **image (data URL)** (`image`) | text | Every frame as `data:image/jpeg;base64,…`. |
-| **running** (`running`) | yes/no | `true` when the webcam turns on, `false` when it turns off (also by itself). |
+| **running** (`running`) | Boolean | `true` when the webcam turns on, `false` when it turns off (also by itself). |
 | **Exception** (`error`) | object | The webcam is not there, is used by another program, stopped… |
 
 ## Settings
@@ -27,7 +27,7 @@ Sends the images of a webcam of the computer where lilOS runs, a few a second, a
 | **Width at most (px)** (`width`) | from 16 to 1280 | 320 | |
 | **Height at most (px)** (`height`) | from 16 to 720 | 240 | |
 | **JPEG quality (1-100)** (`quality`) | from 1 to 100 | 70 | |
-| **Starts on its own** (`atStart`) | yes/no | no | Turns the webcam on when the program (or its group) starts. |
+| **Starts on its own** (`atStart`) | Boolean | no | Turns the webcam on when the program (or its group) starts. |
 
 ## How it works
 

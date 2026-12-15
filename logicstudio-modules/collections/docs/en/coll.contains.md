@@ -15,7 +15,7 @@ Tells you whether a value is in the list and at which position it is the first t
 
 | Port | Type | Description |
 |---|---|---|
-| **found** (`found`) | yes/no | `true` if the value is in the list, otherwise `false`. |
+| **found** (`found`) | Boolean | `true` if the value is in the list, otherwise `false`. |
 | **index (-1 if none)** (`index`) | number | The position (from 0) of the first equal item; -1 if it is not there. |
 | **Exception** (`error`) | object | When the value on **list** is not a list. |
 
@@ -25,7 +25,7 @@ The block waits until it has both **list** and **value**; then, at every new val
 
 When an item is "equal" to the value you look for:
 
-- **Numbers, texts, yes/no, `null`: they must be identical**, type included. `2` and `"2"` are different; `"Ciao"` and `"ciao"` are different; `true` and `"true"` are different. There are no conversions.
+- **Numbers, texts, Booleans, `null`: they must be identical**, type included. `2` and `"2"` are different; `"Ciao"` and `"ciao"` are different; `true` and `"true"` are different. There are no conversions.
 - **Lists and objects**: they are equal if they have the same content. `[1, 2]` finds the item `[1, 2]`. For objects the **order of the fields** counts too: `{"a":1,"b":2}` and `{"b":2,"a":1}` are different.
 - If the value appears more than once, **index** is that of the first time: looking for `"a"` in `["a","b","a"]` gives 0.
 - On an empty list the outputs are `false` and -1.

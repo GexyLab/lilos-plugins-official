@@ -23,9 +23,9 @@ Fa un testo con un numero e la sua unità, come `12,5 km` o `21,5 °C`, con i de
 | Impostazione | Valori | Predefinito | Cosa fa |
 |---|---|---|---|
 | **Decimali** (`decimals`) | da 0 a 10 | 2 | Quanti decimali scrivere al massimo. |
-| **Togli gli zeri finali** (`trim`) | sì / no | sì | Con **sì** `12.50` diventa `12.5` e `3.00` diventa `3`; con **no** i decimali sono sempre quelli scelti. |
+| **Togli gli zeri finali** (`trim`) | booleano | sì | Con **sì** `12.50` diventa `12.5` e `3.00` diventa `3`; con **no** i decimali sono sempre quelli scelti. |
 | **Separatore decimale** (`separator`) | `.` (12.5) o `,` (12,5) | `.` | Il segno dei decimali. Le migliaia non sono separate. |
-| **Scegli il prefisso** (`auto`) | sì / no | no | Cambia il prefisso dell'unità perché il numero stia tra 1 e 1000 (vedi sotto). |
+| **Scegli il prefisso** (`auto`) | booleano | no | Cambia il prefisso dell'unità perché il numero stia tra 1 e 1000 (vedi sotto). |
 
 ## Come funziona
 

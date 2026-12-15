@@ -32,8 +32,8 @@ If a window uses a component from a module that is not there, you see a dashed r
 | Component | Type | What it is for |
 |---|---|---|
 | [Button](ui.button) | `ui.button` | Sends a pulse when you press it; it can also open or close a window. |
-| [Switch](ui.toggle) | `ui.toggle` | On or off: sends yes/no. |
-| [Checkbox](ui.checkbox) | `ui.checkbox` | Checked or not: sends yes/no. |
+| [Switch](ui.toggle) | `ui.toggle` | On or off: sends Boolean. |
+| [Checkbox](ui.checkbox) | `ui.checkbox` | Checked or not: sends Boolean. |
 | [Option buttons](ui.radios) | `ui.radios` | One choice among a few options, all visible. |
 | [Selection](ui.select) | `ui.select` | One choice from a drop-down menu. |
 | [Slider](ui.slider) | `ui.slider` | A number chosen by dragging, between a minimum and a maximum. |
@@ -80,7 +80,7 @@ With nothing selected, the **Properties** bar shows the window:
 | **Title** | text, up to 120 characters | «Window» |
 | **Width (px)** | from 160 to 4000 | 480 |
 | **Height (px)** | from 120 to 4000 | 360 |
-| **The user can resize it** | yes/no | yes |
+| **The user can resize it** | Boolean | yes |
 
 Below, **Opens from** says where this window opens from (the main window opens from the apps menu; the others from a button with **Open a window**, or from the entry point chosen in the Project options).
 
@@ -154,10 +154,10 @@ All components have these two inputs, besides their own:
 
 | Port | Type | What it does |
 |---|---|---|
-| **enabled** (`enabled`) | yes/no | `false`: the component becomes lighter and no longer answers to the mouse or the keyboard (Tab skips it). Any other value enables it again. |
-| **visible** (`visible`) | yes/no | `false`: the component disappears and no longer takes up space. Any other value makes it appear again. |
+| **enabled** (`enabled`) | Boolean | `false`: the component becomes lighter and no longer answers to the mouse or the keyboard (Tab skips it). Any other value enables it again. |
+| **visible** (`visible`) | Boolean | `false`: the component disappears and no longer takes up space. Any other value makes it appear again. |
 
-- **Only the value `false`** (yes/no false) counts. The text `"false"`, the number 0 or an empty text do **not** disable and do **not** hide anything. If the value comes from a calculation, first pass it through a [Cast to yes/no (Boolean())](core.toBool) block.
+- **Only the value `false`** (Boolean false) counts. The text `"false"`, the number 0 or an empty text do **not** disable and do **not** hide anything. If the value comes from a calculation, first pass it through a [Cast to Boolean (Boolean())](core.toBool) block.
 - A disabled or hidden component keeps receiving values from the schemas: when it comes back, it shows the last one.
 - At the beginning every component is enabled and visible. To start with a hidden component, give the **visible** input of its object the **at start** value `false`.
 
@@ -177,7 +177,7 @@ The program also runs when no window is open: the schemas keep sending values to
 Things to know:
 
 - When a window opens, **no component sends anything** to the program: a button is not «pressed again», a switch does not send its state again. Outputs send only when the user acts.
-- In the same way, the «at start» value of a component (for example **On at the start** of a Switch) is only what is shown: the program does not receive it. If a schema needs to know it, give it the same value with a [Constant · Variable (yes/no)](core.valueBool) block.
+- In the same way, the «at start» value of a component (for example **On at the start** of a Switch) is only what is shown: the program does not receive it. If a schema needs to know it, give it the same value with a [Constant · Variable (Boolean)](core.valueBool) block.
 - The engine remembers the values **per port**: if 10 numbers arrive at a Value while the window is closed, when you reopen it you see only the last one.
 - In lilOS a window of a program opens **only once**: opening it again brings it to the front. Two copies of the same window exist only on two devices or two browsers.
 - If the program stops, its windows close. If you close the last window of an app made with **Make app**, its program stops.

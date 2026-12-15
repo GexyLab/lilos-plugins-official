@@ -27,7 +27,7 @@ A single **second-order** filter (biquad) with the formulas of Robert Bristow-Jo
 | **Frequency (Hz)** (`frequency`) | more than 0 and less than fs/2 | 100 | The cutoff frequency, or the centre of the band, notch or peak; for the shelves the middle frequency. |
 | **Q** (`q`) | from 0.01 to 100 | 0.7071 | How narrow (or resonant) the response is. 0.7071 (= 1/√2) gives a filter as flat as a Butterworth. |
 | **Gain (dB)** (`gain`) | number (positive raises, negative lowers) | 6 | By how many dB it raises or lowers. It shows only with **peak**, **low shelf** and **high shelf**. |
-| **Zero phase (forward and backward, filtfilt)** (`zeroPhase`) | yes / no | no | Filters forward and backward: no phase delay, but no state between frames. |
+| **Zero phase (forward and backward, filtfilt)** (`zeroPhase`) | Boolean | no | Filters forward and backward: no phase delay, but no state between frames. |
 | **fs of plain lists (Hz)** (`listFs`) | number more than 0 | 1000 | The sampling rate given to a list of numbers coming in on **signal**. It is also used for the coefficients sent at the start. |
 
 ## How it works

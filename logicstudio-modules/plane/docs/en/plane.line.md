@@ -21,7 +21,7 @@ The **line** through two points: the coefficients `a`, `b`, `c`, the slope, the 
 | **c** | number | The coefficient **c**. |
 | **slope m** (`slope`) | number | The slope **m** of `y = m·x + q`, or `null` if the line is vertical. |
 | **intercept q** (`intercept`) | number | The intercept **q** (where the line cuts the y axis), or `null` if the line is vertical. |
-| **vertical** | yes/no | **yes** if the line is vertical. |
+| **vertical** | Boolean | **yes** if the line is vertical. |
 | **equation** | text | The equation as text: `y = 2x + 1`, or `x = 3` for a vertical line. |
 | **Exception** (`error`) | object | A value is not a point, or the two points are the same. |
 

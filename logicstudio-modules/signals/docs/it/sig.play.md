@@ -25,7 +25,7 @@ Prende un segnale e lo «suona» **un campione alla volta**, a un ritmo che sceg
 | Impostazione | Valori | Predefinito | Cosa fa |
 |---|---|---|---|
 | **Campioni al secondo (0 = fs del segnale)** (`rate`) | da 0 a 100 | 10 | Quanti campioni escono ogni secondo. Con 0 il ritmo è la fs del segnale (utile solo se è 100 o meno). |
-| **Ricomincia alla fine** (`loop`) | sì / no | no | Con sì, dopo l'ultimo campione si ricomincia dal primo, senza fine, finché non arriva **ferma** o un altro segnale. |
+| **Ricomincia alla fine** (`loop`) | booleano | no | Con sì, dopo l'ultimo campione si ricomincia dal primo, senza fine, finché non arriva **ferma** o un altro segnale. |
 | **fs delle liste semplici (Hz)** (`listFs`) | più di 0 | 1000 | Se arriva una lista semplice di numeri, la considera un segnale con questa frequenza di campionamento. |
 
 ## Come funziona

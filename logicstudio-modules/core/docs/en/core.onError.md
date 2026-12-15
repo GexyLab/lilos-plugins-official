@@ -22,7 +22,7 @@ The block has no **Exception** output: an error of its own always goes to the ma
 | Setting | Values | Default | What it does |
 |---|---|---|---|
 | **Catches the exceptions of** (`scope`) | schema, program | schema | **schema**: only those of the blocks of its schema. **program**: those of all the schemas of the project. |
-| **Write them in the main console too** (`console`) | yes / no | no | If ticked, the exception reaches the block **and** also writes its red line in the main console. |
+| **Write them in the main console too** (`console`) | Boolean | no | If ticked, the exception reaches the block **and** also writes its red line in the main console. |
 
 ## How it works
 

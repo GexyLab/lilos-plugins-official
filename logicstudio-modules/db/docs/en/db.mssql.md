@@ -17,7 +17,7 @@ Opens a connection to **Microsoft SQL Server** (also **Azure SQL**) and sends th
 | Port | Type | Description |
 |---|---|---|
 | **connection** (`connection`) | object | The reference to the open connection. It only works for this program. |
-| **connected** (`connected`) | yes/no | `true` when the connection is open, `false` when it is closed with **close**. |
+| **connected** (`connected`) | Boolean | `true` when the connection is open, `false` when it is closed with **close**. |
 | **server** (`info`) | object | Hidden. What the server is: `{ "kind": "mssql", "label": "SQL Server", "name": "srv.esempio.it:1433/magazzino", "server": "SQL Server …" }`. |
 | **Exception** (`error`) | object | When the connection fails: no such server, wrong password, address not allowed, time out... |
 
@@ -39,7 +39,7 @@ This block has no added ports.
 | **Password** (`password`) | password field | empty | The user's password. What you type is not shown and is sealed by the engine. |
 | **Encrypted connection (TLS)** (`tls`) | No (not encrypted), Encrypted (certificate not checked), Encrypted and checked | Encrypted (certificate not checked) | Whether and how to encrypt the connection. Azure SQL always wants the encrypted connection. |
 | **Connections in the pool** (`poolSize`) | 1 to 10 | 4 | How many connections to the server the block keeps open at most (a transaction takes one). Free ones close after 30 seconds. |
-| **Connect at start** (`atStart`) | yes / no | yes | If ticked, the block connects as soon as the program starts. If not, only with **connect**. |
+| **Connect at start** (`atStart`) | Boolean | yes | If ticked, the block connects as soon as the program starts. If not, only with **connect**. |
 
 ## How it works
 
@@ -56,7 +56,7 @@ This block has no added ports.
 - **Encryption**: the default is "Encrypted (certificate not checked)", because many servers have a certificate of their own. For Azure SQL and for servers with a real certificate choose "Encrypted and checked".
 - **Pool**: the block keeps a small pool of its own (a connection runs one request at a time).
 - **Values**: `BIGINT` comes out as a number when it is exact, as text otherwise; `DECIMAL`, `NUMERIC` and `MONEY` come out as numbers; dates and times as ISO text; `VARBINARY` as `{ "$bytes": "base64" }`. A column without a name comes out as `col1`, `col2`...
-- **Parameters**: `:name` becomes `@p1`, `@p2`..., with the type chosen from the value (integer, decimal, yes/no, Unicode text, binary). An ISO text stays text: use `CONVERT` or `CAST` in the SQL if you need a date.
+- **Parameters**: `:name` becomes `@p1`, `@p2`..., with the type chosen from the value (integer, decimal, Boolean, Unicode text, binary). An ISO text stays text: use `CONVERT` or `CAST` in the SQL if you need a date.
 - **More statements**: a query may have more statements; the last result that has rows comes out.
 - **Writing**: [SQL · Insert (INSERT)](db.insert) uses `OUTPUT INSERTED.*`: the inserted rows come out and **last id** is the first field of the last row (usually the `IDENTITY` column).
 - **Read table**: with **Skip rows** the block uses `OFFSET … FETCH` (and `ORDER BY (SELECT NULL)` if you choose no order); without it, `TOP`.

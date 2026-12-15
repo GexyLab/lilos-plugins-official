@@ -29,7 +29,7 @@ Computes the **spectrum** of a signal: how much there is of each frequency. It u
 | **Spectrum** (`sided`) | One-sided (0 … fs/2), Two-sided (−fs/2 … fs/2) | One-sided | One-sided: only the frequencies from 0 to fs/2. Two-sided: the negative ones too. A complex signal **always** gives a two-sided spectrum. |
 | **Scale** (`scale`) | Amplitude (a sine of amplitude A reads A), RMS, Raw \|X[k]\| | Amplitude | Amplitude: a sine of amplitude A reads A on its frequency. RMS: the same divided by √2 (except at 0 Hz). Raw: the FFT magnitude with no division at all. |
 | **Points (0 = N; more = zero-padding)** (`size`) | number, 0 or more | 0 | How many points the FFT has. 0 is the length of the signal. With a larger number the signal is padded with zeros; with a smaller one it is cut. |
-| **Round up to a power of 2** (`pow2`) | yes / no | no | Takes the points up to the next power of 2 (1000 becomes 1024). |
+| **Round up to a power of 2** (`pow2`) | Boolean | no | Takes the points up to the next power of 2 (1000 becomes 1024). |
 | **fs of plain lists (Hz)** (`listFs`) | number above 0 | 1000 | The sampling rate given to a plain list of numbers. A `{ fs, samples }` signal already carries its own. |
 
 ## How it works

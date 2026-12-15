@@ -10,7 +10,7 @@
 |---|---|---|
 | **run** (`run`) | pulse | Any value arriving here sends the notification. |
 | **connection** (`connection`) | object | The reference of a **PostgreSQL** connection block. It does not start the block. |
-| **message** (`message`) | any | The content of the notification. A text is sent as it is; an object or list as JSON text; a number or yes/no as text; no value, an empty message. It does not start the block. |
+| **message** (`message`) | any | The content of the notification. A text is sent as it is; an object or list as JSON text; a number or Boolean as text; no value, an empty message. It does not start the block. |
 
 ## Outputs
 

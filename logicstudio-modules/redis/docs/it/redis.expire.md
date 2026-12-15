@@ -18,7 +18,7 @@ Legge, imposta o toglie la **scadenza** di una chiave. **Secondi rimasti** vale 
 | Porta | Tipo | Descrizione |
 |---|---|---|
 | **secondi rimasti** (`ttl`) | numero | Quanti secondi mancano alla scadenza, dopo l'operazione. -1: senza scadenza. -2: la chiave non c'è. |
-| **fatto** (`ok`) | sì/no | Nascosta. Con «Impostala» e «Toglila»: `true` se il server ha eseguito (`false` se la chiave non c'è, o non aveva una scadenza da togliere). Con «Leggila» è sempre `true`. |
+| **fatto** (`ok`) | booleano | Nascosta. Con «Impostala» e «Toglila»: `true` se il server ha eseguito (`false` se la chiave non c'è, o non aveva una scadenza da togliere). Con «Leggila» è sempre `true`. |
 | **Exception** (`error`) | oggetto | Quando l'operazione non riesce: connessione mancante o chiusa, chiave mancante, secondi non validi, tempo scaduto… |
 
 Le porte nascoste si mostrano con l'**occhio** nelle **Proprietà**.

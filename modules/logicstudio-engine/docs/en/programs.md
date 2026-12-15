@@ -159,7 +159,7 @@ The [Input (readline)](core.consoleRead) block asks a question and waits for the
 |---|---|---|
 | text | Any text (at most 4000 characters) | — |
 | number | `12`, `-3`, `2,5`, `2.5`, `1e3` | «Serve un numero. Riprova.» ("A number is needed. Try again.") |
-| yes/no | sì, si, s, yes, y, true, 1, vero, on · no, n, false, 0, falso, off (upper or lower case) | «Serve sì o no. Riprova.» ("Yes or no is needed. Try again.") |
+| Boolean | sì, si, s, yes, y, true, 1, vero, on · no, n, false, 0, falso, off (upper or lower case) | «Serve sì o no. Riprova.» ("Yes or no is needed. Try again.") |
 | key | The first character of what you type | «Serve un tasto. Riprova.» ("A key is needed. Try again.") |
 
 - If the answer is not OK, the question is repeated. If in the block you unticked **Ask again if the answer is not valid**, the block sends **cancelled** instead.

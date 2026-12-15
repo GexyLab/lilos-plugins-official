@@ -17,8 +17,8 @@ Mette una console del programma dentro la finestra: le righe scritte da [Print (
 
 | Porta | Tipo | Descrizione |
 |---|---|---|
-| **abilitato** (`enabled`) | sì/no | `false` la rende più chiara e non si può più rispondere alle domande. Vedi [Componenti UI standard](ui). |
-| **visibile** (`visible`) | sì/no | `false` la nasconde. |
+| **abilitato** (`enabled`) | booleano | `false` la rende più chiara e non si può più rispondere alle domande. Vedi [Componenti UI standard](ui). |
+| **visibile** (`visible`) | booleano | `false` la nasconde. |
 
 ### Uscite
 
@@ -73,7 +73,7 @@ La domanda compare in fondo alla console della finestra; l'utente scrive 56 e pr
 
 ## Accessibilità e tastiera
 
-Il campo della risposta si raggiunge con **Tab**; **Invio** risponde, **Esc** annulla. Accanto alla domanda un suggerimento dice cosa serve (testo, numero, sì/no, un tasto); se la domanda ha un valore predefinito, lo vedi in grigio nel campo. Per le domande segrete il campo nasconde quello che scrivi.
+Il campo della risposta si raggiunge con **Tab**; **Invio** risponde, **Esc** annulla. Accanto alla domanda un suggerimento dice cosa serve (testo, numero, booleano, un tasto); se la domanda ha un valore predefinito, lo vedi in grigio nel campo. Per le domande segrete il campo nasconde quello che scrivi.
 
 ## Vedi anche
 

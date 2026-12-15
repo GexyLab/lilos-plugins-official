@@ -2,24 +2,24 @@
 
 `core.not` · Logica · [Blocchi di base](core) · versione 1
 
-Rovescia un sì/no: manda **no** quando riceve sì, e **sì** quando riceve no.
+Rovescia un booleano: manda **no** quando riceve sì, e **sì** quando riceve no.
 
 ## Ingressi
 
 | Porta | Tipo | Descrizione |
 |---|---|---|
-| **valore** (`value`) | sì/no | Il valore da rovesciare. |
+| **valore** (`value`) | booleano | Il valore da rovesciare. |
 
 ## Uscite
 
 | Porta | Tipo | Descrizione |
 |---|---|---|
-| **risultato** (`result`) | sì/no | Il contrario del valore. |
+| **risultato** (`result`) | booleano | Il contrario del valore. |
 | **Exception** (`error`) | oggetto | In pratica questo blocco non manda mai niente qui. |
 
 ## Come funziona
 
-A ogni valore che arriva, il blocco lo legge come sì/no e manda il contrario.
+A ogni valore che arriva, il blocco lo legge come booleano e manda il contrario.
 
 | Valore che arriva | Letto come | risultato |
 |---|---|---|
@@ -63,5 +63,5 @@ Questo blocco non ha errori suoi.
 ## Vedi anche
 
 - [AND](core.and), [OR](core.or), [XOR](core.xor)
-- [Cast in sì/no (Boolean())](core.toBool) per trasformare un valore in sì/no senza rovesciarlo
+- [Cast in booleano (Boolean())](core.toBool) per trasformare un valore in booleano senza rovesciarlo
 - [Come funziona un blocco](ide/blocks)

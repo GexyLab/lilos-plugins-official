@@ -53,9 +53,9 @@ With **which** = 2, every message goes to the warnings console. Changing **which
 
 **which** = `"1"` (text) → output **1**. **which** = 3.7 → output **3**. **which** = 0 → `Non c'è l'uscita 0` on the Exception.
 
-### 3. Two paths with a yes/no
+### 3. Two paths with a Boolean
 
-A yes/no read as a number is 1 (yes) or 0 (no): **no** therefore gives the error `Non c'è l'uscita false`. To choose between two paths with a yes/no use [If · Else](core.if).
+A Boolean read as a number is 1 (yes) or 0 (no): **no** therefore gives the error `Non c'è l'uscita false`. To choose between two paths with a Boolean use [If · Else](core.if).
 
 ## Errors
 

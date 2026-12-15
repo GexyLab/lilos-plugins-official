@@ -10,25 +10,25 @@ Le **linee che seguono un campo** di vettori (u, v): dove andrebbe una particell
 |---|---|---|---|
 | **Titolo** (`label`) | testo (traducibile) | vuoto | Scritto sopra il grafico; dà anche il nome ai file PNG e CSV. |
 | **Altezza (px)** (`height`) | da 60 a 2000 | 320 | L'altezza del disegno. |
-| **Legenda** (`legend`) | sì/no | sì | Mostra la legenda. |
-| **Pulsanti vista tabella, PNG e CSV** (`tools`) | sì/no | sì | I tre pulsanti in alto a destra. Nell'editor della finestra non si vedono. |
+| **Legenda** (`legend`) | booleano | sì | Mostra la legenda. |
+| **Pulsanti vista tabella, PNG e CSV** (`tools`) | booleano | sì | I tre pulsanti in alto a destra. Nell'editor della finestra non si vedono. |
 | **Colori** (`colormap`) | Viridis, Turbo, Cividis, Magma, Freddo–caldo, Caldo, Grigio | Viridis | La mappa di colori. |
-| **Barra dei colori** (`colorbar`) | sì/no | sì | La barra con la scala dei colori, a destra. |
+| **Barra dei colori** (`colorbar`) | booleano | sì | La barra con la scala dei colori, a destra. |
 | **Valore del primo colore (vuoto: il più piccolo)** (`min`), **Valore dell'ultimo colore (vuoto: il più grande)** (`max`) | numeri | vuoti | Gli estremi della scala dei colori. |
 | **Nome dell'asse x** (`xLabel`), **Nome dell'asse y** (`yLabel`) | testo (traducibile) | `x`, `y` | Scritti accanto agli assi. |
 | **Unità di x** (`xUnit`), **Unità di y** (`yUnit`), **Unità dei valori** (`unit`) | testo | vuoto | Dopo il nome dell'asse e dopo i valori nel riquadro; l'ultima accompagna anche la barra dei colori. |
 | **Decimali** (`decimals`) | da 0 a 10 | vuoto | Cifre dopo la virgola nel riquadro e nella tabella. |
 | **Scala dell'asse x** (`xScale`), **Scala dell'asse y** (`yScale`) | Lineare, Logaritmica | Lineare | Un asse logaritmico: i nodi con quel valore ≤ 0 non contano per l'intervallo. |
 | **Etichette degli assi logaritmici** (`logLabels`) | Prefissi (1k, 10k), Potenze (10³) | Prefissi | Come sono scritti i numeri degli assi logaritmici. |
-| **Stessa scala sui due assi (1:1)** (`square`) | sì/no | no | Un'unità è lunga uguale su x e su y. |
-| **Griglia** (`grid`) | sì/no | no | Le linee leggere della griglia. |
-| **Zoom con il mouse** (`zoom`) | sì/no | sì | Rotella, trascinamento e doppio clic. Nell'editor della finestra è spento. |
+| **Stessa scala sui due assi (1:1)** (`square`) | booleano | no | Un'unità è lunga uguale su x e su y. |
+| **Griglia** (`grid`) | booleano | no | Le linee leggere della griglia. |
+| **Zoom con il mouse** (`zoom`) | booleano | sì | Rotella, trascinamento e doppio clic. Nell'editor della finestra è spento. |
 | **Lunghezza delle frecce (× automatica)** (`arrowScale`) | da 0,1 a 10 | 1 | Vale solo per un campo ad elenco di frecce. |
 | **Spazio tra le frecce (px)** (`spacing`) | da 8 a 200 | 28 | Vale solo per un campo ad elenco di frecce. |
 | **Colore di frecce e linee** (`colorBy`) | Automatico, Quello della serie, Secondo l'intensità (modulo) | Automatico | Secondo l'intensità: il colore della mappa dà il modulo (da 0 al massimo). Automatico: il colore della serie. |
 | **Densità delle linee (da 1 a 10)** (`density`) | da 1 a 10 | 5 | Quanto sono fitte le linee: più alto, più linee e più vicine. |
 | **Semi (x y; x y; …, vuoto: automatici)** (`seeds`) | coppie x y separate da punto e virgola | vuoto | I punti da cui partono le linee; ognuna prosegue da tutte e due le parti. Vuoto: i punti sono scelti dal grafico. |
-| **Colori delle griglie sotto le linee** (`background`) | sì/no | no | Mostra, tenui, i colori delle griglie dietro le linee. |
+| **Colori delle griglie sotto le linee** (`background`) | booleano | no | Mostra, tenui, i colori delle griglie dietro le linee. |
 
 **Lunghezza delle frecce** e **Spazio tra le frecce** contano solo se mandi il campo come elenco di frecce sparse (vedi sotto): un campo su una griglia è disegnato con linee, che hanno la loro densità.
 
@@ -43,7 +43,7 @@ Le **linee che seguono un campo** di vettori (u, v): dove andrebbe una particell
 | **semi [{ x, y }] (dove partono le linee)** (`seeds`) | qualsiasi | I punti di partenza, come lista `[{ x, y }]` o `[[x, y]]` (anche come testo JSON o come testo «x y; x y»). Sostituisce i **Semi** delle Proprietà. Una lista vuota (o senza punti validi) torna ai punti automatici. |
 | **pulisci** (`clear`) | impulso | Toglie tutti i dati. |
 | **vista intera** (`whole`) | impulso | Toglie lo zoom. Nascosta di serie. |
-| **abilitato** (`enabled`), **visibile** (`visible`) | sì/no | `false` lo spegne o lo nasconde. |
+| **abilitato** (`enabled`), **visibile** (`visible`) | booleano | `false` lo spegne o lo nasconde. |
 
 ### Uscite
 

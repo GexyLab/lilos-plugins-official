@@ -18,18 +18,18 @@ A **box** for each group of values, summing up how they are distributed: where t
 |---|---|---|---|
 | **Title** | text (translatable) | empty | Written above the chart; it also names the PNG and CSV files. |
 | **Height (px)** | 20 to 2000 | 240 | The height of the drawing, in pixels. |
-| **Legend** | yes/no | yes | Shows the legend (only from two groups up). |
+| **Legend** | Boolean | yes | Shows the legend (only from two groups up). |
 | **Unit** | text | empty | Written above the axis and after every value. |
 | **Decimals** | 0 to 10 | empty | The digits after the decimal point in the values box and in the table. |
 | **Minimum (empty: automatic)** | number | empty | The value at the bottom of the axis. With the logarithmic scale it counts only when greater than 0. |
 | **Maximum (empty: automatic)** | number | empty | The value at the top of the axis. With the logarithmic scale it counts only when greater than 0. |
 | **Colours** | `standard`, `blue` | `standard` | 8 different colours, or 6 shades of blue. |
-| **Table view, PNG and CSV buttons** | yes/no | yes | The three buttons at the top right. |
+| **Table view, PNG and CSV buttons** | Boolean | yes | The three buttons at the top right. |
 | **Scale of the values** | Linear, Logarithmic | Linear | See "Logarithmic scale". |
 | **Labels of the log axes** | Prefixes (1k, 10k), Powers (10³) | Prefixes | How the numbers of the axis are written with the logarithmic scale. |
 | **Whiskers (IQR, 0: minimum and maximum)** | 0 to 10 | 1.5 | How many times the IQR the whiskers may extend beyond the box. 0: the whiskers reach the minimum and the maximum, and there are no outliers. |
-| **Mark the mean** | yes/no | no | A diamond at the mean of each group. |
-| **Show every value** | yes/no | no | A small dot for each value, beside the box. |
+| **Mark the mean** | Boolean | no | A diamond at the mean of each group. |
+| **Show every value** | Boolean | no | A small dot for each value, beside the box. |
 
 ## Ports of its object in the schema
 
@@ -39,8 +39,8 @@ A **box** for each group of values, summing up how they are distributed: where t
 |---|---|---|
 | **groups of values (name → list)** (`data`) | any | Replaces all the data. Accepted shapes: see below. |
 | **clear** (`clear`) | pulse | Removes all the data. |
-| **enabled** (`enabled`) | yes/no | `false` makes it lighter and turns it off. |
-| **visible** (`visible`) | yes/no | `false` hides it. |
+| **enabled** (`enabled`) | Boolean | `false` makes it lighter and turns it off. |
+| **visible** (`visible`) | Boolean | `false` hides it. |
 
 ### Outputs
 

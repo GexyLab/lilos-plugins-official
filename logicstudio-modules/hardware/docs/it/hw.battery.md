@@ -16,8 +16,8 @@ La batteria del computer dove gira lilOS (un portatile, un Raspberry Pi con un U
 |---|---|---|
 | **batteria** (`battery`) | oggetto | Tutto (vedi sotto). |
 | **carica (%)** (`percent`) | numero | Da 0 a 100, o `null` senza batteria. |
-| **in carica** (`charging`) | sì/no | Se si sta caricando. |
-| **alimentato** (`plugged`) | sì/no | Se il computer è attaccato alla corrente. |
+| **in carica** (`charging`) | booleano | Se si sta caricando. |
+| **alimentato** (`plugged`) | booleano | Se il computer è attaccato alla corrente. |
 | **scarica** (`low`) | impulso | La carica è appena scesa sotto **Scarica sotto (%)**, senza caricare. |
 | **Exception** (`error`) | oggetto | Permesso mancante, libreria che non si carica. |
 

@@ -19,8 +19,8 @@ A text in the window: a title, an explanation, a message that a schema changes w
 | Port | Type | Description |
 |---|---|---|
 | **text** (`text`) | text | Replaces the text shown. |
-| **enabled** (`enabled`) | yes/no | `false` makes it lighter. See [Standard UI components](ui). |
-| **visible** (`visible`) | yes/no | `false` hides it. |
+| **enabled** (`enabled`) | Boolean | `false` makes it lighter. See [Standard UI components](ui). |
+| **visible** (`visible`) | Boolean | `false` hides it. |
 
 ### Outputs
 

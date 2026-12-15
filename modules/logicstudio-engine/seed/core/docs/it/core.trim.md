@@ -21,7 +21,7 @@ Toglie gli spazi all'inizio e alla fine di un testo.
 
 A ogni valore che arriva, il blocco lo manda su **risultato** senza gli spazi all'inizio e alla fine.
 
-Il valore che arriva viene prima scritto come testo: un numero con il punto (2,5 → `2.5`), sì/no come `true`/`false`, `null` come testo vuoto, oggetti e liste come JSON (la lista `[1,2,3]` diventa il testo `[1,2,3]`).
+Il valore che arriva viene prima scritto come testo: un numero con il punto (2,5 → `2.5`), i booleani come `true`/`false`, `null` come testo vuoto, oggetti e liste come JSON (la lista `[1,2,3]` diventa il testo `[1,2,3]`).
 
 - Toglie spazi, tabulazioni, «a capo» e spazi speciali (come lo spazio non separabile), solo ai lati.
 - Gli spazi in mezzo restano: `"  ciao mondo  "` → `"ciao mondo"`.

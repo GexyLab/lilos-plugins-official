@@ -23,7 +23,7 @@ Cambia il prefisso di un valore: da milli a micro, da unità a kilo, da mega a g
 |---|---|---|---|
 | **Da** (`from`) | p, n, µ, m, c, d, (nessuno), da, h, k, M, G, T | (nessuno) | Il prefisso del valore che arriva. |
 | **A** (`to`) | come **Da** | k | Il prefisso del risultato. |
-| **Arrotonda** (`round`) | sì / no | no | Arrotonda il risultato. |
+| **Arrotonda** (`round`) | booleano | no | Arrotonda il risultato. |
 | **Decimali** (`decimals`) | da 0 a 10 | 2 | Quanti decimali tenere. Si vede solo con **Arrotonda**. |
 
 I prefissi:

@@ -27,8 +27,8 @@ La Mini linea non ha legenda, strumenti (tabella, PNG, CSV) né il limite di pun
 |---|---|---|
 | **valore** (`value`) | numero | Un valore nuovo: si aggiunge in fondo alla linea e diventa il valore scritto. |
 | **pulisci** (`clear`) | impulso | Toglie tutti i valori; il valore scritto torna «—». |
-| **abilitato** (`enabled`) | sì/no | `false` la rende più chiara. |
-| **visibile** (`visible`) | sì/no | `false` la nasconde. |
+| **abilitato** (`enabled`) | booleano | `false` la rende più chiara. |
+| **visibile** (`visible`) | booleano | `false` la nasconde. |
 
 ### Uscite
 

@@ -17,8 +17,8 @@ Una linea orizzontale sottile, o uno spazio vuoto, tra due componenti di una col
 
 | Porta | Tipo | Descrizione |
 |---|---|---|
-| **abilitato** (`enabled`) | sì/no | `false` lo rende più chiaro (si nota appena). Vedi [Componenti UI standard](ui). |
-| **visibile** (`visible`) | sì/no | `false` lo nasconde: lo spazio o la linea spariscono. |
+| **abilitato** (`enabled`) | booleano | `false` lo rende più chiaro (si nota appena). Vedi [Componenti UI standard](ui). |
+| **visibile** (`visible`) | booleano | `false` lo nasconde: lo spazio o la linea spariscono. |
 
 ### Uscite
 

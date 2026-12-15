@@ -25,7 +25,7 @@ A ogni valore che arriva, il blocco lo converte e manda il risultato su **risult
 |---|---|
 | un testo | lo stesso testo |
 | un numero | il numero scritto con il punto: 2,5 → `"2.5"`; 1000000 → `"1000000"` |
-| sì / no | `"true"` / `"false"` |
+| booleano | `"true"` / `"false"` |
 | `null` | `""` (testo vuoto) |
 | un oggetto o una lista | il JSON compatto: `{"a":1}`, `[1,2]` |
 
@@ -52,7 +52,7 @@ L'oggetto `{ nome: "Ada" }` diventa il testo `{"nome":"Ada"}`.
 - [Template (formatta)](core.format) e [Concat testo](core.concat) per costruire testi
 - [Maiuscolo (toUpperCase)](core.upper), [Minuscolo (toLowerCase)](core.lower), [Togli spazi ai lati (trim)](core.trim), [Sostituisci (replaceAll)](core.replace)
 - [Cast in numero (Number())](core.toNumber)
-- [Cast in sì/no (Boolean())](core.toBool)
+- [Cast in booleano (Boolean())](core.toBool)
 - [Cast in testo JSON (JSON.stringify)](core.toJson)
 - [Cast da testo JSON (JSON.parse)](core.parseJson)
 - [Come funziona un blocco](ide/blocks)

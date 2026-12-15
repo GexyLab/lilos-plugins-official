@@ -43,7 +43,7 @@ Quando arriva un valore su **esegui**, il blocco compone il documento e lo inser
 - **Il documento**: l'oggetto sull'ingresso **documento o lista**, più gli ingressi aggiunti che hanno un valore (se un campo c'è in tutti e due, vale l'ingresso aggiunto). Senza l'ingresso, il documento è fatto solo dagli ingressi aggiunti.
 - **Una lista** di documenti: ognuno è inserito, **in ordine**, e se uno fallisce (chiave duplicata, per esempio) i successivi non vengono inseriti, mentre i precedenti restano. Con una lista **non servono ingressi aggiunti**: se ce ne sono con un valore, c'è un errore.
 - Una lista vuota non inserisce niente e manda **id** vuota e **quanti** 0.
-- **I valori**: un testo resta un testo, i numeri e i sì/no restano tali. Un oggetto è letto come Extended JSON: `{"$oid": "…"}` è un ObjectId, `{"$date": "…"}` una data (altrimenti una data resterebbe un testo). Un `{ "$bytes": "…" }` degli altri blocchi diventa un dato binario.
+- **I valori**: un testo resta un testo, i numeri e i booleani restano tali. Un oggetto è letto come Extended JSON: `{"$oid": "…"}` è un ObjectId, `{"$date": "…"}` una data (altrimenti una data resterebbe un testo). Un `{ "$bytes": "…" }` degli altri blocchi diventa un dato binario.
 - Un documento senza `_id` ne riceve uno nuovo (un ObjectId), che esce su **id**.
 - Si possono inserire al massimo tanti documenti per volta quanti sono i documenti massimi di un risultato (10000 di serie).
 

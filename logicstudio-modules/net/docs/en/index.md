@@ -32,7 +32,7 @@ An administrator changes them, in the settings of the module `net`, and they app
 
 | Setting | Default | Values | What it does |
 |---|---|---|---|
-| **Allow requests to this computer and to the local network** | no | yes / no | If it is ticked, requests can go to `localhost`, `127.0.0.1`, `192.168.x.x`, `10.x.x.x` and the other non-public networks. Link-local and multicast addresses stay forbidden. |
+| **Allow requests to this computer and to the local network** | no | Boolean | If it is ticked, requests can go to `localhost`, `127.0.0.1`, `192.168.x.x`, `10.x.x.x` and the other non-public networks. Link-local and multicast addresses stay forbidden. |
 | **Time limit of a request (seconds)** | 20 | 1 to 120 | How long a request can last, redirects and reading of the response included. |
 | **Size of a response, at most (KB)** | 1024 | 1 to 10240 | How big a response can be, after decompression. |
 

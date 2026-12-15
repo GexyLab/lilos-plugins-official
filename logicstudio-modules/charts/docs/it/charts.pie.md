@@ -10,12 +10,12 @@ Un cerchio diviso in fette, una per ogni parte di un totale: per vedere quanto p
 |---|---|---|---|
 | **Titolo** | testo (traducibile) | vuoto | Scritto sopra il grafico; dà anche il nome ai file PNG e CSV. |
 | **Altezza (px)** | da 20 a 2000 | 200 | L'altezza del disegno; il cerchio sta nel quadrato più grande che ci entra. |
-| **Legenda** | sì/no | sì | La legenda con il nome di ogni fetta (da due fette in su). |
+| **Legenda** | booleano | sì | La legenda con il nome di ogni fetta (da due fette in su). |
 | **Unità** | testo | vuoto | Dopo i valori nel riquadro e nel totale della ciambella. |
 | **Decimali** | da 0 a 10 | vuoto | Cifre dopo la virgola dei valori (le percentuali sulle fette sono sempre intere). |
 | **Colori** | `standard`, `blue` | `standard` | 8 colori diversi, oppure 6 toni di blu. «Altro» è sempre grigio. |
-| **Pulsanti vista tabella, PNG e CSV** | sì/no | sì | I tre pulsanti in alto a destra. |
-| **Ciambella** | sì/no | no | Un buco al centro, con il totale e la parola «totale». |
+| **Pulsanti vista tabella, PNG e CSV** | booleano | sì | I tre pulsanti in alto a destra. |
+| **Ciambella** | booleano | no | Un buco al centro, con il totale e la parola «totale». |
 
 ## Porte del suo oggetto nello schema
 
@@ -24,8 +24,8 @@ Un cerchio diviso in fette, una per ogni parte di un totale: per vedere quanto p
 | Porta | Tipo | Descrizione |
 |---|---|---|
 | **dati (nome → valore)** (`data`) | qualsiasi | Le fette. Sostituisce tutto quello che c'era. |
-| **abilitato** (`enabled`) | sì/no | `false` lo rende più chiaro e lo spegne. |
-| **visibile** (`visible`) | sì/no | `false` lo nasconde. |
+| **abilitato** (`enabled`) | booleano | `false` lo rende più chiaro e lo spegne. |
+| **visibile** (`visible`) | booleano | `false` lo nasconde. |
 
 La Torta non ha **aggiungi punto** né **pulisci**: per cambiarla manda dati nuovi; per svuotarla manda un oggetto vuoto `{}`.
 

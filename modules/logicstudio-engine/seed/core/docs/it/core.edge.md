@@ -2,13 +2,13 @@
 
 `core.edge` · Logica · [Blocchi di base](core) · versione 1
 
-Guarda un sì/no che arriva più volte e manda un impulso solo quando **cambia**: su **diventa vero** quando passa da no a sì, su **diventa falso** quando passa da sì a no.
+Guarda un booleano che arriva più volte e manda un impulso solo quando **cambia**: su **diventa vero** quando passa da no a sì, su **diventa falso** quando passa da sì a no.
 
 ## Ingressi
 
 | Porta | Tipo | Descrizione |
 |---|---|---|
-| **valore** (`value`) | sì/no | Il sì/no da sorvegliare. |
+| **valore** (`value`) | booleano | Il booleano da sorvegliare. |
 
 ## Uscite
 
@@ -20,7 +20,7 @@ Guarda un sì/no che arriva più volte e manda un impulso solo quando **cambia**
 
 ## Come funziona
 
-Il blocco ricorda l'ultimo valore ricevuto (letto come sì/no). A ogni nuovo valore:
+Il blocco ricorda l'ultimo valore ricevuto (letto come booleano). A ogni nuovo valore:
 
 - se è uguale al precedente, non manda niente;
 - se è passato da no a sì, manda un impulso su **diventa vero**;
@@ -29,7 +29,7 @@ Il blocco ricorda l'ultimo valore ricevuto (letto come sì/no). A ogni nuovo val
 Cose da sapere:
 
 - Il **primo** valore che arriva non manda niente: il blocco non sa ancora com'era prima. Se vuoi che un primo sì conti come un cambiamento, dai all'ingresso il valore iniziale `false` nelle **Proprietà**.
-- I valori vengono letti come sì/no: un testo è **no** se, tolti gli spazi e senza badare alle maiuscole, è vuoto, `0`, `false`, `no` o `off` (ogni altro testo è **sì**, anche `"falso"`); un numero è **no** se è 0; `null` è **no**; oggetti e liste sono **sì**. Quindi `true`, `1` e `"sì"` sono lo stesso valore: passare da `true` a `"sì"` non è un cambiamento.
+- I valori vengono letti come booleani: un testo è **no** se, tolti gli spazi e senza badare alle maiuscole, è vuoto, `0`, `false`, `no` o `off` (ogni altro testo è **sì**, anche `"falso"`); un numero è **no** se è 0; `null` è **no**; oggetti e liste sono **sì**. Quindi `true`, `1` e `"sì"` sono lo stesso valore: passare da `true` a `"sì"` non è un cambiamento.
 - Il ricordo dell'ultimo valore riparte da zero a ogni avvio del programma.
 
 ## Esempi
@@ -71,7 +71,7 @@ Questo blocco non ha errori suoi.
 
 ## Vedi anche
 
-- [Confronto (== ≠ < >)](core.compare) per ottenere il sì/no da sorvegliare
+- [Confronto (== ≠ < >)](core.compare) per ottenere il booleano da sorvegliare
 - [Incrementa (++)](core.increment) per contare i cambiamenti
 - [Debounce](core.debounce) per ignorare i cambiamenti troppo rapidi
 - [Come funziona un blocco](ide/blocks)

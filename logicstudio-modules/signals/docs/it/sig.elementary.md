@@ -27,7 +27,7 @@ Genera i segnali elementari della teoria dei sistemi: impulso, gradino, rampa, e
 | **Larghezza o costante di tempo τ (s)** (`width`) | più di 0 | 0,1 | La larghezza o la costante di tempo. Si vede solo con Esponenziale, Rettangolo, Sinc e Gaussiana. |
 | **Frequenza di campionamento fs (Hz)** (`fs`) | più di 0 | 1000 | Quanti campioni al secondo. |
 | **Campioni N** (`samples`) | da 1 | 1000 | Quanti campioni ha ogni finestra. |
-| **Il tempo continua (ogni finestra dopo l'ultima)** (`continue`) | sì / no | sì | Con sì, ogni finestra comincia dove è finita la precedente (`t0` cresce); con no, ogni finestra comincia a `t0 = 0`. |
+| **Il tempo continua (ogni finestra dopo l'ultima)** (`continue`) | booleano | sì | Con sì, ogni finestra comincia dove è finita la precedente (`t0` cresce); con no, ogni finestra comincia a `t0 = 0`. |
 
 ## Come funziona
 

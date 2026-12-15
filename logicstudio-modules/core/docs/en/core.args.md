@@ -27,7 +27,7 @@ To read **one** option precisely (with its short and long name, whether it wants
 | Setting | Values | Default | What it does |
 |---|---|---|---|
 | **Options without a value** (`flags`) | names separated by commas, without dashes | empty | The options that are only switches: the argument after them is **not** their value. For example `v, verbose`. |
-| **Numbers as numbers** (`numbers`) | yes/no | yes | A value that is a number (`8080`, `-3`, `2.5`, `1e3`) comes out as a number; switched off, everything stays text. It applies to the options and to the positional arguments, never to **all**. |
+| **Numbers as numbers** (`numbers`) | Boolean | yes | A value that is a number (`8080`, `-3`, `2.5`, `1e3`) comes out as a number; switched off, everything stays text. It applies to the options and to the positional arguments, never to **all**. |
 
 ## How it reads the options
 

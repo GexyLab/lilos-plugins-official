@@ -30,7 +30,7 @@ Filtra un segnale con un filtro **IIR** (a risposta infinita) classico: Butterwo
 | **Frequenza alta (Hz)** (`f2`) | maggiore di **f1** e minore di fs/2 | 200 | La frequenza **alta** della banda. Si vede solo con **passa-banda** o **elimina-banda**. |
 | **Ondulazione in banda passante (dB)** (`ripple`) | maggiore di 0 | 1 | Di quanto può ondulare il guadagno in banda passante. Si vede solo con **Chebyshev I**. |
 | **Attenuazione in banda attenuata (dB)** (`attenuation`) | maggiore di 0 | 40 | L'attenuazione minima in banda attenuata. Si vede solo con **Chebyshev II**. |
-| **Fase zero (avanti e indietro, filtfilt)** (`zeroPhase`) | sì / no | no | Filtra avanti e indietro: nessun ritardo di fase, ma niente stato tra le finestre (vedi sotto). |
+| **Fase zero (avanti e indietro, filtfilt)** (`zeroPhase`) | booleano | no | Filtra avanti e indietro: nessun ritardo di fase, ma niente stato tra le finestre (vedi sotto). |
 | **fs delle liste semplici (Hz)** (`listFs`) | numero maggiore di 0 | 1000 | La frequenza di campionamento data a una lista di numeri che arriva su **segnale**. Serve anche per i coefficienti mandati all'avvio. |
 
 ## Come funziona

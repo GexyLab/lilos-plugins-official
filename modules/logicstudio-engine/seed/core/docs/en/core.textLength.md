@@ -21,7 +21,7 @@ Counts how long a text is.
 
 At every value that arrives, the block sends the length of the text on **result**: `ciao` → 4; empty text → 0.
 
-The value that arrives is first written as text: a number with the dot (2.5 → `2.5`), yes/no as `true`/`false`, `null` as an empty text, objects and lists as JSON (the list `[1,2,3]` becomes the text `[1,2,3]`). So the number 2.5 (text `2.5`) is 3 long, and the list `[1,2,3]` (text `[1,2,3]`) is **7** long, not 3: for the number of items in a list use [Length](coll.length).
+The value that arrives is first written as text: a number with the dot (2.5 → `2.5`), Booleans as `true`/`false`, `null` as an empty text, objects and lists as JSON (the list `[1,2,3]` becomes the text `[1,2,3]`). So the number 2.5 (text `2.5`) is 3 long, and the list `[1,2,3]` (text `[1,2,3]`) is **7** long, not 3: for the number of items in a list use [Length](coll.length).
 
 - It counts the units of the text the way the computer counts them: normal letters, accented ones included, count 1, but many emoji count **2** (`😀` → 2).
 - Spaces count: to leave out the ones at the sides, first put [Trim spaces (trim)](core.trim).

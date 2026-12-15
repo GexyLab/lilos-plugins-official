@@ -19,7 +19,7 @@ Registra un video con una webcam del computer dove gira lilOS, anche con l'audio
 | **file salvato** (`saved`) | testo | Dove è stato salvato il video, per esempio `~/video-2026-11-11_14-30-05.mp4`. |
 | **dimensione (byte)** (`size`) | numero | Quanto è grande il file. |
 | **secondi** (`seconds`) | numero | Quanto è durata la registrazione. |
-| **registra** (`recording`) | sì/no | `true` quando comincia, `false` quando finisce. |
+| **registra** (`recording`) | booleano | `true` quando comincia, `false` quando finisce. |
 | **Exception** (`error`) | oggetto | La webcam non c'è, è usata, il file non si scrive, la registrazione non riesce… |
 
 ## Impostazioni

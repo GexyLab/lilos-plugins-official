@@ -10,29 +10,29 @@ Points (x, y) on a cartesian plane with the origin 0: on all four quadrants or o
 |---|---|---|---|
 | **Title** | text (translatable) | empty | Written above the chart; it also names the PNG and CSV files. |
 | **Height (px)** | 60 to 2000 | 300 | The height of the drawing. |
-| **Legend** | yes/no | yes | Shows the legend (from two streams up). A stream with a gradient has a bar with its two colours. |
-| **Table view, PNG and CSV buttons** | yes/no | yes | The three buttons at the top right. |
+| **Legend** | Boolean | yes | Shows the legend (from two streams up). A stream with a gradient has a bar with its two colours. |
+| **Table view, PNG and CSV buttons** | Boolean | yes | The three buttons at the top right. |
 | **Quadrants** | All four, I, I and II, I and IV, Automatic | All four | Which parts of the plane are shown (see below). |
-| **Locked scale** | yes/no | no | Yes: the axes go to Maximum x and Maximum y. No: they fit the points. |
+| **Locked scale** | Boolean | no | Yes: the axes go to Maximum x and Maximum y. No: they fit the points. |
 | **Maximum x** | number above 0 | 10 | The maximum of the x axis (the same both ways: from −10 to 10). Active only with the scale locked. |
 | **Maximum y** | number above 0 | 10 | The maximum of the y axis. Active only with the scale locked. |
-| **Mark the points out of the scale** | yes/no | no | With the scale locked: a small triangle on the edge, in the stream's colour, on the side where a point went out. |
-| **Same scale on both axes (1:1)** | yes/no | no | A unit is as long on x as on y: a circle stays a circle. The axis with less room gets wider. It does not apply if an axis is logarithmic. |
+| **Mark the points out of the scale** | Boolean | no | With the scale locked: a small triangle on the edge, in the stream's colour, on the side where a point went out. |
+| **Same scale on both axes (1:1)** | Boolean | no | A unit is as long on x as on y: a circle stays a circle. The axis with less room gets wider. It does not apply if an axis is logarithmic. |
 | **Scale of the x axis**, **Scale of the y axis** | Linear, Logarithmic | Linear | A logarithmic axis: equal steps are equal ratios (×10 for each decade). See "Logarithmic axes". |
 | **Minimum x (log axis)**, **Minimum y (log axis)** | number above 0 | empty | The start of a logarithmic axis with the scale locked. Active only with the scale of the axis on Logarithmic. |
 | **Labels of the log axes** | Prefixes (1k, 10k), Powers (10³) | Prefixes | How the numbers of the logarithmic axes are written. |
 | **Name of the x axis**, **Name of the y axis** | text (translatable) | `x`, `y` | Written beside the tips of the axes. |
 | **Unit of x**, **Unit of y** | text | empty | After the name of the axis, in brackets, and after the values in the box. |
 | **Decimals** | 0 to 10 | empty | Digits after the decimal point in the box and in the table. |
-| **Grid** | yes/no | yes | The light lines of the grid. |
-| **Zoom with the mouse** | yes/no | yes | Wheel, drag and double click (see below). No: the wheel scrolls the window as usual. |
+| **Grid** | Boolean | yes | The light lines of the grid. |
+| **Zoom with the mouse** | Boolean | yes | Wheel, drag and double click (see below). No: the wheel scrolls the window as usual. |
 | **Points kept per stream** | 10 to 100000 | 1000 | Beyond, the point that arrived first goes away (the administrator's limit also applies). |
 
 ### The settings of a stream (⚙ beside its port)
 
 | Setting | Values | Default | Description |
 |---|---|---|---|
-| **Points** | yes/no | yes | Draws the points. |
+| **Points** | Boolean | yes | Draws the points. |
 | **Size of the points (px)** | 1 to 12 | 3 | The radius of a point. |
 | **Line** | None, Straight, Interpolated | Straight | None: points only. Straight: segments from one point to the next. Interpolated: a smooth curve through every point (centripetal Catmull-Rom: no loops, fine for paths too). |
 | **Thickness of the line (px)** | 0.5 to 12 | 2 | |
@@ -44,7 +44,7 @@ Points (x, y) on a cartesian plane with the origin 0: on all four quadrants or o
 | **Shape** | Circle from 0, Horizontal from the axes, Vertical from the axes, Horizontal edge to edge, Vertical edge to edge | Circle | With Gradient on the position: the shape of the colour field. |
 | **Colour at 0**, **Colour at the maximum** | colour | blue, red | The two colours of the gradient. |
 | **Gradient on** | Points, Line, Both | Both | Where the gradient goes; the other part takes the uniform colour of the palette. |
-| **Show it in the background** | yes/no | no | With Gradient on the position: the field shows faintly behind the points (when several streams turn it on, the first one's counts). |
+| **Show it in the background** | Boolean | no | With Gradient on the position: the field shows faintly behind the points (when several streams turn it on, the first one's counts). |
 
 Properties shows only the settings that matter: for example **Shape** appears only with Gradient on the position, and **Maximum x** is grey when the scale is not locked.
 
@@ -56,12 +56,12 @@ Properties shows only the settings that matter: for example **Shape** appears on
 |---|---|---|
 | **data (all the streams)** (`data`) | any | Replaces all the points of all the streams (the same shapes as [Scatter](charts.scatter)). A stream named like a port takes its style. |
 | **clear** (`clear`) | pulse | Removes all the points (the streams stay, empty). |
-| **locked scale** (`locked`) | yes/no | Locks or unlocks the scale while the project runs. |
+| **locked scale** (`locked`) | Boolean | Locks or unlocks the scale while the project runs. |
 | **maximum x** (`maxX`), **maximum y** (`maxY`) | number | Changes the maximum of the axis (it must be above 0). |
 | **whole view** (`whole`) | pulse | Takes the zoom away. |
 | one port for each **stream** | any | See "What to send to a stream". |
-| **enabled** (`enabled`) | yes/no | `false` makes it lighter and turns it off. |
-| **visible** (`visible`) | yes/no | `false` hides it. |
+| **enabled** (`enabled`) | Boolean | `false` makes it lighter and turns it off. |
+| **visible** (`visible`) | Boolean | `false` hides it. |
 
 ### Outputs
 

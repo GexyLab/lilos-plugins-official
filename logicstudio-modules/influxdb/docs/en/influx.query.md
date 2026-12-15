@@ -16,9 +16,9 @@ Runs a query in **Flux** (InfluxDB 2.x and 1.8+), **InfluxQL** (1.x, 2.x, 3.x) o
 
 | Port | Type | Description |
 |---|---|---|
-| **rows** (`rows`) | list | The rows of the result, each an object `{ "column": value }`, with values in their type (numbers, texts, yes/no; times are ISO texts). |
+| **rows** (`rows`) | list | The rows of the result, each an object `{ "column": value }`, with values in their type (numbers, texts, Booleans; times are ISO texts). |
 | **count** (`count`) | number | Hidden. How many rows came out. |
-| **truncated** (`truncated`) | yes/no | Hidden. `true` if there were more rows than the maximum and the others did not come out. |
+| **truncated** (`truncated`) | Boolean | Hidden. `true` if there were more rows than the maximum and the others did not come out. |
 | **Exception** (`error`) | object | When the query fails: missing connection, error in the query, language not suited to the server, result too large, quota used up… |
 
 Hidden ports are shown with the **eye** in the **Properties**.
@@ -44,7 +44,7 @@ When a value arrives on **run**, the block sends the query to the server in the 
 ### Flux
 
 - The block sends the query to `/api/v2/query` and reads the result (annotated CSV) of **all the tables**, one after the other, into a single list of rows.
-- Values keep their type: `long` and `double` are numbers (an integer too big for a number stays text, like `+Inf`), `boolean` is yes/no, the rest is text; times are ISO texts (`2026-11-11T10:00:00Z`). An empty value is `null`.
+- Values keep their type: `long` and `double` are numbers (an integer too big for a number stays text, like `+Inf`), `boolean` is Boolean, the rest is text; times are ISO texts (`2026-11-11T10:00:00Z`). An empty value is `null`.
 - The **parameters**: in front of the query (after `import` and comments) the block puts `params = { name: value, … }`, and in the query you write `params.name`. Parameter names must be valid Flux names: letters, digits and `_`, not starting with a digit. A text is written safely, a list becomes a Flux list, an object a record.
 - If the query gives an error, the server's message arrives on **Exception** as "Errore della query Flux: …".
 - InfluxDB 3 has no Flux: it gives "InfluxDB 3 non usa Flux: scegli SQL o InfluxQL" (InfluxDB 3 does not use Flux: choose SQL or InfluxQL).

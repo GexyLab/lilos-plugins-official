@@ -8,7 +8,7 @@ Sends a value on **then** if the condition is yes, on **else** if it is no. It i
 
 | Port | Type | Description |
 |---|---|---|
-| **condition** (`condition`) | yes/no | Which path to take. |
+| **condition** (`condition`) | Boolean | Which path to take. |
 | **value** (`value`) | any | The value to send along the chosen path. Optional. |
 
 ## Outputs
@@ -31,7 +31,7 @@ What it sends:
 - the last value that arrived on **value**;
 - if nothing ever arrived on **value**, or the last value is `null`, it sends a **pulse** (that is, `true`). This way you can use the If · Else block even without a value, just to start one thing or the other.
 
-The condition is read as yes/no: a text is **no** if, once spaces are removed and ignoring case, it is empty, `0`, `false`, `no` or `off` (any other text is **yes**, even `"falso"`); a number is **no** if it is 0; `null` is **no**; objects and lists are **yes**. If the condition has not arrived yet, it is **no**.
+The condition is read as Boolean: a text is **no** if, once spaces are removed and ignoring case, it is empty, `0`, `false`, `no` or `off` (any other text is **yes**, even `"falso"`); a number is **no** if it is 0; `null` is **no**; objects and lists are **yes**. If the condition has not arrived yet, it is **no**.
 
 ### What starts the block
 

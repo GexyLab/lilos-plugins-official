@@ -37,7 +37,7 @@ Quando arriva un valore su **esegui**, il blocco manda il comando al server cos�
 
 ### Come si scrive il comando
 
-- **Una lista**: il primo elemento è il nome del comando (maiuscole o minuscole), gli altri sono gli argomenti. Numeri e sì/no diventano testo (`10` → `"10"`), `null` il testo vuoto, un oggetto o una lista (dentro la lista) il testo JSON. Fino a 10000 argomenti.
+- **Una lista**: il primo elemento è il nome del comando (maiuscole o minuscole), gli altri sono gli argomenti. Numeri e booleani diventano testo (`10` → `"10"`), `null` il testo vuoto, un oggetto o una lista (dentro la lista) il testo JSON. Fino a 10000 argomenti.
 - **Un testo**: se comincia per `[` è una lista JSON; altrimenti sono parole separate da spazi (`SADD tag a b c`). Le virgolette `"…"` (con `\` per i caratteri speciali) o `'…'` tengono insieme un argomento con spazi.
 - **Il nome** del comando: lettere, cifre e `_ . | -`, fino a 41 caratteri, e comincia con una lettera (per i sotto-comandi, per esempio `["MEMORY", "USAGE", "k"]`).
 

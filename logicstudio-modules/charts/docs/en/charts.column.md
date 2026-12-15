@@ -10,17 +10,17 @@ Vertical columns, one per category and per series: to compare quantities between
 |---|---|---|---|
 | **Title** | text (translatable) | empty | Written above the chart; it also names the PNG and CSV files. |
 | **Height (px)** | 20 to 2000 | 200 | The height of the drawing. |
-| **Legend** | yes/no | yes | Shows the legend (from two series up). |
+| **Legend** | Boolean | yes | Shows the legend (from two series up). |
 | **Unit** | text | empty | Above the axis and after every value. |
 | **Decimals** | 0 to 10 | empty | Digits after the decimal point in the box and in the table. |
 | **Minimum (empty: automatic)** | number | empty | The value at the bottom of the axis. |
 | **Maximum (empty: automatic)** | number | empty | The value at the top of the axis. |
 | **Points kept per series** | 10 to 100000 | 1000 | How many values each series keeps (the administrator's limit also applies). |
 | **Colours** | `standard`, `blue` | `standard` | 8 different colours, or 6 shades of blue. |
-| **Table view, PNG and CSV buttons** | yes/no | yes | The three buttons at the top right. |
+| **Table view, PNG and CSV buttons** | Boolean | yes | The three buttons at the top right. |
 | **Scale of the values** | Linear, Logarithmic | Linear | See "Logarithmic scale" below. |
 | **Labels of the log axes** | Prefixes (1k, 10k), Powers (10³) | Prefixes | How the numbers of the axes are written with the logarithmic scale. |
-| **Stacked** | yes/no | no | The columns of the series one on top of the other instead of side by side. |
+| **Stacked** | Boolean | no | The columns of the series one on top of the other instead of side by side. |
 
 ## Ports of its object in the schema
 
@@ -31,8 +31,8 @@ Vertical columns, one per category and per series: to compare quantities between
 | **data (list or object)** (`data`) | any | Replaces all the data. |
 | **add point** (`add`) | any | Adds (or changes) the value of a category. |
 | **clear** (`clear`) | pulse | Removes all the values and all the categories. |
-| **enabled** (`enabled`) | yes/no | `false` makes it lighter and turns it off. |
-| **visible** (`visible`) | yes/no | `false` hides it. |
+| **enabled** (`enabled`) | Boolean | `false` makes it lighter and turns it off. |
+| **visible** (`visible`) | Boolean | `false` hides it. |
 
 ### Outputs
 

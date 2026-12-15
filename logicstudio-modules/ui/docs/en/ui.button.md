@@ -20,8 +20,8 @@ A button: when the user presses it, it sends a pulse to the schema. By itself it
 | Port | Type | Description |
 |---|---|---|
 | **text** (`text`) | text | Changes the text on the button. |
-| **enabled** (`enabled`) | yes/no | `false` makes it lighter and it can no longer be pressed. See [Standard UI components](ui). |
-| **visible** (`visible`) | yes/no | `false` hides it. |
+| **enabled** (`enabled`) | Boolean | `false` makes it lighter and it can no longer be pressed. See [Standard UI components](ui). |
+| **visible** (`visible`) | Boolean | `false` hides it. |
 
 ### Outputs
 
@@ -34,7 +34,7 @@ A button: when the user presses it, it sends a pulse to the schema. By itself it
 
 **pressed.** At every click (or **Enter** / **Space** with the button in the foreground) the button sends `true` on **pressed**. Two quick clicks are two pulses. When the window opens, the button sends nothing.
 
-**text.** A value on **text** replaces the text: a number or a yes/no is shown as text (`3`, `true`), an object as JSON, `null` leaves the button without text. The icon stays. The text that arrives from the schema is not translated.
+**text.** A value on **text** replaces the text: a number or a Boolean is shown as text (`3`, `true`), an object as JSON, `null` leaves the button without text. The icon stays. The text that arrives from the schema is not translated.
 
 **Action on click.** The window performs the action, even if the button has no object in any schema:
 
@@ -65,7 +65,7 @@ Window «Pump»
 [Button: Stop]  pressed ──▶ send [Constant · Variable: no]   value ──▶ on [Lamp: Running]
 ```
 
-The two [Constant · Variable (yes/no)](core.valueBool) blocks have the **send** input linked (show it with the eye next to the port, in the Properties): they send the value only when you press, not at the start. **Start** turns the lamp on, **Stop** turns it off.
+The two [Constant · Variable (Boolean)](core.valueBool) blocks have the **send** input linked (show it with the eye next to the port, in the Properties): they send the value only when you press, not at the start. **Start** turns the lamp on, **Stop** turns it off.
 
 To avoid pressing **Start** twice, link the state to the buttons too:
 
@@ -109,6 +109,6 @@ In the [Template string](core.format) add the input **n**. At every click the bu
 ## See also
 
 - [Switch](ui.toggle), for an on/off state
-- [Increment (++)](core.increment), [Constant · Variable (yes/no)](core.valueBool)
+- [Increment (++)](core.increment), [Constant · Variable (Boolean)](core.valueBool)
 - [Windows](ide/windows)
 - [Standard UI components](ui)

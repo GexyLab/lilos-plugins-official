@@ -16,9 +16,9 @@ Dice se un **punto** è dentro una figura, sul suo bordo o fuori: poligono, cerc
 | Porta | Tipo | Descrizione |
 |---|---|---|
 | **posizione** (`where`) | testo | Il testo `inside` (dentro), `edge` (sul bordo) o `outside` (fuori). |
-| **dentro** (`inside`) | sì/no | **sì** se il punto è dentro, bordo escluso. |
-| **sul bordo** (`edge`) | sì/no | **sì** se il punto è sul bordo. |
-| **fuori** (`outside`) | sì/no | **sì** se il punto è fuori. |
+| **dentro** (`inside`) | booleano | **sì** se il punto è dentro, bordo escluso. |
+| **sul bordo** (`edge`) | booleano | **sì** se il punto è sul bordo. |
+| **fuori** (`outside`) | booleano | **sì** se il punto è fuori. |
 | **Exception** (`error`) | oggetto | Un valore non è un punto o una figura, o la figura non è tra quelle supportate. |
 
 ## Impostazioni

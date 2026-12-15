@@ -32,8 +32,8 @@ Se una finestra usa una componente di un modulo che non c'è, al suo posto vedi 
 | Componente | Tipo | A cosa serve |
 |---|---|---|
 | [Pulsante](ui.button) | `ui.button` | Manda un impulso quando lo premi; può anche aprire o chiudere una finestra. |
-| [Interruttore](ui.toggle) | `ui.toggle` | Acceso o spento: manda sì/no. |
-| [Casella di spunta](ui.checkbox) | `ui.checkbox` | Spuntata o no: manda sì/no. |
+| [Interruttore](ui.toggle) | `ui.toggle` | Acceso o spento: manda booleano. |
+| [Casella di spunta](ui.checkbox) | `ui.checkbox` | Spuntata o no: manda booleano. |
 | [Pulsanti di opzione](ui.radios) | `ui.radios` | Una scelta tra poche opzioni, tutte visibili. |
 | [Selezione](ui.select) | `ui.select` | Una scelta da un menu a tendina. |
 | [Cursore](ui.slider) | `ui.slider` | Un numero scelto trascinando, tra un minimo e un massimo. |
@@ -80,7 +80,7 @@ Senza niente di selezionato, la barra **Proprietà** mostra la finestra:
 | **Titolo** | testo, fino a 120 caratteri | «Finestra» |
 | **Larghezza (px)** | da 160 a 4000 | 480 |
 | **Altezza (px)** | da 120 a 4000 | 360 |
-| **L'utente può ridimensionarla** | sì/no | sì |
+| **L'utente può ridimensionarla** | booleano | sì |
 
 Sotto, **Si apre da** dice da dove si apre questa finestra (la finestra main si apre dal menu delle applicazioni; le altre da un pulsante con **Apri una finestra**, o dal punto d'ingresso scelto nelle Opzioni del progetto).
 
@@ -154,10 +154,10 @@ Tutte le componenti hanno questi due ingressi, oltre ai loro:
 
 | Porta | Tipo | Cosa fa |
 |---|---|---|
-| **abilitato** (`enabled`) | sì/no | `false`: la componente diventa più chiara e non risponde più né al mouse né alla tastiera (il Tab la salta). Qualsiasi altro valore la riabilita. |
-| **visibile** (`visible`) | sì/no | `false`: la componente sparisce e non occupa più spazio. Qualsiasi altro valore la fa ricomparire. |
+| **abilitato** (`enabled`) | booleano | `false`: la componente diventa più chiara e non risponde più né al mouse né alla tastiera (il Tab la salta). Qualsiasi altro valore la riabilita. |
+| **visibile** (`visible`) | booleano | `false`: la componente sparisce e non occupa più spazio. Qualsiasi altro valore la fa ricomparire. |
 
-- Conta **solo il valore `false`** (sì/no falso). Il testo `"false"`, il numero 0 o un testo vuoto **non** disabilitano e **non** nascondono niente. Se il valore viene da un calcolo, passalo prima da un blocco [Cast in sì/no (Boolean())](core.toBool).
+- Conta **solo il valore `false`** (booleano falso). Il testo `"false"`, il numero 0 o un testo vuoto **non** disabilitano e **non** nascondono niente. Se il valore viene da un calcolo, passalo prima da un blocco [Cast in booleano (Boolean())](core.toBool).
 - Una componente disabilitata o nascosta continua a ricevere i valori dagli schemi: quando torna, mostra l'ultimo.
 - All'inizio ogni componente è abilitata e visibile. Per partire con una componente nascosta, dai all'ingresso **visibile** del suo oggetto il **valore iniziale** `false`.
 
@@ -177,7 +177,7 @@ Il programma gira anche quando nessuna finestra è aperta: gli schemi continuano
 Cose da sapere:
 
 - Quando una finestra si apre, **nessuna componente manda niente** al programma: un pulsante non viene «ripremuto», un interruttore non rimanda il suo stato. Le uscite mandano solo quando l'utente agisce.
-- Allo stesso modo, il valore «all'inizio» di una componente (per esempio **Acceso all'inizio** di un Interruttore) è solo quello che si vede: il programma non lo riceve. Se uno schema deve conoscerlo, dagli lo stesso valore con un blocco [Costante · Variabile (sì/no)](core.valueBool).
+- Allo stesso modo, il valore «all'inizio» di una componente (per esempio **Acceso all'inizio** di un Interruttore) è solo quello che si vede: il programma non lo riceve. Se uno schema deve conoscerlo, dagli lo stesso valore con un blocco [Costante · Variabile (booleano)](core.valueBool).
 - Il motore ricorda i valori **per porta**: se a un Valore arrivano 10 numeri mentre la finestra è chiusa, riaprendola vedi solo l'ultimo.
 - In lilOS una finestra di un programma si apre **una volta sola**: aprirla di nuovo la porta davanti. Due copie della stessa finestra esistono solo su due dispositivi o due browser.
 - Se il programma si ferma, le sue finestre si chiudono. Se chiudi l'ultima finestra di un'app fatta con **Crea app**, il suo programma si ferma.

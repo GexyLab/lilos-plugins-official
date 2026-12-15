@@ -35,7 +35,7 @@ The added inputs **only keep their value**: a value arriving there does not star
 | **Collection** (`collection`) | text | empty | The name of the collection, when the **collection** input has no value. At most 200 characters, without `$` and without null characters. |
 | **Filter (JSON, empty = every document)** (`filter`) | JSON | empty | The filter, when the **filter** input has no value. Empty: every document. It can also be written as in the MongoDB shell (see below). |
 | **Documents** (`many`) | The first one that matches (…One), All those that match (…Many) | The first one that matches | Whether the block acts on the first document that matches or on all of them. |
-| **Every document (even with an empty filter)** (`all`) | yes / no | no | The permission to delete with an empty filter: without it, an empty filter is an error. |
+| **Every document (even with an empty filter)** (`all`) | Boolean | no | The permission to delete with an empty filter: without it, an empty filter is an error. |
 
 ## How it works
 

@@ -34,7 +34,7 @@ Come tutti i blocchi del modulo è **solo per i test**: va solo nella versione d
 | **Tempo acceso (%)** (`duty`) | da 0 a 100 | 50 | Per gli **Impulsi**: la parte del periodo in cui il segnale è alto. Si vede solo con la forma Impulsi. |
 | **Un valore ogni (secondi)** (`every`) | da 0,01 a 3600 | 0,5 | Ogni quanto manda un valore. |
 | **Per (secondi, 0: sempre)** (`duration`) | 0 o più | 0 | Dopo quanto tempo il segnale si ferma. |
-| **Parte da solo** (`atStart`) | sì / no | sì | Parte appena parte il test, senza aspettare **acceso**. |
+| **Parte da solo** (`atStart`) | booleano | sì | Parte appena parte il test, senza aspettare **acceso**. |
 | **Uscita del blocco reale** (`port`) | testo | vuoto (la prima) | Su quale uscita del blocco reale va il valore. |
 
 ## Come funziona

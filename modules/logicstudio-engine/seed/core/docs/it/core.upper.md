@@ -21,7 +21,7 @@ Mette un testo tutto in maiuscolo.
 
 A ogni valore che arriva, il blocco lo manda su **risultato** in maiuscolo.
 
-Il valore che arriva viene prima scritto come testo: un numero con il punto (2,5 → `2.5`), sì/no come `true`/`false`, `null` come testo vuoto, oggetti e liste come JSON (la lista `[1,2,3]` diventa il testo `[1,2,3]`).
+Il valore che arriva viene prima scritto come testo: un numero con il punto (2,5 → `2.5`), i booleani come `true`/`false`, `null` come testo vuoto, oggetti e liste come JSON (la lista `[1,2,3]` diventa il testo `[1,2,3]`).
 
 - Vale anche per le lettere accentate e di altri alfabeti: `Ciao è` → `CIAO È`.
 - Alcune lettere cambiano lunghezza: `straße` → `STRASSE`.

@@ -18,12 +18,12 @@ Gli altri blocchi arrivano con altri moduli: [Liste e matrici](collections), le 
 |---|---|
 | [Costante · Variabile (numero)](core.valueNumber) | Manda un numero fisso: una volta all'avvio dello schema, oppure a ogni impulso se colleghi **invia**. Se colleghi **imposta**, il valore può cambiare e diventa una variabile. |
 | [Costante · Variabile (testo)](core.valueText) | Lo stesso, con un testo. |
-| [Costante · Variabile (sì/no)](core.valueBool) | Lo stesso, con un sì/no. |
+| [Costante · Variabile (booleano)](core.valueBool) | Lo stesso, con un booleano. |
 | [Costante · Variabile (JSON)](core.valueJson) | Lo stesso, con un valore JSON (oggetto, lista…). |
 | [Memoria (set · get)](core.store) | Tiene da parte un valore: lo scrivi con **imposta**, lo leggi con **leggi**, lo svuoti con **svuota**. |
 | [Cast in numero (Number())](core.toNumber) | Trasforma un valore in numero. |
 | [Cast in testo (String())](core.toText) | Trasforma un valore in testo. |
-| [Cast in sì/no (Boolean())](core.toBool) | Trasforma un valore in sì/no. |
+| [Cast in booleano (Boolean())](core.toBool) | Trasforma un valore in booleano. |
 | [Cast in testo JSON (JSON.stringify)](core.toJson) | Scrive un valore come testo JSON. |
 | [Cast da testo JSON (JSON.parse)](core.parseJson) | Legge un testo JSON e manda l'oggetto, la lista o il valore che descrive. |
 
@@ -38,8 +38,8 @@ I vecchi blocchi unici [Contatore (++ −−)](core.counter), [Funzioni stringa]
 | [AND](core.and) | Sì solo se tutti gli ingressi che hanno un valore sono sì. |
 | [OR](core.or) | Sì se almeno un ingresso è sì. |
 | [XOR](core.xor) | Sì se gli ingressi che valgono sì sono in numero dispari. |
-| [NOT](core.not) | Rovescia un sì/no. |
-| [Confronto (== ≠ < >)](core.compare) | Confronta due valori (=, ≠, >, ≥, <, ≤): manda un sì/no e un impulso su **se vero** o **se falso**. |
+| [NOT](core.not) | Rovescia un booleano. |
+| [Confronto (== ≠ < >)](core.compare) | Confronta due valori (=, ≠, >, ≥, <, ≤): manda un booleano e un impulso su **se vero** o **se falso**. |
 | [If · Else](core.if) | Manda un valore su **allora** o su **altrimenti**, secondo una condizione. |
 | [Switch · Case](core.switch) | Manda un impulso sull'uscita del caso uguale al valore, o su **altrimenti**. |
 | [Scegli per indice (MUX)](core.select) | Fa passare uno solo dei suoi ingressi, quello indicato da **quale**. |
@@ -47,7 +47,7 @@ I vecchi blocchi unici [Contatore (++ −−)](core.counter), [Funzioni stringa]
 | [Merge (unisci flussi)](core.merge) | Riunisce più ingressi in un'uscita: ogni valore che arriva passa. |
 | [Attendi tutti (join)](core.join) | Un impulso su **pronto** quando è arrivato qualcosa su tutti gli ingressi aggiunti. |
 | [Sequenza (then)](core.sequence) | A ogni impulso su **avvia**, un impulso su ogni uscita, dall'alto in basso. |
-| [Al cambio (fronte ↑↓)](core.edge) | Un impulso quando un sì/no cambia: **diventa vero** o **diventa falso**. |
+| [Al cambio (fronte ↑↓)](core.edge) | Un impulso quando un booleano cambia: **diventa vero** o **diventa falso**. |
 
 ### Matematica
 
@@ -110,7 +110,7 @@ I vecchi blocchi unici [Contatore (++ −−)](core.counter), [Funzioni stringa]
 | Blocco | Cosa fa |
 |---|---|
 | [Print (console.log)](core.consoleWrite) | Scrive una riga in una console, con un livello (normale, informazione, avviso, errore); può pulirla. |
-| [Input (readline)](core.consoleRead) | Fa una domanda e manda la risposta come testo, numero, sì/no o un tasto. |
+| [Input (readline)](core.consoleRead) | Fa una domanda e manda la risposta come testo, numero, booleano o un tasto. |
 
 ### Eccezioni
 
@@ -141,7 +141,7 @@ Gli argomenti con cui è partito il programma (`lilos logic run FILE ARGOMENTI�
 | Blocco | Cosa fa |
 |---|---|
 | [Argomenti (argv)](core.args) | Tutti gli argomenti, le opzioni con `-` e `--` lette in un oggetto, i posizionali. |
-| [Opzione (-x · --nome)](core.option) | Una sola opzione, con il suo nome corto e lungo: interruttore, con un valore o ripetibile; numero, testo o sì/no; obbligatoria o con un valore di serie. |
+| [Opzione (-x · --nome)](core.option) | Una sola opzione, con il suo nome corto e lungo: interruttore, con un valore o ripetibile; numero, testo o booleano; obbligatoria o con un valore di serie. |
 | [Exit (chiudi il programma · return)](core.exit) | Chiude tutto il programma con un valore: con `lilos logic run`, un intero da 0 a 255 è il codice di uscita. |
 
 ### Disegno
@@ -175,8 +175,8 @@ Molti blocchi convertono quello che ricevono. Le regole sono le stesse in tutto 
 | Serve | Come viene letto |
 |---|---|
 | **un numero** | Un numero resta com'è; sì vale 1 e no 0. Un testo viene letto dopo aver cambiato la **prima** virgola in punto: `"2,5"` → 2,5, `" 42 "` → 42, `"1e3"` → 1000, `""` → 0. `"1.234,5"` e `"ciao"` non sono numeri. Un valore che manca vale 0. |
-| **un sì/no** | Un testo è **no** se, tolti gli spazi e senza badare alle maiuscole, è vuoto, `0`, `false`, `no` o `off`; ogni altro testo è **sì** (anche `falso`). Gli altri valori: 0, `null` e un valore che manca sono no; ogni oggetto e ogni lista, anche vuoti, sono sì. |
-| **un testo** | Un testo resta com'è; un numero o un sì/no diventa il suo testo (`21.5`, `true`); `null` diventa un testo vuoto; un oggetto o una lista diventano JSON su una riga (`{"a":1}`). |
+| **un booleano** | Un testo è **no** se, tolti gli spazi e senza badare alle maiuscole, è vuoto, `0`, `false`, `no` o `off`; ogni altro testo è **sì** (anche `falso`). Gli altri valori: 0, `null` e un valore che manca sono no; ogni oggetto e ogni lista, anche vuoti, sono sì. |
+| **un testo** | Un testo resta com'è; un numero o un booleano diventa il suo testo (`21.5`, `true`); `null` diventa un testo vuoto; un oggetto o una lista diventano JSON su una riga (`{"a":1}`). |
 
 ### L'Exception
 

@@ -31,7 +31,7 @@ Hidden ports are shown with the **eye** in the **Properties**.
 | **Start (ISO date; empty: 1970)** (`start`) | text | empty | From when to delete. Empty: from 1970, that is from the beginning. |
 | **Stop (ISO date; empty: now)** (`stop`) | text | empty | Until when to delete. Empty: until now. |
 | **Bucket (empty: the connection's)** (`bucket`) | text | empty | The bucket to delete from. Empty: the connection's. |
-| **All the data of the range (without a filter)** (`all`) | yes / no | no | Without a filter the block refuses to delete, unless this box is ticked: then it deletes **all** the data of the range. |
+| **All the data of the range (without a filter)** (`all`) | Boolean | no | Without a filter the block refuses to delete, unless this box is ticked: then it deletes **all** the data of the range. |
 
 ## Added ports
 

@@ -23,7 +23,7 @@ Converte una massa (quello che di solito si chiama «peso»): tonnellate, chilog
 |---|---|---|---|
 | **Da** (`from`) | le unità della tabella sotto | kg | L'unità in cui arriva il valore. |
 | **A** (`to`) | le unità della tabella sotto | lb | L'unità in cui va convertito. |
-| **Arrotonda** (`round`) | sì / no | no | Arrotonda il risultato. |
+| **Arrotonda** (`round`) | booleano | no | Arrotonda il risultato. |
 | **Decimali** (`decimals`) | da 0 a 10 | 2 | Quanti decimali tenere. Si vede solo con **Arrotonda**. |
 
 ## Come funziona

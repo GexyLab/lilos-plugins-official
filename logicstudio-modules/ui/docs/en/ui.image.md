@@ -19,8 +19,8 @@ Shows an image taken from the project folder (a logo, the diagram of a plant, a 
 | Port | Type | Description |
 |---|---|---|
 | **source** (`source`) | text | The path of another image of the project, for example `risorse/rosso.png`, or an image as a data URL (`data:image/jpeg;base64,…`, see below). An empty text removes the image. |
-| **enabled** (`enabled`) | yes/no | `false` makes it lighter. See [Standard UI components](ui). |
-| **visible** (`visible`) | yes/no | `false` hides it. |
+| **enabled** (`enabled`) | Boolean | `false` makes it lighter. See [Standard UI components](ui). |
+| **visible** (`visible`) | Boolean | `false` hides it. |
 
 ### Outputs
 

@@ -42,6 +42,6 @@ The text `ciao` becomes `"ciao"` (with the quotes): it is the JSON form of a tex
 - [Template string](core.format) to build texts
 - [Cast to number (Number())](core.toNumber)
 - [Cast to text (String())](core.toText)
-- [Cast to yes/no (Boolean())](core.toBool)
+- [Cast to Boolean (Boolean())](core.toBool)
 - [Cast from JSON text (JSON.parse)](core.parseJson)
 - [How a block works](ide/blocks)

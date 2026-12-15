@@ -2,7 +2,7 @@
 
 `core.parseJson` · Valori · [Blocchi di base](core) · versione 1
 
-Legge un testo JSON e manda il valore che descrive (oggetto, lista, numero, testo o sì/no).
+Legge un testo JSON e manda il valore che descrive (oggetto, lista, numero, testo o booleano).
 
 ## Ingressi
 
@@ -23,7 +23,7 @@ A ogni valore che arriva, il blocco lo converte e manda il risultato su **risult
 
 Legge un testo JSON e manda il valore che descrive: `'{"x":[1,2]}'` → l'oggetto con la lista; `'[1,2,3]'` → la lista; `'42'` → il numero 42; `'true'` → sì.
 
-- Se arriva un numero o un sì/no, viene prima scritto come testo: 5 → 5.
+- Se arriva un numero o un booleano, viene prima scritto come testo: 5 → 5.
 - Se arriva un oggetto o una lista, il risultato è una copia uguale.
 - Un testo vuoto o `null` danno errore (`Unexpected end of JSON input`).
 - Un testo che non è JSON (`abc`, `{a:1}`, `{'a':1}`) dà errore, con il messaggio del lettore JSON in inglese.
@@ -62,6 +62,6 @@ Se l'utente scrive `{"a":1}` esce l'oggetto; se scrive `{a:1}` non esce niente s
 - [Scomponi](core.decompose)
 - [Cast in numero (Number())](core.toNumber)
 - [Cast in testo (String())](core.toText)
-- [Cast in sì/no (Boolean())](core.toBool)
+- [Cast in booleano (Boolean())](core.toBool)
 - [Cast in testo JSON (JSON.stringify)](core.toJson)
 - [Come funziona un blocco](ide/blocks)

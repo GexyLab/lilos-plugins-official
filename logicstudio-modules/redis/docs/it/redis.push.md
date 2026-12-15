@@ -32,8 +32,8 @@ Questo blocco non ha porte aggiuntive.
 |---|---|---|---|
 | **Chiave** (`key`) | testo | vuoto | La chiave, quando l'ingresso **chiave** non ha un valore. Al massimo 10000 caratteri. |
 | **Lato** (`side`) | Inizio (sinistra: L…), Fine (destra: R…) | Fine (destra: R…) | Dove aggiungere: `LPUSH` all'inizio, `RPUSH` alla fine. |
-| **Una lista aggiunge ognuno dei suoi elementi** (`each`) | sì / no | no | Se è spuntato e **valore** è una lista, ogni elemento diventa un elemento della lista Redis. Se no, la lista è un solo elemento (scritto come testo JSON). |
-| **JSON (scrivi con JSON.stringify, leggi con JSON.parse)** (`json`) | sì / no | no | Vedi «I valori» sotto e nella pagina [Blocchi Redis](redis). |
+| **Una lista aggiunge ognuno dei suoi elementi** (`each`) | booleano | no | Se è spuntato e **valore** è una lista, ogni elemento diventa un elemento della lista Redis. Se no, la lista è un solo elemento (scritto come testo JSON). |
+| **JSON (scrivi con JSON.stringify, leggi con JSON.parse)** (`json`) | booleano | no | Vedi «I valori» sotto e nella pagina [Blocchi Redis](redis). |
 
 ## Come funziona
 
@@ -42,7 +42,7 @@ Quando arriva un valore su **esegui**, il blocco aggiunge con `RPUSH chiave valo
 - **Coda**: aggiungi alla **fine** (destra) e togli dall'**inizio** (sinistra) con [Redis · Lista: togli (LPOP · RPOP · BLPOP)](redis.pop): il primo che arriva è il primo che esce. Aggiungi all'**inizio** e togli dall'inizio per avere una **pila** (l'ultimo che arriva esce per primo).
 - Con **Una lista aggiunge ognuno dei suoi elementi** puoi aggiungere più valori in una volta (al massimo 10000); con `LPUSH` gli elementi finiscono nella lista in ordine inverso, come in Redis.
 - Una lista vuota con quell'opzione dà un errore.
-- **I valori che scrivi**: senza l'opzione **JSON** un testo resta un testo, numeri e sì/no diventano testo (`5`, `true`), `null` il testo vuoto, un oggetto o una lista sono scritti come testo JSON. Con **JSON** spuntato, qualsiasi valore (anche un testo) è scritto con `JSON.stringify`.
+- **I valori che scrivi**: senza l'opzione **JSON** un testo resta un testo, numeri e booleani diventano testo (`5`, `true`), `null` il testo vuoto, un oggetto o una lista sono scritti come testo JSON. Con **JSON** spuntato, qualsiasi valore (anche un testo) è scritto con `JSON.stringify`.
 
 ## Esempi
 

@@ -17,7 +17,7 @@ Opens a connection to an **Oracle Database** server (12c or later) and sends the
 | Port | Type | Description |
 |---|---|---|
 | **connection** (`connection`) | object | The reference to the open connection. It only works for this program. |
-| **connected** (`connected`) | yes/no | `true` when the connection is open, `false` when it is closed with **close**. |
+| **connected** (`connected`) | Boolean | `true` when the connection is open, `false` when it is closed with **close**. |
 | **server** (`info`) | object | Hidden. What the server is: `{ "kind": "oracle", "label": "Oracle", "name": "ora.esempio.it:1521", "server": "Oracle Database 23ai …" }`. |
 | **Exception** (`error`) | object | When the connection fails: no such server, wrong password, unknown service, address not allowed, time out... |
 
@@ -38,7 +38,7 @@ This block has no added ports.
 | **Password** (`password`) | password field | empty | The user's password. What you type is not shown and is sealed by the engine. |
 | **Encrypted connection (TLS)** (`tls`) | No (not encrypted), Encrypted (certificate not checked), Encrypted and checked | No (not encrypted) | Whether and how to encrypt the connection (Oracle calls it *tcps*: the encrypted port is usually 2484). |
 | **Connections in the pool** (`poolSize`) | 1 to 10 | 4 | How many connections to the server the block keeps open at most (a transaction takes one). |
-| **Connect at start** (`atStart`) | yes / no | yes | If ticked, the block connects as soon as the program starts. If not, only with **connect**. |
+| **Connect at start** (`atStart`) | Boolean | yes | If ticked, the block connects as soon as the program starts. If not, only with **connect**. |
 
 ## How it works
 
@@ -55,7 +55,7 @@ This block has no added ports.
 - **Column names in upper case**: Oracle writes names typed without quotes in upper case, so the columns of a query come out as `ID`, `NOME`, `TOTALE`. To read them with [Get property](core.get) use the upper-case name. The blocks without SQL ([SQL · Read table (SELECT)](db.select), [SQL · Insert (INSERT)](db.insert)...) do it by themselves: an all-lower-case name (`clienti`, `nome`) is made upper case; a name with capitals stays as it is.
 - **Parameters**: `:name` becomes `:1`, `:2`... (by position); a name used twice counts as two parameters with the same value.
 - **No final semicolon**: Oracle does not accept it at the end of a statement; one statement per query.
-- **Values**: `NUMBER` comes out as a number when it is exact, as text otherwise; `CLOB` as text; `BLOB` and `RAW` as `{ "$bytes": "base64" }`; `DATE` and `TIMESTAMP` as ISO text. Yes/no become 1 and 0 (the `BOOLEAN` type only exists from Oracle 23ai); objects and lists become JSON text.
+- **Values**: `NUMBER` comes out as a number when it is exact, as text otherwise; `CLOB` as text; `BLOB` and `RAW` as `{ "$bytes": "base64" }`; `DATE` and `TIMESTAMP` as ISO text. Booleans become 1 and 0 (the `BOOLEAN` type only exists from Oracle 23ai); objects and lists become JSON text.
 - **Writing**: each row is an `INSERT` statement of its own (Oracle has no multi-row insert in one) and there is no `RETURNING`: **last id** stays empty. Outside a transaction each statement is committed at once (*autocommit*).
 - **Read table**: uses `OFFSET … ROWS FETCH NEXT … ROWS ONLY`.
 - **Tables**: [SQL · Tables and columns (schema)](db.tables) lists the tables and views of the user you connected with.

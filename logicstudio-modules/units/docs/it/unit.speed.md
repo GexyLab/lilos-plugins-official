@@ -23,7 +23,7 @@ Converte una velocità: metri al secondo, chilometri orari, miglia orarie, nodi,
 |---|---|---|---|
 | **Da** (`from`) | le unità della tabella sotto | km/h | L'unità in cui arriva il valore. |
 | **A** (`to`) | le unità della tabella sotto | m/s | L'unità in cui va convertito. |
-| **Arrotonda** (`round`) | sì / no | no | Arrotonda il risultato. |
+| **Arrotonda** (`round`) | booleano | no | Arrotonda il risultato. |
 | **Decimali** (`decimals`) | da 0 a 10 | 2 | Quanti decimali tenere. Si vede solo con **Arrotonda**. |
 
 ## Come funziona

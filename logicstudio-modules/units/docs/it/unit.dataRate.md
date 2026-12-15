@@ -23,7 +23,7 @@ Converte una velocità di trasmissione dei dati: bit al secondo e multipli, byte
 |---|---|---|---|
 | **Da** (`from`) | le unità della tabella sotto | Mbit/s | L'unità in cui arriva il valore. |
 | **A** (`to`) | le unità della tabella sotto | MB/s | L'unità in cui va convertito. |
-| **Arrotonda** (`round`) | sì / no | no | Arrotonda il risultato. |
+| **Arrotonda** (`round`) | booleano | no | Arrotonda il risultato. |
 | **Decimali** (`decimals`) | da 0 a 10 | 2 | Quanti decimali tenere. Si vede solo con **Arrotonda**. |
 
 ## Come funziona

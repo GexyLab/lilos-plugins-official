@@ -15,7 +15,7 @@ Writes a function in a simpler way: it adds equal terms (`2x + 3x` becomes `5x`)
 | Port | Type | Description |
 |---|---|---|
 | **f (simplified)** (`f`) | text | The function written in a simple way, as text, ready for the other blocks. |
-| **changed** (`changed`) | yes/no | `true` if the text is different from the starting one (written in the orderly form), `false` if there was nothing to simplify. |
+| **changed** (`changed`) | Boolean | `true` if the text is different from the starting one (written in the orderly form), `false` if there was nothing to simplify. |
 | **Exception** (`error`) | object | The error of the block, with one of the messages of the **Errors** section. Hidden by default: show it with the eye in Properties. |
 
 ## Settings

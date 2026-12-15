@@ -14,7 +14,7 @@ Controlla se un testo contiene una parola o una frase: manda sì o no.
 
 | Porta | Tipo | Descrizione |
 |---|---|---|
-| **risultato** (`result`) | sì/no | Sì se il testo contiene **Cerca**, no altrimenti. |
+| **risultato** (`result`) | booleano | Sì se il testo contiene **Cerca**, no altrimenti. |
 | **Exception** (`error`) | oggetto | In pratica questo blocco non manda mai niente qui. |
 
 ## Impostazioni
@@ -25,9 +25,9 @@ Controlla se un testo contiene una parola o una frase: manda sì o no.
 
 ## Come funziona
 
-A ogni valore che arriva, il blocco controlla se contiene **Cerca** e manda il sì/no su **risultato**.
+A ogni valore che arriva, il blocco controlla se contiene **Cerca** e manda il booleano su **risultato**.
 
-Il valore che arriva viene prima scritto come testo: un numero con il punto (2,5 → `2.5`), sì/no come `true`/`false`, `null` come testo vuoto, oggetti e liste come JSON (la lista `[1,2,3]` diventa il testo `[1,2,3]`).
+Il valore che arriva viene prima scritto come testo: un numero con il punto (2,5 → `2.5`), i booleani come `true`/`false`, `null` come testo vuoto, oggetti e liste come JSON (la lista `[1,2,3]` diventa il testo `[1,2,3]`).
 
 - Cerca **esattamente** il testo di **Cerca**: le maiuscole contano (`Mondo` non trova `mondo`). Per non badarci, metti prima [Minuscolo (toLowerCase)](core.lower) e scrivi **Cerca** in minuscolo.
 - Con **Cerca** vuoto il risultato è sempre **sì**.
