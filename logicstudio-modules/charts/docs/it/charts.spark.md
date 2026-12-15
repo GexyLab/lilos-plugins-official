@@ -8,6 +8,7 @@ Una **linea piccola**, senza assi né griglia, con accanto l'**ultimo valore** s
 
 | Proprietà | Valori | Predefinito | Descrizione |
 |---|---|---|---|
+| **Configurazione automatica** | Spenta, All'avvio, Continua | Spenta | Il grafico legge i dati che arrivano e sceglie da solo minimo, massimo e decimali: nelle Proprietà queste impostazioni diventano grigie con il valore scelto. Da Grafici 2.2.0 (lilOS 1.72.0); vedi «Configurazione automatica» in [Grafici](charts). |
 | **Titolo** | testo (traducibile) | vuoto | Scritto **prima** della linea, come un'etichetta. |
 | **Unità** | testo | vuoto | Dopo il valore scritto, per esempio «21,4 °C». |
 | **Decimali** | da 0 a 10 | vuoto | Le cifre dopo la virgola del valore scritto. Vuoto: fino a 2, quante servono. |
@@ -35,6 +36,7 @@ La Mini linea non ha legenda, strumenti (tabella, PNG, CSV) né il limite di pun
 | Porta | Tipo | Descrizione |
 |---|---|---|
 | **Exception** (`error`) | oggetto | Come ogni blocco; oggi non ci passa niente. |
+| **configurazione automatica {min, max, window, period…}** (`config`) | oggetto | Con la configurazione automatica accesa, le scelte ogni volta che cambiano: `{mode, min, max, decimals, yScale, axes, window, maxPoints, bins…, period, rate}` (`period` in secondi e `rate` in punti al secondo per Tempo reale). Nascosta nel blocco finché non è collegata. |
 
 La Mini linea non ha **punto scelto**: un clic non manda niente.
 

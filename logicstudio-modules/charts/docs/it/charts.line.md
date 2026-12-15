@@ -8,6 +8,7 @@ Una o più serie di valori, ognuna disegnata come una linea che unisce i suoi pu
 
 | Proprietà | Valori | Predefinito | Descrizione |
 |---|---|---|---|
+| **Configurazione automatica** | Spenta, All'avvio, Continua | Spenta | Il grafico legge i dati che arrivano e sceglie da solo minimo, massimo, decimali, scala dell'asse x, scala dei valori e assi dei valori (e i loro minimi, massimi, scale e decimali): nelle Proprietà queste impostazioni diventano grigie con il valore scelto. Da Grafici 2.2.0 (lilOS 1.72.0); vedi «Configurazione automatica» in [Grafici](charts). |
 | **Titolo** | testo (traducibile) | vuoto | Scritto sopra il grafico; dà anche il nome ai file PNG e CSV. |
 | **Altezza (px)** | da 20 a 2000 | 200 | L'altezza del disegno, in pixel. La larghezza è quella del contenitore. |
 | **Legenda** | booleano | sì | Mostra la legenda (solo da due serie in su). |
@@ -55,6 +56,7 @@ Una o più serie di valori, ognuna disegnata come una linea che unisce i suoi pu
 | **vista x {min, max}** (`viewX`) | oggetto | Quando chi guarda ingrandisce o sposta: `{min, max}` (le date come testo ISO); `null`: vista intera. Nascosta nel blocco finché non è collegata. |
 | **cursore {cursor, x, values}** (`cursor`) | oggetto | A ogni clic con i cursori attivi: `{cursor: 'A' o 'B', x, values: {serie: valore}}`. Nascosta nel blocco finché non è collegata. |
 | **differenza A–B {dx, dy}** (`difference`) | oggetto | Quando i due cursori ci sono: `{a, b, dx, dy: {serie: Δ}}`, con `dx` = B − A (in secondi su un asse del tempo) e `dy` la differenza di ogni serie. Nascosta nel blocco finché non è collegata. |
+| **configurazione automatica {min, max, window, period…}** (`config`) | oggetto | Con la configurazione automatica accesa, le scelte ogni volta che cambiano: `{mode, min, max, decimals, yScale, axes, window, maxPoints, bins…, period, rate}` (`period` in secondi e `rate` in punti al secondo per Tempo reale). Nascosta nel blocco finché non è collegata. |
 
 ## Porte aggiuntive
 

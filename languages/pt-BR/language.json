@@ -3,9 +3,9 @@
   "language": "pt-BR",
   "name": "Português (Brasil)",
   "englishName": "Portuguese (Brazil)",
-  "version": "1.11.0",
+  "version": "1.12.0",
   "lilos": ">=1.35.0",
   "files": {
-    "strings.json": "sha256-9rS+pjDYQ0rC+l98Whjtt/g5H9OHDWqwGlbr8m9tAME="
+    "strings.json": "sha256-aaOQ6PNqX2sDvlCr7I/I99JmF7S8KtCOZKV9fNehA/A="
   }
 }

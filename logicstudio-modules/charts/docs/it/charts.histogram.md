@@ -8,6 +8,7 @@ Divide i valori di una misura in **classi** (intervalli uguali, per esempio da 1
 
 | Proprietà | Valori | Predefinito | Descrizione |
 |---|---|---|---|
+| **Configurazione automatica** | Spenta, All'avvio, Continua | Spenta | Il grafico legge i dati che arrivano e sceglie da solo decimali e classi: nelle Proprietà queste impostazioni diventano grigie con il valore scelto. Da Grafici 2.2.0 (lilOS 1.72.0); vedi «Configurazione automatica» in [Grafici](charts). |
 | **Titolo** | testo (traducibile) | vuoto | Scritto sopra il grafico; dà anche il nome ai file PNG e CSV. |
 | **Altezza (px)** | da 20 a 2000 | 200 | L'altezza del disegno. |
 | **Legenda** | booleano | sì | Mostra la legenda (solo con più serie, vedi sotto). |
@@ -39,6 +40,7 @@ Divide i valori di una misura in **classi** (intervalli uguali, per esempio da 1
 |---|---|---|
 | **classe scelta** (`picked`) | oggetto | La classe su cui chi guarda fa clic o preme **Invio**. |
 | **Exception** (`error`) | oggetto | Come ogni blocco; oggi non ci passa niente. |
+| **configurazione automatica {min, max, window, period…}** (`config`) | oggetto | Con la configurazione automatica accesa, le scelte ogni volta che cambiano: `{mode, min, max, decimals, yScale, axes, window, maxPoints, bins…, period, rate}` (`period` in secondi e `rate` in punti al secondo per Tempo reale). Nascosta nel blocco finché non è collegata. |
 
 ## Come funziona
 

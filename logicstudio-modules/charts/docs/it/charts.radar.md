@@ -8,6 +8,7 @@ Più qualità di una cosa su **assi a raggiera**, che partono dal centro: ogni s
 
 | Proprietà | Valori | Predefinito | Descrizione |
 |---|---|---|---|
+| **Configurazione automatica** | Spenta, All'avvio, Continua | Spenta | Il grafico legge i dati che arrivano e sceglie da solo minimo, massimo e decimali: nelle Proprietà queste impostazioni diventano grigie con il valore scelto. Da Grafici 2.2.0 (lilOS 1.72.0); vedi «Configurazione automatica» in [Grafici](charts). |
 | **Titolo** | testo (traducibile) | vuoto | Scritto sopra il grafico; dà anche il nome ai file PNG e CSV. |
 | **Altezza (px)** | da 20 a 2000 | **240** | L'altezza del disegno; il radar sta nel cerchio più grande che ci entra, con i nomi degli assi attorno. |
 | **Legenda** | booleano | sì | Mostra la legenda (da due serie in su). |
@@ -36,6 +37,7 @@ Il Radar non ha **aggiungi punto** né **pulisci**: per cambiarlo manda dati nuo
 |---|---|---|
 | **asse scelto** (`picked`) | oggetto | L'asse su cui chi guarda fa clic o preme **Invio**, con i valori di ogni serie. |
 | **Exception** (`error`) | oggetto | Come ogni blocco; oggi non ci passa niente. |
+| **configurazione automatica {min, max, window, period…}** (`config`) | oggetto | Con la configurazione automatica accesa, le scelte ogni volta che cambiano: `{mode, min, max, decimals, yScale, axes, window, maxPoints, bins…, period, rate}` (`period` in secondi e `rate` in punti al secondo per Tempo reale). Nascosta nel blocco finché non è collegata. |
 
 ## Come funziona
 

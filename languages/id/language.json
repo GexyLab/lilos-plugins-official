@@ -3,9 +3,9 @@
   "language": "id",
   "name": "Bahasa Indonesia",
   "englishName": "Indonesian",
-  "version": "1.11.0",
+  "version": "1.12.0",
   "lilos": ">=1.35.0",
   "files": {
-    "strings.json": "sha256-5CGwH+C2b5Bsmm9gUXx920t/dMOhxc4XwaTYc5SxEhU="
+    "strings.json": "sha256-Gj60KiJvtFzUjeIeLjgT+56IuVF0ouSrjQUemLtPWpc="
   }
 }

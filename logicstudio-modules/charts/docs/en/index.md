@@ -196,6 +196,34 @@ From **Charts 1.4.0** (lilOS 1.68.0, SDK 0.52.0):
 
 Every chart page lists its settings. An older lilOS ignores these settings.
 
+## Automatic configuration
+
+From **Charts 2.2.0** (needs **lilOS 1.72.0**, SDK 0.56.0) every chart except Pie and Spectrogram has **Automatic configuration** at the top of Properties. The chart reads the data that arrive and chooses by itself the settings that show them well. It never changes the data, only how they are shown; the title, units, names and colours stay yours.
+
+| Value | What it does |
+|---|---|
+| **Off** (default) | As before: your settings count. Saved projects do not change. |
+| **At the start** | Learns from the first 200 points (or the first 2 seconds), then stays as it is. **clear** starts it again. The chart no longer moves. |
+| **Continuous** | Follows the data all the time. It widens at once when a point goes out, and narrows only when the data use less than 40 % of the room for a whole time shown (at least 3 seconds). |
+
+What it chooses:
+
+- **minimum and maximum**: all the points and a margin of 5 %, rounded to round ticks; a signal with two levels (0/1) gets a wider margin, so the lines do not touch the edges. The margin never goes under zero when the values are all positive. A single peak widens the axis (no data is hidden); with **Continuous** the axis narrows again when the peak has gone;
+- **decimals**: those the resolution of the signal needs, at most 2 more than the ticks and 6;
+- **prefix of the unit**: when the unit is an SI one (V, A, W, VA, var, Hz, Ω, S, s, m, g, Pa, J, Wh, N, F, H, T, Wb, B, bit) the axis and the tooltip use the prefix that brings the numbers between 1 and 999 (0.0008 V → 0.8 mV; 20000 W → 20 kW). `s` never becomes minutes, `B` and `bit` never go under the unit. The table and the CSV stay in the unit written;
+- **logarithmic scale** (Lines, Scatter, Stems, Error bars, Columns, Bars): when all the values are above 0 and span more than 3 decades; back to linear under 2 decades. Also the x of Lines and Scatter;
+- **value axes** (Lines, Areas not stacked, Scatter, Real time, Stems): series that differ by at least 10 times go on different axes (up to 4), each named after its series; they come together again under 5 times;
+- **time shown and points kept** (Real time): when the signal is periodic (at least 3 regular periods) it shows 5 periods, otherwise the time of about 500 points, between 0.01 seconds and 1 hour; it keeps the points needed, within the administrator's limit. In **Steps**, the time of the last 20 changes;
+- **classes** (Histogram, Freedman–Diaconis rule) and **colours** (Heat map: from the 1st to the 99th percentile).
+
+A **zoom** with the mouse stops it until you go back to the whole view (double click). The **Auto** button at the top right (with the table, PNG and CSV buttons) pauses it and starts it again; its tooltip says what it chose.
+
+In the window editor the settings it chooses turn **grey** with «Auto»; during **Prova** they show the value chosen at that moment, and **Fix these values** copies it into the settings and turns the automatic configuration off (one Ctrl+Z undoes it). Under them come hints, in the IDE only: «The signal has only 2 values: «Steps» shows it better», «There are values ≤ 0: the logarithmic scale is not possible», «the limit of points shortens the time shown». The **Value axis** setting of the series ports turns grey too.
+
+The hidden output **automatic configuration** (`config`) sends the choices to a schema each time they change (with `period` and `rate` for Real time): for example to show the frequency found or to give the same scale to another chart.
+
+On a lilOS older than 1.72.0 the setting has no effect.
+
 ## Known limits
 
 - Charts over time show the last seconds you choose; with **Zoom with the mouse** you can zoom and move them (from Charts 1.4.0, lilOS 1.68.0).

@@ -8,6 +8,7 @@ Vertical columns, one per category and per series: to compare quantities between
 
 | Property | Values | Default | Description |
 |---|---|---|---|
+| **Automatic configuration** | Off, At the start, Continuous | Off | The chart reads the data that arrive and chooses by itself the minimum, maximum, decimals and scale of the values: in Properties these settings turn grey with the value chosen. From Charts 2.2.0 (lilOS 1.72.0); see «Automatic configuration» in [Charts](charts). |
 | **Title** | text (translatable) | empty | Written above the chart; it also names the PNG and CSV files. |
 | **Height (px)** | 20 to 2000 | 200 | The height of the drawing. |
 | **Legend** | Boolean | yes | Shows the legend (from two series up). |
@@ -40,6 +41,7 @@ Vertical columns, one per category and per series: to compare quantities between
 |---|---|---|
 | **picked column** (`picked`) | object | The category the viewer clicks or presses **Enter** on. |
 | **Exception** (`error`) | object | Like every block; nothing goes through it today. |
+| **automatic configuration {min, max, window, period…}** (`config`) | object | With the automatic configuration on, its choices each time they change: `{mode, min, max, decimals, yScale, axes, window, maxPoints, bins…, period, rate}` (`period` in seconds and `rate` in points a second for Real time). Hidden in the block until it is linked. |
 
 ## How it works
 

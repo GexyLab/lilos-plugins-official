@@ -17,4 +17,6 @@ Spettrogramma, steli, barre di errore, box plot e scala logaritmica (Grafici 1.3
 
 **Più assi, grafici collegati e cursori** (Grafici 1.4.0, **lilOS 1.68.0**, SDK 0.52.0): Linee, Tempo reale, Dispersione, Aree (non impilate) e Steli hanno fino a 4 assi dei valori; Linee, Aree, Dispersione, Tempo reale, Gradini, Steli, Barre di errore e Spettrogramma si collegano per la x (zoom e cursore condivisi) e hanno i cursori A e B e le porte nascoste «vista x», «cursore» e «differenza». Su un lilOS più vecchio queste impostazioni sono ignorate.
 
+**Configurazione automatica** (Grafici 2.2.0, **lilOS 1.72.0**, SDK 0.56.0): tutti i grafici tranne torta e spettrogramma leggono i dati che arrivano e scelgono da soli minimo e massimo, decimali, prefisso SI dell'unità, scala logaritmica, assi dei valori, tempo mostrato e punti tenuti, classi, colori (Spenta, All'avvio, Continua). Nell'IDE le impostazioni scelte sono grigie con il valore scelto durante Prova e «Fissa questi valori»; l'uscita nascosta «configurazione automatica» manda le scelte. Su un lilOS più vecchio non ha effetto.
+
 Richiede `logicstudio-engine` e `ui`.

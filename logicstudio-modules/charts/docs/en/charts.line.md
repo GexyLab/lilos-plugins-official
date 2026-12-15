@@ -8,6 +8,7 @@ One or more series of values, each drawn as a line joining its points. It suits 
 
 | Property | Values | Default | Description |
 |---|---|---|---|
+| **Automatic configuration** | Off, At the start, Continuous | Off | The chart reads the data that arrive and chooses by itself the minimum, maximum, decimals, scale of the x axis, scale of the values and value axes (and their minimum, maximum, scale and decimals): in Properties these settings turn grey with the value chosen. From Charts 2.2.0 (lilOS 1.72.0); see «Automatic configuration» in [Charts](charts). |
 | **Title** | text (translatable) | empty | Written above the chart; it also names the PNG and CSV files. |
 | **Height (px)** | 20 to 2000 | 200 | The height of the drawing, in pixels. The width is that of the container. |
 | **Legend** | Boolean | yes | Shows the legend (only from two series up). |
@@ -55,6 +56,7 @@ One or more series of values, each drawn as a line joining its points. It suits 
 | **x view {min, max}** (`viewX`) | object | When the viewer zooms or pans: `{min, max}` (dates as ISO text); `null`: whole view. Hidden in the block until it is linked. |
 | **cursor {cursor, x, values}** (`cursor`) | object | At every click with the cursors on: `{cursor: 'A' or 'B', x, values: {series: value}}`. Hidden in the block until it is linked. |
 | **difference A–B {dx, dy}** (`difference`) | object | When both cursors are placed: `{a, b, dx, dy: {series: Δ}}`, with `dx` = B − A (in seconds on a time axis) and `dy` the difference of each series. Hidden in the block until it is linked. |
+| **automatic configuration {min, max, window, period…}** (`config`) | object | With the automatic configuration on, its choices each time they change: `{mode, min, max, decimals, yScale, axes, window, maxPoints, bins…, period, rate}` (`period` in seconds and `rate` in points a second for Real time). Hidden in the block until it is linked. |
 
 ## Added ports
 

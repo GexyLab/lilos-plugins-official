@@ -8,6 +8,7 @@ A **small line**, without axes or grid, with the **last value** written next to 
 
 | Property | Values | Default | Description |
 |---|---|---|---|
+| **Automatic configuration** | Off, At the start, Continuous | Off | The chart reads the data that arrive and chooses by itself the minimum, maximum and decimals: in Properties these settings turn grey with the value chosen. From Charts 2.2.0 (lilOS 1.72.0); see «Automatic configuration» in [Charts](charts). |
 | **Title** | text (translatable) | empty | Written **before** the line, like a label. |
 | **Unit** | text | empty | After the written value, for example "21.4 °C". |
 | **Decimals** | 0 to 10 | empty | The digits after the decimal point of the written value. Empty: up to 2, as many as needed. |
@@ -35,6 +36,7 @@ The Sparkline has no legend, tools (table, PNG, CSV) or administrator's points l
 | Port | Type | Description |
 |---|---|---|
 | **Exception** (`error`) | object | Like every block; nothing goes through it today. |
+| **automatic configuration {min, max, window, period…}** (`config`) | object | With the automatic configuration on, its choices each time they change: `{mode, min, max, decimals, yScale, axes, window, maxPoints, bins…, period, rate}` (`period` in seconds and `rate` in points a second for Real time). Hidden in the block until it is linked. |
 
 The Sparkline has no **picked point**: a click sends nothing.
 

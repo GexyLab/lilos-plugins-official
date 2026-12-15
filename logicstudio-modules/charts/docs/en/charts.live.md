@@ -8,6 +8,7 @@ Lines that **scroll**: they show the last seconds (or minutes) of the values tha
 
 | Property | Values | Default | Description |
 |---|---|---|---|
+| **Automatic configuration** | Off, At the start, Continuous | Off | The chart reads the data that arrive and chooses by itself the minimum, maximum, decimals, time shown, points kept and value axes (and their minimum, maximum, scale and decimals): in Properties these settings turn grey with the value chosen. From Charts 2.2.0 (lilOS 1.72.0); see «Automatic configuration» in [Charts](charts). |
 | **Title** | text (translatable) | empty | Written above the chart; it also names the PNG and CSV files. |
 | **Height (px)** | 20 to 2000 | 200 | The height of the drawing. |
 | **Legend** | Boolean | yes | Shows the legend (from two series up). |
@@ -18,7 +19,7 @@ Lines that **scroll**: they show the last seconds (or minutes) of the values tha
 | **Points kept per series (0: no limit)** | 0, 10 to 100000 | 1000 | At most how many points per series; **0** keeps them all, as long as they stay in the **Time shown** (the administrator's limit always applies). |
 | **Colours** | `standard`, `blue` | `standard` | 8 different colours, or 6 shades of blue. |
 | **Table view, PNG and CSV buttons** | Boolean | yes | The three buttons at the top right. |
-| **Time shown (seconds)** | 1 to 86400 | 60 | How far back the chart shows: 60 = the last minute, 3600 = the last hour. |
+| **Time shown (seconds)** | 0.01 to 86400 | 60 | How far back the chart shows: 60 = the last minute, 3600 = the last hour. |
 | **Name of the values axis** | text (translatable) | empty | Written on axis 1 (the one inside, on the left). |
 | **Value axes** | 1, 2, 3, 4 | 1 | How many value axes. See "Several value axes"; with more than one, the settings of axes 2–4 appear. |
 | **Line up the ticks of the axes** | Boolean | yes | With 2 or more axes: the ticks of the other axes follow those of axis 1. |
@@ -53,6 +54,7 @@ Lines that **scroll**: they show the last seconds (or minutes) of the values tha
 | **x view {min, max}** (`viewX`) | object | When the viewer zooms or pans: `{min, max}` (dates as ISO text); `null`: whole view. Hidden in the block until it is linked. |
 | **cursor {cursor, x, values}** (`cursor`) | object | At every click with the cursors on: `{cursor: 'A' or 'B', x, values: {series: value}}`. Hidden in the block until it is linked. |
 | **difference A–B {dx, dy}** (`difference`) | object | When both cursors are placed: `{a, b, dx, dy: {series: Δ}}`, with `dx` = B − A (in seconds on a time axis) and `dy` the difference of each series. Hidden in the block until it is linked. |
+| **automatic configuration {min, max, window, period…}** (`config`) | object | With the automatic configuration on, its choices each time they change: `{mode, min, max, decimals, yScale, axes, window, maxPoints, bins…, period, rate}` (`period` in seconds and `rate` in points a second for Real time). Hidden in the block until it is linked. |
 
 ## Added ports
 

@@ -8,6 +8,7 @@ Several qualities of a thing on **axes spreading from the centre**: every series
 
 | Property | Values | Default | Description |
 |---|---|---|---|
+| **Automatic configuration** | Off, At the start, Continuous | Off | The chart reads the data that arrive and chooses by itself the minimum, maximum and decimals: in Properties these settings turn grey with the value chosen. From Charts 2.2.0 (lilOS 1.72.0); see «Automatic configuration» in [Charts](charts). |
 | **Title** | text (translatable) | empty | Written above the chart; it also names the PNG and CSV files. |
 | **Height (px)** | 20 to 2000 | **240** | The height of the drawing; the radar sits in the largest circle that fits, with the names of the axes around it. |
 | **Legend** | Boolean | yes | Shows the legend (from two series up). |
@@ -36,6 +37,7 @@ The Radar has no **add point** or **clear**: to change it send new data; to empt
 |---|---|---|
 | **picked axis** (`picked`) | object | The axis the viewer clicks or presses **Enter** on, with the values of every series. |
 | **Exception** (`error`) | object | Like every block; nothing goes through it today. |
+| **automatic configuration {min, max, window, period…}** (`config`) | object | With the automatic configuration on, its choices each time they change: `{mode, min, max, decimals, yScale, axes, window, maxPoints, bins…, period, rate}` (`period` in seconds and `rate` in points a second for Real time). Hidden in the block until it is linked. |
 
 ## How it works
 

@@ -1,5 +1,14 @@
 # Changelog di lilOS
 
+## 1.72.0 — 2026-12-15
+
+- **Nuova funzionalità — configurazione automatica dei grafici (D118).** Un grafico dell'SDK può scegliere da solo come mostrare i dati: minimo e massimo, decimali, prefisso dell'unità (per esempio mV invece di V), scala logaritmica, assi dei valori separati, tempo mostrato e punti tenuti, classi dell'istogramma e colori della mappa di calore. Due modalità: «All'avvio» impara dai primi dati e resta fissa, «Continua» segue i dati. Non cambia mai titolo, unità, nomi, colori delle serie, legenda e altezza, né il tipo di grafico. Spenta per impostazione predefinita, così i grafici esistenti non cambiano.
+  - Il pulsante **Auto** tra gli strumenti del grafico dice che cosa ha scelto; un clic la mette in pausa o la fa ripartire. Uno zoom la ferma fino alla vista intera.
+  - Perché: con le impostazioni sbagliate un segnale si vede male (un sensore in millivolt schiacciato sullo zero, l'ultimo secondo di 60 schiacciato sul bordo).
+- **Miglioramento — grafici in tempo reale più brevi.** Il tempo mostrato può scendere a 10 ms, con tacche del tempo sotto il secondo.
+- **Per gli sviluppatori — SDK 0.55.0 → 0.56.0.** Nuove opzioni di `chart`: `auto` (`'off'`, `'once'`, `'follow'`), `prefix`, `pointsLimit`, `onAuto`; la maniglia ha `auto`.
+- **Lingue.** I 19 pacchetti di lingua passano alla 1.12.0 con i 4 nuovi testi dei grafici.
+
 ## 1.71.0 — 2026-12-15
 
 - **Nuova funzionalità — riquadro di aiuto sui pulsanti della ribbon.** Con il puntatore fermo 1 secondo su un pulsante compare un riquadro con il nome, una breve spiegazione e i tasti rapidi, al posto del suggerimento del browser. Sparisce se muovi il puntatore, fai clic, usi la rotella o un tasto.

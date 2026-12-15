@@ -196,6 +196,34 @@ Da **Grafici 1.4.0** (lilOS 1.68.0, SDK 0.52.0):
 
 Ogni pagina dei grafici elenca le sue impostazioni. Su un lilOS più vecchio queste impostazioni sono ignorate.
 
+## Configurazione automatica
+
+Da **Grafici 2.2.0** (richiede **lilOS 1.72.0**, SDK 0.56.0) tutti i grafici tranne Torta e Spettrogramma hanno in cima alle Proprietà **Configurazione automatica**. Il grafico legge i dati che arrivano e sceglie da solo le impostazioni per mostrarli bene. Non cambia mai i dati, solo come li mostra; titolo, unità, nomi e colori restano i tuoi.
+
+| Valore | Cosa fa |
+|---|---|
+| **Spenta** (predefinito) | Come prima: valgono le tue impostazioni. I progetti salvati non cambiano. |
+| **All'avvio** | Impara dai primi 200 punti (o dai primi 2 secondi), poi resta fissa. **pulisci** la fa ripartire. Il grafico non si muove più. |
+| **Continua** | Segue i dati per tutto il tempo. Si allarga subito quando un punto esce, si stringe solo quando i dati usano meno del 40 % dello spazio per un tempo mostrato intero (almeno 3 secondi). |
+
+Che cosa sceglie:
+
+- **minimo e massimo**: tutti i punti più un margine del 5 %, arrotondati a tacche tonde; un segnale a due livelli (0/1) ha un margine più largo, così le linee non toccano i bordi. Il margine non passa mai sotto lo zero se i valori sono tutti positivi. Un picco solo allarga l'asse (nessun dato è nascosto); con **Continua** l'asse torna stretto quando il picco esce;
+- **decimali**: quelli che servono alla risoluzione del segnale, al massimo 2 più delle tacche e 6;
+- **prefisso dell'unità**: se l'unità è del SI (V, A, W, VA, var, Hz, Ω, S, s, m, g, Pa, J, Wh, N, F, H, T, Wb, B, bit) l'asse e il riquadro usano il prefisso che porta i numeri tra 1 e 999 (0,0008 V → 0,8 mV; 20000 W → 20 kW). `s` non diventa mai minuti, `B` e `bit` non scendono sotto l'unità. La tabella e il CSV restano nell'unità scritta;
+- **scala logaritmica** (Linee, Dispersione, Steli, Barre di errore, Colonne, Barre): quando tutti i valori sono maggiori di 0 e coprono più di 3 decadi; torna lineare sotto 2 decadi. Anche la x di Linee e Dispersione;
+- **assi dei valori** (Linee, Aree non impilate, Dispersione, Tempo reale, Steli): le serie che differiscono di almeno 10 volte vanno su assi diversi (fino a 4), ognuno con il nome delle sue serie; tornano insieme sotto 5 volte;
+- **tempo mostrato e punti tenuti** (Tempo reale): se il segnale è periodico (almeno 3 periodi regolari) mostra 5 periodi, altrimenti il tempo di circa 500 punti, tra 0,01 secondi e 1 ora; tiene i punti che servono, entro il limite dell'amministratore. In **Gradini** il tempo delle ultime 20 variazioni;
+- **classi** (Istogramma, regola di Freedman–Diaconis) e **colori** (Mappa di calore: dal 1° al 99° percentile).
+
+Lo **zoom** con il mouse la ferma finché non torni alla vista intera (doppio clic). Il pulsante **Auto** in alto a destra (con i pulsanti tabella, PNG e CSV) la mette in pausa e la fa ripartire; il suo suggerimento dice che cosa ha scelto.
+
+Nell'editor delle finestre le impostazioni che sceglie diventano **grigie** con la scritta «Auto»; durante **Prova** mostrano il valore scelto in quel momento, e **Fissa questi valori** lo copia nelle impostazioni e spegne la configurazione automatica (un solo Ctrl+Z lo annulla). Sotto compaiono dei consigli, solo nell'IDE: «Il segnale ha solo 2 valori: «Gradini» lo mostra meglio», «Ci sono valori ≤ 0: la scala logaritmica non è possibile», «il limite dei punti accorcia il tempo mostrato». Anche l'impostazione **Asse dei valori** delle porte serie diventa grigia.
+
+L'uscita nascosta **configurazione automatica** (`config`) manda le scelte a uno schema ogni volta che cambiano (con `period` e `rate` per Tempo reale): per esempio per mostrare la frequenza trovata o per dare la stessa scala a un altro grafico.
+
+Su un lilOS più vecchio di 1.72.0 l'impostazione non ha effetto.
+
 ## Limiti noti
 
 - I grafici nel tempo mostrano gli ultimi secondi che scegli; con **Zoom con il mouse** si possono ingrandire e spostare (da Grafici 1.4.0, lilOS 1.68.0).

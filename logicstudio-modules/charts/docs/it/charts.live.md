@@ -8,6 +8,7 @@ Linee che **scorrono**: mostrano gli ultimi secondi (o minuti) dei valori che ar
 
 | Proprietà | Valori | Predefinito | Descrizione |
 |---|---|---|---|
+| **Configurazione automatica** | Spenta, All'avvio, Continua | Spenta | Il grafico legge i dati che arrivano e sceglie da solo minimo, massimo, decimali, tempo mostrato, punti tenuti e assi dei valori (e i loro minimi, massimi, scale e decimali): nelle Proprietà queste impostazioni diventano grigie con il valore scelto. Da Grafici 2.2.0 (lilOS 1.72.0); vedi «Configurazione automatica» in [Grafici](charts). |
 | **Titolo** | testo (traducibile) | vuoto | Scritto sopra il grafico; dà anche il nome ai file PNG e CSV. |
 | **Altezza (px)** | da 20 a 2000 | 200 | L'altezza del disegno. |
 | **Legenda** | booleano | sì | Mostra la legenda (da due serie in su). |
@@ -18,7 +19,7 @@ Linee che **scorrono**: mostrano gli ultimi secondi (o minuti) dei valori che ar
 | **Punti tenuti per serie (0: infiniti)** | 0, da 10 a 100000 | 1000 | Al massimo quanti punti per serie; **0** li tiene tutti, finché restano nel **Tempo mostrato** (vale sempre il limite dell'amministratore). |
 | **Colori** | `standard`, `blue` | `standard` | 8 colori diversi, oppure 6 toni di blu. |
 | **Pulsanti vista tabella, PNG e CSV** | booleano | sì | I tre pulsanti in alto a destra. |
-| **Tempo mostrato (secondi)** | da 1 a 86400 | 60 | Quanto tempo indietro mostra il grafico: 60 = l'ultimo minuto, 3600 = l'ultima ora. |
+| **Tempo mostrato (secondi)** | da 0,01 a 86400 | 60 | Quanto tempo indietro mostra il grafico: 60 = l'ultimo minuto, 3600 = l'ultima ora. |
 | **Nome dell'asse dei valori** | testo (traducibile) | vuoto | Scritto sull'asse 1 (quello a sinistra, dentro). |
 | **Assi dei valori** | 1, 2, 3, 4 | 1 | Quanti assi dei valori. Vedi «Più assi dei valori»; con più di uno compaiono le proprietà degli assi 2–4. |
 | **Allinea le tacche degli assi** | booleano | sì | Con 2 o più assi: le tacche degli altri assi seguono quelle dell'asse 1. |
@@ -53,6 +54,7 @@ Linee che **scorrono**: mostrano gli ultimi secondi (o minuti) dei valori che ar
 | **vista x {min, max}** (`viewX`) | oggetto | Quando chi guarda ingrandisce o sposta: `{min, max}` (le date come testo ISO); `null`: vista intera. Nascosta nel blocco finché non è collegata. |
 | **cursore {cursor, x, values}** (`cursor`) | oggetto | A ogni clic con i cursori attivi: `{cursor: 'A' o 'B', x, values: {serie: valore}}`. Nascosta nel blocco finché non è collegata. |
 | **differenza A–B {dx, dy}** (`difference`) | oggetto | Quando i due cursori ci sono: `{a, b, dx, dy: {serie: Δ}}`, con `dx` = B − A (in secondi su un asse del tempo) e `dy` la differenza di ogni serie. Nascosta nel blocco finché non è collegata. |
+| **configurazione automatica {min, max, window, period…}** (`config`) | oggetto | Con la configurazione automatica accesa, le scelte ogni volta che cambiano: `{mode, min, max, decimals, yScale, axes, window, maxPoints, bins…, period, rate}` (`period` in secondi e `rate` in punti al secondo per Tempo reale). Nascosta nel blocco finché non è collegata. |
 
 ## Porte aggiuntive
 
