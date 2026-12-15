@@ -3674,7 +3674,7 @@ function Vn() {
 }
 function Hn() {
 	let e = /* @__PURE__ */ new Map();
-	for (let t of w.list()) e.has(t.group) || e.set(t.group, []), e.get(t.group).push(t);
+	for (let t of w.list()) (!t.optional || t.keys.length) && (e.has(t.group) || e.set(t.group, []), e.get(t.group).push(t));
 	let t = (e) => {
 		let t = zn.indexOf(String(e[0]?.id ?? "").split(".")[0]);
 		return t < 0 ? zn.length : t;

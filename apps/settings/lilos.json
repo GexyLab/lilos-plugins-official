@@ -1,6 +1,6 @@
 {
   "id": "settings",
-  "version": "1.29.0",
+  "version": "1.29.1",
   "kind": "local",
   "name": "Control Panel",
   "description": "Appearance, language, desk, user page, workspaces, notifications, tags, shortcuts, file types, startup services and apps, storage.",
@@ -103,7 +103,7 @@
   "locales": "locales.json",
   "files": {
     "dist/index-BjZ-6x_W.css": "sha256-97/m3wxD0sE9lv+PheTpkQg+OXxrnkF1LnKJSRu6X0U=",
-    "dist/index.js": "sha256-VpV9Jl34FWGL072sXI2oT/tWQXAGpPyMNGupqSsH4s8=",
+    "dist/index.js": "sha256-fpZ55Ps3TcykVKDqmdq/R3qecPGrQSU+qneW43If9Wo=",
     "locales.json": "sha256-6qrIOTyzsbYb/kSV7uqh8EmhWrjXNmTc6+meRwsBQHA="
   }
 }

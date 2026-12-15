@@ -1,5 +1,12 @@
 # Changelog di lilOS
 
+## 1.70.0 — 2026-12-15
+
+- **Nuova funzionalità — tasti rapidi per i pulsanti delle barre.** Nelle app con barra dei menu, barra degli strumenti o ribbon, ogni pulsante può avere un tasto rapido. Si assegna con il tasto destro sul pulsante → «Tasto rapido…».
+- **Nuova funzionalità — doppio Ctrl.** Premi Ctrl due volte per usare la barra con la tastiera, al posto di Alt e F10. Tenendolo premuto, vedi i tasti rapidi di ogni pulsante. Premendolo e lasciandolo, compaiono le lettere di accesso. Esc esce. Alt e F10 non aprono più la barra.
+- **Per gli sviluppatori — SDK 0.54.0.** Il campo `keys` dei pulsanti, `Ribbon.run`/`can`/`itemMenu`, lo `scope` della Toolbar, e in `shortcuts.register` le opzioni `optional` e `fixed`. Incompatibile per la tastiera delle barre: Alt/F10 sono tolti (decisione D113).
+- Il kernel non cambia: dopo l'aggiornamento basta ricaricare la pagina.
+
 ## 1.69.3 — 2026-12-15
 
 - **Correzione bug — domanda «Lasciare il sito?» dopo un riavvio.** Dopo il riavvio del kernel il browser chiedeva se lasciare la pagina, perché un salvataggio era fallito mentre il kernel era spento. Rispondendo Annulla, la pagina restava per sempre su «Riavvio del sistema…». Ora i salvataggi in sospeso si completano prima di ricaricare la pagina.
