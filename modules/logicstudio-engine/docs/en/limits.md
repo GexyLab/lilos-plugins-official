@@ -14,7 +14,7 @@ See your numbers in **Logic Studio → Settings → My use** and in the Home of 
 | Quota | Default | Allowed range | What it counts |
 |---|---|---|---|
 | Active programs | 10 | 0–1000 | Your active programs and your running apps (even those waiting for a module) |
-| Tests running together | 2 | 0–100 | Your tests running at the same moment |
+| Tests running together | 2 | 0–100 | Your tests running at the same moment; a [test run](ide/tests) counts as one |
 | CPU | 25 % | 1–100 | The part of each second that the blocks of a program may spend working. It holds for each program, not for all your programs together, and it also counts the time a block spends waiting (for a file, the network) |
 | Memory | 128 MB | 16–8192 | The memory of your worker, that is of all your programs together |
 | Network requests per minute | 120 | 0–100000 | The requests of the network blocks (each redirect counts as a request) |
@@ -28,7 +28,7 @@ There is also a rule that cannot be changed: you may keep at most **3 times** th
 |---|---|---|---|
 | Active programs | You press **Activate** or open an app | The program does not start | Hai già 10 programmi attivi: al massimo 10 (You already have 10 active programs: at most 10) |
 | Saved active programs | You press **Activate** | The program does not start | Troppi programmi attivi, anche fermi: togline qualcuno (Too many active programs, even stopped: remove some) |
-| Tests | You press **Test** | The test does not start | Hai già 2 prove in corso: al massimo 2 (You already have 2 tests running: at most 2) |
+| Tests | You press **Test** or **Run test** | The test does not start | Hai già 2 prove in corso: al massimo 2 (You already have 2 tests running: at most 2) |
 | CPU | While it runs | The program slows down: every 200 block runs the engine looks at how much they worked in the current second and, if it is more than the quota, the block that is working waits for the end of that second | None |
 | Memory | While it runs | The worker closes and **all** your programs stop | Memoria finita: i programmi hanno usato più della tua quota di memoria (Memory is out: the programs used more than your memory quota) |
 | Network requests | A network block works | The request does not go out and the block sends the message on **Exception** | Troppe richieste di rete: hai finito la quota di questo minuto (Too many network requests: you have used up the quota of this minute) |
@@ -47,6 +47,7 @@ With the quota of active programs at 0, a user cannot activate programs or open 
 | Block runs per program in 10 seconds | 10000 | 100–1000000 | Beyond it, the program stops: usually it is a loop of links |
 | Time a block may take | 30 s | 1–600 | Beyond it, the engine stops waiting for the block and sends an error on its Exception |
 | Length of a test | 5 minutes | 1–240 | Then the test stops by itself |
+| Length of a test run | 30 minutes | 1–240 | Then the [test](ide/tests) stops by itself and the report says **Stopped** (`suiteMinutes`, from engine 2.1.0) |
 | Groups in a thread of their own per user | 4 | 0–64 | How many [groups](ide/groups) with **Run in a thread of its own** can run together for each user (all their programs). Beyond that, the group runs in the thread of the program, with a warning in the main console. Every thread has half of the memory quota of the user (at least 16 MB), besides that of its worker |
 
 ### The schemas
@@ -81,6 +82,7 @@ The limits on projects are checked **when the program starts**: if the project d
 | Runs in 10 seconds | Troppe esecuzioni: più di 10000 in 10 secondi (un ciclo di collegamenti?) (Too many runs: more than 10000 in 10 seconds (a loop of links?)) | The program stops, **Stopped by an error** |
 | Time a block may take | readFile ha impiegato più di 30 s (readFile took more than 30 s) | The message comes out of the **Exception** output of the block (the name is that of the block); the program goes on |
 | Length of a test | Fine della prova: è durata il tempo massimo (End of the test: it lasted the maximum time) | The test stops (**Stopped**) |
+| Length of a test run | Fine del test: è durato il tempo massimo (30 minuti) (End of the test: it lasted the maximum time) | The test run stops; the report says **Stopped** |
 | Blocks per schema | Troppi blocchi nello schema principale: al massimo 200 (Too many blocks in the schema principale: at most 200) | The program does not start |
 | Links per schema | Troppi collegamenti nello schema principale: al massimo 600 (Too many links in the schema principale: at most 600) | The program does not start |
 | Added ports | principale/b7: troppe porte aggiunte (al massimo 16) (principale/b7: too many added ports (at most 16)) | The program does not start. The maximum is the smaller of this limit and that of the block (for example 16 for the Add (+) block) |

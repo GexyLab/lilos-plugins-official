@@ -12,6 +12,7 @@ A **program** is a project (or a schema alone) that the engine is running. This 
 | Active program | **Active** | **Activate** in the IDE, or `lilos logic run --active` | Yes: it starts again with the kernel |
 | App | **App (not installed)** | The `.lsapp` file of an app made with **Make app** | No |
 | Command line | **Command line** | `lilos logic run` in a terminal (from engine 1.6.0) | No |
+| Tests | **Tests** | **Run test** or **Ctrl+F5** in the IDE (from engine 2.1.0) | No: the IDE saves the report |
 
 A program from the command line counts as an active program for the quotas and lasts as long as the command waits for it: if the command disappears (the terminal closed, the computer switched off) and for **one minute** nobody asks about the program, the engine stops it.
 
@@ -43,6 +44,8 @@ $ echo $?
 ```
 
 For those who use the API: `POST /programs` accepts `args` (a list of texts) and `kind: 'cli'`; every program has `args` and `result` (`{ value, at }` when a block closed it, otherwise `null`); `GET /programs/:id` keeps a `cli` program alive.
+
+A **test** (kind `suite`, see [Tests](ide/tests)) counts as a test run for the quotas and lasts at most 30 minutes (`suiteMinutes`, see [Limits](logicstudio-engine/limits)). It runs the test version of the schemas (with the `testOnly` blocks) one scenario after the other, each in a program from zero with the test's time and seed, then the rows of the table of cases; an isolated test with a real block that touches the world does not start, and the error lists the blocks. For the API: `POST /programs` with `kind: 'suite'` also accepts `test` (the `.lstest`), `data` (`{ 'dati/x.csv': text }`) and `scenario` (one scenario only); with `watch` the program sends the test's events (`start`, `scenario`, `step`, `check`, `case`); `GET /programs/:id/report` gives the report (`lilos-lsrep/1`) once the test is over, 404 before.
 
 ## How it starts
 

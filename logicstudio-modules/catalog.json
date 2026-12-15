@@ -26,6 +26,7 @@
     "redis",
     "influxdb",
     "elasticsearch",
-    "hardware"
+    "hardware",
+    "test"
   ]
 }

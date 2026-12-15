@@ -1,0 +1,35 @@
+{
+  "name": "test",
+  "version": "2.1.0",
+  "label": {
+    "en": "Test blocks",
+    "it": "Blocchi dei test"
+  },
+  "description": {
+    "en": "The blocks of the tests (stub, simulated sensor, test signal, capture, plant model, test command, probe, check, end of the test): they go only in tests, never in real schemas",
+    "it": "I blocchi dei test (sostituto, sensore simulato, segnale di test, cattura, impianto, comando di test, sonda, verifica, fine del test): vanno solo nei test, mai negli schemi veri"
+  },
+  "icon": {
+    "glyph": "check",
+    "color": "#2fa36b"
+  },
+  "category": "other",
+  "publisher": {
+    "id": "gexylab",
+    "name": "GexyLab"
+  },
+  "engine": ">=2.1.0",
+  "dependencies": [],
+  "replaces": [
+    "logicstudio-test"
+  ],
+  "types": [
+    "test"
+  ],
+  "blocks": "blocks.js",
+  "docs": "docs",
+  "capabilities": [],
+  "blockCount": 9,
+  "componentCount": 0,
+  "credits": []
+}

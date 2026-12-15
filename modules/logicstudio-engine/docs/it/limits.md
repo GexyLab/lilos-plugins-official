@@ -14,7 +14,7 @@ Vedi i tuoi numeri in **Logic Studio → Impostazioni → Il mio uso** e nella H
 | Quota | Di serie | Si può mettere | Cosa conta |
 |---|---|---|---|
 | Programmi attivi | 10 | 0–1000 | I tuoi programmi attivi e le tue app in esecuzione (anche quelli che aspettano un modulo) |
-| Prove insieme | 2 | 0–100 | Le tue prove in corso nello stesso momento |
+| Prove insieme | 2 | 0–100 | Le tue prove in corso nello stesso momento; un [test](ide/tests) in corso conta come una prova |
 | CPU | 25 % | 1–100 | La parte di ogni secondo che i blocchi di un programma possono passare a lavorare. Vale per ogni programma, non per tutti i tuoi programmi insieme, e conta anche il tempo che un blocco passa ad aspettare (un file, la rete) |
 | Memoria | 128 MB | 16–8192 | La memoria del tuo worker, cioè di tutti i tuoi programmi insieme |
 | Richieste di rete al minuto | 120 | 0–100000 | Le richieste dei blocchi di rete (ogni reindirizzamento conta come una richiesta) |
@@ -28,7 +28,7 @@ C'è anche una regola che non si cambia: puoi tenere al massimo **3 volte** la q
 |---|---|---|---|
 | Programmi attivi | Premi **Attiva** o apri un'app | Il programma non parte | Hai già 10 programmi attivi: al massimo 10 |
 | Programmi attivi salvati | Premi **Attiva** | Il programma non parte | Troppi programmi attivi, anche fermi: togline qualcuno |
-| Prove | Premi **Prova** | La prova non parte | Hai già 2 prove in corso: al massimo 2 |
+| Prove | Premi **Prova** o **Esegui test** | La prova non parte | Hai già 2 prove in corso: al massimo 2 |
 | CPU | Mentre gira | Il programma rallenta: ogni 200 esecuzioni di blocchi il motore guarda quanto hanno lavorato nel secondo in corso e, se è più della quota, il blocco che sta lavorando aspetta la fine di quel secondo | Nessuno |
 | Memoria | Mentre gira | Il worker si chiude e si fermano **tutti** i tuoi programmi | Memoria finita: i programmi hanno usato più della tua quota di memoria |
 | Richieste di rete | Un blocco di rete lavora | La richiesta non parte e il blocco manda il messaggio su **Exception** | Troppe richieste di rete: hai finito la quota di questo minuto |
@@ -47,6 +47,7 @@ Con una quota di programmi attivi a 0, un utente non può attivare programmi né
 | Esecuzioni di blocchi per programma in 10 secondi | 10000 | 100–1000000 | Oltre, il programma si ferma: di solito è un ciclo di collegamenti |
 | Tempo massimo di un blocco | 30 s | 1–600 | Oltre, il motore smette di aspettare il blocco e manda un errore sulla sua Exception |
 | Durata massima di una prova | 5 minuti | 1–240 | Poi la prova si ferma da sola |
+| Durata massima di un test | 30 minuti | 1–240 | Poi il [test](ide/tests) si ferma da solo e il report dice **Fermato** (`suiteMinutes`, dal motore 2.1.0) |
 | Gruppi in un thread a parte per utente | 4 | 0–64 | Quanti [gruppi](ide/groups) con **Esegui in un thread a parte** possono girare insieme per ogni utente (tutti i suoi programmi). Oltre, il gruppo gira nel thread del programma, con un avviso nella console principale. Ogni thread ha metà della quota di memoria dell'utente (almeno 16 MB), oltre a quella del suo worker |
 
 ### Gli schemi
@@ -81,6 +82,7 @@ I limiti dei progetti si controllano **quando il programma parte**: se il proget
 | Esecuzioni in 10 secondi | Troppe esecuzioni: più di 10000 in 10 secondi (un ciclo di collegamenti?) | Il programma si ferma, **Fermo per un errore** |
 | Tempo massimo di un blocco | readFile ha impiegato più di 30 s | Il messaggio esce dall'uscita **Exception** del blocco (il nome è quello del blocco); il programma va avanti |
 | Durata di una prova | Fine della prova: è durata il tempo massimo | La prova si ferma (**Fermo**) |
+| Durata di un test | Fine del test: è durato il tempo massimo (30 minuti) | Il test si ferma; il report dice **Fermato** |
 | Blocchi per schema | Troppi blocchi nello schema principale: al massimo 200 | Il programma non parte |
 | Collegamenti per schema | Troppi collegamenti nello schema principale: al massimo 600 | Il programma non parte |
 | Porte aggiunte | principale/b7: troppe porte aggiunte (al massimo 16) | Il programma non parte. Il massimo è il più piccolo tra questo limite e quello del blocco (per esempio 16 per il blocco Somma (+)) |

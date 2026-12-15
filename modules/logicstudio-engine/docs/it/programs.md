@@ -12,6 +12,7 @@ Un **programma** è un progetto (o uno schema da solo) che il motore sta facendo
 | Programma attivo | **Attivo** | **Attiva** nell'IDE, o `lilos logic run --active` | Sì: riparte con il kernel |
 | App | **App (non installata)** | Il file `.lsapp` di un'app fatta con **Crea app** | No |
 | Riga di comando | **Riga di comando** | `lilos logic run` in un terminale (dal motore 1.6.0) | No |
+| Test | **Test** | **Esegui test** o **Ctrl+F5** nell'IDE (dal motore 2.1.0) | No: il report lo salva l'IDE |
 
 Un programma dalla riga di comando conta come un programma attivo per le quote e dura finché il comando lo aspetta: se il comando sparisce (il terminale chiuso, il computer spento) e per **un minuto** nessuno chiede del programma, il motore lo ferma.
 
@@ -43,6 +44,8 @@ $ echo $?
 ```
 
 Per chi usa l'API: `POST /programs` accetta `args` (una lista di testi) e `kind: 'cli'`; ogni programma ha `args` e `result` (`{ value, at }` quando un blocco l'ha chiuso, altrimenti `null`); `GET /programs/:id` tiene vivo un programma `cli`.
+
+Un **test** (tipo `suite`, vedi [Test](ide/tests)) conta come una prova per le quote e dura al massimo 30 minuti (`suiteMinutes`, vedi [Limiti](logicstudio-engine/limits)). Fa girare la versione di test degli schemi (con i blocchi `testOnly`) uno scenario dopo l'altro, ognuno in un programma da zero con il tempo e il seme del test, poi le righe della tabella dei casi; un test isolato con un blocco reale che tocca il mondo non parte, e l'errore elenca i blocchi. Per l'API: `POST /programs` con `kind: 'suite'` accetta anche `test` (il `.lstest`), `data` (`{ 'dati/x.csv': testo }`) e `scenario` (un solo scenario); con `watch` il programma manda gli eventi del test (`start`, `scenario`, `step`, `check`, `case`); `GET /programs/:id/report` dà il report (`lilos-lsrep/1`) quando il test è finito, prima 404.
 
 ## Come parte
 

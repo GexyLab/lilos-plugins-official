@@ -33,6 +33,7 @@ Generates random noise: white (Gaussian or uniform), pink or brown. Use it to tr
 
 - At the start time begins at 0 and, if **generate** is not linked, one frame comes out. With **generate** linked, one frame comes out at each pulse.
 - The random generator is set up **once per start** (with the **Seed**, or at random if it is 0) and **goes on** from one frame to the next: two frames in a row do not repeat. With the same seed, every start gives the same sequence.
+- With **Seed** 0 in a test (Run test) the seed comes from the test's: the same test gives the same noise.
 - The four kinds:
   - **White, Gaussian**: numbers with a normal (bell) distribution, mean 0 and standard deviation 1, then multiplied by **Standard deviation** and added to the **Mean**.
   - **White, uniform**: uniformly distributed numbers, scaled so that here too the standard deviation is 1 (they go from −√3 to +√3, before the scaling).

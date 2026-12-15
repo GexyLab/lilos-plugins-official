@@ -1,6 +1,6 @@
 {
   "name": "logicstudio-engine",
-  "version": "2.0.1",
+  "version": "2.1.0",
   "description": "Logic Studio Engine: fa girare gli schemi e i progetti di Logic Studio per ogni utente, con quote e limiti, e installa da sé i moduli di Logic Studio (Marketplace), per tutti o per un utente",
   "icon": {
     "glyph": "chip",
@@ -26,6 +26,7 @@
     "runsPer10s": 10000,
     "blockSeconds": 30,
     "testMinutes": 5,
+    "suiteMinutes": 30,
     "maxSchemas": 20,
     "maxWindows": 10,
     "maxComponents": 200,
@@ -119,6 +120,17 @@
       "label": {
         "en": "Length of a test (minutes)",
         "it": "Durata massima di una prova (minuti)"
+      }
+    },
+    {
+      "key": "suiteMinutes",
+      "type": "number",
+      "min": 1,
+      "max": 240,
+      "default": 30,
+      "label": {
+        "en": "Length of a test run with scenarios (minutes)",
+        "it": "Durata massima di un test con scenari (minuti)"
       }
     },
     {

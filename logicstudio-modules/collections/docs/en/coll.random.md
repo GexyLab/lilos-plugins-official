@@ -28,6 +28,7 @@ The block makes a draw **every time it runs**: both when a pulse arrives on **pi
 - An empty list gives the error «Lista vuota» ("Empty list").
 - A `null` item can be drawn: `null` comes out.
 - Chance here is not suited to security uses (passwords, secret codes): it is fine for games, tests and any ordinary choice.
+- In a test (Run test) chance comes from the test's **seed**: the same test always picks the same items, and its result repeats.
 
 If you want to draw **only** with the pulse, remove "starts it" from **list**: that way a new list is only remembered.
 

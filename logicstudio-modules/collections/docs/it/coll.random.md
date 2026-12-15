@@ -28,6 +28,7 @@ Il blocco fa un'estrazione **ogni volta che gira**: sia quando arriva un impulso
 - Una lista vuota dà l'errore «Lista vuota».
 - Un elemento `null` può essere estratto: esce `null`.
 - Il caso non è adatto a usi di sicurezza (password, codici segreti): va bene per giochi, prove e scelte qualsiasi.
+- In un test (Esegui test) il caso viene dal **seme** del test: lo stesso test sceglie sempre gli stessi elementi, e il risultato si ripete.
 
 Se vuoi estrarre **solo** con l'impulso, togli «lo avvia» da **lista**: così una lista nuova viene solo ricordata.
 

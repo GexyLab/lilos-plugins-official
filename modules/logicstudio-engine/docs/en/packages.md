@@ -76,7 +76,7 @@ The manifest says who the module is, what it depends on and what it may do. The 
 | `types` | No | The prefixes of its blocks and components (`["db"]`). The build writes it |
 | `blocks`, `components`, `docs` | No | The paths, inside the module, of `blocks.js`, `components.js` and the `docs` folder |
 | `server` | No | The path of `server.js` (see below) |
-| `capabilities` | No | What the module may do, shown before it is installed: `net`, `files`, `notifications`, `events`, `hardware`, `processes`. It also gives `server.js` the kernel services (see below) |
+| `capabilities` | No | What the module may do, shown before it is installed: `net`, `files`, `notifications`, `events`, `hardware`, `processes`. It also gives `server.js` the kernel services (see below). Since engine 2.1.0 they are also the default **effects** of its blocks, which [tests](ide/tests) check (see `effects`) |
 | `settings`, `defaultConfig` | No | The settings the administrators adjust (Control Panel → Logic Studio → Modules), and their default values: see `ctx.config` |
 | `credits` | No | The external libraries used: the build writes it from `credits.json` |
 | `blockCount`, `componentCount` | No | Written by the build |
@@ -184,7 +184,7 @@ The old kernel modules (`logicstudio-*`) keep working, as «old» ones, until an
 |---|---|
 | `type` | `prefix.name`: `[a-z][a-z0-9]*\.[a-zA-Z][a-zA-Z0-9]{0,40}`, for example `esempio.media`. Unique among all modules |
 | `version` | An integer from 1. Raise it when you change the behaviour or the settings (see **upgrade**) |
-| `category` | Where it is in the **Blocks** tab: `value` (Values), `logic` (Logic), `math` (Math), `text` (Text), `object` (Objects), `list` (Lists), `matrix` (Matrices), `units` (Unit conversions), `geometry` (Geometry: plane and solid), `trig` (Trigonometry), `functions` (Functions), `integrals` (Integrals), `analysis` (Numerical analysis), `signal` (Signals), `time` (Time), `console` (Console), `schema` (Schema ports), `ui` (UI components), `lilos` (lilOS), `net` (Network), `hardware` (Hardware), `db` (Databases), `exception` (Exceptions). Another word, or nothing: **Other** |
+| `category` | Where it is in the **Blocks** tab: `value` (Values), `logic` (Logic), `math` (Math), `text` (Text), `object` (Objects), `list` (Lists), `matrix` (Matrices), `units` (Unit conversions), `geometry` (Geometry: plane and solid), `trig` (Trigonometry), `functions` (Functions), `integrals` (Integrals), `analysis` (Numerical analysis), `signal` (Signals), `time` (Time), `console` (Console), `schema` (Schema ports), `ui` (UI components), `lilos` (lilOS), `net` (Network), `hardware` (Hardware), `db` (Databases), `exception` (Exceptions), `test` (Test, only for `testOnly` blocks). Another word, or nothing: **Other** |
 | `icon` | The name of a lilOS icon (`calculator`, `bell`, `globe`, `clock`, `lamp`…). Default `blocks` |
 | `label` | The name of the block: `{ en, it }` |
 | `description` | Optional: a sentence `{ en, it }` |
@@ -201,6 +201,9 @@ The old kernel modules (`logicstudio-*`) keep working, as «old» ones, until an
 | `role` | Reserved for the base blocks (`schemaIn`, `schemaOut`, `component`, `catchAll`): do not use it |
 | `showError` | `true`: the **Exception** output is shown on the drawing from the start, instead of being hidden by default (from engine 1.4.1 and lilOS 1.44.0). For blocks whose purpose is to throw exceptions, like [Throw](core.throw) |
 | `obsolete` | A label `{ en, it }` (or `true`) for a block replaced by others. The engine still runs it in schemas already saved (from engine 1.8.0), the catalog gives it as `obsolete`, the IDE (from 1.17.0) does not show it in the **Blocks** list and writes the text in the **Properties** panel. For example `core.convert`, replaced by [Cast to number (Number())](core.toNumber) and the other four Casts |
+| `effects` | Optional, since engine 2.1.0: what this block touches outside the program, with the words of `capabilities` (`net`, `files`, `notifications`, `events`, `hardware`, `processes`); `[]` means it touches nothing. Without it, the module's `capabilities` apply. An isolated [test](ide/tests) does not start while a block with effects is neither replaced nor kept real; a block of an old kernel module, with neither, goes in the report as "does not say what it touches". For example `lilos.notify` has `['notifications']` and `lilos.fileRead` `['files']`. An unknown word makes the block refused |
+| `testOnly` | Optional, since engine 2.1.0: `true` for a test block (module [Test](test)). It runs only in tests (`suite` programs): in Test (F5), active programs, apps and from the command line the schema is refused with "Il blocco … si usa solo nei test". The IDE shows it only in the test version of a schema |
+| `substitute` | Optional, since engine 2.1.0, only with `testOnly`: the block can take the place of a real block in a test. It then also has the real block's ports (`b.real`), and a value on one of the real inputs starts it |
 | `subcategory` | Optional, from engine 1.9.0 and IDE 1.18.0: `{ id, label: { en, it }, order }`, the **subcategory** inside the category, for categories with many blocks. `id`: letters and digits; `order`: an integer from 0 to 999 that orders the subcategories of the same category, across modules too (for example `plane` uses 0-2 and `solid` 3-4 in `geometry`). In the palette the blocks of a category with subcategories go under a smaller title; those without one go under **Others**. A value that is not valid counts as nothing; an older engine ignores it |
 | `glyph` | Optional, from engine 1.11.0 and IDE 1.22.0: a short text (1 to 6 characters: `+`, `π`, `sin`, `AND`) that the window of blocks **as icons** shows instead of the icon. Useful when many blocks share an icon. A value that is not valid is ignored. |
 
@@ -352,7 +355,10 @@ upgrade(config, from, added)   // → the new settings, or { config: the new set
 | `b.console.clear(console)` | Empties a console |
 | `b.console.read(console, options)` | Asks a question and waits: `{ value }` or `{ cancelled: true, reason }` |
 | `b.ui(port, value)`, `b.exportPort(port, value)` | Reserved for the base blocks (the object of a component, the Schema output) |
-| `b.now()` | The time, like `Date.now()` |
+| `b.now()` | The time, like `Date.now()`. In a test it is the **test time**, which may go faster (since engine 2.1.0); `b.setTimeout` and `b.setInterval` follow it too. Do not use `Date.now()` and Node's timers |
+| `b.random()` | A number from 0 to 1, like `Math.random()`. In a test it comes from the test's **seed**: same seed, same numbers (since engine 2.1.0, missing before). Use it for everything random |
+| `b.test` | Only in tests (else `null`; since engine 2.1.0): what the blocks of the [Test](test) module tell the test: `probe(name, value)`, `capture(key, port, value)`, `declare(id, info)`, `observe(id, pass, value)`, `end(pass, message)`, `now()` (the test time since the start of the scenario) |
+| `b.real` | For a block that replaces a real one in a test: `{ type, inputs, outputs }` of the real block; else `null` (since engine 2.1.0) |
 | `b.limits` | The limits a block may read: `signalSamples`, the most samples of a signal (Control Panel → Logic Studio → Limits; from engine 1.5.0, missing before) |
 | `b.args` | The program's arguments, a frozen list of texts: those written after the file in `lilos logic run FILE ARGUMENTS…`, or in the IDE's **Arguments** button for tests; empty when the program started without any (from engine 1.6.0, missing before). See [Arguments (argv)](core.args) |
 | `b.exit(value)` | Closes the whole program with that value (copied as JSON): the engine stops it and the program gets `result: { value, at }`; only the first call counts. See [Exit](core.exit) and [Programs](logicstudio-engine/programs) (from engine 1.6.0) |

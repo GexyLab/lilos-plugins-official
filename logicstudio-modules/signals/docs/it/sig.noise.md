@@ -33,6 +33,7 @@ Genera rumore casuale: bianco (gaussiano o uniforme), rosa o marrone. Serve per 
 
 - All'avvio il tempo parte da 0 e, se **genera** non è collegata, esce una finestra. Con **genera** collegata esce una finestra a ogni impulso.
 - Il generatore casuale è inizializzato **una volta per avvio** (con il **Seme**, o a caso se è 0) e **prosegue** tra una finestra e l'altra: due finestre di fila non si ripetono. Con lo stesso seme, ogni avvio dà la stessa sequenza.
+- Con **Seme** 0 in un test (Esegui test) il seme viene da quello del test: lo stesso test dà lo stesso rumore.
 - I quattro tipi:
   - **Bianco, gaussiano**: numeri con distribuzione normale (a campana), media 0 e deviazione standard 1, poi moltiplicati per **Deviazione standard** e sommati alla **Media**.
   - **Bianco, uniforme**: numeri distribuiti in modo uniforme, scalati perché anche qui la deviazione standard sia 1 (vanno da −√3 a +√3, prima della scala).
