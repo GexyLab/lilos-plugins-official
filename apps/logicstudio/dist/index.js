@@ -1594,7 +1594,8 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 	#O = null;
 	#k = null;
 	#A = !1;
-	#j = [];
+	#j = !1;
+	#M = [];
 	constructor({ schema: e, catalog: t, lang: n = "en", componentOf: r = () => null, labels: i = {}, readOnly: a = !1, display: o = {}, typeColors: s = null, clipboard: c = at } = {}) {
 		if (super(), this.#D = c || null, this.#r = e, this.#i = n, this.#a = r, this.#o = {
 			error: he("model.error"),
@@ -1613,16 +1614,18 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 				wheel: "native",
 				pan: "native"
 			}
-		}, this.#e, this.#n, this.#w), this.#N(o), s && et(this.el, s), this.#u = { ...e.data.view ?? {
+		}, this.#e, this.#n, this.#w), this.#P(o), s && et(this.el, s), this.#u = { ...e.data.view ?? {
 			x: 0,
 			y: 0,
 			zoom: 1
-		} }, this.#re(), typeof ResizeObserver == "function") {
-			let e = new ResizeObserver(() => this.#Y());
-			e.observe(this.el), this.#j.push(() => e.disconnect());
+		} }, this.#ie(), typeof ResizeObserver == "function") {
+			let e = new ResizeObserver(() => {
+				this.#j && this.el.getClientRects().length ? (this.#G(), this.#Y()) : this.#X();
+			});
+			e.observe(this.el), this.#M.push(() => e.disconnect());
 		}
 		let l = () => this.refresh();
-		e.on("change", l), this.#j.push(() => e.off("change", l)), this.refresh();
+		e.on("change", l), this.#M.push(() => e.off("change", l)), this.refresh();
 	}
 	get view() {
 		return { ...this.#u };
@@ -1643,7 +1646,7 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 	def(e) {
 		return this.#c.get(e) ?? null;
 	}
-	#M(e) {
+	#N(e) {
 		let t = this.#c.get(e.type) ?? null;
 		if (!t || !e.replaces?.type) return t;
 		let n = `${e.type}|${e.replaces.type}`;
@@ -1656,10 +1659,10 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 		return { ...this.#E };
 	}
 	setDisplay(e = {}) {
-		let t = this.#P;
-		this.#N(e), this.#g && t !== this.#P && (this.#P ? this.#ee() : this.#te()), this.#ne(), this.#J();
+		let t = this.#F;
+		this.#P(e), this.#g && t !== this.#F && (this.#F ? this.#te() : this.#ne()), this.#re(), this.#Y();
 	}
-	#N(e) {
+	#P(e) {
 		for (let t of [
 			"portValues",
 			"linkValues",
@@ -1667,14 +1670,14 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 		]) typeof e?.[t] == "boolean" && (this.#E[t] = e[t]);
 		this.el.classList.toggle("lgc-noportv", !this.#E.portValues);
 	}
-	get #P() {
+	get #F() {
 		return this.#E.portValues || this.#E.linkValues;
 	}
 	setTypeColors(e = {}) {
 		et(this.el, e);
 	}
 	destroy() {
-		this.#me(!1), this.detach(), this.#j.forEach((e) => e()), this.el.remove();
+		this.#he(!1), this.detach(), this.#M.forEach((e) => e()), this.el.remove();
 	}
 	refresh(e = !1) {
 		let t = this.#r.data, n = this.#r.groups, r = /* @__PURE__ */ new Map();
@@ -1688,7 +1691,7 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 		for (let n of t.blocks) {
 			if (r.has(n.id)) continue;
 			a.add(n.id);
-			let t = this.#M(n), s = t?.role === "component" ? this.#a(n) : null, c = o.get(n.id) ?? /* @__PURE__ */ new Set(), l = i.get(n.id) ?? /* @__PURE__ */ new Set(), u = JSON.stringify([
+			let t = this.#N(n), s = t?.role === "component" ? this.#a(n) : null, c = o.get(n.id) ?? /* @__PURE__ */ new Set(), l = i.get(n.id) ?? /* @__PURE__ */ new Set(), u = JSON.stringify([
 				n,
 				!!t,
 				s?.def?.type,
@@ -1699,7 +1702,7 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 			]), d = this.#d.get(n.id);
 			if (d?.editing) continue;
 			if (!d || d.sig !== u || e) {
-				let e = t?.role === "drawing" ? this.#I(n, t) : this.#F(n, t, s, c, l);
+				let e = t?.role === "drawing" ? this.#L(n, t) : this.#I(n, t, s, c, l);
 				d ? d.el.replaceWith(e.el) : this.#e.append(e.el), d = {
 					...e,
 					sig: u
@@ -1718,25 +1721,25 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 				n,
 				i,
 				this.#i,
-				r.collapsed ? this.#B(r, o) : null
+				r.collapsed ? this.#V(r, o) : null
 			]), s = this.#f.get(r.id);
 			if (!s || s.sig !== a || e) {
-				let e = r.collapsed ? this.#V(r, o, n) : this.#H(r, n, i);
+				let e = r.collapsed ? this.#H(r, o, n) : this.#U(r, n, i);
 				s ? s.el.replaceWith(e.el) : this.#e.prepend(e.el), s = {
 					...e,
 					sig: a,
 					collapsed: r.collapsed
 				}, this.#f.set(r.id, s);
 			}
-			this.#U(r, s), s.el.classList.toggle("sel", this.#h.has(r.id)), s.el.classList.toggle("run", this.#y.get(r.id) === "run");
+			this.#W(r, s), s.el.classList.toggle("sel", this.#h.has(r.id)), s.el.classList.toggle("run", this.#y.get(r.id) === "run");
 		}
 		for (let [e, t] of this.#f) c.has(e) || (t.el.remove(), this.#f.delete(e), this.#h.delete(e));
 		this.#e.prepend(...[...this.#f.values()].filter((e) => !e.collapsed).map((e) => e.el)), this.#e.prepend(this.#t);
 		let l = new Set(t.links.map(P));
 		for (let e of this.#m) l.has(e) || this.#m.delete(e);
-		this.#Q(), this.#J();
+		this.#$(), this.#Y();
 	}
-	#F(e, t, n, r, i = /* @__PURE__ */ new Set()) {
+	#I(e, t, n, r, i = /* @__PURE__ */ new Set()) {
 		let a = this.#i, o = t ? j(e, t, {
 			lang: a,
 			component: n,
@@ -1747,7 +1750,7 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 		}, s = new Set([...r].filter((e) => e.startsWith("in:")).map((e) => e.slice(3))), c = new Set([...r].filter((e) => e.startsWith("out:")).map((e) => e.slice(4))), l = {
 			inputs: o.inputs.filter((e) => !e.hidden || s.has(e.name)),
 			outputs: o.outputs.filter((e) => !e.hidden || c.has(e.name))
-		}, { title: u, kind: d, sub: p } = this.#R(e, t, n), h = /* @__PURE__ */ new Map(), g = (t, n) => {
+		}, { title: u, kind: d, sub: p } = this.#z(e, t, n), h = /* @__PURE__ */ new Map(), g = (t, n) => {
 			let r = st(t, n, e.id, t.name, (n === "in" ? s : c).has(t.name));
 			return n === "in" && (t.setting ? !t.trigger : e.ports?.[t.name]?.trigger === !1) && r.classList.add("notrigger"), t.setting && r.classList.add("setting", ...t === l.inputs.find((e) => e.setting) ? ["first"] : []), i.has(`${n}:${t.name}`) && r.classList.add("exposed"), h.set(`${n}:${t.name}`, r), r;
 		};
@@ -1760,7 +1763,7 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 			ports: h
 		};
 	}
-	#I(e, t) {
+	#L(e, t) {
 		let n = e.config ?? {}, r = (t.config ?? []).some((e) => e.key === "shape"), i = f("i", {
 			class: "lgc-rs",
 			dataset: { rs: e.id }
@@ -1817,7 +1820,7 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 	}
 	editText(e) {
 		let t = this.#d.get(e), n = this.#r.block(e);
-		if (this.#s || !t || !n || this.#M(n)?.role !== "drawing" || t.editing) return;
+		if (this.#s || !t || !n || this.#N(n)?.role !== "drawing" || t.editing) return;
 		let r = t.el.querySelector(".lgc-dt");
 		if (!r) return;
 		let i = String(n.config?.text ?? "");
@@ -1831,8 +1834,8 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 		};
 		r.addEventListener("blur", o), r.addEventListener("keydown", s);
 	}
-	#L(e, t) {
-		let n = this.#r.block(t), r = this.#d.get(t), i = n && this.#M(n);
+	#R(e, t) {
+		let n = this.#r.block(t), r = this.#d.get(t), i = n && this.#N(n);
 		if (this.#s || !n || !r || i?.role !== "drawing") return;
 		e.preventDefault(), e.stopPropagation();
 		let a = r.el.dataset.draw === "shape", o = a ? Number(n.config.w) || 200 : Number(n.config.w) || r.el.offsetWidth, s = Number(n.config.h) || 120, c = e.clientX, l = e.clientY, u = null, d = (e) => {
@@ -1841,7 +1844,7 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 				w: d,
 				h: f
 			};
-			let p = this.#I({
+			let p = this.#L({
 				...n,
 				config: {
 					...n.config,
@@ -1849,7 +1852,7 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 					...a && { h: f }
 				}
 			}, i);
-			r.el.style.cssText = p.el.style.cssText, r.el.replaceChildren(...p.el.childNodes), this.#W();
+			r.el.style.cssText = p.el.style.cssText, r.el.replaceChildren(...p.el.childNodes), this.#G();
 		}, f = () => {
 			removeEventListener("pointermove", d), removeEventListener("pointerup", f), u && (r.sig = "", this.#r.edit("resize", (e) => {
 				let n = e.blocks.find((e) => e.id === t);
@@ -1858,7 +1861,7 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 		};
 		addEventListener("pointermove", d), addEventListener("pointerup", f);
 	}
-	#R(e, t, n) {
+	#z(e, t, n) {
 		let r = this.#i, i = t ? t.label?.[r] ?? t.label?.en ?? t.type : e.type, a = e.label || i, o = "", s = t ? dt(e, t, r) : this.#o.missing;
 		if ((t?.role === "schemaIn" || t?.role === "schemaOut") && (a = e.config.port || i, o = i, s = ""), t?.role === "component" && (a = `UI > ${e.label || n?.def?.label?.[r] || n?.def?.label?.en || i}`, s = `${e.config.window ?? ""} › ${e.config.component ?? ""}`), e.replaces) {
 			let n = t?.realLabel ? t.realLabel[r] ?? t.realLabel.en : e.replaces.type;
@@ -1870,10 +1873,10 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 			sub: s
 		};
 	}
-	#z(e) {
+	#B(e) {
 		let t = [];
 		for (let n of e.expose) {
-			let e = this.#r.block(n.block), r = e && this.#M(e);
+			let e = this.#r.block(n.block), r = e && this.#N(e);
 			if (!r) continue;
 			let i = r.role === "component" ? this.#a(e) : null, a = j(e, r, {
 				lang: this.#i,
@@ -1886,7 +1889,7 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 				port: n.port,
 				label: n.name || a.label,
 				type: a.type,
-				title: this.#R(e, r, i).title,
+				title: this.#z(e, r, i).title,
 				added: a.added,
 				error: a.error
 			});
@@ -1894,8 +1897,8 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 		for (let n of t) !e.expose.find((e) => e.block === n.block && e.side === n.side && e.port === n.port)?.name && t.some((e) => e !== n && e.side === n.side && e.label === n.label) && (n.label = `${n.title} · ${n.label}`);
 		return t;
 	}
-	#B(e, t) {
-		return this.#z(e).map((e) => [
+	#V(e, t) {
+		return this.#B(e).map((e) => [
 			e.block,
 			e.side,
 			e.port,
@@ -1904,14 +1907,14 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 			t.get(e.block)?.has(`${e.side}:${e.port}`)
 		]);
 	}
-	#V(e, t, n) {
+	#H(e, t, n) {
 		let r = /* @__PURE__ */ new Map(), i = st({
 			name: "run",
 			label: this.#o.run,
 			type: "pulse"
 		}, "in", e.id, "run", n);
 		i.classList.add("lgc-run"), n || (i.title = this.#o.runOff ?? ""), r.set("in:run", i);
-		let a = [i], o = this.#z(e);
+		let a = [i], o = this.#B(e);
 		for (let e of ["in", "out"]) for (let n of o.filter((t) => t.side === e)) {
 			let i = st(n, e, n.block, n.port, !!t.get(n.block)?.has(`${e}:${n.port}`));
 			i.title = `${n.title} › ${n.port}`, r.set(`${e}:${n.block}.${n.port}`, i), a.push(i);
@@ -1927,7 +1930,7 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 			ports: r
 		};
 	}
-	#H(e, t, n) {
+	#U(e, t, n) {
 		let r = /* @__PURE__ */ new Map(), i = st({
 			name: "run",
 			label: this.#o.run,
@@ -1961,7 +1964,7 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 			ports: r
 		};
 	}
-	#U(e, t) {
+	#W(e, t) {
 		let n = e.blocks.map((e) => this.#r.block(e)).filter(Boolean);
 		if (!n.length) return;
 		if (e.collapsed) {
@@ -1982,10 +1985,10 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 			height: `${o - i + 32 + rt}px`
 		});
 	}
-	#W() {
+	#G() {
 		for (let e of this.#r.groups) {
 			let t = this.#f.get(e.id);
-			t && this.#U(e, t);
+			t && this.#W(e, t);
 		}
 	}
 	groupAt(e) {
@@ -1997,13 +2000,13 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 		}
 		return null;
 	}
-	#G(e, t, n) {
+	#K(e, t, n) {
 		if (this.#r.group(e)) return this.#f.get(e)?.ports.get(`${t}:${n}`) ?? null;
 		let r = this.#r.groupOf(e);
 		return r?.collapsed ? this.#f.get(r.id)?.ports.get(`${t}:${e}.${n}`) ?? null : this.#d.get(e)?.ports.get(`${t}:${n}`) ?? null;
 	}
-	#K(e, t, n) {
-		let r = this.#G(e, t, n);
+	#q(e, t, n) {
+		let r = this.#K(e, t, n);
 		if (!r) return null;
 		let i = this.#r.group(e), a = i ? null : this.#r.groupOf(e);
 		if (i || a?.collapsed) {
@@ -2025,20 +2028,20 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 			dir: c ? 1 : -1
 		};
 	}
-	#q(e) {
+	#J(e) {
 		let t = (e, t) => this.#r.group(e[0]) ? t ? e[0] : null : this.#r.groupOf(e[0])?.id ?? null, n = t(e.from, !0), r = t(e.to, !1);
 		return !!n && n === r && !!this.#r.group(n)?.collapsed;
 	}
-	#J() {
+	#Y() {
 		let e = "http://www.w3.org/2000/svg";
-		this.#t.replaceChildren();
+		this.#j = !this.el.getClientRects().length, this.#t.replaceChildren();
 		for (let e of this.#e.querySelectorAll(".lgc-val")) e.remove();
 		this.#T = [];
 		for (let t of this.#r.data.links) {
-			if (this.#q(t)) continue;
-			let n = this.#K(t.from[0], "out", t.from[1]), r = this.#K(t.to[0], "in", t.to[1]);
+			if (this.#J(t)) continue;
+			let n = this.#q(t.from[0], "out", t.from[1]), r = this.#q(t.to[0], "in", t.to[1]);
 			if (!n || !r) continue;
-			let i = P(t), a = this.#G(t.from[0], "out", t.from[1])?.dataset.type ?? "any", o = this.#G(t.to[0], "in", t.to[1])?.dataset.type ?? "any", s = this.#v.get(`${t.from[0]}.${t.from[1]}`), c = a === "any" ? o === "any" ? tt(s) ?? "any" : o : a, l = lt(n, r), u = document.createElementNS(e, "path");
+			let i = P(t), a = this.#K(t.from[0], "out", t.from[1])?.dataset.type ?? "any", o = this.#K(t.to[0], "in", t.to[1])?.dataset.type ?? "any", s = this.#v.get(`${t.from[0]}.${t.from[1]}`), c = a === "any" ? o === "any" ? tt(s) ?? "any" : o : a, l = lt(n, r), u = document.createElementNS(e, "path");
 			u.setAttribute("d", l), u.setAttribute("class", "lgc-hit"), u.dataset.link = i;
 			let d = document.createElementNS(e, "path");
 			if (d.setAttribute("d", l), d.setAttribute("class", `lgc-link t-${c}${this.#m.has(i) ? " sel" : ""}${t.from[1] === "error" ? " error" : ""}${De(a, o) ? "" : " mismatch"}`), d.dataset.link = i, this.#t.append(u, d), this.#T.push({
@@ -2059,9 +2062,9 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 				}
 			}
 		}
-		this.#S && this.#t.append(this.#S), this.#pe(), this.#Y();
+		this.#S && this.#t.append(this.#S), this.#me(), this.#X();
 	}
-	#Y() {
+	#X() {
 		let e = this.#w;
 		if (!e) return;
 		e.replaceChildren(), this.#n.replaceChildren();
@@ -2086,7 +2089,7 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 				let e = (i + a) / 2;
 				s(r(e)) ? i = e : a = e;
 			}
-			let l = r(i), u = l.x <= 7 ? "l" : l.x >= t - 6 - 1 ? "r" : l.y <= 7 ? "t" : "b", d = n ? e.from : e.to, f = this.#Z(n ? e.to[0] : e.from[0]), p = `${n ? "out" : "in"}:${d[0]}.${d[1]}|${u}`, m = u === "l" || u === "r" ? "ys" : "xs", h = m === "ys" ? l.y : l.x, g = c.get(p) ?? c.set(p, []).get(p), _ = g.find((e) => Math.abs(e[m].reduce((e, t) => e + t, 0) / e[m].length - h) < 32);
+			let l = r(i), u = l.x <= 7 ? "l" : l.x >= t - 6 - 1 ? "r" : l.y <= 7 ? "t" : "b", d = n ? e.from : e.to, f = this.#Q(n ? e.to[0] : e.from[0]), p = `${n ? "out" : "in"}:${d[0]}.${d[1]}|${u}`, m = u === "l" || u === "r" ? "ys" : "xs", h = m === "ys" ? l.y : l.x, g = c.get(p) ?? c.set(p, []).get(p), _ = g.find((e) => Math.abs(e[m].reduce((e, t) => e + t, 0) / e[m].length - h) < 32);
 			_ || g.push(_ = {
 				side: u,
 				xs: [],
@@ -2141,9 +2144,9 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 			left: `${e.x}px`,
 			top: `${e.y}px`
 		});
-		this.#E.arrows && this.#X(t, n, 6, o, s, l);
+		this.#E.arrows && this.#Z(t, n, 6, o, s, l);
 	}
-	#X(e, t, n, r, i, a) {
+	#Z(e, t, n, r, i, a) {
 		let o = (n, r) => r === "l" ? n.x : r === "r" ? e - n.x : r === "t" ? n.y : t - n.y, s = (n, r) => {
 			let i = Je;
 			for (let o of a) {
@@ -2189,16 +2192,16 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 			s.setAttribute("d", "M4 0L-4 -4L-2.3 0L-4 4Z"), s.setAttribute("class", `lgc-arrow t-${n}`), s.setAttribute("transform", `translate(${r.x.toFixed(1)} ${r.y.toFixed(1)}) rotate(${o.toFixed(1)})`), this.#n.append(s);
 		}
 	}
-	#Z(e) {
+	#Q(e) {
 		let t = this.#r.groupOf(e), n = this.#r.group(e) ?? (t?.collapsed ? t : null);
 		if (n) return {
 			id: n.id,
 			name: n.name
 		};
-		let r = this.#r.block(e), i = r && this.#M(r), a = i?.role === "component" ? this.#a(r) : null;
+		let r = this.#r.block(e), i = r && this.#N(r), a = i?.role === "component" ? this.#a(r) : null;
 		return {
 			id: e,
-			name: r ? this.#R(r, i, a).title : e
+			name: r ? this.#z(r, i, a).title : e
 		};
 	}
 	reveal(e) {
@@ -2211,9 +2214,9 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 			zoom: o
 		}), t ? this.select([], [], { groups: [e] }) : this.select([e]);
 	}
-	#Q() {
+	#$() {
 		let { x: e, y: t, zoom: n } = this.#u;
-		this.#e.style.transform = `translate(${e}px, ${t}px) scale(${n})`, this.el.style.backgroundPosition = `${e}px ${t}px`, this.el.style.backgroundSize = `${Ke * n}px ${Ke * n}px`, this.#Y();
+		this.#e.style.transform = `translate(${e}px, ${t}px) scale(${n})`, this.el.style.backgroundPosition = `${e}px ${t}px`, this.el.style.backgroundSize = `${Ke * n}px ${Ke * n}px`, this.#X();
 	}
 	toWorld(e, t) {
 		let n = this.el.getBoundingClientRect();
@@ -2231,7 +2234,7 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 			x: e.x,
 			y: e.y,
 			zoom: Math.min(Ge, Math.max(We, e.zoom))
-		}, this.#Q(), this.emit("view", this.view), t && !this.#s && (clearTimeout(this._viewTimer), this._viewTimer = setTimeout(() => this.#r.setView(this.#u), 400));
+		}, this.#$(), this.emit("view", this.view), t && !this.#s && (clearTimeout(this._viewTimer), this._viewTimer = setTimeout(() => this.#r.setView(this.#u), 400));
 	}
 	zoomAt(e, t, n) {
 		let r = this.el.getBoundingClientRect(), i = t ?? r.left + r.width / 2, a = n ?? r.top + r.height / 2, o = Math.min(Ge, Math.max(We, this.#u.zoom * e)), s = o / this.#u.zoom;
@@ -2276,12 +2279,12 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 		});
 	}
 	select(e = [], t = [], { add: n = !1, groups: r = [] } = {}) {
-		n || (this.#p.clear(), this.#m.clear(), this.#h.clear()), e.forEach((e) => this.#p.add(e)), t.forEach((e) => this.#m.add(e)), r.forEach((e) => this.#h.add(e)), this.#$();
+		n || (this.#p.clear(), this.#m.clear(), this.#h.clear()), e.forEach((e) => this.#p.add(e)), t.forEach((e) => this.#m.add(e)), r.forEach((e) => this.#h.add(e)), this.#ee();
 	}
-	#$() {
+	#ee() {
 		for (let [e, t] of this.#d) t.el.classList.toggle("sel", this.#p.has(e));
 		for (let [e, t] of this.#f) t.el.classList.toggle("sel", this.#h.has(e));
-		this.#J(), this.emit("select", this.selection);
+		this.#Y(), this.emit("select", this.selection);
 	}
 	removeSelection() {
 		if (this.#s) return;
@@ -2358,8 +2361,8 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 		let n = `${t}/`;
 		this.#k = ({ values: e }) => {
 			for (let [t, r] of Object.entries(e)) t.startsWith(n) && this.#v.set(t.slice(n.length), r);
-			this.#ne();
-		}, this.#P && this.#ee();
+			this.#re();
+		}, this.#F && this.#te();
 		let r = ({ states: e }) => {
 			for (let [t, r] of Object.entries(e)) t.startsWith(n) && this.#y.set(t.slice(n.length), r);
 			for (let [e, t] of this.#d) {
@@ -2368,12 +2371,12 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 			}
 			for (let [e, t] of this.#f) t.el.classList.toggle("run", this.#y.get(e) === "run");
 		};
-		e.on("states", r), this.#_ = [() => this.#te(), () => e.off("states", r)], this.el.classList.add("lgc-live");
-	}
-	#ee() {
-		this.#A || !this.#g || !this.#k || (this.#g.on("values", this.#k), this.#A = !0);
+		e.on("states", r), this.#_ = [() => this.#ne(), () => e.off("states", r)], this.el.classList.add("lgc-live");
 	}
 	#te() {
+		this.#A || !this.#g || !this.#k || (this.#g.on("values", this.#k), this.#A = !0);
+	}
+	#ne() {
 		this.#A && this.#g?.off("values", this.#k), this.#A = !1, this.#v.clear();
 		for (let e of [...this.#d.values(), ...this.#f.values()]) for (let t of e.ports.values()) {
 			let e = t.querySelector(".lgc-v");
@@ -2389,9 +2392,9 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 				e && (e.textContent = "");
 			}
 		}
-		this.#J();
+		this.#Y();
 	}
-	#ne() {
+	#re() {
 		this._valuesFrame ||= requestAnimationFrame(() => {
 			this._valuesFrame = 0;
 			let e = this.#E.portValues;
@@ -2400,10 +2403,10 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 				let t = e ? this.#v.get(r.dataset.vkey) : void 0, i = r.querySelector(".lgc-v");
 				i && (i.textContent = t === void 0 ? "" : Ie(t, this.#i, 12));
 			}
-			this.#J();
+			this.#Y();
 		});
 	}
-	#re() {
+	#ie() {
 		let e = this.el;
 		e.addEventListener("wheel", (e) => {
 			e.preventDefault(), e.ctrlKey || e.metaKey || !e.shiftKey ? this.zoomAt(Math.exp(-e.deltaY * (e.deltaMode ? .05 : .0015)), e.clientX, e.clientY) : this.setView({
@@ -2422,7 +2425,7 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 				return;
 			}
 			if (e.focus({ preventScroll: !0 }), t.button === 1 || t.button === 0 && this.#x) {
-				t.preventDefault(), this.#ae(t);
+				t.preventDefault(), this.#oe(t);
 				return;
 			}
 			if (t.button !== 0) return;
@@ -2433,15 +2436,15 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 			}
 			let c = t.target.closest(".lgc-p");
 			if ((t.ctrlKey || t.metaKey) && c?.dataset.bid && !this.#s) {
-				t.preventDefault(), this.#de(c, t);
+				t.preventDefault(), this.#fe(c, t);
 				return;
 			}
 			if (r && !this.#s) {
-				t.preventDefault(), this.#he(t, r.parentElement);
+				t.preventDefault(), this.#ge(t, r.parentElement);
 				return;
 			}
 			let l = t.target.closest(".lgc-rs");
-			l && !this.#s ? this.#L(t, l.dataset.rs) : i?.dataset.group ? this.#ue(t, i.dataset.group) : a ? this.#ue(t, a.dataset.group) : i ? this.#ce(t, i.dataset.id) : o ? this.select([], [o.dataset.link], { add: t.shiftKey }) : this.#oe(t);
+			l && !this.#s ? this.#R(t, l.dataset.rs) : i?.dataset.group ? this.#de(t, i.dataset.group) : a ? this.#de(t, a.dataset.group) : i ? this.#le(t, i.dataset.id) : o ? this.select([], [o.dataset.link], { add: t.shiftKey }) : this.#se(t);
 		}), e.addEventListener("pointermove", (e) => {
 			this.#O = this.toWorld(e.clientX, e.clientY);
 		}), e.addEventListener("pointerleave", () => {
@@ -2488,7 +2491,7 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 			else if (n && !t.shiftKey && !t.altKey && t.key.toLowerCase() === "x" && this.#D && (this.#p.size || this.#h.size) && !this.#s) this.cutSelection(), t.preventDefault();
 			else if (n && !t.shiftKey && !t.altKey && t.key.toLowerCase() === "v" && this.#D && !this.#s) this.paste(), t.preventDefault();
 			else if (n && t.key.toLowerCase() === "g" && !this.#s) t.shiftKey ? this.ungroupSelection() : this.groupSelection(), t.preventDefault();
-			else if (t.key === "Escape") this.#C ? this.#me(!1) : this.select([]);
+			else if (t.key === "Escape") this.#C ? this.#he(!1) : this.select([]);
 			else if (t.key.startsWith("Arrow") && (this.#p.size || this.#h.size) && !this.#s) {
 				let e = t.shiftKey ? Ke : 1, [n, r] = {
 					ArrowLeft: [-e, 0],
@@ -2496,7 +2499,7 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 					ArrowUp: [0, -e],
 					ArrowDown: [0, e]
 				}[t.key], i = {};
-				for (let e of this.#ie()) {
+				for (let e of this.#ae()) {
 					let t = this.#r.block(e);
 					t && (i[e] = [t.x + n, t.y + r]);
 				}
@@ -2508,7 +2511,7 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 			this.#x = !1, e.classList.remove("lgc-pan");
 		});
 	}
-	#ie() {
+	#ae() {
 		let e = new Set(this.#p);
 		for (let t of this.#h) for (let n of this.#r.group(t)?.blocks ?? []) e.add(n);
 		return [...e];
@@ -2517,7 +2520,7 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 		let e = this.#r.groups.filter((e) => e.collapsed), t = new Set(e.flatMap((e) => e.blocks));
 		this.select(this.#r.data.blocks.filter((e) => !t.has(e.id)).map((e) => e.id), [], { groups: e.map((e) => e.id) });
 	}
-	#ae(e) {
+	#oe(e) {
 		let t = { ...this.#u }, n = e.clientX, r = e.clientY;
 		this.el.classList.add("lgc-panning");
 		let i = (e) => this.setView({
@@ -2529,7 +2532,7 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 		};
 		addEventListener("pointermove", i), addEventListener("pointerup", a);
 	}
-	#oe(e) {
+	#se(e) {
 		let t = e.shiftKey, n = t ? [...this.#p] : [], r = t ? [...this.#h] : [], i = () => [...this.#f].filter(([e]) => this.#r.group(e)?.collapsed);
 		ie(e, {
 			container: this.el,
@@ -2548,7 +2551,7 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 			}
 		});
 	}
-	#se(e, t, n = null) {
+	#ce(e, t, n = null) {
 		if (this.#s) return;
 		let r = e.clientX, i = e.clientY, a = new Map(t.map((e) => [e, { ...this.#r.block(e) }]).filter(([, e]) => e.id)), o = !1, s = (e) => {
 			let t = (e.clientX - r) / this.#u.zoom, n = (e.clientY - i) / this.#u.zoom;
@@ -2561,7 +2564,7 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 					let o = this.#d.get(r);
 					o && (o.el.style.left = `${a.x}px`, o.el.style.top = `${a.y}px`);
 				}
-				this.#W(), this.#J();
+				this.#G(), this.#Y();
 			}
 		}, c = (e) => {
 			if (removeEventListener("pointermove", s), removeEventListener("pointerup", c), !o) return;
@@ -2574,22 +2577,22 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 		};
 		addEventListener("pointermove", s), addEventListener("pointerup", c);
 	}
-	#ce(e, t) {
-		e.shiftKey ? (this.#p.has(t) ? this.#p.delete(t) : this.#p.add(t), this.#$()) : (this.#p.has(t) || this.select([t]), this.#se(e, this.#ie(), (e) => {
+	#le(e, t) {
+		e.shiftKey ? (this.#p.has(t) ? this.#p.delete(t) : this.#p.add(t), this.#ee()) : (this.#p.has(t) || this.select([t]), this.#ce(e, this.#ae(), (e) => {
 			let t = [...this.#p].filter((e) => !this.#r.groupOf(e));
 			if (!t.length) return;
-			let n = this.#le(e, t);
+			let n = this.#ue(e, t);
 			n && this.#r.addToGroup(n, t);
 		}));
 	}
-	#le(e) {
+	#ue(e) {
 		let t = this.toWorld(e.clientX, e.clientY);
 		return this.groupAt(t);
 	}
-	#ue(e, t) {
-		e.shiftKey ? (this.#h.has(t) ? this.#h.delete(t) : this.#h.add(t), this.#$()) : (this.#h.has(t) || this.select([], [], { groups: [t] }), this.#se(e, this.#ie()));
-	}
 	#de(e, t) {
+		e.shiftKey ? (this.#h.has(t) ? this.#h.delete(t) : this.#h.add(t), this.#ee()) : (this.#h.has(t) || this.select([], [], { groups: [t] }), this.#ce(e, this.#ae()));
+	}
+	#fe(e, t) {
 		let n = {
 			bid: e.dataset.bid,
 			side: e.dataset.side,
@@ -2599,7 +2602,7 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 			let r = document.createElementNS("http://www.w3.org/2000/svg", "path");
 			r.setAttribute("class", `lgc-link temp t-${e.dataset.type ?? "any"}`);
 			let i = (e) => {
-				let t = this.#K(n.bid, n.side, n.port);
+				let t = this.#q(n.bid, n.side, n.port);
 				if (!t) return;
 				let i = this.toWorld(e.clientX, e.clientY);
 				r.setAttribute("d", n.side === "out" ? lt(t, i) : lt({
@@ -2607,8 +2610,8 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 					dir: 1
 				}, t));
 			}, a = (e) => {
-				(e.key === "Control" || e.key === "Meta") && this.#me(!0);
-			}, o = () => this.#me(!1);
+				(e.key === "Control" || e.key === "Meta") && this.#he(!0);
+			}, o = () => this.#he(!1);
 			addEventListener("pointermove", i), addEventListener("keyup", a, !0), addEventListener("blur", o), this.#C = {
 				first: n,
 				picked: [],
@@ -2616,40 +2619,40 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 				off: () => {
 					removeEventListener("pointermove", i), removeEventListener("keyup", a, !0), removeEventListener("blur", o);
 				}
-			}, this.el.classList.add("lgc-picking"), i(t), this.#J();
+			}, this.el.classList.add("lgc-picking"), i(t), this.#Y();
 			return;
 		}
 		if (r(i.first, n)) {
-			this.#me(!1);
+			this.#he(!1);
 			return;
 		}
 		let a = i.picked.findIndex((e) => r(e, n));
-		a >= 0 ? i.picked.splice(a, 1) : n.side !== i.first.side && this.#r.canLink(...this.#fe(i.first, n)) && i.picked.push(n), this.#J();
+		a >= 0 ? i.picked.splice(a, 1) : n.side !== i.first.side && this.#r.canLink(...this.#pe(i.first, n)) && i.picked.push(n), this.#Y();
 	}
-	#fe(e, t) {
+	#pe(e, t) {
 		let n = [e.bid, e.port], r = [t.bid, t.port];
 		return e.side === "out" ? [n, r] : [r, n];
 	}
-	#pe() {
+	#me() {
 		for (let e of this.el.querySelectorAll(".lgc-p.picked")) e.classList.remove("picked", "first");
 		let e = this.#C;
 		if (e) {
-			this.#G(e.first.bid, e.first.side, e.first.port)?.classList.add("picked", "first");
+			this.#K(e.first.bid, e.first.side, e.first.port)?.classList.add("picked", "first");
 			for (let t of e.picked) {
-				this.#G(t.bid, t.side, t.port)?.classList.add("picked");
-				let [n, r] = this.#fe(e.first, t), i = this.#K(n[0], "out", n[1]), a = this.#K(r[0], "in", r[1]);
+				this.#K(t.bid, t.side, t.port)?.classList.add("picked");
+				let [n, r] = this.#pe(e.first, t), i = this.#q(n[0], "out", n[1]), a = this.#q(r[0], "in", r[1]);
 				if (!i || !a) continue;
 				let o = document.createElementNS("http://www.w3.org/2000/svg", "path");
-				o.setAttribute("d", lt(i, a)), o.setAttribute("class", `lgc-link temp t-${this.#G(n[0], "out", n[1])?.dataset.type ?? "any"}`), this.#t.append(o);
+				o.setAttribute("d", lt(i, a)), o.setAttribute("class", `lgc-link temp t-${this.#K(n[0], "out", n[1])?.dataset.type ?? "any"}`), this.#t.append(o);
 			}
 			this.#t.append(e.rubber);
 		}
 	}
-	#me(e) {
+	#he(e) {
 		let t = this.#C;
-		t && (t.off(), t.rubber.remove(), this.#C = null, this.el.classList.remove("lgc-picking"), e && t.picked.length && this.#r.connectMany(t.picked.map((e) => this.#fe(t.first, e))), this.#J());
+		t && (t.off(), t.rubber.remove(), this.#C = null, this.el.classList.remove("lgc-picking"), e && t.picked.length && this.#r.connectMany(t.picked.map((e) => this.#pe(t.first, e))), this.#Y());
 	}
-	#he(e, t) {
+	#ge(e, t) {
 		let n = t.dataset.side, r = t.dataset.bid, i, a = null;
 		if (n === "out") i = [r, t.dataset.port];
 		else {
@@ -2657,10 +2660,10 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 			if (!e.length) return;
 			a = e.at(-1), i = a.from;
 		}
-		let o = this.#K(i[0], "out", i[1]);
+		let o = this.#q(i[0], "out", i[1]);
 		if (!o) return;
 		let s = document.createElementNS("http://www.w3.org/2000/svg", "path");
-		s.setAttribute("class", `lgc-link temp t-${this.#G(i[0], "out", i[1])?.dataset.type ?? "any"}`), s.setAttribute("d", lt(o, this.toWorld(e.clientX, e.clientY))), this.#S = s, this.#t.append(s), a && (this.#r.data.links = this.#r.data.links.filter((e) => e !== a), this.#J()), this.el.classList.add("lgc-linking");
+		s.setAttribute("class", `lgc-link temp t-${this.#K(i[0], "out", i[1])?.dataset.type ?? "any"}`), s.setAttribute("d", lt(o, this.toWorld(e.clientX, e.clientY))), this.#S = s, this.#t.append(s), a && (this.#r.data.links = this.#r.data.links.filter((e) => e !== a), this.#Y()), this.el.classList.add("lgc-linking");
 		let c = (e) => {
 			let t = document.elementFromPoint(e.clientX, e.clientY)?.closest?.(".lgc-p.in");
 			return t && this.el.contains(t) ? t : null;
@@ -2674,12 +2677,12 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 			removeEventListener("pointermove", l), removeEventListener("pointerup", u), this.#S = null, s.remove(), this.el.classList.remove("lgc-linking");
 			for (let e of this.el.querySelectorAll(".lgc-p.target")) e.classList.remove("target");
 			let t = c(e), n = t ? [t.dataset.bid, t.dataset.port] : null;
-			a ? (this.#r.data.links.push(a), n && (n[0] !== a.to[0] || n[1] !== a.to[1]) ? this.#r.relink(a, n) || this.#J() : n ? this.#J() : this.#r.disconnect([a])) : (n && n[0] ? this.#r.connect(i, n) : this.emit("linkDrop", {
+			a ? (this.#r.data.links.push(a), n && (n[0] !== a.to[0] || n[1] !== a.to[1]) ? this.#r.relink(a, n) || this.#Y() : n ? this.#Y() : this.#r.disconnect([a])) : (n && n[0] ? this.#r.connect(i, n) : this.emit("linkDrop", {
 				from: i,
 				world: this.toWorld(e.clientX, e.clientY),
 				clientX: e.clientX,
 				clientY: e.clientY
-			}), this.#J());
+			}), this.#Y());
 		};
 		addEventListener("pointermove", l), addEventListener("pointerup", u);
 	}
