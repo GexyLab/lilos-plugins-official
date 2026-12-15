@@ -15,7 +15,7 @@ Linee che **scorrono**: mostrano gli ultimi secondi (o minuti) dei valori che ar
 | **Decimali** | da 0 a 10 | vuoto | Cifre dopo la virgola nel riquadro e nella tabella. |
 | **Minimo (vuoto: automatico)** | numero | vuoto | Il valore in fondo all'asse. Utile per non far «ballare» l'asse. |
 | **Massimo (vuoto: automatico)** | numero | vuoto | Il valore in cima all'asse. |
-| **Punti tenuti per serie** | da 10 a 100000 | 1000 | Al massimo quanti punti per serie (vale anche il limite dell'amministratore). |
+| **Punti tenuti per serie (0: infiniti)** | 0, da 10 a 100000 | 1000 | Al massimo quanti punti per serie; **0** li tiene tutti, finché restano nel **Tempo mostrato** (vale sempre il limite dell'amministratore). |
 | **Colori** | `standard`, `blue` | `standard` | 8 colori diversi, oppure 6 toni di blu. |
 | **Pulsanti vista tabella, PNG e CSV** | booleano | sì | I tre pulsanti in alto a destra. |
 | **Tempo mostrato (secondi)** | da 1 a 86400 | 60 | Quanto tempo indietro mostra il grafico: 60 = l'ultimo minuto, 3600 = l'ultima ora. |
@@ -68,7 +68,7 @@ Ogni porta aggiunta ha un'impostazione **Asse dei valori** (da 1 a 4, di serie 1
 
 - **Un numero su una porta = un punto adesso**: il punto prende come tempo **l'istante in cui arriva nella finestra** (l'orologio del computer di chi guarda), non quello in cui il programma l'ha calcolato. I numeri scritti come testo valgono (`"21,5"`); tutto il resto (testi, `true`, oggetti, liste) è **ignorato**.
 - **Lo scorrimento**: il grafico si ridisegna da solo, da una volta ogni decimo di secondo a una al secondo secondo la larghezza e il **Tempo mostrato**; il bordo destro è sempre «adesso», quello sinistro è «adesso meno il tempo mostrato». Quando la scheda del browser è nascosta o è aperta la vista tabella, il grafico non si ridisegna (riprende quando torni).
-- **Quanti punti**: i punti usciti dal bordo sinistro vanno via (ne resta uno, perché la linea entri dal bordo). In più ogni serie tiene al massimo **Punti tenuti per serie** punti: con un valore ogni 100 ms e **Tempo mostrato** 300 servirebbero 3000 punti, ma con il limite di 1000 vedi solo gli ultimi 100 secondi.
+- **Quanti punti**: i punti usciti dal bordo sinistro vanno via (ne resta uno, perché la linea entri dal bordo). In più ogni serie tiene al massimo **Punti tenuti per serie** punti: con un valore ogni 100 ms e **Tempo mostrato** 300 servirebbero 3000 punti, ma con il limite di 1000 vedi solo gli ultimi 100 secondi. Con **0** la serie tiene tutti i punti del **Tempo mostrato**: resta solo il limite **Punti tenuti per serie dei grafici** dell'amministratore (1000 di serie), che va alzato per vederne di più.
 - **L'asse dei valori** si adatta ai soli punti visibili: quando un valore alto esce a sinistra, l'asse si riabbassa. Fissa **Minimo** e **Massimo** per tenerlo fermo.
 - **Le etichette del tempo** sono ore locali («10:42:30»), con un passo tondo (5 s, 10 s, 1 min…).
 - **pulisci** svuota tutte le serie; i punti dopo ricominciano da adesso.

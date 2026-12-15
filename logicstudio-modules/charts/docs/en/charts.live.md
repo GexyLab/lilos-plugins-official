@@ -15,7 +15,7 @@ Lines that **scroll**: they show the last seconds (or minutes) of the values tha
 | **Decimals** | 0 to 10 | empty | Digits after the decimal point in the box and in the table. |
 | **Minimum (empty: automatic)** | number | empty | The value at the bottom of the axis. Useful to stop the axis from "dancing". |
 | **Maximum (empty: automatic)** | number | empty | The value at the top of the axis. |
-| **Points kept per series** | 10 to 100000 | 1000 | At most how many points per series (the administrator's limit also applies). |
+| **Points kept per series (0: no limit)** | 0, 10 to 100000 | 1000 | At most how many points per series; **0** keeps them all, as long as they stay in the **Time shown** (the administrator's limit always applies). |
 | **Colours** | `standard`, `blue` | `standard` | 8 different colours, or 6 shades of blue. |
 | **Table view, PNG and CSV buttons** | Boolean | yes | The three buttons at the top right. |
 | **Time shown (seconds)** | 1 to 86400 | 60 | How far back the chart shows: 60 = the last minute, 3600 = the last hour. |
@@ -68,7 +68,7 @@ Every added port has a **Value axis** setting (1 to 4, default 1): it picks the 
 
 - **A number on a port = a point now**: the point takes as its time **the instant it arrives in the window** (the clock of the viewer's computer), not the one when the program calculated it. Numbers written as text count (`"21,5"`); everything else (texts, `true`, objects, lists) is **ignored**.
 - **The scrolling**: the chart redraws by itself, from once every tenth of a second to once a second depending on the width and the **Time shown**; the right edge is always "now", the left one is "now minus the time shown". When the browser tab is hidden or the table view is open, the chart does not redraw (it resumes when you come back).
-- **How many points**: the points that left the left edge go away (one stays, so that the line enters from the edge). In addition every series keeps at most **Points kept per series** points: with a value every 100 ms and **Time shown** 300 you would need 3000 points, but with the limit of 1000 you see only the last 100 seconds.
+- **How many points**: the points that left the left edge go away (one stays, so that the line enters from the edge). In addition every series keeps at most **Points kept per series** points: with a value every 100 ms and **Time shown** 300 you would need 3000 points, but with the limit of 1000 you see only the last 100 seconds. With **0** the series keeps every point of the **Time shown**: only the administrator's limit **Points kept per chart series** is left (1000 by default), which must be raised to see more.
 - **The value axis** adapts to the visible points only: when a high value leaves on the left, the axis goes down again. Set **Minimum** and **Maximum** to keep it still.
 - **The time labels** are local times ("10:42:30"), with a round step (5 s, 10 s, 1 min...).
 - **clear** empties all the series; the points after it start again from now.
