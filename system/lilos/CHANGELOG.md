@@ -1,5 +1,10 @@
 # Changelog di lilOS
 
+## 1.69.1 — 2026-12-15
+
+- **Correzione bug — «false» nella ricerca del menu di avvio.** Se una ricerca trovava delle app ma nessuno spazio di lavoro, sotto le app compariva la scritta «false». Ora non compare più.
+- Il kernel non cambia: dopo l'aggiornamento basta ricaricare la pagina.
+
 ## 1.69.0 — 2026-12-15
 
 - **Nuova funzionalità — Logic Studio esce dal sistema.** La scheda «Progetti» del menu di avvio non c'è più: i programmi attivi di Logic Studio si riaprono dalla sua Home. I gruppi di blocchi si installano dal Marketplace di Logic Studio IDE 2.0.0, anche per un solo utente e senza riavviare il kernel.
