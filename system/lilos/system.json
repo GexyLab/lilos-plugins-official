@@ -1,13 +1,13 @@
 {
   "name": "lilos",
-  "version": "1.69.1",
+  "version": "1.69.2",
   "kernel": 1,
   "sdk": [
     "1",
     "2"
   ],
   "node": 22,
-  "commit": "8fc3ac63ac4bff52ceb8aba5893378a44a0b3902",
+  "commit": "8c5028e986c9ead3413aaa2a7d34a22247b57c2e",
   "date": "2026-12-15",
   "files": {
     "EULA.md": "sha256-ACsC0GIVznsVJo3ertofUyFre0vAq8kXDRJMZn2TWOM=",
@@ -30,7 +30,7 @@
     "system/kernel/src/image-ChCu5JkW.js": "sha256-0MPJ3cM2ak4g7uq6yIiiS0ZO7XS32QbmwfkvyljfVeU=",
     "system/kernel/src/install.js": "sha256-u6C5cVs4DPLo4Bn1FVuCLU85Am01p0Oo4eDyvKjOLig=",
     "system/kernel/src/installSettings-DN-7vXeU.js": "sha256-kZlXG0NGNC3SSTZOLwA81qzSc4qDYwUPmahTSM8mpPo=",
-    "system/kernel/src/main.js": "sha256-wftE9kNFBjf1xhqrDVQy4jX/1DLByqMJtFN+gEj0xhs=",
+    "system/kernel/src/main.js": "sha256-hoe/9U4pFBIoRoEgIL0DoJ01HhINsNmdC6kDBfyzedU=",
     "system/kernel/src/makeImage.js": "sha256-BJZb/B5MiJk8Ri7gT7uiGnb1CRFlJEpKoerKTvv1Hms=",
     "system/kernel/src/manifest-DM0Gm7UI.js": "sha256-gWodxrMniVbA1BzCoPL2PABBWxzXMvrORQiwrJwSkRw=",
     "system/kernel/src/manifest-umSjRhtK.js": "sha256-uucWuVDx0hvcnvwTAiB49jWnQxtEK/SX+drmy4r/Dac=",
@@ -51,15 +51,15 @@
     "system/kernel/tools/install.js": "sha256-p3+rMq/XX2uNKekSMpPZuU5wClIQb0bVcDOpRCYRhag=",
     "system/kernel/tools/lilos-install.json": "sha256-dEOqrQQdHvVCLpHdp3AlTe2E7CKm0rwKEqwxiFDs/0E=",
     "system/kernel/tools/pack.js": "sha256-CY8f9MV3Rqg/pRIwIf0j+QA6z8cawjA9zZrDqmxOLH0=",
-    "web/assets/boot-CvSV_73X.js": "sha256-Rv75XNCv1C6eerGfXrkb8+tw1YmkXxaHsq3qlbo4lvM=",
     "web/assets/boot-DXqlnegZ.css": "sha256-yzTFHmK1BHE31MM2F1lGy4doxaGu4lqGPyYyznMbCcE=",
-    "web/assets/index-CL6KqWgU.js": "sha256-VqQeXs907+ulIRQEE5oEcxIiJh4GWyHIHUHrrrndkmM=",
+    "web/assets/boot-qnBJI8IO.js": "sha256-yy3JBhfvoLcbPsElYZBLzVwd62hpSWiaJgg9uOYmYes=",
+    "web/assets/index-6JLW0tIZ.js": "sha256-iuB7FXLZjClZVQ1i9VRn6fU25JKGWt89IZtGPKYd1zE=",
     "web/assets/index-Dx3l-BDz.css": "sha256-NCEpZQl3D8fduR8vrH0x2PpsSj6g3at45l92kETny00=",
     "web/assets/system-B57_SZgQ.css": "sha256-fJLzO+FRAJb3m542vODVXzOGquutBQ8D84nzMGfYvg4=",
-    "web/assets/system-C8Q1buSZ.js": "sha256-j53+su2C4vGFAYFNR8JX8Tn/O4wY9f+nfScmKHMlM3E=",
+    "web/assets/system-Cx1G-smM.js": "sha256-c2AFKhSDLf47xmbst6oQzcd3cV9eqmF/BSaT0QPIQ3o=",
     "web/favicon.svg": "sha256-79XhGd7Mhuct5Q4XQ5QnMYkI6NOXEZcwROrWH9/9aiA=",
     "web/host/sdk.js": "sha256-SJL+6gR+iCkWrBofP8Oaie7Vy2rtnPt96Smyp8crBnU=",
     "web/host/system.js": "sha256-qFe3ZOr+EE515Vs2Vyzq78BtakuEHasymxXyrfHcFRY=",
-    "web/index.html": "sha256-e8Z7uxlDzchQxsf+5sST/q6bNDXTBaYP3zbfNTI+FZ0="
+    "web/index.html": "sha256-qVRZ6oapZutoQQZsiS3z4emtmIbQXbkySwJk8oFZKTs="
   }
 }

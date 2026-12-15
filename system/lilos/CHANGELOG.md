@@ -1,5 +1,10 @@
 # Changelog di lilOS
 
+## 1.69.2 — 2026-12-15
+
+- **Correzione bug — «Riavvia» restava bloccato.** Con Logic Studio, il Terminale o NetTest aperti, il riavvio del sistema restava per sempre su «Riavvio del sistema…». Ora il kernel chiude anche quei collegamenti e si riavvia. Se un modulo non si ferma, il kernel riparte lo stesso dopo al massimo 15 secondi.
+- Dopo l'aggiornamento riavvia il kernel.
+
 ## 1.69.1 — 2026-12-15
 
 - **Correzione bug — «false» nella ricerca del menu di avvio.** Se una ricerca trovava delle app ma nessuno spazio di lavoro, sotto le app compariva la scritta «false». Ora non compare più.
