@@ -1,5 +1,11 @@
 # Changelog di lilOS
 
+## 1.71.0 — 2026-12-15
+
+- **Nuova funzionalità — riquadro di aiuto sui pulsanti della ribbon.** Con il puntatore fermo 1 secondo su un pulsante compare un riquadro con il nome, una breve spiegazione e i tasti rapidi, al posto del suggerimento del browser. Sparisce se muovi il puntatore, fai clic, usi la rotella o un tasto.
+- **Per gli sviluppatori — SDK 0.55.0.** Il campo `tip` dei pulsanti della Ribbon: il testo del riquadro, letto anche dai lettori di schermo (`aria-description`).
+- Il kernel non cambia: dopo l'aggiornamento basta ricaricare la pagina.
+
 ## 1.70.0 — 2026-12-15
 
 - **Nuova funzionalità — tasti rapidi per i pulsanti delle barre.** Nelle app con barra dei menu, barra degli strumenti o ribbon, ogni pulsante può avere un tasto rapido. Si assegna con il tasto destro sul pulsante → «Tasto rapido…».
