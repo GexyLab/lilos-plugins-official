@@ -1,6 +1,6 @@
 {
   "id": "logicstudio",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "kind": "local",
   "name": "Logic Studio IDE",
   "description": "Logic blocks linked together, as in OpenBack: schemas, projects with windows made of UI components, consoles. The engine runs them in lilOS, also with lilOS closed; the Marketplace installs the modules of blocks.",
@@ -61,7 +61,7 @@
   },
   "entry": "dist/index.js",
   "styles": [
-    "dist/index-BVsAeab7.css"
+    "dist/index-Llgx7Ggq.css"
   ],
   "locales": "locales.json",
   "files": {
@@ -80,8 +80,8 @@
     "dist/formats-Cj9psovo.js": "sha256-ULAuUK40fSndakvj1VDV+DcL/GvyVuC8meDAZTMbD+g=",
     "dist/groups-CjmwXmas.js": "sha256-x6x5dR3QRr07SQZeuImuWx+DLLg5txWjeeaBFYNfCVE=",
     "dist/groups-DOBVwqo9.js": "sha256-RTFkRyT17EvaE3Tp4ShASXIpMR3ZNyrIHXp2oFLxV2o=",
-    "dist/index-BVsAeab7.css": "sha256-2OczX6ZxyKmV9+gRMHwg9u/AKuOErcEw+TF1C63bfOk=",
-    "dist/index.js": "sha256-Ms1Ys2xZK+hbKjp/GjiY/ZJ+JK6B27sCEIsxh20Vl7w=",
+    "dist/index-Llgx7Ggq.css": "sha256-T7XPpRqOCtHdqZjh0mRzQpeGNa0iVN0Uua0yX9KPq50=",
+    "dist/index.js": "sha256-pGbtS7P44n3KUo2SpIrjnXUyuJcBoBILHyl032ysFks=",
     "dist/it-D8RO4Y4w.js": "sha256-1LiO9I5XhRiNo7YxHRRv6NHFAH83fn3q/AK8AO0kmvw=",
     "dist/linked-settings-DjBtKBn9.js": "sha256-/nNunncZWrCdYFY7MUD4NgpsXxujCv92ING2mYjnDXA=",
     "dist/linked-settings-Dq33qCXu.js": "sha256-PNnvzWAQPQJIsUiCof2XS9zO9RUn1ZPeIo/E6+UGkdQ=",
@@ -99,10 +99,10 @@
     "dist/shortcuts-_Tp7Z9pn.js": "sha256-aachS4xMRPNhb6XLwum/I0SBLEzxosbzhJi8WjBYaFY=",
     "dist/templates-Bj32bsCp.js": "sha256-++Q6mpwuqAP1HLvHwHvssuAeSRtOpfeijCxkcBEEvpE=",
     "dist/templates-D0pF1SVY.js": "sha256-bdNADosIeoF3BWXjhSEmoVlb4+pgwKujCAR0rkYSxPY=",
-    "dist/tests-B4pcsIlM.js": "sha256-D4ecHi8r4+Q/XACX7v7tOOwruG/4YsfVrK2oK0x+qi8=",
-    "dist/tests-Cin4krOw.js": "sha256-iRZpnsmYCN29khioYaSfMwFsowuKkGVgJuhh6lUUp/c=",
+    "dist/tests-CVAVMbRh.js": "sha256-juytDhM7BPMnWHgHnwQv1k4w/r9ldcPFRkc2jWgamWE=",
+    "dist/tests-DnqJAb_G.js": "sha256-cmtSeRA+gi5Yeqsf2T6Q/I3afkgji9ss+nTi1n7eEBQ=",
     "dist/windows-DhboDxtL.js": "sha256-eRSOsCE1rhGHNApvez/i3RmNpvl0FmMPJCR3vhgc3n8=",
     "dist/windows-DjntwfCf.js": "sha256-3+h4pSKGN0yUuciK+QcpwMMyYxK5HJW2f0PZM24q1+w=",
-    "locales.json": "sha256-JKHXYurFJTho6bEKTW6L9a1lR+Ug1LoUQRQq3EQWfIc="
+    "locales.json": "sha256-vZ42qd30M9phA4o8wOnVev/s2bIsHPQDtETebHc/aGk="
   }
 }

@@ -1160,7 +1160,7 @@
       "test.autoReplaceHint": "Readings become simulated sensors, calls out become captures; you can change them later.",
       "test.badColumn": "Column not valid",
       "test.badColumnText": "Write block.port (for example cmp.result) or schema/block.port.",
-      "test.banner": "Test version of «{name}» in the test «{test}»: {n} blocks replaced, {added} added. Real blocks are replaced, never changed.",
+      "test.banner": "Test version of «{name}» in the test «{test}» (blocks replaced: {n}, added: {added}). Real blocks are replaced, never changed.",
       "test.bannerModel": "Model «{name}» of the test «{test}»: it exists only in the test.",
       "test.block": "Block",
       "test.case": "Case",
@@ -1323,7 +1323,10 @@
       "test.scope.kind.project": "The whole project",
       "test.scope.kind.schemas": "Some schemas",
       "test.scope.label": "What it tests",
-      "test.scope.part": "The {n} blocks selected in «{name}»",
+      "test.scope.part": {
+        "one": "The block selected in «{name}»",
+        "other": "The {n} blocks selected in «{name}»"
+      },
       "test.scope.project": "The whole project",
       "test.scope.schema": "The schema «{name}»",
       "test.seconds": "Seconds",
@@ -1346,7 +1349,14 @@
       "test.speed.10": "×10",
       "test.speed.100": "×100",
       "test.speedHint": "The test's time: at ×10 ten minutes pass in one; as fast as possible skips the waits.",
-      "test.status": "{scenarios} scenarios · {cases} cases",
+      "test.statusScenarios": {
+        "one": "1 scenario",
+        "other": "{n} scenarios"
+      },
+      "test.statusCases": {
+        "one": "1 case",
+        "other": "{n} cases"
+      },
       "test.stop": "Stop",
       "test.tab": "Tests",
       "test.tabLabel": "{name} · test {test}",
@@ -2556,7 +2566,7 @@
       "test.autoReplaceHint": "Le letture diventano sensori simulati, le chiamate verso fuori catture; puoi cambiarli dopo.",
       "test.badColumn": "Colonna non valida",
       "test.badColumnText": "Scrivi blocco.porta (per esempio cmp.result) o schema/blocco.porta.",
-      "test.banner": "Versione di test di «{name}» nel test «{test}»: {n} blocchi sostituiti, {added} aggiunti. I blocchi reali si sostituiscono, non si cambiano.",
+      "test.banner": "Versione di test di «{name}» nel test «{test}» (blocchi sostituiti: {n}, aggiunti: {added}). I blocchi reali si sostituiscono, non si cambiano.",
       "test.bannerModel": "Modello «{name}» del test «{test}»: esiste solo nel test.",
       "test.block": "Blocco",
       "test.case": "Caso",
@@ -2719,7 +2729,10 @@
       "test.scope.kind.project": "Tutto il progetto",
       "test.scope.kind.schemas": "Alcuni schemi",
       "test.scope.label": "Cosa prova",
-      "test.scope.part": "I {n} blocchi selezionati in «{name}»",
+      "test.scope.part": {
+        "one": "Il blocco selezionato in «{name}»",
+        "other": "I {n} blocchi selezionati in «{name}»"
+      },
       "test.scope.project": "Tutto il progetto",
       "test.scope.schema": "Lo schema «{name}»",
       "test.seconds": "Secondi",
@@ -2742,7 +2755,14 @@
       "test.speed.10": "×10",
       "test.speed.100": "×100",
       "test.speedHint": "Il tempo del test: a ×10 dieci minuti passano in uno; il più veloce possibile salta le attese.",
-      "test.status": "{scenarios} scenari · {cases} casi",
+      "test.statusScenarios": {
+        "one": "1 scenario",
+        "other": "{n} scenari"
+      },
+      "test.statusCases": {
+        "one": "1 caso",
+        "other": "{n} casi"
+      },
       "test.stop": "Ferma",
       "test.tab": "Test",
       "test.tabLabel": "{name} · test {test}",
