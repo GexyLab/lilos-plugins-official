@@ -264,8 +264,8 @@ function me(t, n) {
 }
 // app/i18n.js
 var T = me("logicstudio", {
-	en: /* @__PURE__ */ JSON.parse("{\"strings\":{\"@name\":\"Logic Studio IDE\",\"@description\":\"Logic blocks linked together, as in OpenBack: schemas, projects with windows made of UI components, consoles. The engine runs them in lilOS, also with lilOS closed; the Marketplace installs the modules of blocks.\",\"app.name\":\"Logic Studio IDE\",\"tabs.label\":\"Open editors\",\"tabs.home\":\"Home\",\"tabs.map\":\"{name} · Map\",\"left.project\":\"Project\",\"left.blocks\":\"Blocks\",\"left.components\":\"Components\",\"left.resize\":\"Resize the panel\",\"side.collapse\":\"Hide the panel\",\"side.expand\":\"Show the panel\",\"block.obsolete\":\"Obsolete block: it still works, but it is no longer in the list of blocks.\",\"common.save\":\"Save\",\"common.create\":\"Create\",\"common.ok\":\"OK\",\"tb.undo\":\"Undo\",\"tb.redo\":\"Redo\",\"tb.test\":\"Test\",\"tb.stop\":\"Stop\",\"tb.activate\":\"Activate\",\"tb.activateHint\":\"Run the saved project as an active program: it goes on with lilOS closed\",\"tb.map\":\"Map\",\"tb.home\":\"Home\",\"empty.text\":\"No open tabs.\",\"tb.options\":\"Project options\",\"tb.fit\":\"Fit\",\"tb.zoomIn\":\"Zoom in\",\"tb.zoomOut\":\"Zoom out\",\"tb.zoomReset\":\"Actual size\",\"tb.align\":\"Align\",\"tb.alignHint\":\"Line up the selected blocks, horizontally or vertically (select at least 2)\",\"align.left\":\"Left edges\",\"align.center\":\"Centres (horizontally)\",\"align.right\":\"Right edges\",\"align.spreadX\":\"Spread horizontally\",\"align.top\":\"Top edges\",\"align.middle\":\"Middles (vertically)\",\"align.bottom\":\"Bottom edges\",\"align.spreadY\":\"Spread vertically\",\"status.engine\":\"Logic Studio Engine · {n} modules\",\"status.noEngine\":\"The engine does not answer\",\"status.project\":\"Project {name}\",\"status.single\":\"A schema alone\",\"status.schema\":\"Blocks {blocks} / {maxBlocks} · links {links} / {maxLinks} · {zoom}%\",\"status.map\":\"{schemas} schemas · {windows} windows · {links} links between schemas\",\"open.uiAlone\":\"This window is not in a project\",\"open.uiAloneText\":\"A window (.lsui) opens with its project: no .lsproj was found in its folder or above.\",\"open.failed\":\"It could not be opened\",\"open.pick\":\"Open a project or a schema\",\"new.title\":\"New project\",\"new.text\":\"The project is a folder in «{folder}», with the folders schemi, ui and risorse.\",\"new.folder\":\"Logic Studio\",\"new.name\":\"Name\",\"new.default\":\"My project\",\"new.create\":\"Create\",\"close.unsaved\":\"«{name}» has changes not saved\",\"close.unsavedText\":\"If you do not save them, they are lost.\",\"close.discard\":\"Do not save\",\"close.project\":\"The project «{name}» has changes not saved\",\"close.saveAll\":\"Save all\",\"save.failed\":\"Saving failed\",\"ws.gone\":\"The file is not there any more\",\"ws.notLogic\":\"It is not a project (.lsproj) or a schema (.lsch) of Logic Studio\",\"ws.noName\":\"The project needs a name\",\"ws.missingFile\":\"The file {path} is missing\",\"ws.nameTaken\":\"The project already has an element called «{name}»\",\"ws.newFolder\":\"New folder\",\"explorer.none\":\"Open or create a project from Home.\",\"group.schemas\":\"Schemas\",\"group.windows\":\"Windows\",\"group.resources\":\"Resources\",\"explorer.new.schemas\":\"New schema\",\"explorer.new.windows\":\"New window\",\"explorer.new.resources\":\"Add a resource\",\"explorer.newFolder\":\"New folder\",\"explorer.open\":\"Open\",\"explorer.rename\":\"Rename\",\"explorer.remove\":\"Remove\",\"explorer.makeMain\":\"Make it the main window\",\"explorer.main\":\"Main window: opens from the apps menu\",\"explorer.unsaved\":\"Not saved\",\"explorer.name\":\"Name\",\"explorer.badName\":\"A name without / \\\\ : * ? \\\" < > |\",\"explorer.failed\":\"It could not be done\",\"explorer.removeItem\":\"Remove «{name}»?\",\"explorer.removeItemText\":\"It goes to the trash. Its links in the project are removed.\",\"explorer.removeFolder\":\"Remove the folder «{name}»?\",\"explorer.removeFolderText\":\"It goes to the trash with everything inside.\",\"entry.none\":\"Opens only from other windows of the app\",\"entry.file\":\"Opens a type of file\",\"entry.action\":\"Item in the menu of files\",\"entry.call\":\"Called by other apps\",\"entry.login\":\"When the user signs in\",\"entry.main\":\"Apps menu (main window)\",\"entry.extPlaceholder\":\"Extensions: csv, txt\",\"entry.label\":\"Label\",\"cat.blocks.value\":\"Values\",\"cat.blocks.constMath\":\"Math constants\",\"cat.blocks.constPhysics\":\"Physical constants\",\"cat.blocks.constAstro\":\"Astronomical constants\",\"cat.blocks.logic\":\"Logic\",\"cat.blocks.math\":\"Math\",\"cat.blocks.text\":\"Text\",\"cat.blocks.object\":\"Objects\",\"cat.blocks.list\":\"Lists\",\"cat.blocks.matrix\":\"Matrices\",\"cat.blocks.units\":\"Unit conversions\",\"cat.blocks.signal\":\"Signals\",\"cat.blocks.control\":\"Automatic control\",\"cat.blocks.geometry\":\"Geometry\",\"cat.blocks.trig\":\"Trigonometry\",\"cat.blocks.functions\":\"Functions\",\"cat.blocks.integrals\":\"Integrals\",\"cat.blocks.analysis\":\"Numerical analysis\",\"cat.blocks.hardware\":\"Hardware\",\"cat.blocks.time\":\"Time\",\"cat.blocks.console\":\"Console\",\"cat.blocks.schema\":\"Schema ports\",\"cat.blocks.ui\":\"UI components\",\"cat.blocks.lilos\":\"lilOS\",\"cat.blocks.net\":\"Network\",\"cat.blocks.db\":\"Databases\",\"cat.blocks.exception\":\"Exceptions\",\"cat.blocks.other\":\"Other\",\"cat.components.text\":\"Text\",\"cat.components.values\":\"Text and values\",\"cat.components.commands\":\"Commands\",\"cat.components.containers\":\"Containers\",\"cat.components.charts\":\"Charts\",\"cat.components.other\":\"Other\",\"cat.blocks.draw\":\"Drawing\",\"cat.components.draw\":\"Drawing\",\"menu.editText\":\"Write the text\",\"inspector.drawingHint\":\"A drawing on the schema: it has no ports and the program does not run it. Drag its corner to resize it; double click on it to write its text.\",\"field.themeColor\":\"theme colour\",\"field.pickColor\":\"Choose a colour\",\"palette.search\":\"Search…\",\"palette.empty\":\"No module installed\",\"palette.noMatch\":\"Nothing found\",\"palette.noEngine\":\"The engine of Logic Studio does not answer\",\"palette.collapse\":\"Collapse\",\"palette.expand\":\"Expand\",\"palette.collapseAll\":\"Collapse all\",\"palette.expandAll\":\"Expand all\",\"palette.collapseSubs\":\"Collapse the groups of this category\",\"palette.expandSubs\":\"Expand the groups of this category\",\"palette.otherSub\":\"Others\",\"port.error\":\"Exception\",\"block.missing\":\"The module is missing\",\"block.missingText\":\"This block ({type}) comes from a module that is not installed. Install it from the Marketplace, or remove the block.\",\"limit.blocks\":\"At most {n} blocks per schema\",\"menu.duplicate\":\"Duplicate\",\"menu.mirror\":\"Mirror\",\"menu.label\":\"Label…\",\"menu.labelText\":\"A name for this block, shown on it instead of its kind.\",\"menu.openWindow\":\"Open its window\",\"menu.removeBlock\":\"Remove the block\",\"menu.removeBlocks\":{\"one\":\"Remove the block\",\"other\":\"Remove {n} blocks\"},\"menu.removeLink\":\"Remove the link\",\"menu.addHere\":\"Add a block here\",\"menu.selectAll\":\"Select all\",\"inspector.title\":\"Properties\",\"inspector.nothing\":\"Nothing selected\",\"inspector.many\":{\"one\":\"1 block selected\",\"other\":\"{n} blocks selected\"},\"inspector.links\":{\"one\":\"1 link selected\",\"other\":\"{n} links selected\"},\"inspector.schema\":\"Schema\",\"inspector.name\":\"Name\",\"inspector.blocks\":\"Blocks\",\"inspector.schemaPorts\":\"Schema ports\",\"inspector.noSchemaPorts\":\"No ports: add a Parameter (schema input) or Return (schema output) block to link this schema to the others of the project.\",\"inspector.schemaHint\":\"Schemas of a project are linked only through their schema ports, in the map.\",\"inspector.label\":\"Label\",\"inspector.settings\":\"Settings\",\"inspector.ports\":\"Ports\",\"inspector.block\":\"Block\",\"inspector.inputs\":\"Inputs\",\"inspector.outputs\":\"Outputs\",\"inspector.addInput\":\"Add input\",\"inspector.addOutput\":\"Add output\",\"inspector.addedCount\":\"Added: {n} of {max}\",\"inspector.basePort\":\"Base port: it cannot be removed\",\"inspector.ofComponent\":\"of the component\",\"inspector.up\":\"Move up\",\"inspector.down\":\"Move down\",\"inspector.removePort\":\"Remove\",\"inspector.portSettings\":\"Settings of this port\",\"inspector.portSettingsClose\":\"Close the settings of this port\",\"inspector.hidePort\":\"Hide on the drawing\",\"inspector.showPort\":\"Show on the drawing\",\"inspector.linkedPort\":\"Linked: it cannot be hidden\",\"inspector.starts\":\"starts it\",\"inspector.startValue\":\"at start\",\"inspector.removeQ\":\"Remove the port «{name}»?\",\"inspector.removeLinks\":{\"one\":\"It has 1 link, which is removed too. Ctrl+Z puts them back.\",\"other\":\"It has {n} links, which are removed too. Ctrl+Z puts them back.\"},\"inspector.componentRemoveLinks\":{\"one\":\"It has 1 link in the schemas, which is removed too.\",\"other\":\"It has {n} links in the schemas, which are removed too.\"},\"inspector.componentPortsHint\":\"The added ports belong to the component in its window: every object of it in the schemas has them.\",\"inspector.aloneHint\":\"In a project, this port can be linked to other schemas in the map.\",\"inspector.projectLinks\":\"Links in the project\",\"inspector.noProjectLinks\":\"Not linked yet: link it in the map.\",\"inspector.unlink\":\"Unlink\",\"inspector.linkSetting\":\"Link: it becomes an input of the block\",\"inspector.unlinkSetting\":\"Unlink: a fixed setting again\",\"inspector.notLinkable\":\"This setting cannot be linked (a password, code, a console, a setting read only at the start, or the block does not allow it)\",\"inspector.settingLinked\":\"The value written here is the one at the start: while the program runs, the input «{name}» changes it\",\"inspector.settingInput\":\"The block's input «{name}» sets it while the program runs\",\"inspector.unlinkSettingQ\":\"Unlink «{name}»?\",\"inspector.unlinkShort\":\"Unlink\",\"inspector.secretSaved\":\"Saved, encrypted: type to change it\",\"inspector.secretEmpty\":\"Not set\",\"inspector.secretClear\":\"Clear\",\"inspector.secretFailed\":\"The password was not saved: {message}\",\"inspector.inMap\":\"In the map\",\"inspector.component\":\"UI component\",\"inspector.componentAlone\":\"A schema alone has no windows.\",\"inspector.window\":\"Window\",\"inspector.componentName\":\"Component\",\"type.number\":\"number\",\"opt.type.number\":\"number\",\"type.bool\":\"yes/no\",\"opt.type.bool\":\"yes/no\",\"type.text\":\"text\",\"opt.type.text\":\"text\",\"type.object\":\"object\",\"opt.type.object\":\"object\",\"type.list\":\"list\",\"opt.type.list\":\"list\",\"type.matrix\":\"matrix\",\"opt.type.matrix\":\"matrix\",\"type.any\":\"any\",\"opt.type.any\":\"any\",\"type.pulse\":\"pulse\",\"opt.type.pulse\":\"pulse\",\"opt.op.eq\":\"a = b\",\"opt.op.ne\":\"a ≠ b\",\"opt.op.gt\":\"a > b\",\"opt.op.ge\":\"a ≥ b\",\"opt.op.lt\":\"a < b\",\"opt.op.le\":\"a ≤ b\",\"opt.op.min\":\"minimum\",\"opt.op.max\":\"maximum\",\"opt.op.avg\":\"average\",\"opt.op.abs\":\"absolute value\",\"opt.op.round\":\"round\",\"opt.op.floor\":\"round down\",\"opt.op.ceil\":\"round up\",\"opt.op.sqrt\":\"square root\",\"opt.op.neg\":\"change sign\",\"opt.op.sin\":\"sine\",\"opt.op.cos\":\"cosine\",\"opt.op.log\":\"natural log\",\"opt.op.exp\":\"exponential\",\"opt.op.upper\":\"UPPER CASE\",\"opt.op.lower\":\"lower case\",\"opt.op.trim\":\"trim spaces\",\"opt.op.length\":\"length\",\"opt.op.contains\":\"contains\",\"opt.op.replace\":\"replace\",\"opt.op.sum\":\"sum\",\"opt.level.normal\":\"normal\",\"opt.level.info\":\"information\",\"opt.level.warning\":\"warning\",\"opt.level.error\":\"error\",\"opt.format.text\":\"text\",\"opt.format.json\":\"readable JSON\",\"opt.kind.number\":\"number\",\"opt.kind.text\":\"text\",\"opt.kind.bool\":\"yes/no\",\"opt.kind.json\":\"JSON\",\"opt.kind.key\":\"a key\",\"opt.to.number\":\"number\",\"opt.to.text\":\"text\",\"opt.to.bool\":\"yes/no\",\"opt.to.json\":\"JSON text\",\"opt.to.parse\":\"from JSON text\",\"opt.order.asc\":\"ascending\",\"opt.order.desc\":\"descending\",\"opt.where.append\":\"at the end\",\"opt.where.prepend\":\"at the start\",\"kind.text\":\"text\",\"kind.number\":\"number\",\"kind.bool\":\"yes/no\",\"kind.key\":\"a key\",\"kind.test\":\"Test\",\"kind.active\":\"Active\",\"state.starting\":\"Starting\",\"state.running\":\"Running\",\"state.stopped\":\"Stopped\",\"state.failed\":\"Stopped by an error\",\"state.waiting\":\"Waiting for a module\",\"console.main\":\"Main\",\"console.mainHint\":\"The main console: it is always there and gets the exceptions no block handles\",\"console.asking\":\"Waiting for an answer\",\"console.detach\":\"Detach\",\"console.expand\":\"Show the panel\",\"console.collapse\":\"Hide the panel\",\"console.add\":\"New console\",\"console.idle\":\"Test the project to see its consoles here.\",\"console.hint\":\"Enter sends · Esc cancels\",\"console.windowTitle\":\"Console {name}\",\"problems.title\":\"Problems\",\"problems.none\":\"No problems\",\"problems.missingBlock\":\"The block {block} ({type}) comes from a module that is not installed\",\"problems.noWindow\":\"The block {block} stands for a component of the window «{window}», which is not there\",\"problems.noComponent\":\"The block {block} stands for the component «{component}», which is not there\",\"problems.noPortName\":\"A schema port has no name\",\"problems.noMain\":\"The project has windows but no main window\",\"run.testing\":\"Testing {time}\",\"run.saveFirst\":\"Save before activating?\",\"run.saveFirstText\":\"An active program runs the saved project.\",\"run.alreadyActive\":\"«{name}» is already active\",\"run.alreadyActiveText\":\"The active program stops and starts again with the project as it is now.\",\"run.replace\":\"Replace\",\"run.activated\":\"«{name}» is active\",\"run.activatedText\":\"It runs in lilOS also with this window and lilOS closed, until you stop it from Home.\",\"cat.blocks.program\":\"Program\",\"tb.args\":\"Arguments\",\"tb.argsHint\":\"The command line of the tests (read by the blocks Arguments and Option)\",\"args.title\":\"Arguments of the tests\",\"args.text\":\"As if the program were run with lilos logic run FILE followed by these. Spaces separate them; put one with spaces between quotes.\",\"args.label\":\"Arguments\",\"args.placeholder\":\"e.g. report.csv --verbose --port=8080 -o \\\"My file.txt\\\"\",\"args.save\":\"Keep\",\"run.closed\":\"Closed by the program with the value {value}\",\"home.intro\":\"Logic blocks linked together: data go along the links and each block does something with them. A project groups schemas and windows; the engine runs it in lilOS.\",\"home.new\":\"New project\",\"home.open\":\"Open…\",\"home.recent\":\"Recent\",\"home.noRecent\":\"No project opened yet\",\"home.programs\":\"My programs\",\"home.noPrograms\":\"Nothing running: test a project, or activate it\",\"home.noEngine\":\"The engine of Logic Studio (module logicstudio-engine) is not installed or does not answer.\",\"home.appstore\":\"Open the AppStore\",\"home.colName\":\"Program\",\"home.colKind\":\"Kind\",\"home.colState\":\"State\",\"home.colSince\":\"Since\",\"home.openProject\":\"Open the project\",\"home.stop\":\"Stop\",\"home.forget\":\"Remove\",\"home.stopQ\":\"Stop «{name}»?\",\"home.stopText\":\"It does not start again with lilOS until you activate it again.\",\"home.usage\":\"What I use\",\"usage.active\":\"Active programs\",\"usage.tests\":\"Tests\",\"usage.net\":\"Network requests this minute\",\"usage.log\":\"Log\",\"usage.cpuMem\":\"At most {cpu}% of the CPU and {mem} MB of memory for all my programs.\",\"map.objectsIn\":\"{n} components · objects in {list}\",\"map.noObjects\":\"{n} components · no object in the schemas\",\"map.project\":\"Project\",\"map.main\":\"Main window\",\"map.links\":\"Links between schemas\",\"map.noLinks\":\"No links yet\",\"map.hint\":\"Drag from an output of a schema to an input of another to link them. Windows are reached through the objects of their components in the schemas.\",\"options.title\":\"Project options\",\"options.general\":\"General\",\"options.windows\":\"Windows\",\"options.consoles\":\"Consoles\",\"options.app\":\"The app and its windows\",\"options.name\":\"Name\",\"options.version\":\"Version\",\"options.versionHint\":\"Three numbers: 1.0.0\",\"options.description\":\"Description\",\"options.windowsHint\":\"lilOS opens the windows of the project. The main window is required: it opens from the apps menu.\",\"options.noWindows\":\"The project has no windows yet.\",\"options.main\":\"Main window\",\"options.mainHint\":\"It can be changed, never removed.\",\"options.window\":\"Window\",\"options.opensFrom\":\"Opens from\",\"options.unlinkedHint\":\"A window with no entry point opens only from another window of the app (a button with «Open a window»).\",\"options.consoleList\":\"Consoles of the project\",\"options.consoleName\":\"Name\",\"options.color\":\"Color\",\"options.keep\":\"Lines kept\",\"options.mainConsole\":\"fixed: renamed, never removed\",\"options.remove\":\"Remove\",\"options.removeHint\":\"Removing a console, its blocks write to the main one.\",\"options.newConsole\":\"Console {n}\",\"options.removeConsoleQ\":\"Remove the console «{name}»?\",\"options.outside\":\"Outside the IDE\",\"outside.all\":\"Show them all\",\"outside.all.hint\":\"each console opens in a window when the project starts\",\"outside.onInput\":\"Only when they ask for something\",\"outside.onInput.hint\":\"a console opens when an Input (readline) block waits\",\"outside.hidden\":\"Do not show them\",\"outside.hidden.hint\":\"nothing on screen: lines go to the log as «Copy to the log» says, questions get their default value\",\"outside.main\":\"All in the main console\",\"outside.main.hint\":\"one window, each line with the name of its console\",\"options.details\":\"Details\",\"options.closeAfter\":\"Close the console after the answer\",\"options.notify\":\"A notification when a console asks for something and the project has no windows open\",\"options.copyToLog\":\"Copy to the log of the project\",\"log.none\":\"nothing\",\"log.warnings\":\"warnings and errors\",\"log.all\":\"every line\",\"options.mainOpens\":\"With «All in the main console», the main one opens\",\"mainOpens.start\":\"when the project starts\",\"mainOpens.onInput\":\"when it asks for something\",\"options.consoleQuota\":\"Lines kept in memory count in your memory quota; lines copied to the log count in your log quota.\",\"options.appHint\":\"What the windows of the project share while it runs: also in the app made from it.\",\"options.keepValues\":\"A window opened again shows the last values at once\",\"options.keepValuesHint\":\"The engine keeps the last value sent to each component.\",\"options.syncCopies\":\"Copies of the same window stay in step\",\"options.syncCopiesHint\":\"The same window open on two devices shows the same values; a change on one shows on the other.\",\"options.commandsHint\":\"Buttons, switches and sliders send something only when someone uses them in an open window: nothing is pressed again when a window opens.\",\"status.window\":\"{n} components / {max} · {w} × {h}\",\"window.design\":\"Design\",\"window.preview\":\"Preview\",\"window.previewOf\":\"Preview\",\"window.window\":\"Window\",\"window.title\":\"Title\",\"window.width\":\"Width (px)\",\"window.height\":\"Height (px)\",\"window.resizable\":\"The user can resize it\",\"window.resize\":\"Drag to resize the window\",\"window.resizeHint\":\"Or drag the right edge, the bottom edge or the corner of the window. The size is that of its content, without the title bar.\",\"window.opening\":\"When it opens\",\"window.state\":\"State\",\"window.state.normal\":\"Normal\",\"window.state.maximized\":\"Maximized\",\"window.modal\":\"Dialog\",\"window.modalHint\":\"While it is open, the other windows of the app opened before it cannot be used: a click on them brings this one forward.\",\"window.onTop\":\"Always on top\",\"window.flag.modal\":\"Dialog\",\"window.flag.onTop\":\"On top\",\"window.opens\":\"Opens from\",\"window.hint\":\"Add components from the palette on the left: a click puts it into the container selected, dragging puts it where the blue line shows.\",\"window.missing\":\"This component ({type}) comes from a module that is not installed.\",\"window.portsHint\":\"← what a schema sets, → what the user does. The schemas reach the component through its object.\",\"window.object\":\"Objects in the schemas\",\"window.openObject\":\"Open it in the schema\",\"window.noObject\":\"No schema has its object yet: without it the component shows and does nothing.\",\"window.testObject\":\"A test window: the object of its components goes in the test version of a schema (open the test, then «Open the test version»), never in the project's schema.\",\"window.inSchema\":\"In the schema\",\"window.makeObject\":\"Make its object\",\"window.inOtherSchema\":\"Also in the schema\",\"window.makeObjectToo\":\"Put it in this schema too\",\"window.askTitle\":\"Where does the logic block of «{name}» go?\",\"window.askText\":\"Every UI component has its object in a schema: the other blocks of that schema link to it. You can also make it later in Properties.\",\"window.newSchema\":\"New schema…\",\"window.later\":\"Later\",\"window.remove\":\"Remove the component\",\"window.removeQ\":\"Remove the component?\",\"window.removeLinked\":\"Its objects in the schemas go too, and they are linked to other blocks: {list}. Those links will be removed.\",\"window.linkedOne\":\"«{schema}» (1 link)\",\"window.linkedMany\":\"«{schema}» ({n} links)\",\"limit.components\":\"At most {n} components per window\",\"action.none\":\"Nothing\",\"action.open\":\"Open a window\",\"action.close\":\"Close this window\",\"action.hint\":\"It also sends «pressed» to its object in the schema.\",\"opt.size.small\":\"small\",\"opt.size.normal\":\"normal\",\"opt.size.title\":\"title\",\"opt.align.start\":\"start\",\"opt.align.center\":\"center\",\"opt.align.end\":\"end\",\"opt.align.stretch\":\"stretch\",\"opt.variant.primary\":\"primary\",\"opt.variant.normal\":\"normal\",\"opt.variant.danger\":\"danger\",\"opt.color.green\":\"green\",\"opt.color.red\":\"red\",\"opt.color.yellow\":\"yellow\",\"opt.color.blue\":\"blue\",\"opt.fit.contain\":\"whole image\",\"opt.fit.cover\":\"fill the space\",\"opt.kind.date\":\"date\",\"opt.kind.time\":\"time\",\"opt.kind.datetime-local\":\"date and time\",\"opt.kind.file\":\"a file\",\"opt.kind.folder\":\"a folder\",\"opt.kind.line\":\"line\",\"opt.kind.space\":\"space\",\"home.openWindow\":\"Open its window\",\"tb.createApp\":\"Make app…\",\"tb.createAppHint\":\"Make a lilOS app from the project, and run it\",\"app.title\":\"Make an app from «{name}»\",\"app.text\":\"The app has the windows of the project and uses the engine of this lilOS. For now it is not installed: it runs from its folder, only for you, while its windows are open.\",\"app.where\":\"The package goes into {folder}<id>: open its .lsapp file to run it again.\",\"app.folder\":\"Apps made\",\"app.id\":\"Id\",\"app.badId\":\"Lower-case letters, digits and -, starting with a letter\",\"app.version\":\"Version\",\"app.description\":\"Description\",\"app.icon\":\"Icon\",\"app.color\":\"Color\",\"app.color.green\":\"green\",\"app.color.blue\":\"blue\",\"app.color.violet\":\"violet\",\"app.color.teal\":\"teal\",\"app.color.orange\":\"orange\",\"app.color.red\":\"red\",\"app.create\":\"Make\",\"app.createRun\":\"Make and run\",\"app.done\":\"«{name}» is ready\",\"app.doneText\":\"The package is in {path}. Open its .lsapp file to run it.\",\"app.failed\":\"The app could not be made\",\"app.appName\":\"Name of the app\",\"kind.app\":\"App (not installed)\",\"kind.cli\":\"Command line\",\"kind.suite\":\"Tests\",\"tb.docs\":\"Documentation\",\"menu.docs\":\"Documentation\",\"menu.docsSchema\":\"Documentation of the schema editor\",\"menu.docsWindow\":\"Documentation of the window editor\",\"menu.openObject\":\"Show its object in the schema\",\"palette.add\":\"Add\",\"docs.title\":\"Logic Studio documentation\",\"docs.back\":\"Back (Alt+←)\",\"docs.forward\":\"Forward (Alt+→)\",\"docs.home\":\"Start page\",\"docs.search\":\"Search the documentation\",\"docs.contents\":\"Contents\",\"docs.loading\":\"Loading…\",\"docs.failed\":\"The page could not be read: {error}\",\"docs.missingTitle\":\"Page not found\",\"docs.missingType\":\"«{name}» ({type}) has no documentation page yet.\",\"docs.missing\":\"There is no page at «{address}».\",\"docs.packIndex\":\"Go to the module's page\",\"docs.ide\":\"Guide to the IDE\",\"docs.overview\":\"Overview\",\"docs.noResults\":\"Nothing found.\",\"group.run\":\"Run\",\"group.name\":\"Group\",\"group.blocks\":\"{n} blocks\",\"group.thread\":\"Thread\",\"group.collapse\":\"Collapse\",\"group.expand\":\"Expand\",\"group.runOff\":\"Nothing is linked to Run: the blocks of the group do not start\",\"group.runOn\":\"Run is linked ({n}): at every pulse the group starts again, from its blocks that go by themselves (such as Value)\",\"group.runInside\":\"Inside the group, Run sends its pulse to {n} ports\",\"group.make\":\"Group\",\"group.addTo\":\"Add to group\",\"group.takeOut\":\"Take out of the group\",\"group.rename\":\"Rename group\",\"group.threadToggle\":\"Run in a thread of its own\",\"group.ungroup\":\"Ungroup\",\"group.remove\":\"Remove the group and its blocks\",\"group.manySel\":\"{blocks} blocks and {groups} groups selected\",\"group.collapsedField\":\"Collapsed into one block\",\"group.threadField\":\"Run in a thread of its own\",\"group.threadHint\":\"The blocks of the group run apart from the rest of the program: a slow block does not slow down the others. Each thread has half of your memory quota.\",\"group.threadNo\":\"Schema inputs and outputs and UI objects cannot be in a group with a thread of its own: the engine refuses the schema.\",\"group.exposed\":\"Exposed ports\",\"group.noExposed\":\"No port exposed: nothing outside the group reaches its blocks.\",\"group.exposeHint\":\"To expose a port, link it from outside the group, or use the button beside its eye in the properties of the block.\",\"group.expose\":\"Expose outside the group\",\"group.unexpose\":\"Do not expose\",\"group.unexposeQ\":\"Stop exposing «{name}»?\",\"group.inGroup\":\"In the group «{name}»\",\"group.show\":\"Show the group\",\"settings.loading\":\"Reading…\",\"settings.noEngine\":\"The engine of Logic Studio (module logicstudio-engine) is not installed or does not answer.\",\"settings.mine.label\":\"My use\",\"settings.mine.usage\":\"What my programs use\",\"settings.mine.programs\":\"My programs\",\"settings.admin.title\":\"Administration\",\"settings.admin.where\":\"Limits, quotas, everybody's programs and hardware\",\"settings.admin.whereHint\":\"What administrators decide for every user of Logic Studio is in Control Panel → Logic Studio.\",\"settings.admin.open\":\"Open Control Panel\",\"settings.active\":\"Active programs\",\"settings.activeHint\":\"They run also with lilOS closed.\",\"settings.tests\":\"Tests running\",\"settings.testsHint\":\"A test stops by itself after {min} minutes.\",\"settings.net\":\"Network requests this minute\",\"settings.log\":\"Log\",\"settings.cpuMem\":\"CPU and memory\",\"settings.cpuMemValue\":\"at most {cpu}% · {mem} MB\",\"settings.noPrograms\":\"No programs\",\"settings.program\":\"Program\",\"settings.kind\":\"Kind\",\"settings.state\":\"State\",\"settings.since\":\"Since\",\"settings.kind.test\":\"Test\",\"settings.kind.active\":\"Active\",\"settings.state.starting\":\"Starting\",\"settings.state.running\":\"Running\",\"settings.state.stopped\":\"Stopped\",\"settings.state.failed\":\"Stopped by an error\",\"settings.state.waiting\":\"Waiting for a module\",\"settings.stop\":\"Stop\",\"settings.stopConfirm\":\"Stop it\",\"settings.forget\":\"Remove\",\"settings.packages.label\":\"Modules\",\"settings.packages.title\":\"Modules of blocks and components\",\"settings.packages.counts\":\"{blocks} blocks · {components} components\",\"settings.packages.more\":\"More modules\",\"settings.packages.moreHint\":\"New blocks and components come with Logic Studio modules: install them from the Marketplace.\",\"settings.kind.app\":\"App (not installed)\",\"settings.kind.cli\":\"Command line\",\"settings.kind.suite\":\"Tests\",\"settings.title\":\"Logic Studio settings\",\"settings.mine.description\":\"What your programs use of your quota, and your programs.\",\"settings.packages.description\":\"The modules of blocks and components you see: yours and those installed for everybody.\",\"tb.settings\":\"Logic Studio settings\",\"home.settings\":\"Settings\",\"pw.foot\":\"Click: add · Drag into the editor · F1: help\",\"pw.searchIn\":\"Search in {group}…\",\"pw.searchAllBlocks\":\"Search all blocks…\",\"pw.searchAllComponents\":\"Search all components…\",\"pw.scopeGroup\":\"Searches only in {group}\",\"pw.scopeAll\":\"Searches everywhere\",\"pw.groups\":\"Groups\",\"pw.count\":\"{groups} groups · {items}\",\"pw.open\":\"Open ›\",\"pw.noMatch\":\"Nothing matches «{q}»\",\"pw.noMatchIn\":\"Nothing matches «{q}» in {group}\",\"pw.alsoElsewhere\":\"Also in other groups: {n}\",\"pw.searchEverywhere\":\"Search everywhere\",\"settings.palette.label\":\"Blocks and components\",\"settings.palette.description\":\"Where you pick the blocks of schemas and the components of windows, and how you see them.\",\"settings.palette.where\":\"Where they are\",\"settings.palette.show\":\"Show blocks and components\",\"settings.palette.panel\":\"In the left panel\",\"settings.palette.window\":\"In a window, as icons\",\"settings.palette.panelHint\":\"A list by category, beside the project.\",\"settings.palette.windowHint\":\"Groups and icons in a window of their own; the left panel keeps only the project. Ctrl+B opens and closes it.\",\"settings.palette.windowTitle\":\"The window\",\"settings.palette.iconSize\":\"Icon size\",\"settings.palette.size.s\":\"Small\",\"settings.palette.size.m\":\"Medium\",\"settings.palette.size.l\":\"Large\",\"settings.palette.names\":\"Name under the icon\",\"settings.palette.namesHint\":\"Many blocks share an icon: without the name they look alike\",\"settings.palette.onTop\":\"Always on top\",\"settings.palette.onTopHint\":\"The window does not go behind the editor\",\"settings.palette.autoOpen\":\"Open by itself\",\"settings.palette.autoOpenHint\":\"When you open a schema or a window of the project\",\"settings.panels.label\":\"Panels\",\"settings.panels.description\":\"When the Properties panel and the consoles open by themselves.\",\"settings.panels.title\":\"Panels that open by themselves\",\"settings.panels.auto\":\"Open the panels when needed\",\"settings.panels.autoHint\":\"Properties and the consoles start folded: Properties opens when you select a block, a link, a component or an element of the map; the consoles open when a line arrives. Questions and problems always open the consoles. Off, the panels stay as you leave them.\",\"settings.schemas.label\":\"Schemas\",\"settings.schemas.description\":\"How the schemas show values, links and the colours of the types.\",\"settings.schemas.values\":\"Values during a test\",\"settings.schemas.portValues\":\"Values on the ports\",\"settings.schemas.portValuesHint\":\"The last value that reached an input, next to its name.\",\"settings.schemas.linkValues\":\"Values on the links\",\"settings.schemas.linkValuesHint\":\"A label halfway along each link with the last value that passed. With values on the ports or on the links, the pointer over a link shows its value too.\",\"settings.schemas.hidden\":\"Values hidden\",\"settings.schemas.hiddenHint\":\"With both off, the values are not shown anywhere, not even with the pointer over a link: the engine does not even send them, so the test does less work.\",\"settings.schemas.links\":\"Links\",\"settings.schemas.arrows\":\"Direction of the links\",\"settings.schemas.arrowsHint\":\"Small arrows show which way the value goes: 20 px from the blocks in view, 50 px from the edge of the view on the side of a block out of view.\",\"settings.schemas.colors\":\"Colours of the types\",\"settings.schemas.type.number\":\"Number\",\"settings.schemas.type.bool\":\"Yes/No\",\"settings.schemas.type.text\":\"Text\",\"settings.schemas.type.object\":\"Object\",\"settings.schemas.type.list\":\"List\",\"settings.schemas.type.matrix\":\"Matrix\",\"settings.schemas.type.any\":\"Any\",\"settings.schemas.type.pulse\":\"Pulse\",\"settings.schemas.type.error\":\"Error\",\"settings.schemas.reset\":\"Default colours\",\"settings.schemas.resetHint\":\"The colours of all the types go back to the starting ones.\",\"settings.schemas.resetButton\":\"Reset the colours\",\"settings.palette.openNow\":\"The window of blocks\",\"settings.palette.openButton\":\"Open\",\"cmd.save\":\"Save all\",\"cmd.test\":\"Test or stop\",\"cmd.docs\":\"Documentation\",\"cmd.palette\":\"Blocks in a window\",\"bar.file\":\"File\",\"bar.home\":\"Home\",\"bar.undo\":\"Undo\",\"bar.run\":\"Run\",\"bar.view\":\"View\",\"bar.help\":\"Help\",\"bar.new\":\"New\",\"bar.open\":\"Open\",\"bar.save\":\"Save\",\"bar.tab\":\"Tab\",\"bar.newProject\":\"New project…\",\"bar.openProject\":\"Open project…\",\"bar.recent\":\"Open recent\",\"bar.saveAll\":\"Save all\",\"bar.closeTab\":\"Close tab\",\"bar.test\":\"Test\",\"bar.service\":\"Service\",\"bar.zoom\":\"Zoom\",\"bar.leftPanel\":\"Project and blocks\",\"bar.rightPanel\":\"Properties\",\"bar.consoles\":\"Consoles\",\"bar.blocksWindow\":\"Blocks in a window\",\"bar.componentsWindow\":\"Components in a window\",\"bar.panels\":\"Panels\",\"bar.links\":\"Links\",\"bar.portValues\":\"Values on the ports\",\"bar.portValuesHint\":\"During a test, the last value of each input next to its name\",\"bar.linkValues\":\"Values on the links\",\"bar.linkValuesHint\":\"During a test, the last value on each link. Both values off: hidden, the engine does not send them\",\"bar.linkArrows\":\"Direction\",\"bar.linkArrowsHint\":\"Small arrows with the direction of the links\",\"bar.goTo\":\"Go to\",\"bar.guide.schema\":\"Guide to schemas\",\"bar.guide.window\":\"Guide to windows\",\"bar.guide.map\":\"Guide to projects\",\"bar.guideIde\":\"Logic Studio guide\",\"bar.shortcuts\":\"Keyboard shortcuts\",\"bar.selection\":\"Selection\",\"bar.remove\":\"Delete\",\"bar.blocks\":\"Blocks\",\"bar.addBlock\":\"Add block\",\"bar.components\":\"Components\",\"bar.addComponent\":\"Add component\",\"bar.arrange\":\"Arrange\",\"bar.mode\":\"Mode\",\"bar.project\":\"Project\",\"bar.ctx.block\":\"Block\",\"bar.ctx.link\":\"Link\",\"bar.ctx.component\":\"Component\",\"bar.ctx.element\":\"Element\",\"bar.group\":\"Group\",\"bar.blockDocs\":\"Block documentation\",\"bar.removeBlocks\":\"Delete\",\"bar.groupCollapsed\":\"Collapsed\",\"bar.groupDocs\":\"Group documentation\",\"bar.linkDocs\":\"Link documentation\",\"bar.componentDocs\":\"Component documentation\",\"clip.group\":\"Clipboard\",\"clip.cut\":\"Cut\",\"clip.copy\":\"Copy\",\"clip.paste\":\"Paste\",\"clip.pasteHere\":\"Paste here\",\"cat.blocks.templates\":\"Templates\",\"cat.components.templates\":\"Templates\",\"tpl.group\":\"Templates\",\"tpl.pack\":\"Template\",\"tpl.saveAs\":\"Save as template…\",\"tpl.saveAsHint\":\"The schema or window shown (on the map, the whole project) as a template, to use it again\",\"tpl.saveWindow\":\"Save the window as template…\",\"tpl.saveSelection\":\"Save the selection as template…\",\"tpl.saveSelectionShort\":\"Save as template\",\"tpl.saveProject\":\"Save the project as template…\",\"tpl.manager\":\"My templates\",\"tpl.saveTitle\":\"Save as template\",\"tpl.name\":\"Name\",\"tpl.description\":\"Description\",\"tpl.category\":\"Category\",\"tpl.noCategory\":\"— none —\",\"tpl.replaceQ\":\"Replace the template «{name}»?\",\"tpl.replaceText\":\"There is already a template with this name in this category: it is replaced by the new one.\",\"tpl.replace\":\"Replace\",\"tpl.saved\":\"Template «{name}» saved.\",\"tpl.saveFailed\":\"The template could not be saved\",\"tpl.useFailed\":\"The template could not be used\",\"tpl.openFailed\":\"The template could not be opened\",\"tpl.notTemplate\":\"This is not a Logic Studio template (.lstpl)\",\"tpl.gone\":\"The template file is no longer there\",\"tpl.tooBig\":\"The template file is too big\",\"tpl.warn.secrets\":{\"one\":\"The password of 1 block is not saved: it is asked again where the template is used.\",\"other\":\"The passwords of {n} blocks are not saved: they are asked again where the template is used.\"},\"tpl.warn.linkOne\":\"1 link to blocks outside the selection is not saved.\",\"tpl.warn.links\":\"{n} links to blocks outside the selection are not saved.\",\"tpl.warn.objects\":\"The objects of UI components get their window and component chosen again where they do not fit.\",\"tpl.warn.resources\":\"Too big to go into the template (more than 10 MB together), left out: {list}\",\"tpl.warn.opens\":\"Buttons that open another window do nothing where the project has no window with that name.\",\"tpl.note.components\":{\"one\":\"1 object of a UI component needs its component chosen again (Properties).\",\"other\":\"{n} objects of UI components need their component chosen again (Properties).\"},\"tpl.note.consoles\":\"Consoles missing in this project, the main one is used instead: {list}.\",\"tpl.note.missing\":\"Modules not installed (their blocks are dashed): {list}.\",\"tpl.note.actions\":{\"one\":\"1 button opened a window this project does not have: now it does nothing.\",\"other\":\"{n} buttons opened a window this project does not have: now they do nothing.\"},\"tpl.note.noResources\":\"A schema alone has no risorse/ folder: the images of the template were not copied.\",\"tpl.sum.blocks\":{\"one\":\"1 block\",\"other\":\"{n} blocks\"},\"tpl.sum.groups\":{\"one\":\"1 group\",\"other\":\"{n} groups\"},\"tpl.sum.links\":{\"one\":\"1 link\",\"other\":\"{n} links\"},\"tpl.sum.components\":{\"one\":\"1 component\",\"other\":\"{n} components\"},\"tpl.sum.schemas\":{\"one\":\"1 schema\",\"other\":\"{n} schemas\"},\"tpl.sum.windows\":{\"one\":\"1 window\",\"other\":\"{n} windows\"},\"tpl.sum.files\":{\"one\":\"1 file of risorse/\",\"other\":\"{n} files of risorse/\"},\"tpl.addQ\":\"Add the template «{name}» to yours?\",\"tpl.add\":\"Add\",\"tpl.filters\":\"Show\",\"tpl.import\":\"Import…\",\"tpl.showFolder\":\"Open the folder\",\"tpl.all\":\"All\",\"tpl.categories\":\"Categories\",\"tpl.none\":\"No templates yet. Save one with «Save as template…» from a schema, a window or the project.\",\"tpl.kind.test\":\"Test\",\"tpl.kinds.test\":\"Tests\",\"tpl.kind.testScenario\":\"Test scenario\",\"tpl.kinds.testScenario\":\"Test scenarios\",\"tpl.kind.testCases\":\"Table of cases\",\"tpl.kinds.testCases\":\"Tables of cases\",\"tpl.useHint.test\":\"Open a project to make a test from it (New test → Start from).\",\"tpl.useHint.testScenario\":\"Open a test to add the scenario to it.\",\"tpl.useHint.testCases\":\"Open a test to add the table of cases to it.\",\"tplt.category\":\"Test\",\"tplt.startEmpty\":\"An empty test\",\"tplt.builtin\":\"Built in\",\"tplt.fromTemplate\":\"From a template…\",\"tplt.addScenario\":\"Add a scenario from a template\",\"tplt.addCases\":\"Add columns and cases from a template\",\"tplt.noneOfKind\":\"No templates of this kind yet\",\"tplt.askTitle\":\"Use «{name}»\",\"tplt.askText\":\"Choose what each placeholder of the template is in this project.\",\"tplt.rules\":\"Replacements → rules\",\"tplt.rulesHint\":\"In another project the template does this to every block of that type.\",\"tplt.everyBlock\":\"Every block\",\"tplt.becomes\":\"becomes\",\"tplt.keepReal\":\"Stays real\",\"tplt.placeholders\":\"Placeholders\",\"tplt.placeholdersHint\":\"The blocks the steps point to: chosen when the template is used.\",\"tplt.values\":\"Values\",\"tplt.valuesHint\":\"Give a name to a value to choose it when the template is used; without a name it stays as it is.\",\"tplt.valueName\":\"Placeholder\",\"tplt.valueFixed\":\"fixed\",\"tplt.warn.conflicts\":\"Blocks of the same type are replaced in different ways ({list}): the rule takes the first one.\",\"tplt.warn.leftOut\":\"The blocks added in the test versions, the model schemas and the links between schemas do not go into the template.\",\"tplt.warn.probes\":\"Some steps check a probe: in the project where you use the template, add a probe with the same name.\",\"tplt.sum.rules\":{\"one\":\"1 rule\",\"other\":\"{n} rules\"},\"tplt.sum.placeholders\":{\"one\":\"1 placeholder\",\"other\":\"{n} placeholders\"},\"tplt.ph.sensor\":\"Simulated sensor\",\"tplt.ph.remote\":\"Value read from the network (simulated sensor)\",\"tplt.ph.output\":\"Output to watch\",\"tplt.ph.input\":\"Input of the cases\",\"tplt.ph.value\":\"True value of the sensor\",\"tplt.ph.expected\":\"Expected output\",\"tplt.ph.seconds\":\"Seconds of each fault\",\"tplt.ph.down\":\"Seconds without network\",\"tplt.ph.back\":\"Seconds to come back\",\"tplt.ph.mean\":\"Mean value of the day\",\"tplt.ph.swing\":\"Swing (±)\",\"tplt.b.noisy\":\"Noisy sensor\",\"tplt.b.noisy.text\":\"Noise and spikes on a simulated sensor: the output must stay as expected.\",\"tplt.b.noisy.s1\":\"Noise\",\"tplt.b.noisy.s2\":\"Spike\",\"tplt.b.network\":\"Network that drops and comes back\",\"tplt.b.network.text\":\"A value read from the network stops arriving for a while: when it is back, the output must move again.\",\"tplt.b.cases\":\"Table of cases\",\"tplt.b.cases.text\":\"A starting table: one input, one output, three cases to fill in.\",\"tplt.b.day\":\"Accelerated day\",\"tplt.b.day.text\":\"A day of a sensor (day and night) at ×100: at the end the output must be as expected.\",\"tpl.noneHere\":\"None here.\",\"tpl.broken\":\"Unreadable file\",\"tpl.use\":\"Use\",\"tpl.editDescription\":\"Description…\",\"tpl.moveTo\":\"Category…\",\"tpl.showFile\":\"Show in File Manager\",\"tpl.pick\":\"Choose a template.\",\"tpl.kindLabel\":\"Kind\",\"tpl.uses\":\"Uses\",\"tpl.savedAt\":\"Saved\",\"tpl.file\":\"File\",\"tpl.useHint.fragment\":\"Open a schema to put it there.\",\"tpl.useHint.schema\":\"Open a schema to put it there, or choose it in New schema.\",\"tpl.useHint.window\":\"Open a window in Design to put its components there, or choose it in New window.\",\"tpl.useHint.windowPart\":\"Open a window in Design to put it there.\",\"tpl.nameTaken\":\"There is already a template with this name in this category\",\"tpl.removeQ\":\"Remove the template «{name}»?\",\"tpl.removeText\":\"Its file goes to the trash.\",\"tpl.startFrom\":\"Start from\",\"ptype.label\":\"Project type\",\"ptype.choose\":\"Type of project or project template\",\"ptype.types\":\"Types of project\",\"ptype.templates\":\"Project templates\",\"ptype.open\":\"App with windows\",\"ptype.open.hint\":\"Its windows open from the applications menu; «Make app…» makes a lilOS app of it.\",\"ptype.service\":\"Service\",\"ptype.service.hint\":\"No windows: «Activate» runs it in the kernel, also with lilOS closed in the browser, and it starts again with lilOS.\",\"ptype.cli\":\"Command-line program\",\"ptype.cli.hint\":\"Gets arguments and gives back a value (Exit): run it from a terminal with lilos logic run.\",\"ptype.service.appTitle\":\"«{name}» is a service\",\"ptype.service.appText\":\"A service has no app to open: «Activate» runs it in the kernel, also with lilOS closed. You can make the app all the same, if the project has windows.\",\"ptype.cli.appTitle\":\"«{name}» is a command-line program\",\"ptype.cli.appText\":\"Run it from a terminal:\\n\\n{command} ARGUMENTS…\\n\\nYou can make the app all the same, if the project has windows.\",\"ptype.appAnyway\":\"Make the app anyway\",\"tpl.startEmptySchema\":\"Empty schema\",\"tpl.startEmptyWindow\":\"Empty window\",\"tpl.kind.fragment\":\"Part of a schema\",\"tpl.kinds.fragment\":\"Parts of schemas\",\"tpl.kind.schema\":\"Schema\",\"tpl.kinds.schema\":\"Schemas\",\"tpl.kind.window\":\"Window\",\"tpl.kinds.window\":\"Windows\",\"tpl.kind.windowPart\":\"Part of a window\",\"tpl.kinds.windowPart\":\"Parts of windows\",\"tpl.kind.project\":\"Project\",\"tpl.kinds.project\":\"Projects\",\"model.noGrow\":\"This one does not allow adding ports\",\"model.maxAdded\":\"At most {n} added ports\",\"model.unknownBlock\":\"Unknown block\",\"model.onlyAdded\":\"Only added ports can be removed\",\"model.notSchema\":\"This is not a Logic Studio schema (.lsch)\",\"model.notWindow\":\"This is not a Logic Studio window (.lsui)\",\"model.notProject\":\"This is not a Logic Studio project (.lsproj)\",\"model.intoContainer\":\"Components go only inside a container\",\"model.unknownComponent\":\"Unknown component\",\"model.mainConsole\":\"The main console cannot be removed\",\"model.error\":\"Exception\",\"model.missing\":\"The module is missing\",\"liveConsole.hint\":\"Enter sends · Esc cancels\",\"liveConsole.answer\":\"Answer\",\"liveConsole.text\":\"text\",\"liveConsole.number\":\"number\",\"liveConsole.bool\":\"yes/no\",\"liveConsole.key\":\"a key\",\"host.consoleTitle\":\"Console {name}\",\"host.consoleAll\":\"Console\",\"host.noWindows\":\"{name} has no windows\",\"host.notRunning\":\"{name} is not running: activate it in Logic Studio\",\"host.gone\":\"The program is not there any more\",\"host.badApp\":\"This is not an app made by Logic Studio, or its files are missing\",\"host.consentTitle\":\"Run «{name}»?\",\"host.consentText\":\"This app was made with Logic Studio and runs as you. It can:\",\"host.consentFrom\":\"From {path}. Run it only if you trust who made it.\",\"host.capFiles\":\"read and change your files\",\"host.capNet\":\"make requests on the internet\",\"host.capNotify\":\"send you notifications\",\"host.capEvents\":\"send events to your lilOS\",\"host.capHardware\":\"use the hardware of the computer that runs lilOS (serial ports, USB, webcam, audio…)\",\"host.run\":\"Run\",\"host.cancel\":\"Cancel\",\"host.appFailed\":\"{name} did not start: {error}\",\"cp.label\":\"Logic Studio\",\"cp.description\":\"For administrators: limits, quotas, programs and hardware of every user of Logic Studio.\",\"cp.loading\":\"Reading…\",\"cp.noEngine\":\"The engine of Logic Studio (module logicstudio-engine) is not installed or does not answer.\",\"cp.noSettings\":\"Only an administrator sees the settings of the engine.\",\"cp.noPrograms\":\"No programs\",\"cp.program\":\"Program\",\"cp.user\":\"User\",\"cp.kind\":\"Kind\",\"cp.state\":\"State\",\"cp.since\":\"Since\",\"cp.kind.test\":\"Test\",\"cp.kind.active\":\"Active\",\"cp.state.starting\":\"Starting\",\"cp.state.running\":\"Running\",\"cp.state.stopped\":\"Stopped\",\"cp.state.failed\":\"Stopped by an error\",\"cp.state.waiting\":\"Waiting for a module\",\"cp.stop\":\"Stop\",\"cp.stopConfirm\":\"Stop it\",\"cp.forget\":\"Remove\",\"cp.limits.label\":\"Limits\",\"cp.limits.all\":\"For all users\",\"cp.limits.schemas\":\"Schemas\",\"cp.limits.projects\":\"Projects\",\"cp.limits.when\":\"When they count\",\"cp.limits.whenHint\":\"For the programs that start from now: the running ones keep the limits they started with.\",\"cp.quota.label\":\"Quotas\",\"cp.quota.defaults\":\"Quotas of every user\",\"cp.quota.users\":\"A user's own quotas\",\"cp.quota.usersHint\":\"Empty: the quota of every user (shown in grey). A number: that user's own.\",\"cp.quota.maxActive\":\"Active\",\"cp.quota.maxTests\":\"Tests\",\"cp.quota.cpuPercent\":\"CPU %\",\"cp.quota.memoryMb\":\"Memory MB\",\"cp.quota.netPerMinute\":\"Requests/min\",\"cp.quota.logMb\":\"Log MB\",\"cp.reset\":\"Default\",\"cp.running.label\":\"Running\",\"cp.running.title\":\"Programs of every user\",\"cp.hw.label\":\"Hardware\",\"cp.hw.missing\":\"The Hardware module is not installed\",\"cp.hw.missingHint\":\"Install the module Hardware from the Marketplace of Logic Studio, for everybody, to let the blocks use serial ports, USB, webcams, audio and the other devices of this computer.\",\"cp.hw.error\":\"The Hardware module does not answer\",\"cp.hw.everybody\":\"Allowed to everybody\",\"cp.hw.admins\":\"Administrators\",\"cp.hw.adminsHint\":\"Administrators may always use every device. The others only what is turned on here or allowed to them below.\",\"cp.hw.perUser\":\"Allowed to a user\",\"cp.hw.perUserHint\":\"«As everybody» follows the switches above; «Yes» and «No» decide for that user alone.\",\"cp.hw.noUsers\":\"There are no users other than administrators.\",\"cp.hw.asAll\":\"As everybody\",\"cp.hw.yes\":\"Yes\",\"cp.hw.no\":\"No\",\"cp.hw.tools\":\"Found on this computer\",\"cp.hw.found\":\"Found\",\"cp.hw.notFound\":\"Not found\",\"cp.hw.library\":\"Library of the module\",\"cp.hw.tool\":\"Program of the system\",\"cp.hw.refresh\":\"Look again\",\"cp.hw.refreshHint\":\"After installing a program (for example ffmpeg) or plugging in a device.\",\"cp.hw.refreshButton\":\"Look again\",\"cp.hw.class.serial\":\"Serial ports\",\"cp.hw.class.usb\":\"USB\",\"cp.hw.class.hid\":\"HID devices\",\"cp.hw.class.camera\":\"Webcams\",\"cp.hw.class.audio\":\"Audio\",\"cp.hw.class.midi\":\"MIDI\",\"cp.hw.class.system\":\"System information\",\"cp.hw.class.gpio\":\"GPIO and I²C\",\"cp.hw.classHint.serial\":\"COM ports and USB-serial adapters: reading, writing, DTR and RTS.\",\"cp.hw.classHint.usb\":\"List of USB devices, plugged/unplugged events, raw transfers.\",\"cp.hw.classHint.hid\":\"Gamepads, badge readers, custom boards: reading and writing reports.\",\"cp.hw.classHint.camera\":\"Photos, frames and videos from the webcams (needs ffmpeg).\",\"cp.hw.classHint.audio\":\"Playing sounds and tones, speech, recording, microphone level, system volume.\",\"cp.hw.classHint.midi\":\"MIDI messages in and out.\",\"cp.hw.classHint.system\":\"CPU, memory, temperatures, battery, disks, network interfaces, printers.\",\"cp.hw.classHint.gpio\":\"Pins, I²C buses (Linux only, for example a Raspberry Pi).\",\"cp.kind.app\":\"App (not installed)\",\"cp.kind.cli\":\"Command line\",\"cp.kind.suite\":\"Tests\",\"cp.group.mine\":\"General\",\"cp.group.admin\":\"Administration\",\"cp.limits.description\":\"The limits of the engine, the same for all users.\",\"cp.quota.description\":\"What each user may use: the quotas of every user, and a user's own.\",\"cp.running.description\":\"The programs of every user, to stop them.\",\"cp.hw.description\":\"Who may use which devices of this computer through the Hardware blocks.\",\"cp.mods.label\":\"Modules\",\"cp.mods.all\":\"For everybody\",\"cp.mods.allHint\":\"The Logic Studio modules installed for every user. Administrators install them from the Marketplace of Logic Studio.\",\"cp.mods.module\":\"Module\",\"cp.mods.version\":\"Version\",\"cp.mods.state\":\"State\",\"cp.mods.running\":\"Running\",\"cp.mods.failed\":\"Did not start\",\"cp.mods.stopped\":\"Stopped\",\"cp.mods.newer\":\"{version} available\",\"cp.mods.update\":\"Update\",\"cp.mods.remove\":\"Remove\",\"cp.mods.removeConfirm\":\"Remove it for everybody?\",\"cp.mods.none\":\"No module installed for everybody\",\"cp.mods.market\":\"Open the Marketplace\",\"cp.mods.users\":\"Installed by users for themselves\",\"cp.mods.usersHint\":\"Each user may install modules only for themselves, from the sources the administrators turned on.\",\"cp.mods.noneUsers\":\"No user installed modules for themselves\",\"cp.mods.settingsOf\":\"Settings of {module}\",\"cp.mods.legacy\":\"Old packages to replace\",\"cp.mods.legacyHint\":\"Blocks that were kernel modules of lilOS: each one is now a Logic Studio module. Replace it, then remove the old package.\",\"cp.mods.legacyBy\":\"Replaced by the module {module}\",\"cp.mods.legacyDone\":\"The module {module} replaces it: you can remove it\",\"cp.mods.legacyNone\":\"No source offers a module that replaces it\",\"cp.mods.legacyReplace\":\"Replace\",\"cp.mods.legacyRemove\":\"Remove the old package\",\"cp.mods.legacyRemoveConfirm\":\"Remove the old package? lilOS removes it at its next restart.\",\"cp.mods.busy\":\"Working on {module}…\",\"cp.mods.error\":\"Something did not work\",\"cp.credits.label\":\"Credits\",\"cp.credits.title\":\"Libraries of the modules\",\"cp.credits.hint\":\"The external libraries of the Logic Studio modules installed, with their licenses.\",\"cp.credits.none\":\"The modules installed use no external libraries\",\"cp.credits.library\":\"Library\",\"cp.credits.license\":\"License\",\"cp.credits.usedBy\":\"Used by\",\"mk.title\":\"Marketplace\",\"mk.search\":\"Search modules\",\"mk.category\":\"Category\",\"mk.allCategories\":\"All categories\",\"mk.show\":\"Show\",\"mk.show.all\":\"All the modules\",\"mk.show.installed\":\"Installed\",\"mk.show.updates\":\"With updates\",\"mk.check\":\"Check again\",\"mk.updateAll\":\"Update all\",\"mk.sources\":\"Sources\",\"mk.reading\":\"Reading the sources…\",\"mk.oldEngine\":\"The engine of Logic Studio has no Marketplace: update it (logicstudio-engine 2.0.0 or later)\",\"mk.sourceError\":\"The source {source} cannot be read: {error}\",\"mk.checked\":\"Sources read {when}\",\"mk.none\":\"No module here\",\"mk.forMe\":\"Mine {version}\",\"mk.forAll\":\"For everybody {version}\",\"mk.failed\":\"Did not start\",\"mk.notOffered\":\"No source offers it any more\",\"mk.installMe\":\"Install for me\",\"mk.installAll\":\"Install for everybody\",\"mk.ask\":\"Ask for everybody\",\"mk.updateMe\":\"Update to {version}\",\"mk.updateAllOne\":\"Update for everybody to {version}\",\"mk.removeMe\":\"Remove\",\"mk.removeAll\":\"Remove for everybody\",\"mk.blocks\":{\"one\":\"{n} block\",\"other\":\"{n} blocks\"},\"mk.components\":{\"one\":\"{n} component\",\"other\":\"{n} components\"},\"mk.from\":\"from {source}\",\"mk.capsLine\":\"It may: {caps}\",\"mk.cannot\":\"{module} cannot be installed\",\"mk.confirmMe\":\"Install {module} for you?\",\"mk.confirmMeText\":\"Only you will see its blocks and components.\",\"mk.confirmAll\":\"Install {module} for everybody?\",\"mk.confirmAllText\":\"Every user of this lilOS will see its blocks and components.\",\"mk.withIt\":\"It also installs:\",\"mk.mayDo\":\"Its blocks may:\",\"mk.install\":\"Install\",\"mk.removeMeQ\":\"Remove {module}?\",\"mk.removeAllQ\":\"Remove {module} for everybody?\",\"mk.removeText\":\"Programs that use its blocks stop working until it is installed again. Active programs keep the version they started with until they start again.\",\"mk.remove\":\"Remove\",\"mk.asked\":\"Request sent\",\"mk.askedText\":{\"one\":\"An administrator got a notification.\",\"other\":\"{n} administrators got a notification.\"},\"mk.askFailed\":\"The request was not sent\",\"mk.working\":\"Working on {module}…\",\"mk.failedTitle\":\"Something did not work\",\"mk.upToDate\":\"Everything is up to date\",\"mk.upToDateText\":\"No module has a newer version.\",\"mk.updating\":{\"one\":\"Updating a module…\",\"other\":\"Updating {n} modules…\"},\"mk.updated\":\"Updated\",\"mk.updatedText\":\"Active programs take the new versions when they start again (Riavvia ora in My programs).\",\"mk.sourcesText\":\"Git repositories with a folder of Logic Studio modules and its catalog.json. Every user may install from the sources turned on.\",\"mk.srcOn\":\"Turn on\",\"mk.srcOff\":\"Turn off\",\"mk.srcRemove\":\"Remove\",\"mk.srcRemoveConfirm\":\"Remove the source?\",\"mk.srcName\":\"Name\",\"mk.srcUrl\":\"Repository address\",\"mk.srcPath\":\"Folder of the modules\",\"mk.srcAdd\":\"Add the source\",\"mk.srcFailed\":\"The source did not change\",\"mk.close\":\"Close\",\"mk.cat.base\":\"Base\",\"mk.cat.math\":\"Math\",\"mk.cat.signals\":\"Signals\",\"mk.cat.ui\":\"UI components\",\"mk.cat.charts\":\"Charts\",\"mk.cat.data\":\"Data\",\"mk.cat.net\":\"Network\",\"mk.cat.lilos\":\"lilOS\",\"mk.cat.hardware\":\"Hardware\",\"mk.cat.other\":\"Other\",\"mk.cap.net\":\"make requests on the network\",\"mk.capShort.net\":\"network\",\"mk.cap.files\":\"read and change the files of whoever runs the program\",\"mk.capShort.files\":\"files\",\"mk.cap.notifications\":\"send notifications\",\"mk.capShort.notifications\":\"notifications\",\"mk.cap.events\":\"send events to lilOS\",\"mk.capShort.events\":\"events\",\"mk.cap.hardware\":\"use the hardware of the computer that runs lilOS\",\"mk.capShort.hardware\":\"hardware\",\"mk.cap.processes\":\"start programs of the computer that runs lilOS\",\"mk.capShort.processes\":\"programs\",\"home.restart\":\"Restart now\",\"home.restartHint\":\"Starts it again with the modules as they are now\",\"home.restartFailed\":\"It did not start again\",\"tb.market\":\"Modules of blocks and components to install, for you or for everybody\",\"mk.missingTitle\":\"Modules missing for this project\",\"mk.missingText\":\"{n} kinds of blocks or components of this project are in no module installed for you. These modules of the Marketplace have them:\",\"mk.missingNone\":\"{n} kinds of blocks or components of this project are in no module installed for you, and no source of the Marketplace has them.\",\"mk.missingOld\":\"installed, a newer version has them\",\"mk.missingUnknown\":\"No module has these:\",\"palette.more\":\"More modules\",\"@entrypoints.panel.label\":\"Logic Studio\",\"explorer.new.tests\":\"New test\",\"group.tests\":\"Tests\",\"cmd.runTest\":\"Run a test or stop it\",\"bar.guide.test\":\"Guide to tests\",\"bar.guide.report\":\"Guide to tests\",\"cat.blocks.test\":\"Test\",\"problems.testOnly\":\"{block} is a test block: it goes only in the test version of a schema\",\"model.notTest\":\"This is not a Logic Studio test (.lstest)\",\"model.insteadOf\":\"instead of {name}\",\"test.addCase\":\"Add case\",\"test.addCheck\":\"Add check\",\"test.addColumn\":\"Add column\",\"test.addColumnText\":\"An input given to the part, or an output read from it: block.port, or schema/block.port.\",\"test.addLink\":\"Add link\",\"test.addProbe\":\"Add probe\",\"test.addScenario\":\"Add scenario\",\"test.addStep\":\"Add step\",\"test.after\":\"After (s)\",\"test.amplitude\":\"Amplitude\",\"test.autoReplace\":\"Replace at once the real blocks that touch the world\",\"test.autoReplaceHint\":\"Readings become simulated sensors, calls out become captures; you can change them later.\",\"test.badColumn\":\"Column not valid\",\"test.badColumnText\":\"Write block.port (for example cmp.result) or schema/block.port.\",\"test.banner\":\"Test version of «{name}» in the test «{test}» (blocks replaced: {n}, added: {added}). Real blocks are replaced, never changed.\",\"test.bannerModel\":\"Model «{name}» of the test «{test}»: it exists only in the test.\",\"test.block\":\"Block\",\"test.case\":\"Case\",\"test.caseN\":\"Case {n}\",\"test.caseName\":\"Name\",\"test.casePlaceholder\":\"expected\",\"test.cases\":\"Table of cases\",\"test.casesHint\":\"Each row gives values to the inputs and says what the outputs must be: a value, 1..5 (between), error, error: text, nothing. Each row runs alone, as fast as possible.\",\"test.changes\":\"{n} replaced · {added} added · {kept} kept real\",\"test.checkNamed\":\"Check «{name}»\",\"test.checks\":\"Checks\",\"test.col.check\":\"Check\",\"test.col.expected\":\"Expected\",\"test.col.message\":\"Message\",\"test.col.mode\":\"When\",\"test.col.passes\":\"Passed\",\"test.col.phase\":\"Phase\",\"test.col.step\":\"Step\",\"test.col.time\":\"Time\",\"test.col.values\":\"Values\",\"test.col.verdict\":\"Result\",\"test.column\":\"Column\",\"test.columnIn\":\"Input (given)\",\"test.columnKey\":\"Block and port\",\"test.columnLabel\":\"Title (optional)\",\"test.columnOut\":\"Output (checked)\",\"test.columnSide\":\"Kind\",\"test.component\":\"Component\",\"test.console\":\"Console\",\"test.consoleNamed\":\"Console {name}\",\"test.coverage\":\"Coverage\",\"test.coverageMissing\":\"Blocks that never ran: {list}\",\"test.coverageText\":\"{ran} of {total} blocks of the project ran ({pct}%).\",\"test.dataTooBig\":\"The data files of the tests (test/dati) are too big: at most 4 MB together\",\"test.defaultName\":\"Test\",\"test.do.check\":\"Check\",\"test.do.csv\":\"From a CSV file\",\"test.do.fault\":\"Fault\",\"test.do.note\":\"Note\",\"test.do.ramp\":\"Ramp\",\"test.do.repeat\":\"Repeat\",\"test.do.set\":\"Set\",\"test.do.ui\":\"Use a component\",\"test.do.wait\":\"Wait\",\"test.do.wave\":\"Wave\",\"test.docs\":\"Guide\",\"test.down\":\"Move down\",\"test.every\":\"Every (s)\",\"test.expected\":\"Expected\",\"test.expectedGot\":\"expected {expected}, got {got}\",\"test.fault\":\"Fault\",\"test.fault.dropout\":\"Silent (no readings)\",\"test.fault.noise\":\"Ten times the noise\",\"test.fault.none\":\"None\",\"test.fault.offline\":\"Unreachable (Exception)\",\"test.fault.spike\":\"One spike\",\"test.fault.stuck\":\"Stuck (always the same reading)\",\"test.file\":\"File\",\"test.forSeconds\":\"For (s)\",\"test.from\":\"From\",\"test.general\":\"General\",\"test.group\":\"Tests\",\"test.instead\":\"instead of {name}\",\"test.isolated\":\"Isolated test\",\"test.isolatedHint\":\"An isolated test does not run while a real block that touches the world (network, files, hardware…) is still there: replace it, or keep it real on purpose.\",\"test.keep\":\"Keep real\",\"tsx.cycle\":\"Expected cycle (ms)\",\"tsx.cycleHint\":\"The cycle the bench needs: the report says the cycle measured (average and longest delay). 0: not measured. Measured only at speed ×1, not while paused.\",\"tsx.stepMenu\":\"Step options\",\"tsx.badge.breakpoint\":\"stops here\",\"tsx.badge.skip\":\"skipped\",\"tsx.badge.pass\":\"forced passed\",\"tsx.badge.fail\":\"forced failed\",\"tsx.badge.until\":\"until it passes (max {n})\",\"tsx.badge.times\":\"×{n}\",\"tsx.mode.normal\":\"Normal\",\"tsx.mode.skip\":\"Skip\",\"tsx.mode.pass\":\"Force passed\",\"tsx.mode.fail\":\"Force failed\",\"tsx.repeat.times\":\"Repeat N times…\",\"tsx.repeat.until\":\"Repeat until it passes…\",\"tsx.repeat.once\":\"Run once\",\"tsx.repeat.timesText\":\"The step runs this many times: it fails if one time fails.\",\"tsx.repeat.untilText\":\"The step runs again until it passes, at most this many times.\",\"tsx.repeat.n\":\"Times\",\"tsx.repeat.max\":\"At most\",\"tsx.breakpoint\":\"Stop here\",\"tsx.during\":\"For (s)\",\"tsx.configs\":\"Configurations\",\"tsx.configsHint\":\"The same scenarios on another bench: in each configuration a replaced block stays simulated or is real, with the settings you change here (e.g. the port COM3). Choose the configuration when you run the test.\",\"tsx.addConfig\":\"New configuration\",\"tsx.configName\":\"Configuration {n}\",\"tsx.uses\":\"Really uses: {list}\",\"tsx.allSimulated\":\"Everything simulated\",\"tsx.simulated\":\"Simulated\",\"tsx.real\":\"Real\",\"tsx.noReplaced\":\"The test replaces no blocks: replace one in the test version of a schema to choose it here.\",\"tsx.noSettings\":\"No settings to change\",\"tsx.asProject\":\"As in the project ({value})\",\"tsx.yes\":\"Yes\",\"tsx.no\":\"No\",\"tsx.safety\":\"Safety\",\"tsx.safetyHint\":\"A configuration with real blocks needs at least one alarm and the safe state. When an alarm is true (for the seconds given) the scenario fails and the safe state is sent.\",\"tsx.unsafe\":\"{list}: real blocks without an alarm or without the safe state. The test does not start: at least one alarm and the safe state are needed.\",\"tsx.alarms\":\"Safety alarms\",\"tsx.noAlarms\":\"No alarms.\",\"tsx.addAlarm\":\"Add alarm\",\"tsx.alarmName\":\"Alarm {n}\",\"tsx.safe\":\"Safe state\",\"tsx.safeHint\":\"The values sent to the blocks when an alarm trips, at the end of every scenario, on Stop, on an error, when the IDE closes and when the engine stops.\",\"tsx.noSafe\":\"No safe state.\",\"tsx.addSafe\":\"Add value\",\"test.lastReport\":\"Last report\",\"rep.group\":\"Report\",\"rep.compare\":\"Compare with…\",\"rep.compareGo\":\"Compare\",\"rep.comparePick\":\"Report to compare with\",\"rep.compareNone\":\"There is no other report of this test yet.\",\"rep.compareOff\":\"Hide the comparison\",\"rep.compareTitle\":\"Compared with «{name}»\",\"rep.compareChanged\":{\"one\":\"1 verdict changed\",\"other\":\"{n} verdicts changed\"},\"rep.compareSame\":\"No verdict changed.\",\"rep.compareCoverage\":\"coverage {before} → {now}\",\"rep.compareDuration\":\"duration {before} → {now}\",\"rep.col.what\":\"What\",\"rep.col.before\":\"Before\",\"rep.col.now\":\"Now\",\"rep.col.change\":\"Change\",\"rep.change.newFail\":\"Fails now\",\"rep.change.newPass\":\"Passes now\",\"rep.change.changed\":\"Changed\",\"rep.change.same\":\"Same\",\"rep.change.added\":\"New\",\"rep.change.removed\":\"Gone\",\"rep.exportHtml\":\"Export HTML\",\"rep.exportCsv\":\"Data CSV\",\"rep.savedTitle\":\"Exported\",\"rep.saved\":\"Saved in {path}.\",\"rep.toComputer\":\"Save on the computer\",\"rep.exportFailed\":\"The export did not work\",\"rep.redo\":\"Run this scenario again\",\"rep.forcedShort\":\"forced\",\"rep.forcedActual\":\"Real verdict: {verdict}\",\"rep.manual\":\"By hand\",\"rep.tries\":{\"one\":\"(1 try)\",\"other\":\"({n} tries)\"},\"rep.config\":\"Configuration: {name}\",\"rep.configReal\":\"Real blocks: {list}\",\"rep.timing\":\"Cycle asked {cycle} ms · average {avg} ms · longest delay {max} ms\",\"rep.timingLate\":\"The cycle asked was not kept: the bench is too slow for it.\",\"rep.safety\":\"{message}, at {at}\",\"rep.safeState\":\"The safe state was applied.\",\"rep.coverageMissingTitle\":\"Blocks that never ran:\",\"rep.coverageHint\":\"Opens the schema on the block\",\"rep.more\":\"and {n} more\",\"rep.htmlFooter\":\"Made by Logic Studio from the report of the test.\",\"rep.csv.type\":\"type\",\"rep.csv.scenario\":\"scenario\",\"rep.csv.name\":\"name\",\"rep.csv.time\":\"time (s)\",\"rep.csv.value\":\"value\",\"rep.csv.expected\":\"expected\",\"rep.csv.got\":\"got\",\"rep.csv.verdict\":\"verdict\",\"rep.csv.kind.value\":\"value\",\"rep.csv.kind.step\":\"step\",\"rep.csv.kind.check\":\"check\",\"rep.csv.kind.case\":\"case\",\"tpan.title\":\"Test panel\",\"tpan.stepHint\":\"Runs the next step, then pauses again\",\"tpan.step\":\"Step\",\"tpan.speed\":\"Speed\",\"tpan.pause\":\"Pause\",\"tpan.resume\":\"Resume\",\"tpan.paused\":\"Paused\",\"tpan.atBreakpoint\":\"Stopped here (breakpoint)\",\"tpan.timeHint\":\"The test's time in this scenario\",\"tpan.between\":\"Between scenarios\",\"tpan.stepOf\":\"step {n} of {of} · next: {what}\",\"tpan.stepOfPhase\":\"{phase} · step {n} of {of} · next: {what}\",\"tpan.sources\":\"Simulated sources\",\"tpan.noSources\":\"No simulated sensors, commands or captures in the test version.\",\"tpan.trueValue\":\"True value\",\"tpan.fault\":\"Fault\",\"tpan.value\":\"Value\",\"tpan.valueHint\":\"A number, true/false, text or JSON\",\"tpan.reply\":\"Answer\",\"tpan.replyHint\":\"{ \\\"output\\\": value } or a value\",\"tpan.noNet\":\"No network (it fails)\",\"tpan.noNetError\":\"Network unreachable (simulated by the test panel)\",\"tpan.delay\":\"Answers after (s)\",\"tpan.stubSet\":\"Values of its outputs\",\"tpan.probes\":\"Probes and captures\",\"tpan.noProbes\":\"No probes or captures in the test version.\",\"tpan.calls\":\"{n} calls · last {last}\",\"tpan.forced\":\"Forced links\",\"tpan.noForced\":\"No link forced.\",\"tpan.forceLink\":\"Force a link…\",\"tpan.forceLinkMenu\":\"Force a value on this link…\",\"tpan.forceProbe\":\"Force the value that reaches the probe…\",\"tpan.force\":\"Force\",\"tpan.release\":\"Release\",\"tpan.link\":\"Link\",\"tpan.forceText\":\"Until you release it, the link carries this value instead of what its block sends. Only in tests: the report marks it.\",\"tpan.linkNotInRun\":\"This link is not in the test's run (the test version of the schema changed it).\",\"tpan.alarm\":\"Safety alarm «{name}»: {message}. The scenario stopped and the safe state was applied.\",\"tpan.byHand\":\"by hand\",\"tpan.forcedBadge\":\"forced\",\"tpan.forcedHint\":\"Verdict forced in the test; it would have been: {actual}\",\"tpan.tries\":\"{n} tries\",\"tpan.configBadge\":\"configuration «{name}»\",\"tpan.testWindow\":\"Test window\",\"test.windowClash\":\"The test window «{name}» has the name of a window of the project: rename one of them.\",\"test.config\":\"Configuration\",\"test.configText\":\"Which configuration? Simulated: every real block replaced as in the test version. A configuration may use some real blocks (a test bench).\",\"test.configNone\":\"Simulated (no configuration)\",\"test.realTitle\":\"«{name}» uses real blocks\",\"test.realText\":\"The configuration «{name}» really uses: {blocks}. The safety alarms watch the run; on an alarm, Stop, an error or the end of each scenario the engine applies the safe state.\",\"test.realGo\":\"Run with the real blocks\",\"test.realNoSafety\":\"«{name}» uses real blocks: the test needs at least one safety alarm and a value of the safe state first (Safety section of the test).\",\"test.newWindow\":\"New test window\",\"test.newWindowText\":\"A window drawn like the project's ones, which opens only while a test runs. Its components are reached by objects in the test versions of the schemas.\",\"test.lastRun\":\"Last run\",\"test.links\":\"Links between schemas\",\"test.linksHint\":\"Links the test adds from a schema's output to another schema's input, for example to close the loop with a model.\",\"test.maxSeconds\":\"Longest time (s)\",\"test.maxSecondsHint\":\"Test time after which a scenario stops as failed.\",\"test.measure\":\"Measure\",\"test.measure.count\":\"Calls\",\"test.measure.value\":\"Last value\",\"test.mode.each\":\"Every value\",\"test.mode.last\":\"The last value\",\"test.mode.never\":\"Never checked\",\"test.mode.once\":\"At least once\",\"test.model\":\"model\",\"test.modelBlocks\":\"{n} blocks\",\"test.modelGone\":\"The model «{name}» is no longer in the test\",\"test.modelHint\":\"A model schema exists only in the test: the plant, the world around the program.\",\"test.modelName\":\"Plant\",\"test.new\":\"New test\",\"test.newModel\":\"New model\",\"test.newText\":\"A test runs the project, or a part of it, with test blocks in the place of the real ones, through its scenarios and its cases.\",\"test.noData\":\"No files in test/dati\",\"test.noProbes\":\"No probe in the schemas\",\"test.noReports\":\"No reports yet: run the test.\",\"test.noRun\":\"No test run yet.\",\"test.noScenarios\":\"No scenario: add one.\",\"test.noSchemaPorts\":\"No schema has Schema output and Schema input blocks with a name.\",\"test.noSteps\":\"No steps.\",\"test.none\":\"No tests\",\"test.noneText\":\"The project has no tests yet. Make one?\",\"test.notReport\":\"This is not a report of a Logic Studio test (.lsrep)\",\"test.offset\":\"Offset\",\"test.op\":\"Comparison\",\"test.op.any\":\"arrives\",\"test.op.contains\":\"contains\",\"test.op.eq\":\"=\",\"test.op.ge\":\"≥\",\"test.op.gt\":\">\",\"test.op.le\":\"≤\",\"test.op.lt\":\"<\",\"test.op.matches\":\"matches (regular expression)\",\"test.op.ne\":\"≠\",\"test.op.none\":\"does not arrive\",\"test.op.range\":\"between\",\"test.op.type\":\"is of the type\",\"test.openReport\":\"Open the report\",\"test.openTest\":\"Open the test\",\"test.openView\":\"Open the test version\",\"test.partBlocks\":\"Blocks of the part: {list}\",\"test.partFromSelection\":\"Take the blocks selected in the schema\",\"test.partNoSelection\":\"Open the schema «{name}» and select the blocks of the part first.\",\"test.partSchema\":\"Schema\",\"test.period\":\"Period (s)\",\"test.phase.cleanup\":\"Cleanup\",\"test.phase.cleanup.hint\":\"always at the end, even after a failure\",\"test.phase.setup\":\"Setup\",\"test.phase.setup.hint\":\"before the steps\",\"test.phase.steps\":\"Steps\",\"test.phase.steps.hint\":\"what the scenario does and checks\",\"test.port\":\"Port\",\"test.portAuto\":\"automatic\",\"test.probe\":\"Probe\",\"test.problem.linkGone\":\"A link added by the test reaches a block that is no longer there\",\"test.problem.modelName\":\"The model {schema} has the name of a schema of the project\",\"test.problem.replacedGone\":\"The real block {block} replaced in the test is no longer in its schema\",\"test.problem.scopeGone\":\"The schema {schema} of the test is no longer in the project\",\"test.removeModel\":\"Remove the model «{name}»?\",\"test.removeScenario\":\"Remove the scenario «{name}»?\",\"test.repeatFrom\":\"From step\",\"test.replace\":\"Replace in the test\",\"test.replacedGone\":\"Replaced blocks no longer in the schema: {list}\",\"test.reportFailed\":\"The report of the test could not be saved: {error}\",\"test.reportGone\":\"The report is no longer there\",\"test.reportRun\":\"Speed {speed} · seed {seed}\",\"test.reportWhen\":\"Started {start} · lasted {seconds}\",\"test.reports\":\"Reports\",\"test.reportsHint\":\"Each run of the test saves a report in test/report (the last 20).\",\"test.restore\":\"Back to the real block\",\"test.run\":\"Run test\",\"test.runAgain\":\"Run again\",\"test.runScenario\":\"Run this scenario\",\"test.running\":\"Test {name}: {time}\",\"test.scenarioTime\":\"{simulated} of test time in {real}\",\"test.scenarios\":\"Scenarios\",\"test.scenariosHint\":\"Each scenario starts the program again: Setup, then Steps, then Cleanup (always, even after a failure).\",\"test.schemaGone\":\"The schema «{name}» is no longer in the project\",\"test.schemas\":\"Schemas and models\",\"test.schemasHint\":\"Open the test version of a schema to replace real blocks and add probes and checks.\",\"test.schemasPartHint\":\"A test of a part runs only the blocks chosen; its inputs and outputs are the columns of the table of cases.\",\"test.scope.hint.part\":\"Only some blocks of a schema run, like a unit test.\",\"test.scope.hint.project\":\"Every schema of the project runs, as in Run.\",\"test.scope.hint.schemas\":\"Only the schemas chosen run.\",\"test.scope.kind.part\":\"A part of a schema\",\"test.scope.kind.project\":\"The whole project\",\"test.scope.kind.schemas\":\"Some schemas\",\"test.scope.label\":\"What it tests\",\"test.scope.part\":{\"one\":\"The block selected in «{name}»\",\"other\":\"The {n} blocks selected in «{name}»\"},\"test.scope.project\":\"The whole project\",\"test.scope.schema\":\"The schema «{name}»\",\"test.seconds\":\"Seconds\",\"test.seed\":\"Seed\",\"test.seedHint\":\"The same seed gives the same random numbers: the same test, the same result.\",\"test.shape\":\"Shape\",\"test.shape.saw\":\"Sawtooth\",\"test.shape.sine\":\"Sine\",\"test.shape.square\":\"Square\",\"test.shape.triangle\":\"Triangle\",\"test.source\":\"From\",\"test.source.capture\":\"A capture\",\"test.source.console\":\"A console\",\"test.source.port\":\"A port\",\"test.source.probe\":\"A probe\",\"test.source.ui\":\"A component\",\"test.speed\":\"Speed\",\"test.speed.0\":\"As fast as possible\",\"test.speed.1\":\"Real time (×1)\",\"test.speed.10\":\"×10\",\"test.speed.100\":\"×100\",\"test.speedHint\":\"The test's time: at ×10 ten minutes pass in one; as fast as possible skips the waits.\",\"test.statusScenarios\":{\"one\":\"1 scenario\",\"other\":\"{n} scenarios\"},\"test.statusCases\":{\"one\":\"1 case\",\"other\":\"{n} cases\"},\"test.stop\":\"Stop\",\"test.tab\":\"Tests\",\"test.tabLabel\":\"{name} · test {test}\",\"test.target\":\"Block\",\"test.text\":\"Text\",\"test.timeColumn\":\"Time column\",\"test.times\":\"Times\",\"test.to\":\"To\",\"test.tolerance\":\"Tolerance\",\"test.touching\":\"{block} in {schema} touches the world ({effects})\",\"test.unkeep\":\"No longer keep real\",\"test.unknownEffects\":\"The modules of these blocks do not say what they touch, so the test could not check them: {list}\",\"test.up\":\"Move up\",\"test.value\":\"Value\",\"test.values\":\"Values\",\"test.verdict.empty\":\"Nothing to run\",\"test.verdict.ending\":\"Ending\",\"test.verdict.error\":\"Error\",\"test.verdict.failed\":\"Failed\",\"test.verdict.ok\":\"Done\",\"test.verdict.passed\":\"Passed\",\"test.verdict.running\":\"Running\",\"test.verdict.skipped\":\"Skipped\",\"test.verdict.stopped\":\"Stopped\",\"test.verdict.waiting\":\"Waiting\",\"test.violation.groups\":\"The groups belong to the project: change them in the real schema\",\"test.violation.realChanged\":\"The settings of a real block belong to the project: change them in the real schema\",\"test.violation.realLinked\":\"A new link between two real blocks goes in the real schema, not in the test\",\"test.violation.realRemoved\":\"A real block cannot be removed in a test: replace it instead\",\"test.violation.realUnlinked\":\"A link between real blocks belongs to the project: it stays\",\"test.when\":\"When\",\"test.when.during\":\"For (s)\",\"test.when.now\":\"Now\",\"test.when.within\":\"Within (s)\",\"test.which\":\"Test\",\"test.window\":\"Window\",\"open.testAlone\":\"This test is not in a project\",\"open.testAloneText\":\"A test (.lstest) or a report (.lsrep) opens with its project: no .lsproj was found in its folder or above.\"}}"),
-	it: /* @__PURE__ */ JSON.parse("{\"strings\":{\"@name\":\"Logic Studio IDE\",\"@description\":\"Blocchi logici collegati tra loro, come in OpenBack: schemi, progetti con finestre fatte di componenti UI, console. Il motore li fa girare in lilOS, anche a lilOS chiuso; il Marketplace installa i moduli di blocchi.\",\"app.name\":\"Logic Studio IDE\",\"tabs.label\":\"Editor aperti\",\"tabs.home\":\"Home\",\"tabs.map\":\"{name} · Mappa\",\"left.project\":\"Progetto\",\"left.blocks\":\"Blocchi\",\"left.components\":\"Componenti\",\"left.resize\":\"Ridimensiona il pannello\",\"side.collapse\":\"Nascondi il pannello\",\"side.expand\":\"Mostra il pannello\",\"block.obsolete\":\"Blocco obsoleto: funziona ancora, ma non è più nell'elenco dei blocchi.\",\"common.save\":\"Salva\",\"common.create\":\"Crea\",\"common.ok\":\"OK\",\"tb.undo\":\"Annulla\",\"tb.redo\":\"Ripeti\",\"tb.test\":\"Prova\",\"tb.stop\":\"Ferma\",\"tb.activate\":\"Attiva\",\"tb.activateHint\":\"Fa girare il progetto salvato come programma attivo: va avanti anche a lilOS chiuso\",\"tb.map\":\"Mappa\",\"tb.home\":\"Home\",\"empty.text\":\"Nessuna scheda aperta.\",\"tb.options\":\"Opzioni del progetto\",\"tb.fit\":\"Adatta\",\"tb.zoomIn\":\"Ingrandisci\",\"tb.zoomOut\":\"Rimpicciolisci\",\"tb.zoomReset\":\"Dimensione reale\",\"tb.align\":\"Allinea\",\"tb.alignHint\":\"Mette in fila i blocchi selezionati, in orizzontale o in verticale (selezionane almeno 2)\",\"align.left\":\"Bordi a sinistra\",\"align.center\":\"Centri (in orizzontale)\",\"align.right\":\"Bordi a destra\",\"align.spreadX\":\"Distribuisci in orizzontale\",\"align.top\":\"Bordi in alto\",\"align.middle\":\"Centri (in verticale)\",\"align.bottom\":\"Bordi in basso\",\"align.spreadY\":\"Distribuisci in verticale\",\"status.engine\":\"Logic Studio Engine · {n} moduli\",\"status.noEngine\":\"Il motore non risponde\",\"status.project\":\"Progetto {name}\",\"status.single\":\"Uno schema da solo\",\"status.schema\":\"Blocchi {blocks} / {maxBlocks} · collegamenti {links} / {maxLinks} · {zoom}%\",\"status.map\":\"{schemas} schemi · {windows} finestre · {links} collegamenti tra schemi\",\"open.uiAlone\":\"Questa finestra non è in un progetto\",\"open.uiAloneText\":\"Una finestra (.lsui) si apre con il suo progetto: nella sua cartella e in quelle sopra non c'è un .lsproj.\",\"open.failed\":\"Non si è potuto aprire\",\"open.pick\":\"Apri un progetto o uno schema\",\"new.title\":\"Nuovo progetto\",\"new.text\":\"Il progetto è una cartella in «{folder}», con le cartelle schemi, ui e risorse.\",\"new.folder\":\"Logic Studio\",\"new.name\":\"Nome\",\"new.default\":\"Il mio progetto\",\"new.create\":\"Crea\",\"close.unsaved\":\"«{name}» ha modifiche non salvate\",\"close.unsavedText\":\"Se non le salvi, si perdono.\",\"close.discard\":\"Non salvare\",\"close.project\":\"Il progetto «{name}» ha modifiche non salvate\",\"close.saveAll\":\"Salva tutto\",\"save.failed\":\"Salvataggio non riuscito\",\"ws.gone\":\"Il file non c'è più\",\"ws.notLogic\":\"Non è un progetto (.lsproj) o uno schema (.lsch) di Logic Studio\",\"ws.noName\":\"Il progetto ha bisogno di un nome\",\"ws.missingFile\":\"Manca il file {path}\",\"ws.nameTaken\":\"Il progetto ha già un elemento che si chiama «{name}»\",\"ws.newFolder\":\"Nuova cartella\",\"explorer.none\":\"Apri o crea un progetto dalla Home.\",\"group.schemas\":\"Schemi\",\"group.windows\":\"Finestre\",\"group.resources\":\"Risorse\",\"explorer.new.schemas\":\"Nuovo schema\",\"explorer.new.windows\":\"Nuova finestra\",\"explorer.new.resources\":\"Aggiungi una risorsa\",\"explorer.newFolder\":\"Nuova cartella\",\"explorer.open\":\"Apri\",\"explorer.rename\":\"Rinomina\",\"explorer.remove\":\"Elimina\",\"explorer.makeMain\":\"Rendila la finestra main\",\"explorer.main\":\"Finestra main: si apre dal menu applicazioni\",\"explorer.unsaved\":\"Non salvato\",\"explorer.name\":\"Nome\",\"explorer.badName\":\"Un nome senza / \\\\ : * ? \\\" < > |\",\"explorer.failed\":\"Non si è potuto fare\",\"explorer.removeItem\":\"Eliminare «{name}»?\",\"explorer.removeItemText\":\"Va nel cestino. I suoi collegamenti nel progetto vengono tolti.\",\"explorer.removeFolder\":\"Eliminare la cartella «{name}»?\",\"explorer.removeFolderText\":\"Va nel cestino con tutto quello che contiene.\",\"entry.none\":\"Si apre solo da altre finestre dell'app\",\"entry.file\":\"Apre un tipo di file\",\"entry.action\":\"Voce nel menu dei file\",\"entry.call\":\"Chiamata da altre app\",\"entry.login\":\"All'ingresso dell'utente\",\"entry.main\":\"Menu applicazioni (finestra main)\",\"entry.extPlaceholder\":\"Estensioni: csv, txt\",\"entry.label\":\"Etichetta\",\"cat.blocks.value\":\"Valori\",\"cat.blocks.constMath\":\"Costanti matematiche\",\"cat.blocks.constPhysics\":\"Costanti fisiche\",\"cat.blocks.constAstro\":\"Costanti astronomiche\",\"cat.blocks.logic\":\"Logica\",\"cat.blocks.math\":\"Matematica\",\"cat.blocks.text\":\"Testo\",\"cat.blocks.object\":\"Oggetti\",\"cat.blocks.list\":\"Liste\",\"cat.blocks.matrix\":\"Matrici\",\"cat.blocks.units\":\"Conversioni unità di misura\",\"cat.blocks.signal\":\"Segnali\",\"cat.blocks.control\":\"Controlli automatici\",\"cat.blocks.geometry\":\"Geometria\",\"cat.blocks.trig\":\"Trigonometria\",\"cat.blocks.functions\":\"Funzioni\",\"cat.blocks.integrals\":\"Integrali\",\"cat.blocks.analysis\":\"Analisi numerica\",\"cat.blocks.hardware\":\"Hardware\",\"cat.blocks.time\":\"Tempo\",\"cat.blocks.console\":\"Console\",\"cat.blocks.schema\":\"Porte di schema\",\"cat.blocks.ui\":\"Componenti UI\",\"cat.blocks.lilos\":\"lilOS\",\"cat.blocks.net\":\"Rete\",\"cat.blocks.db\":\"Database\",\"cat.blocks.exception\":\"Eccezioni\",\"cat.blocks.other\":\"Altro\",\"cat.components.text\":\"Testo\",\"cat.components.values\":\"Testo e valori\",\"cat.components.commands\":\"Comandi\",\"cat.components.containers\":\"Contenitori\",\"cat.components.charts\":\"Grafici\",\"cat.components.other\":\"Altro\",\"cat.blocks.draw\":\"Disegno\",\"cat.components.draw\":\"Disegno\",\"menu.editText\":\"Scrivi il testo\",\"inspector.drawingHint\":\"Un disegno sullo schema: non ha porte e il programma non lo esegue. Trascina il suo angolo per ridimensionarlo; doppio clic per scriverne il testo.\",\"field.themeColor\":\"colore del tema\",\"field.pickColor\":\"Scegli un colore\",\"palette.search\":\"Cerca…\",\"palette.empty\":\"Nessun modulo installato\",\"palette.noMatch\":\"Non c'è niente\",\"palette.noEngine\":\"Il motore di Logic Studio non risponde\",\"palette.collapse\":\"Comprimi\",\"palette.expand\":\"Espandi\",\"palette.collapseAll\":\"Comprimi tutte\",\"palette.expandAll\":\"Espandi tutte\",\"palette.collapseSubs\":\"Comprimi i gruppi di questa categoria\",\"palette.expandSubs\":\"Espandi i gruppi di questa categoria\",\"palette.otherSub\":\"Altri\",\"port.error\":\"Exception\",\"block.missing\":\"Manca il modulo\",\"block.missingText\":\"Questo blocco ({type}) viene da un modulo che non è installato. Installalo dal Marketplace, o togli il blocco.\",\"limit.blocks\":\"Al massimo {n} blocchi per schema\",\"menu.duplicate\":\"Duplica\",\"menu.mirror\":\"Specchia\",\"menu.label\":\"Etichetta…\",\"menu.labelText\":\"Un nome per questo blocco, che si vede al posto del suo tipo.\",\"menu.openWindow\":\"Apri la sua finestra\",\"menu.removeBlock\":\"Elimina il blocco\",\"menu.removeBlocks\":{\"one\":\"Elimina il blocco\",\"other\":\"Elimina {n} blocchi\"},\"menu.removeLink\":\"Elimina il collegamento\",\"menu.addHere\":\"Aggiungi un blocco qui\",\"menu.selectAll\":\"Seleziona tutto\",\"inspector.title\":\"Proprietà\",\"inspector.nothing\":\"Niente di selezionato\",\"inspector.many\":{\"one\":\"1 blocco selezionato\",\"other\":\"{n} blocchi selezionati\"},\"inspector.links\":{\"one\":\"1 collegamento selezionato\",\"other\":\"{n} collegamenti selezionati\"},\"inspector.schema\":\"Schema\",\"inspector.name\":\"Nome\",\"inspector.blocks\":\"Blocchi\",\"inspector.schemaPorts\":\"Porte di schema\",\"inspector.noSchemaPorts\":\"Nessuna porta: aggiungi un blocco Parametro (ingresso di schema) o Return (uscita di schema) per collegare questo schema agli altri del progetto.\",\"inspector.schemaHint\":\"Gli schemi di un progetto si collegano solo con le loro porte di schema, nella mappa.\",\"inspector.label\":\"Etichetta\",\"inspector.settings\":\"Impostazioni\",\"inspector.ports\":\"Porte\",\"inspector.block\":\"Blocco\",\"inspector.inputs\":\"Ingressi\",\"inspector.outputs\":\"Uscite\",\"inspector.addInput\":\"Aggiungi ingresso\",\"inspector.addOutput\":\"Aggiungi uscita\",\"inspector.addedCount\":\"Aggiunte: {n} di {max}\",\"inspector.basePort\":\"Porta di base: non si toglie\",\"inspector.ofComponent\":\"della componente\",\"inspector.up\":\"Sposta su\",\"inspector.down\":\"Sposta giù\",\"inspector.removePort\":\"Togli\",\"inspector.portSettings\":\"Impostazioni di questa porta\",\"inspector.portSettingsClose\":\"Chiudi le impostazioni di questa porta\",\"inspector.hidePort\":\"Nascondi nel disegno\",\"inspector.showPort\":\"Mostra nel disegno\",\"inspector.linkedPort\":\"Collegata: non si può nascondere\",\"inspector.starts\":\"lo avvia\",\"inspector.startValue\":\"iniziale\",\"inspector.removeQ\":\"Togliere la porta «{name}»?\",\"inspector.removeLinks\":{\"one\":\"Ha 1 collegamento, che viene tolto. Ctrl+Z li rimette.\",\"other\":\"Ha {n} collegamenti, che vengono tolti. Ctrl+Z li rimette.\"},\"inspector.componentRemoveLinks\":{\"one\":\"Ha 1 collegamento negli schemi, che viene tolto.\",\"other\":\"Ha {n} collegamenti negli schemi, che vengono tolti.\"},\"inspector.componentPortsHint\":\"Le porte aggiunte sono della componente nella sua finestra: le ha ogni suo oggetto negli schemi.\",\"inspector.aloneHint\":\"In un progetto, questa porta si collega agli altri schemi nella mappa.\",\"inspector.projectLinks\":\"Collegamenti nel progetto\",\"inspector.noProjectLinks\":\"Non ancora collegata: collegala nella mappa.\",\"inspector.unlink\":\"Scollega\",\"inspector.linkSetting\":\"Collega: diventa un ingresso del blocco\",\"inspector.unlinkSetting\":\"Scollega: torna un'impostazione fissa\",\"inspector.notLinkable\":\"Questa impostazione non si collega (una password, del codice, una console, un'impostazione letta solo all'avvio, o il blocco non lo permette)\",\"inspector.settingLinked\":\"Il valore scritto qui è quello di partenza: mentre il programma gira lo cambia l'ingresso «{name}»\",\"inspector.settingInput\":\"Mentre il programma gira la imposta l'ingresso «{name}» del blocco\",\"inspector.unlinkSettingQ\":\"Scollegare «{name}»?\",\"inspector.unlinkShort\":\"Scollega\",\"inspector.secretSaved\":\"Salvata, cifrata: scrivi per cambiarla\",\"inspector.secretEmpty\":\"Non impostata\",\"inspector.secretClear\":\"Cancella\",\"inspector.secretFailed\":\"La password non è stata salvata: {message}\",\"inspector.inMap\":\"Nella mappa\",\"inspector.component\":\"Componente UI\",\"inspector.componentAlone\":\"Uno schema da solo non ha finestre.\",\"inspector.window\":\"Finestra\",\"inspector.componentName\":\"Componente\",\"type.number\":\"numero\",\"opt.type.number\":\"numero\",\"type.bool\":\"sì/no\",\"opt.type.bool\":\"sì/no\",\"type.text\":\"testo\",\"opt.type.text\":\"testo\",\"type.object\":\"oggetto\",\"opt.type.object\":\"oggetto\",\"type.list\":\"lista\",\"opt.type.list\":\"lista\",\"type.matrix\":\"matrice\",\"opt.type.matrix\":\"matrice\",\"type.any\":\"qualsiasi\",\"opt.type.any\":\"qualsiasi\",\"type.pulse\":\"impulso\",\"opt.type.pulse\":\"impulso\",\"opt.op.eq\":\"a = b\",\"opt.op.ne\":\"a ≠ b\",\"opt.op.gt\":\"a > b\",\"opt.op.ge\":\"a ≥ b\",\"opt.op.lt\":\"a < b\",\"opt.op.le\":\"a ≤ b\",\"opt.op.min\":\"minimo\",\"opt.op.max\":\"massimo\",\"opt.op.avg\":\"media\",\"opt.op.abs\":\"valore assoluto\",\"opt.op.round\":\"arrotonda\",\"opt.op.floor\":\"arrotonda per difetto\",\"opt.op.ceil\":\"arrotonda per eccesso\",\"opt.op.sqrt\":\"radice quadrata\",\"opt.op.neg\":\"cambia segno\",\"opt.op.sin\":\"seno\",\"opt.op.cos\":\"coseno\",\"opt.op.log\":\"logaritmo naturale\",\"opt.op.exp\":\"esponenziale\",\"opt.op.upper\":\"MAIUSCOLO\",\"opt.op.lower\":\"minuscolo\",\"opt.op.trim\":\"togli gli spazi ai lati\",\"opt.op.length\":\"lunghezza\",\"opt.op.contains\":\"contiene\",\"opt.op.replace\":\"sostituisci\",\"opt.op.sum\":\"somma\",\"opt.level.normal\":\"normale\",\"opt.level.info\":\"informazione\",\"opt.level.warning\":\"avviso\",\"opt.level.error\":\"errore\",\"opt.format.text\":\"testo\",\"opt.format.json\":\"JSON leggibile\",\"opt.kind.number\":\"numero\",\"opt.kind.text\":\"testo\",\"opt.kind.bool\":\"sì/no\",\"opt.kind.json\":\"JSON\",\"opt.kind.key\":\"un tasto\",\"opt.to.number\":\"numero\",\"opt.to.text\":\"testo\",\"opt.to.bool\":\"sì/no\",\"opt.to.json\":\"testo JSON\",\"opt.to.parse\":\"da testo JSON\",\"opt.order.asc\":\"crescente\",\"opt.order.desc\":\"decrescente\",\"opt.where.append\":\"in fondo\",\"opt.where.prepend\":\"all'inizio\",\"kind.text\":\"testo\",\"kind.number\":\"numero\",\"kind.bool\":\"sì/no\",\"kind.key\":\"un tasto\",\"kind.test\":\"Prova\",\"kind.active\":\"Attivo\",\"state.starting\":\"Si avvia\",\"state.running\":\"In esecuzione\",\"state.stopped\":\"Fermo\",\"state.failed\":\"Fermo per un errore\",\"state.waiting\":\"Aspetta un modulo\",\"console.main\":\"Principale\",\"console.mainHint\":\"La console principale: c'è sempre e riceve le eccezioni che nessun blocco gestisce\",\"console.asking\":\"Aspetta una risposta\",\"console.detach\":\"Stacca\",\"console.expand\":\"Mostra il pannello\",\"console.collapse\":\"Nascondi il pannello\",\"console.add\":\"Nuova console\",\"console.idle\":\"Prova il progetto per vedere qui le sue console.\",\"console.hint\":\"Invio manda · Esc annulla\",\"console.windowTitle\":\"Console {name}\",\"problems.title\":\"Problemi\",\"problems.none\":\"Nessun problema\",\"problems.missingBlock\":\"Il blocco {block} ({type}) viene da un modulo che non è installato\",\"problems.noWindow\":\"Il blocco {block} rappresenta una componente della finestra «{window}», che non c'è\",\"problems.noComponent\":\"Il blocco {block} rappresenta la componente «{component}», che non c'è\",\"problems.noPortName\":\"Una porta di schema non ha nome\",\"problems.noMain\":\"Il progetto ha finestre ma nessuna finestra main\",\"run.testing\":\"Prova in corso {time}\",\"run.saveFirst\":\"Salvare prima di attivare?\",\"run.saveFirstText\":\"Un programma attivo fa girare il progetto salvato.\",\"run.alreadyActive\":\"«{name}» è già attivo\",\"run.alreadyActiveText\":\"Il programma attivo si ferma e riparte con il progetto com'è adesso.\",\"run.replace\":\"Sostituisci\",\"run.activated\":\"«{name}» è attivo\",\"run.activatedText\":\"Gira in lilOS anche con questa finestra e lilOS chiusi, finché non lo fermi dalla Home.\",\"cat.blocks.program\":\"Programma\",\"tb.args\":\"Argomenti\",\"tb.argsHint\":\"La riga di comando delle prove (la leggono i blocchi Argomenti e Opzione)\",\"args.title\":\"Argomenti delle prove\",\"args.text\":\"Come se il programma partisse con lilos logic run FILE seguito da questi. Gli spazi li separano; uno con degli spazi va tra virgolette.\",\"args.label\":\"Argomenti\",\"args.placeholder\":\"per esempio report.csv --verbose --port=8080 -o \\\"Il mio file.txt\\\"\",\"args.save\":\"Tieni\",\"run.closed\":\"Chiuso dal programma con il valore {value}\",\"home.intro\":\"Blocchi logici collegati tra loro: i dati passano sui collegamenti e ogni blocco ci fa qualcosa. Un progetto riunisce schemi e finestre; il motore lo fa girare in lilOS.\",\"home.new\":\"Nuovo progetto\",\"home.open\":\"Apri…\",\"home.recent\":\"Recenti\",\"home.noRecent\":\"Nessun progetto aperto finora\",\"home.programs\":\"I miei programmi\",\"home.noPrograms\":\"Niente in esecuzione: prova un progetto, o attivalo\",\"home.noEngine\":\"Il motore di Logic Studio (modulo logicstudio-engine) non è installato o non risponde.\",\"home.appstore\":\"Apri l'AppStore\",\"home.colName\":\"Programma\",\"home.colKind\":\"Tipo\",\"home.colState\":\"Stato\",\"home.colSince\":\"Da\",\"home.openProject\":\"Apri il progetto\",\"home.stop\":\"Ferma\",\"home.forget\":\"Togli\",\"home.stopQ\":\"Fermare «{name}»?\",\"home.stopText\":\"Non riparte con lilOS finché non lo attivi di nuovo.\",\"home.usage\":\"Quello che uso\",\"usage.active\":\"Programmi attivi\",\"usage.tests\":\"Prove\",\"usage.net\":\"Richieste di rete in questo minuto\",\"usage.log\":\"Registro\",\"usage.cpuMem\":\"Al massimo il {cpu}% della CPU e {mem} MB di memoria per tutti i miei programmi.\",\"map.objectsIn\":\"{n} componenti · oggetti in {list}\",\"map.noObjects\":\"{n} componenti · nessun oggetto negli schemi\",\"map.project\":\"Progetto\",\"map.main\":\"Finestra main\",\"map.links\":\"Collegamenti tra schemi\",\"map.noLinks\":\"Nessun collegamento\",\"map.hint\":\"Trascina da un'uscita di uno schema a un ingresso di un altro per collegarli. Le finestre si raggiungono con gli oggetti delle loro componenti negli schemi.\",\"options.title\":\"Opzioni del progetto\",\"options.general\":\"Generale\",\"options.windows\":\"Finestre\",\"options.consoles\":\"Console\",\"options.app\":\"L'app e le sue finestre\",\"options.name\":\"Nome\",\"options.version\":\"Versione\",\"options.versionHint\":\"Tre numeri: 1.0.0\",\"options.description\":\"Descrizione\",\"options.windowsHint\":\"Le finestre del progetto le apre lilOS. La finestra main è obbligatoria: si apre dal menu applicazioni.\",\"options.noWindows\":\"Il progetto non ha ancora finestre.\",\"options.main\":\"Finestra main\",\"options.mainHint\":\"Si cambia, non si toglie.\",\"options.window\":\"Finestra\",\"options.opensFrom\":\"Si apre da\",\"options.unlinkedHint\":\"Una finestra senza punto d'ingresso si apre solo da un'altra finestra dell'app (un pulsante con «Apri una finestra»).\",\"options.consoleList\":\"Console del progetto\",\"options.consoleName\":\"Nome\",\"options.color\":\"Colore\",\"options.keep\":\"Righe tenute\",\"options.mainConsole\":\"fissa: si rinomina, non si toglie\",\"options.remove\":\"Togli\",\"options.removeHint\":\"Togliendo una console, i suoi blocchi passano alla principale.\",\"options.newConsole\":\"Console {n}\",\"options.removeConsoleQ\":\"Togliere la console «{name}»?\",\"options.outside\":\"Fuori dall'IDE\",\"outside.all\":\"Mostrale tutte\",\"outside.all.hint\":\"ogni console si apre in una finestra quando parte il progetto\",\"outside.onInput\":\"Solo quando chiedono un dato\",\"outside.onInput.hint\":\"una console si apre quando un blocco Input (readline) aspetta\",\"outside.hidden\":\"Non mostrarle\",\"outside.hidden.hint\":\"niente sullo schermo: le righe vanno nel registro come dice «Copia nel registro», le domande prendono il valore predefinito\",\"outside.main\":\"Tutte nella console principale\",\"outside.main.hint\":\"una finestra, ogni riga con il nome della sua console\",\"options.details\":\"Dettagli\",\"options.closeAfter\":\"Chiudi la console dopo la risposta\",\"options.notify\":\"Una notifica quando una console chiede un dato e il progetto non ha finestre aperte\",\"options.copyToLog\":\"Copia nel registro del progetto\",\"log.none\":\"niente\",\"log.warnings\":\"avvisi ed errori\",\"log.all\":\"tutte le righe\",\"options.mainOpens\":\"Con «Tutte nella principale», la principale si apre\",\"mainOpens.start\":\"all'avvio\",\"mainOpens.onInput\":\"quando chiede un dato\",\"options.consoleQuota\":\"Le righe tenute in memoria contano nella tua quota di memoria; quelle copiate nel registro nella quota del registro.\",\"options.appHint\":\"Cosa condividono le finestre del progetto mentre gira: anche nell'app fatta da questo progetto.\",\"options.keepValues\":\"Una finestra riaperta mostra subito gli ultimi valori\",\"options.keepValuesHint\":\"Il motore tiene l'ultimo valore mandato a ogni componente.\",\"options.syncCopies\":\"Le copie della stessa finestra restano allineate\",\"options.syncCopiesHint\":\"La stessa finestra aperta su due dispositivi mostra gli stessi valori; un cambiamento su una si vede sull'altra.\",\"options.commandsHint\":\"Pulsanti, interruttori e cursori mandano qualcosa solo quando qualcuno li usa in una finestra aperta: quando una finestra si apre non viene «ripremuto» niente.\",\"status.window\":\"{n} componenti / {max} · {w} × {h}\",\"window.design\":\"Progetta\",\"window.preview\":\"Anteprima\",\"window.previewOf\":\"Anteprima\",\"window.window\":\"Finestra\",\"window.title\":\"Titolo\",\"window.width\":\"Larghezza (px)\",\"window.height\":\"Altezza (px)\",\"window.resizable\":\"L'utente può ridimensionarla\",\"window.resize\":\"Trascina per ridimensionare la finestra\",\"window.resizeHint\":\"Oppure trascina il bordo destro, il bordo in basso o l'angolo della finestra. La dimensione è quella del contenuto, senza la barra del titolo.\",\"window.opening\":\"All'apertura\",\"window.state\":\"Stato\",\"window.state.normal\":\"Normale\",\"window.state.maximized\":\"Estesa\",\"window.modal\":\"Finestra di dialogo\",\"window.modalHint\":\"Finché è aperta, le altre finestre dell'app aperte prima non si possono usare: un clic su di loro porta avanti questa.\",\"window.onTop\":\"Sempre in primo piano\",\"window.flag.modal\":\"Dialogo\",\"window.flag.onTop\":\"In primo piano\",\"window.opens\":\"Si apre da\",\"window.hint\":\"Aggiungi le componenti dalla tavolozza a sinistra: un clic la mette nel contenitore selezionato, trascinandola va dove mostra la linea blu.\",\"window.missing\":\"Questa componente ({type}) viene da un modulo che non è installato.\",\"window.portsHint\":\"← quello che imposta uno schema, → quello che fa l'utente. Gli schemi raggiungono la componente con il suo oggetto.\",\"window.object\":\"Oggetti negli schemi\",\"window.openObject\":\"Aprilo nello schema\",\"window.noObject\":\"Nessuno schema ha ancora il suo oggetto: senza, la componente si vede ma non fa niente.\",\"window.testObject\":\"Una finestra di test: l'oggetto delle sue componenti va nella versione di test di uno schema (apri il test, poi «Apri la versione di test»), mai nello schema del progetto.\",\"window.inSchema\":\"Nello schema\",\"window.makeObject\":\"Crea il suo oggetto\",\"window.inOtherSchema\":\"Anche nello schema\",\"window.makeObjectToo\":\"Mettilo anche in questo schema\",\"window.askTitle\":\"In quale schema va il blocco logico di «{name}»?\",\"window.askText\":\"Ogni componente UI ha il suo oggetto in uno schema: gli altri blocchi di quello schema si collegano a lui. Puoi crearlo anche dopo, in Proprietà.\",\"window.newSchema\":\"Nuovo schema…\",\"window.later\":\"Dopo\",\"window.remove\":\"Elimina la componente\",\"window.removeQ\":\"Eliminare la componente?\",\"window.removeLinked\":\"Si eliminano anche i suoi oggetti negli schemi, e sono collegati ad altri blocchi: {list}. Quei collegamenti verranno tolti.\",\"window.linkedOne\":\"«{schema}» (1 collegamento)\",\"window.linkedMany\":\"«{schema}» ({n} collegamenti)\",\"limit.components\":\"Al massimo {n} componenti per finestra\",\"action.none\":\"Niente\",\"action.open\":\"Apri una finestra\",\"action.close\":\"Chiudi questa finestra\",\"action.hint\":\"Manda anche «premuto» al suo oggetto nello schema.\",\"opt.size.small\":\"piccolo\",\"opt.size.normal\":\"normale\",\"opt.size.title\":\"titolo\",\"opt.align.start\":\"inizio\",\"opt.align.center\":\"centro\",\"opt.align.end\":\"fine\",\"opt.align.stretch\":\"tutta la larghezza\",\"opt.variant.primary\":\"principale\",\"opt.variant.normal\":\"normale\",\"opt.variant.danger\":\"pericolo\",\"opt.color.green\":\"verde\",\"opt.color.red\":\"rosso\",\"opt.color.yellow\":\"giallo\",\"opt.color.blue\":\"blu\",\"opt.fit.contain\":\"tutta l'immagine\",\"opt.fit.cover\":\"riempi lo spazio\",\"opt.kind.date\":\"data\",\"opt.kind.time\":\"ora\",\"opt.kind.datetime-local\":\"data e ora\",\"opt.kind.file\":\"un file\",\"opt.kind.folder\":\"una cartella\",\"opt.kind.line\":\"linea\",\"opt.kind.space\":\"spazio\",\"home.openWindow\":\"Apri la finestra\",\"tb.createApp\":\"Crea app…\",\"tb.createAppHint\":\"Fa un'app di lilOS dal progetto, e la esegue\",\"app.title\":\"Crea un'app da «{name}»\",\"app.text\":\"L'app ha le finestre del progetto e usa il motore di questo lilOS. Per ora non si installa: gira dalla sua cartella, solo per te, mentre le sue finestre sono aperte.\",\"app.where\":\"Il pacchetto va in {folder}<id>: apri il suo file .lsapp per eseguirla di nuovo.\",\"app.folder\":\"App create\",\"app.id\":\"Id\",\"app.badId\":\"Lettere minuscole, cifre e -, iniziando con una lettera\",\"app.version\":\"Versione\",\"app.description\":\"Descrizione\",\"app.icon\":\"Icona\",\"app.color\":\"Colore\",\"app.color.green\":\"verde\",\"app.color.blue\":\"blu\",\"app.color.violet\":\"viola\",\"app.color.teal\":\"verde acqua\",\"app.color.orange\":\"arancione\",\"app.color.red\":\"rosso\",\"app.create\":\"Crea\",\"app.createRun\":\"Crea ed esegui\",\"app.done\":\"«{name}» è pronta\",\"app.doneText\":\"Il pacchetto è in {path}. Apri il suo file .lsapp per eseguirla.\",\"app.failed\":\"Non si è potuta creare l'app\",\"app.appName\":\"Nome dell'app\",\"kind.app\":\"App (non installata)\",\"kind.cli\":\"Riga di comando\",\"kind.suite\":\"Test\",\"tb.docs\":\"Documentazione\",\"menu.docs\":\"Documentazione\",\"menu.docsSchema\":\"Documentazione dell'editor degli schemi\",\"menu.docsWindow\":\"Documentazione dell'editor delle finestre\",\"menu.openObject\":\"Mostra il suo oggetto nello schema\",\"palette.add\":\"Aggiungi\",\"docs.title\":\"Documentazione di Logic Studio\",\"docs.back\":\"Indietro (Alt+←)\",\"docs.forward\":\"Avanti (Alt+→)\",\"docs.home\":\"Pagina iniziale\",\"docs.search\":\"Cerca nella documentazione\",\"docs.contents\":\"Indice\",\"docs.loading\":\"Caricamento…\",\"docs.failed\":\"Non è stato possibile leggere la pagina: {error}\",\"docs.missingTitle\":\"Pagina non trovata\",\"docs.missingType\":\"«{name}» ({type}) non ha ancora una pagina di documentazione.\",\"docs.missing\":\"Non c'è nessuna pagina all'indirizzo «{address}».\",\"docs.packIndex\":\"Vai alla pagina del modulo\",\"docs.ide\":\"Guida dell'IDE\",\"docs.overview\":\"Panoramica\",\"docs.noResults\":\"Nessun risultato.\",\"group.run\":\"Run\",\"group.name\":\"Gruppo\",\"group.blocks\":\"{n} blocchi\",\"group.thread\":\"Thread\",\"group.collapse\":\"Comprimi\",\"group.expand\":\"Espandi\",\"group.runOff\":\"Run non è collegata: i blocchi del gruppo non partono\",\"group.runOn\":\"Run è collegata ({n}): a ogni impulso il gruppo riparte, dai blocchi che partono da soli (come Valore)\",\"group.runInside\":\"Dentro il gruppo, Run manda il suo impulso a {n} porte\",\"group.make\":\"Raggruppa\",\"group.addTo\":\"Aggiungi al gruppo\",\"group.takeOut\":\"Togli dal gruppo\",\"group.rename\":\"Rinomina il gruppo\",\"group.threadToggle\":\"Esegui in un thread a parte\",\"group.ungroup\":\"Sciogli il gruppo\",\"group.remove\":\"Elimina il gruppo e i suoi blocchi\",\"group.manySel\":\"{blocks} blocchi e {groups} gruppi selezionati\",\"group.collapsedField\":\"Compresso in un blocco\",\"group.threadField\":\"Esegui in un thread a parte\",\"group.threadHint\":\"I blocchi del gruppo girano a parte dal resto del programma: un blocco lento non rallenta gli altri. Ogni thread ha metà della tua quota di memoria.\",\"group.threadNo\":\"Ingressi e Uscite di schema e oggetti della UI non possono stare in un gruppo con un thread a parte: il motore rifiuta lo schema.\",\"group.exposed\":\"Porte esposte\",\"group.noExposed\":\"Nessuna porta esposta: niente fuori dal gruppo raggiunge i suoi blocchi.\",\"group.exposeHint\":\"Per esporre una porta collegala da fuori del gruppo, oppure usa il pulsante accanto al suo occhio nelle proprietà del blocco.\",\"group.expose\":\"Esponi fuori dal gruppo\",\"group.unexpose\":\"Non esporre\",\"group.unexposeQ\":\"Non esporre più «{name}»?\",\"group.inGroup\":\"Nel gruppo «{name}»\",\"group.show\":\"Mostra il gruppo\",\"settings.loading\":\"Lettura…\",\"settings.noEngine\":\"Il motore di Logic Studio (modulo logicstudio-engine) non è installato o non risponde.\",\"settings.mine.label\":\"Il mio uso\",\"settings.mine.usage\":\"Quello che usano i miei programmi\",\"settings.mine.programs\":\"I miei programmi\",\"settings.admin.title\":\"Amministrazione\",\"settings.admin.where\":\"Limiti, quote, programmi di tutti e hardware\",\"settings.admin.whereHint\":\"Quello che gli amministratori decidono per tutti gli utenti di Logic Studio è in Pannello di controllo → Logic Studio.\",\"settings.admin.open\":\"Apri il Pannello di controllo\",\"settings.active\":\"Programmi attivi\",\"settings.activeHint\":\"Girano anche a lilOS chiuso.\",\"settings.tests\":\"Prove in corso\",\"settings.testsHint\":\"Una prova si ferma da sola dopo {min} minuti.\",\"settings.net\":\"Richieste di rete in questo minuto\",\"settings.log\":\"Registro\",\"settings.cpuMem\":\"CPU e memoria\",\"settings.cpuMemValue\":\"al massimo {cpu}% · {mem} MB\",\"settings.noPrograms\":\"Nessun programma\",\"settings.program\":\"Programma\",\"settings.kind\":\"Tipo\",\"settings.state\":\"Stato\",\"settings.since\":\"Da\",\"settings.kind.test\":\"Prova\",\"settings.kind.active\":\"Attivo\",\"settings.state.starting\":\"Si avvia\",\"settings.state.running\":\"In esecuzione\",\"settings.state.stopped\":\"Fermo\",\"settings.state.failed\":\"Fermo per un errore\",\"settings.state.waiting\":\"Aspetta un modulo\",\"settings.stop\":\"Ferma\",\"settings.stopConfirm\":\"Fermalo\",\"settings.forget\":\"Togli\",\"settings.packages.label\":\"Moduli\",\"settings.packages.title\":\"Moduli di blocchi e componenti\",\"settings.packages.counts\":\"{blocks} blocchi · {components} componenti\",\"settings.packages.more\":\"Altri moduli\",\"settings.packages.moreHint\":\"Blocchi e componenti nuovi arrivano con i moduli di Logic Studio: installali dal Marketplace.\",\"settings.kind.app\":\"App (non installata)\",\"settings.kind.cli\":\"Riga di comando\",\"settings.kind.suite\":\"Test\",\"settings.title\":\"Impostazioni di Logic Studio\",\"settings.mine.description\":\"Quanto usano i tuoi programmi della tua quota, e i tuoi programmi.\",\"settings.packages.description\":\"I moduli di blocchi e componenti che vedi: i tuoi e quelli installati per tutti.\",\"tb.settings\":\"Impostazioni di Logic Studio\",\"home.settings\":\"Impostazioni\",\"pw.foot\":\"Clic: aggiungi · Trascina nell'editor · F1: guida\",\"pw.searchIn\":\"Cerca in {group}…\",\"pw.searchAllBlocks\":\"Cerca in tutti i blocchi…\",\"pw.searchAllComponents\":\"Cerca in tutti i componenti…\",\"pw.scopeGroup\":\"Cerca solo in {group}\",\"pw.scopeAll\":\"Cerca ovunque\",\"pw.groups\":\"Gruppi\",\"pw.count\":\"{groups} gruppi · {items}\",\"pw.open\":\"Apri ›\",\"pw.noMatch\":\"Nessun risultato per «{q}»\",\"pw.noMatchIn\":\"Nessun risultato per «{q}» in {group}\",\"pw.alsoElsewhere\":\"Anche in altri gruppi: {n}\",\"pw.searchEverywhere\":\"Cerca ovunque\",\"settings.palette.label\":\"Blocchi e componenti\",\"settings.palette.description\":\"Dove scegli i blocchi degli schemi e i componenti delle finestre, e come li vedi.\",\"settings.palette.where\":\"Dove sono\",\"settings.palette.show\":\"Mostra blocchi e componenti\",\"settings.palette.panel\":\"Nel pannello a sinistra\",\"settings.palette.window\":\"In una finestra, come icone\",\"settings.palette.panelHint\":\"Un elenco per categorie, accanto al progetto.\",\"settings.palette.windowHint\":\"Gruppi e icone in una finestra a parte; il pannello a sinistra tiene solo il progetto. Ctrl+B la apre e la chiude.\",\"settings.palette.windowTitle\":\"La finestra\",\"settings.palette.iconSize\":\"Dimensione delle icone\",\"settings.palette.size.s\":\"Piccole\",\"settings.palette.size.m\":\"Medie\",\"settings.palette.size.l\":\"Grandi\",\"settings.palette.names\":\"Nome sotto l'icona\",\"settings.palette.namesHint\":\"Molti blocchi hanno la stessa icona: senza il nome si confondono\",\"settings.palette.onTop\":\"Sempre in primo piano\",\"settings.palette.onTopHint\":\"La finestra non finisce dietro l'editor\",\"settings.palette.autoOpen\":\"Apri da sola\",\"settings.palette.autoOpenHint\":\"Quando apri uno schema o una finestra del progetto\",\"settings.panels.label\":\"Pannelli\",\"settings.panels.description\":\"Quando il pannello Proprietà e le console si aprono da soli.\",\"settings.panels.title\":\"Pannelli che si aprono da soli\",\"settings.panels.auto\":\"Apri i pannelli quando servono\",\"settings.panels.autoHint\":\"Proprietà e le console partono chiusi: Proprietà si apre quando selezioni un blocco, un collegamento, una componente o un elemento della mappa; le console si aprono quando arriva una riga. Domande e problemi aprono sempre le console. Se lo spegni, i pannelli restano come li lasci.\",\"settings.schemas.label\":\"Schemi\",\"settings.schemas.description\":\"Come gli schemi mostrano i valori, i collegamenti e i colori dei tipi.\",\"settings.schemas.values\":\"Valori durante la prova\",\"settings.schemas.portValues\":\"Valori sulle porte\",\"settings.schemas.portValuesHint\":\"L'ultimo valore arrivato a un ingresso, accanto al suo nome.\",\"settings.schemas.linkValues\":\"Valori sui collegamenti\",\"settings.schemas.linkValuesHint\":\"Un'etichetta a metà di ogni collegamento con l'ultimo valore passato. Con i valori sulle porte o sui collegamenti, il valore compare anche passando il mouse su un collegamento.\",\"settings.schemas.hidden\":\"Valori nascosti\",\"settings.schemas.hiddenHint\":\"Con tutti e due spenti i valori non si vedono da nessuna parte, nemmeno passando il mouse su un collegamento: il motore non li manda nemmeno, e la prova lavora meno.\",\"settings.schemas.links\":\"Collegamenti\",\"settings.schemas.arrows\":\"Direzione dei collegamenti\",\"settings.schemas.arrowsHint\":\"Piccole frecce indicano in che verso passa il valore: a 20 px dai blocchi visibili, a 50 px dal bordo della vista dal lato di un blocco fuori vista.\",\"settings.schemas.colors\":\"Colori dei tipi\",\"settings.schemas.type.number\":\"Numero\",\"settings.schemas.type.bool\":\"Sì/No\",\"settings.schemas.type.text\":\"Testo\",\"settings.schemas.type.object\":\"Oggetto\",\"settings.schemas.type.list\":\"Lista\",\"settings.schemas.type.matrix\":\"Matrice\",\"settings.schemas.type.any\":\"Qualsiasi\",\"settings.schemas.type.pulse\":\"Impulso\",\"settings.schemas.type.error\":\"Errore\",\"settings.schemas.reset\":\"Colori di partenza\",\"settings.schemas.resetHint\":\"I colori di tutti i tipi tornano quelli di partenza.\",\"settings.schemas.resetButton\":\"Ripristina i colori\",\"settings.palette.openNow\":\"La finestra dei blocchi\",\"settings.palette.openButton\":\"Apri\",\"cmd.save\":\"Salva tutto\",\"cmd.test\":\"Prova o ferma\",\"cmd.docs\":\"Documentazione\",\"cmd.palette\":\"Blocchi in una finestra\",\"bar.file\":\"File\",\"bar.home\":\"Home\",\"bar.undo\":\"Annulla\",\"bar.run\":\"Esegui\",\"bar.view\":\"Visualizza\",\"bar.help\":\"Aiuto\",\"bar.new\":\"Nuovo\",\"bar.open\":\"Apri\",\"bar.save\":\"Salva\",\"bar.tab\":\"Scheda\",\"bar.newProject\":\"Nuovo progetto…\",\"bar.openProject\":\"Apri progetto…\",\"bar.recent\":\"Apri recenti\",\"bar.saveAll\":\"Salva tutto\",\"bar.closeTab\":\"Chiudi scheda\",\"bar.test\":\"Prova\",\"bar.service\":\"Servizio\",\"bar.zoom\":\"Zoom\",\"bar.leftPanel\":\"Progetto e blocchi\",\"bar.rightPanel\":\"Proprietà\",\"bar.consoles\":\"Console\",\"bar.blocksWindow\":\"Blocchi in una finestra\",\"bar.componentsWindow\":\"Componenti in una finestra\",\"bar.panels\":\"Pannelli\",\"bar.links\":\"Collegamenti\",\"bar.portValues\":\"Valori sulle porte\",\"bar.portValuesHint\":\"Durante la prova, l'ultimo valore di ogni ingresso accanto al suo nome\",\"bar.linkValues\":\"Valori sui collegamenti\",\"bar.linkValuesHint\":\"Durante la prova, l'ultimo valore su ogni collegamento. Tutti e due spenti: nascosti, il motore non li manda\",\"bar.linkArrows\":\"Direzione\",\"bar.linkArrowsHint\":\"Piccole frecce con la direzione dei collegamenti\",\"bar.goTo\":\"Vai a\",\"bar.guide.schema\":\"Guida degli schemi\",\"bar.guide.window\":\"Guida delle finestre\",\"bar.guide.map\":\"Guida dei progetti\",\"bar.guideIde\":\"Guida di Logic Studio\",\"bar.shortcuts\":\"Scorciatoie da tastiera\",\"bar.selection\":\"Selezione\",\"bar.remove\":\"Elimina\",\"bar.blocks\":\"Blocchi\",\"bar.addBlock\":\"Aggiungi blocco\",\"bar.components\":\"Componenti\",\"bar.addComponent\":\"Aggiungi componente\",\"bar.arrange\":\"Disponi\",\"bar.mode\":\"Modalità\",\"bar.project\":\"Progetto\",\"bar.ctx.block\":\"Blocco\",\"bar.ctx.link\":\"Collegamento\",\"bar.ctx.component\":\"Componente\",\"bar.ctx.element\":\"Elemento\",\"bar.group\":\"Gruppo\",\"bar.blockDocs\":\"Documentazione del blocco\",\"bar.removeBlocks\":\"Elimina\",\"bar.groupCollapsed\":\"Ridotto\",\"bar.groupDocs\":\"Documentazione dei gruppi\",\"bar.linkDocs\":\"Documentazione dei collegamenti\",\"bar.componentDocs\":\"Documentazione del componente\",\"clip.group\":\"Appunti\",\"clip.cut\":\"Taglia\",\"clip.copy\":\"Copia\",\"clip.paste\":\"Incolla\",\"clip.pasteHere\":\"Incolla qui\",\"cat.blocks.templates\":\"Template\",\"cat.components.templates\":\"Template\",\"tpl.group\":\"Template\",\"tpl.pack\":\"Template\",\"tpl.saveAs\":\"Salva come template…\",\"tpl.saveAsHint\":\"Lo schema o la finestra mostrati (nella mappa, tutto il progetto) come template, da usare di nuovo\",\"tpl.saveWindow\":\"Salva la finestra come template…\",\"tpl.saveSelection\":\"Salva la selezione come template…\",\"tpl.saveSelectionShort\":\"Salva come template\",\"tpl.saveProject\":\"Salva il progetto come template…\",\"tpl.manager\":\"I miei template\",\"tpl.saveTitle\":\"Salva come template\",\"tpl.name\":\"Nome\",\"tpl.description\":\"Descrizione\",\"tpl.category\":\"Categoria\",\"tpl.noCategory\":\"— nessuna —\",\"tpl.replaceQ\":\"Sostituire il template «{name}»?\",\"tpl.replaceText\":\"In questa categoria c'è già un template con questo nome: viene sostituito da quello nuovo.\",\"tpl.replace\":\"Sostituisci\",\"tpl.saved\":\"Template «{name}» salvato.\",\"tpl.saveFailed\":\"Non si è potuto salvare il template\",\"tpl.useFailed\":\"Non si è potuto usare il template\",\"tpl.openFailed\":\"Non si è potuto aprire il template\",\"tpl.notTemplate\":\"Non è un template di Logic Studio (.lstpl)\",\"tpl.gone\":\"Il file del template non c'è più\",\"tpl.tooBig\":\"Il file del template è troppo grande\",\"tpl.warn.secrets\":{\"one\":\"La password di 1 blocco non viene salvata: la si scrive di nuovo dove si usa il template.\",\"other\":\"Le password di {n} blocchi non vengono salvate: le si scrive di nuovo dove si usa il template.\"},\"tpl.warn.linkOne\":\"1 collegamento verso blocchi fuori dalla selezione non viene salvato.\",\"tpl.warn.links\":\"{n} collegamenti verso blocchi fuori dalla selezione non vengono salvati.\",\"tpl.warn.objects\":\"Gli oggetti delle componenti UI, dove non vanno bene, avranno Finestra e Componente da scegliere di nuovo.\",\"tpl.warn.resources\":\"Troppo grandi per il template (oltre 10 MB in tutto), lasciati fuori: {list}\",\"tpl.warn.opens\":\"I pulsanti che aprono un'altra finestra non fanno niente dove il progetto non ha una finestra con quel nome.\",\"tpl.note.components\":{\"one\":\"1 oggetto di una componente UI ha la componente da scegliere di nuovo (Proprietà).\",\"other\":\"{n} oggetti di componenti UI hanno la componente da scegliere di nuovo (Proprietà).\"},\"tpl.note.consoles\":\"Console che questo progetto non ha, al loro posto c'è la principale: {list}.\",\"tpl.note.missing\":\"Moduli non installati (i loro blocchi sono tratteggiati): {list}.\",\"tpl.note.actions\":{\"one\":\"1 pulsante apriva una finestra che questo progetto non ha: ora non fa niente.\",\"other\":\"{n} pulsanti aprivano una finestra che questo progetto non ha: ora non fanno niente.\"},\"tpl.note.noResources\":\"Uno schema da solo non ha la cartella risorse/: le immagini del template non sono state copiate.\",\"tpl.sum.blocks\":{\"one\":\"1 blocco\",\"other\":\"{n} blocchi\"},\"tpl.sum.groups\":{\"one\":\"1 gruppo\",\"other\":\"{n} gruppi\"},\"tpl.sum.links\":{\"one\":\"1 collegamento\",\"other\":\"{n} collegamenti\"},\"tpl.sum.components\":{\"one\":\"1 componente\",\"other\":\"{n} componenti\"},\"tpl.sum.schemas\":{\"one\":\"1 schema\",\"other\":\"{n} schemi\"},\"tpl.sum.windows\":{\"one\":\"1 finestra\",\"other\":\"{n} finestre\"},\"tpl.sum.files\":{\"one\":\"1 file di risorse/\",\"other\":\"{n} file di risorse/\"},\"tpl.addQ\":\"Aggiungere il template «{name}» ai tuoi?\",\"tpl.add\":\"Aggiungi\",\"tpl.filters\":\"Mostra\",\"tpl.import\":\"Importa…\",\"tpl.showFolder\":\"Apri la cartella\",\"tpl.all\":\"Tutti\",\"tpl.categories\":\"Categorie\",\"tpl.none\":\"Nessun template per ora. Salvane uno con «Salva come template…» da uno schema, una finestra o il progetto.\",\"tpl.kind.test\":\"Test\",\"tpl.kinds.test\":\"Test\",\"tpl.kind.testScenario\":\"Scenario di test\",\"tpl.kinds.testScenario\":\"Scenari di test\",\"tpl.kind.testCases\":\"Tabella dei casi\",\"tpl.kinds.testCases\":\"Tabelle dei casi\",\"tpl.useHint.test\":\"Apri un progetto per farne un test (Nuovo test → Parti da).\",\"tpl.useHint.testScenario\":\"Apri un test per aggiungerci lo scenario.\",\"tpl.useHint.testCases\":\"Apri un test per aggiungerci la tabella dei casi.\",\"tplt.category\":\"Test\",\"tplt.startEmpty\":\"Un test vuoto\",\"tplt.builtin\":\"Di serie\",\"tplt.fromTemplate\":\"Da template…\",\"tplt.addScenario\":\"Aggiungi uno scenario da un template\",\"tplt.addCases\":\"Aggiungi colonne e casi da un template\",\"tplt.noneOfKind\":\"Nessun template di questo tipo per ora\",\"tplt.askTitle\":\"Usa «{name}»\",\"tplt.askText\":\"Scegli che cosa è in questo progetto ogni segnaposto del template.\",\"tplt.rules\":\"Sostituzioni → regole\",\"tplt.rulesHint\":\"In un altro progetto il template fa così con ogni blocco di quel tipo.\",\"tplt.everyBlock\":\"Ogni blocco\",\"tplt.becomes\":\"diventa\",\"tplt.keepReal\":\"Resta vero\",\"tplt.placeholders\":\"Segnaposti\",\"tplt.placeholdersHint\":\"I blocchi a cui puntano i passi: si scelgono quando il template si usa.\",\"tplt.values\":\"Valori\",\"tplt.valuesHint\":\"Dai un nome a un valore per sceglierlo quando il template si usa; senza nome resta così.\",\"tplt.valueName\":\"Segnaposto\",\"tplt.valueFixed\":\"fisso\",\"tplt.warn.conflicts\":\"Blocchi dello stesso tipo sono sostituiti in modi diversi ({list}): la regola prende il primo.\",\"tplt.warn.leftOut\":\"I blocchi aggiunti nelle versioni di test, gli schemi del modello e i collegamenti tra schemi non entrano nel template.\",\"tplt.warn.probes\":\"Alcuni passi verificano una sonda: nel progetto dove usi il template aggiungi una sonda con lo stesso nome.\",\"tplt.sum.rules\":{\"one\":\"1 regola\",\"other\":\"{n} regole\"},\"tplt.sum.placeholders\":{\"one\":\"1 segnaposto\",\"other\":\"{n} segnaposti\"},\"tplt.ph.sensor\":\"Sensore simulato\",\"tplt.ph.remote\":\"Valore letto dalla rete (sensore simulato)\",\"tplt.ph.output\":\"Uscita da tenere d'occhio\",\"tplt.ph.input\":\"Ingresso dei casi\",\"tplt.ph.value\":\"Valore vero del sensore\",\"tplt.ph.expected\":\"Uscita attesa\",\"tplt.ph.seconds\":\"Secondi di ogni guasto\",\"tplt.ph.down\":\"Secondi senza rete\",\"tplt.ph.back\":\"Secondi per tornare\",\"tplt.ph.mean\":\"Valore medio della giornata\",\"tplt.ph.swing\":\"Escursione (±)\",\"tplt.b.noisy\":\"Sensore rumoroso\",\"tplt.b.noisy.text\":\"Rumore e picchi su un sensore simulato: l'uscita deve restare come atteso.\",\"tplt.b.noisy.s1\":\"Rumore\",\"tplt.b.noisy.s2\":\"Picco\",\"tplt.b.network\":\"Rete che cade e torna\",\"tplt.b.network.text\":\"Un valore letto dalla rete smette di arrivare per un po': quando torna, l'uscita deve muoversi di nuovo.\",\"tplt.b.cases\":\"Tabella di casi\",\"tplt.b.cases.text\":\"Una tabella per partire: un ingresso, un'uscita, tre casi da completare.\",\"tplt.b.day\":\"Giornata accelerata\",\"tplt.b.day.text\":\"Una giornata di un sensore (giorno e notte) a ×100: alla fine l'uscita deve essere come atteso.\",\"tpl.noneHere\":\"Nessuno qui.\",\"tpl.broken\":\"File non leggibile\",\"tpl.use\":\"Usa\",\"tpl.editDescription\":\"Descrizione…\",\"tpl.moveTo\":\"Categoria…\",\"tpl.showFile\":\"Mostra nel File Manager\",\"tpl.pick\":\"Scegli un template.\",\"tpl.kindLabel\":\"Tipo\",\"tpl.uses\":\"Usa\",\"tpl.savedAt\":\"Salvato\",\"tpl.file\":\"File\",\"tpl.useHint.fragment\":\"Apri uno schema per metterlo lì.\",\"tpl.useHint.schema\":\"Apri uno schema per metterlo lì, o sceglilo in Nuovo schema.\",\"tpl.useHint.window\":\"Apri una finestra in Progetta per metterci le sue componenti, o sceglilo in Nuova finestra.\",\"tpl.useHint.windowPart\":\"Apri una finestra in Progetta per metterlo lì.\",\"tpl.nameTaken\":\"In questa categoria c'è già un template con questo nome\",\"tpl.removeQ\":\"Eliminare il template «{name}»?\",\"tpl.removeText\":\"Il suo file va nel cestino.\",\"tpl.startFrom\":\"Parti da\",\"ptype.label\":\"Tipo di progetto\",\"ptype.choose\":\"Tipo di progetto o template di progetto\",\"ptype.types\":\"Tipi di progetto\",\"ptype.templates\":\"Template di progetto\",\"ptype.open\":\"App con finestre\",\"ptype.open.hint\":\"Le sue finestre si aprono dal menu applicazioni; «Crea app…» ne fa un'app di lilOS.\",\"ptype.service\":\"Servizio\",\"ptype.service.hint\":\"Senza finestre: «Attiva» lo fa girare nel kernel, anche con lilOS chiuso nel browser, e riparte con lilOS.\",\"ptype.cli\":\"Programma da riga di comando\",\"ptype.cli.hint\":\"Riceve argomenti e restituisce un valore (Exit): si esegue da un terminale con lilos logic run.\",\"ptype.service.appTitle\":\"«{name}» è un servizio\",\"ptype.service.appText\":\"Un servizio non ha un'app da aprire: «Attiva» lo fa girare nel kernel, anche con lilOS chiuso. Puoi fare l'app lo stesso, se il progetto ha delle finestre.\",\"ptype.cli.appTitle\":\"«{name}» è un programma da riga di comando\",\"ptype.cli.appText\":\"Eseguilo da un terminale:\\n\\n{command} ARGOMENTI…\\n\\nPuoi fare l'app lo stesso, se il progetto ha delle finestre.\",\"ptype.appAnyway\":\"Crea l'app lo stesso\",\"tpl.startEmptySchema\":\"Schema vuoto\",\"tpl.startEmptyWindow\":\"Finestra vuota\",\"tpl.kind.fragment\":\"Parte di schema\",\"tpl.kinds.fragment\":\"Parti di schema\",\"tpl.kind.schema\":\"Schema\",\"tpl.kinds.schema\":\"Schemi\",\"tpl.kind.window\":\"Finestra\",\"tpl.kinds.window\":\"Finestre\",\"tpl.kind.windowPart\":\"Parte di finestra\",\"tpl.kinds.windowPart\":\"Parti di finestra\",\"tpl.kind.project\":\"Progetto\",\"tpl.kinds.project\":\"Progetti\",\"model.noGrow\":\"Questo non permette di aggiungere porte\",\"model.maxAdded\":\"Al massimo {n} porte aggiunte\",\"model.unknownBlock\":\"Blocco sconosciuto\",\"model.onlyAdded\":\"Si possono togliere solo le porte aggiunte\",\"model.notSchema\":\"Questo non è uno schema di Logic Studio (.lsch)\",\"model.notWindow\":\"Questa non è una finestra di Logic Studio (.lsui)\",\"model.notProject\":\"Questo non è un progetto di Logic Studio (.lsproj)\",\"model.intoContainer\":\"I componenti vanno solo dentro un contenitore\",\"model.unknownComponent\":\"Componente sconosciuto\",\"model.mainConsole\":\"La console principale non si può togliere\",\"model.error\":\"Exception\",\"model.missing\":\"Il modulo non c'è\",\"liveConsole.hint\":\"Invio manda · Esc annulla\",\"liveConsole.answer\":\"Risposta\",\"liveConsole.text\":\"testo\",\"liveConsole.number\":\"numero\",\"liveConsole.bool\":\"sì/no\",\"liveConsole.key\":\"un tasto\",\"host.consoleTitle\":\"Console {name}\",\"host.consoleAll\":\"Console\",\"host.noWindows\":\"{name} non ha finestre\",\"host.notRunning\":\"{name} non è in esecuzione: attivalo in Logic Studio\",\"host.gone\":\"Il programma non c'è più\",\"host.badApp\":\"Questa non è un'app creata da Logic Studio, oppure mancano i suoi file\",\"host.consentTitle\":\"Eseguire «{name}»?\",\"host.consentText\":\"Questa app è stata fatta con Logic Studio e gira a tuo nome. Può:\",\"host.consentFrom\":\"Da {path}. Eseguila solo se ti fidi di chi l'ha fatta.\",\"host.capFiles\":\"leggere e cambiare i tuoi file\",\"host.capNet\":\"fare richieste su internet\",\"host.capNotify\":\"mandarti notifiche\",\"host.capEvents\":\"mandare eventi al tuo lilOS\",\"host.capHardware\":\"usare l’hardware del computer su cui gira lilOS (porte seriali, USB, webcam, audio…)\",\"host.run\":\"Esegui\",\"host.cancel\":\"Annulla\",\"host.appFailed\":\"{name} non è partito: {error}\",\"cp.label\":\"Logic Studio\",\"cp.description\":\"Per gli amministratori: limiti, quote, programmi e hardware di tutti gli utenti di Logic Studio.\",\"cp.loading\":\"Lettura…\",\"cp.noEngine\":\"Il motore di Logic Studio (modulo logicstudio-engine) non è installato o non risponde.\",\"cp.noSettings\":\"Solo un amministratore vede le impostazioni del motore.\",\"cp.noPrograms\":\"Nessun programma\",\"cp.program\":\"Programma\",\"cp.user\":\"Utente\",\"cp.kind\":\"Tipo\",\"cp.state\":\"Stato\",\"cp.since\":\"Da\",\"cp.kind.test\":\"Prova\",\"cp.kind.active\":\"Attivo\",\"cp.state.starting\":\"Si avvia\",\"cp.state.running\":\"In esecuzione\",\"cp.state.stopped\":\"Fermo\",\"cp.state.failed\":\"Fermo per un errore\",\"cp.state.waiting\":\"Aspetta un modulo\",\"cp.stop\":\"Ferma\",\"cp.stopConfirm\":\"Fermalo\",\"cp.forget\":\"Togli\",\"cp.limits.label\":\"Limiti\",\"cp.limits.all\":\"Per tutti gli utenti\",\"cp.limits.schemas\":\"Schemi\",\"cp.limits.projects\":\"Progetti\",\"cp.limits.when\":\"Quando contano\",\"cp.limits.whenHint\":\"Per i programmi che partono da ora: quelli in esecuzione tengono i limiti con cui sono partiti.\",\"cp.quota.label\":\"Quote\",\"cp.quota.defaults\":\"Quote di ogni utente\",\"cp.quota.users\":\"Le quote di un utente\",\"cp.quota.usersHint\":\"Vuoto: la quota di ogni utente (in grigio). Un numero: quella sua.\",\"cp.quota.maxActive\":\"Attivi\",\"cp.quota.maxTests\":\"Prove\",\"cp.quota.cpuPercent\":\"CPU %\",\"cp.quota.memoryMb\":\"Memoria MB\",\"cp.quota.netPerMinute\":\"Richieste/min\",\"cp.quota.logMb\":\"Registro MB\",\"cp.reset\":\"Predefinita\",\"cp.running.label\":\"In esecuzione\",\"cp.running.title\":\"Programmi di tutti gli utenti\",\"cp.hw.label\":\"Hardware\",\"cp.hw.missing\":\"Il modulo Hardware non è installato\",\"cp.hw.missingHint\":\"Installa il modulo Hardware dal Marketplace di Logic Studio, per tutti, per far usare ai blocchi porte seriali, USB, webcam, audio e gli altri dispositivi di questo computer.\",\"cp.hw.error\":\"Il modulo Hardware non risponde\",\"cp.hw.everybody\":\"Permesso a tutti\",\"cp.hw.admins\":\"Amministratori\",\"cp.hw.adminsHint\":\"Gli amministratori possono sempre usare ogni dispositivo. Gli altri solo quello che è acceso qui o permesso a loro qui sotto.\",\"cp.hw.perUser\":\"Permesso a un utente\",\"cp.hw.perUserHint\":\"«Come tutti» segue gli interruttori qui sopra; «Sì» e «No» decidono solo per quell'utente.\",\"cp.hw.noUsers\":\"Non ci sono utenti oltre agli amministratori.\",\"cp.hw.asAll\":\"Come tutti\",\"cp.hw.yes\":\"Sì\",\"cp.hw.no\":\"No\",\"cp.hw.tools\":\"Trovati su questo computer\",\"cp.hw.found\":\"Trovato\",\"cp.hw.notFound\":\"Non trovato\",\"cp.hw.library\":\"Libreria del modulo\",\"cp.hw.tool\":\"Programma del sistema\",\"cp.hw.refresh\":\"Cerca di nuovo\",\"cp.hw.refreshHint\":\"Dopo aver installato un programma (per esempio ffmpeg) o collegato un dispositivo.\",\"cp.hw.refreshButton\":\"Cerca di nuovo\",\"cp.hw.class.serial\":\"Porte seriali\",\"cp.hw.class.usb\":\"USB\",\"cp.hw.class.hid\":\"Dispositivi HID\",\"cp.hw.class.camera\":\"Webcam\",\"cp.hw.class.audio\":\"Audio\",\"cp.hw.class.midi\":\"MIDI\",\"cp.hw.class.system\":\"Informazioni di sistema\",\"cp.hw.class.gpio\":\"GPIO e I²C\",\"cp.hw.classHint.serial\":\"Porte COM e adattatori USB-seriale: leggere, scrivere, DTR e RTS.\",\"cp.hw.classHint.usb\":\"Elenco dei dispositivi USB, eventi di collegamento e scollegamento, trasferimenti diretti.\",\"cp.hw.classHint.hid\":\"Gamepad, lettori di badge, schede su misura: leggere e scrivere report.\",\"cp.hw.classHint.camera\":\"Foto, fotogrammi e video dalle webcam (serve ffmpeg).\",\"cp.hw.classHint.audio\":\"Suoni e toni, sintesi vocale, registrazione, livello del microfono, volume di sistema.\",\"cp.hw.classHint.midi\":\"Messaggi MIDI in ingresso e in uscita.\",\"cp.hw.classHint.system\":\"CPU, memoria, temperature, batteria, dischi, interfacce di rete, stampanti.\",\"cp.hw.classHint.gpio\":\"Piedini e bus I²C (solo Linux, per esempio un Raspberry Pi).\",\"cp.kind.app\":\"App (non installata)\",\"cp.kind.cli\":\"Riga di comando\",\"cp.kind.suite\":\"Test\",\"cp.group.mine\":\"Generale\",\"cp.group.admin\":\"Amministrazione\",\"cp.limits.description\":\"I limiti del motore, uguali per tutti gli utenti.\",\"cp.quota.description\":\"Quanto può usare ogni utente: le quote di tutti e quelle di un singolo utente.\",\"cp.running.description\":\"I programmi di tutti gli utenti, da fermare.\",\"cp.hw.description\":\"Chi può usare quali dispositivi di questo computer con i blocchi Hardware.\",\"cp.mods.label\":\"Moduli\",\"cp.mods.all\":\"Per tutti\",\"cp.mods.allHint\":\"I moduli di Logic Studio installati per ogni utente. Gli amministratori li installano dal Marketplace di Logic Studio.\",\"cp.mods.module\":\"Modulo\",\"cp.mods.version\":\"Versione\",\"cp.mods.state\":\"Stato\",\"cp.mods.running\":\"Attivo\",\"cp.mods.failed\":\"Non partito\",\"cp.mods.stopped\":\"Fermo\",\"cp.mods.newer\":\"{version} disponibile\",\"cp.mods.update\":\"Aggiorna\",\"cp.mods.remove\":\"Rimuovi\",\"cp.mods.removeConfirm\":\"Rimuoverlo per tutti?\",\"cp.mods.none\":\"Nessun modulo installato per tutti\",\"cp.mods.market\":\"Apri il Marketplace\",\"cp.mods.users\":\"Installati dagli utenti per sé\",\"cp.mods.usersHint\":\"Ogni utente può installare moduli solo per sé, dalle fonti accese dagli amministratori.\",\"cp.mods.noneUsers\":\"Nessun utente ha installato moduli per sé\",\"cp.mods.settingsOf\":\"Impostazioni di {module}\",\"cp.mods.legacy\":\"Vecchi pacchetti da sostituire\",\"cp.mods.legacyHint\":\"Blocchi che erano moduli del kernel di lilOS: ora ognuno è un modulo di Logic Studio. Sostituiscilo, poi togli il vecchio pacchetto.\",\"cp.mods.legacyBy\":\"Lo sostituisce il modulo {module}\",\"cp.mods.legacyDone\":\"Il modulo {module} lo sostituisce: puoi toglierlo\",\"cp.mods.legacyNone\":\"Nessuna fonte offre un modulo che lo sostituisce\",\"cp.mods.legacyReplace\":\"Sostituisci\",\"cp.mods.legacyRemove\":\"Togli il vecchio pacchetto\",\"cp.mods.legacyRemoveConfirm\":\"Togliere il vecchio pacchetto? lilOS lo toglie al prossimo riavvio.\",\"cp.mods.busy\":\"Lavoro su {module}…\",\"cp.mods.error\":\"Qualcosa non ha funzionato\",\"cp.credits.label\":\"Riconoscimenti\",\"cp.credits.title\":\"Librerie dei moduli\",\"cp.credits.hint\":\"Le librerie esterne dei moduli di Logic Studio installati, con le loro licenze.\",\"cp.credits.none\":\"I moduli installati non usano librerie esterne\",\"cp.credits.library\":\"Libreria\",\"cp.credits.license\":\"Licenza\",\"cp.credits.usedBy\":\"Usata da\",\"mk.title\":\"Marketplace\",\"mk.search\":\"Cerca moduli\",\"mk.category\":\"Categoria\",\"mk.allCategories\":\"Tutte le categorie\",\"mk.show\":\"Mostra\",\"mk.show.all\":\"Tutti i moduli\",\"mk.show.installed\":\"Installati\",\"mk.show.updates\":\"Con aggiornamenti\",\"mk.check\":\"Controlla di nuovo\",\"mk.updateAll\":\"Aggiorna tutto\",\"mk.sources\":\"Fonti\",\"mk.reading\":\"Leggo le fonti…\",\"mk.oldEngine\":\"Il motore di Logic Studio non ha il Marketplace: aggiornalo (logicstudio-engine 2.0.0 o successivo)\",\"mk.sourceError\":\"La fonte {source} non si legge: {error}\",\"mk.checked\":\"Fonti lette {when}\",\"mk.none\":\"Nessun modulo qui\",\"mk.forMe\":\"Per me {version}\",\"mk.forAll\":\"Per tutti {version}\",\"mk.failed\":\"Non partito\",\"mk.notOffered\":\"Nessuna fonte lo offre più\",\"mk.installMe\":\"Installa per me\",\"mk.installAll\":\"Installa per tutti\",\"mk.ask\":\"Chiedi per tutti\",\"mk.updateMe\":\"Aggiorna a {version}\",\"mk.updateAllOne\":\"Aggiorna per tutti a {version}\",\"mk.removeMe\":\"Rimuovi\",\"mk.removeAll\":\"Rimuovi per tutti\",\"mk.blocks\":{\"one\":\"{n} blocco\",\"other\":\"{n} blocchi\"},\"mk.components\":{\"one\":\"{n} componente\",\"other\":\"{n} componenti\"},\"mk.from\":\"da {source}\",\"mk.capsLine\":\"Può: {caps}\",\"mk.cannot\":\"{module} non si può installare\",\"mk.confirmMe\":\"Installare {module} per te?\",\"mk.confirmMeText\":\"Solo tu vedrai i suoi blocchi e componenti.\",\"mk.confirmAll\":\"Installare {module} per tutti?\",\"mk.confirmAllText\":\"Ogni utente di questo lilOS vedrà i suoi blocchi e componenti.\",\"mk.withIt\":\"Installa anche:\",\"mk.mayDo\":\"I suoi blocchi possono:\",\"mk.install\":\"Installa\",\"mk.removeMeQ\":\"Rimuovere {module}?\",\"mk.removeAllQ\":\"Rimuovere {module} per tutti?\",\"mk.removeText\":\"I programmi che usano i suoi blocchi non funzionano finché non lo installi di nuovo. I programmi attivi tengono la versione con cui sono partiti finché non ripartono.\",\"mk.remove\":\"Rimuovi\",\"mk.asked\":\"Richiesta inviata\",\"mk.askedText\":{\"one\":\"Un amministratore ha ricevuto una notifica.\",\"other\":\"{n} amministratori hanno ricevuto una notifica.\"},\"mk.askFailed\":\"La richiesta non è partita\",\"mk.working\":\"Lavoro su {module}…\",\"mk.failedTitle\":\"Qualcosa non ha funzionato\",\"mk.upToDate\":\"È tutto aggiornato\",\"mk.upToDateText\":\"Nessun modulo ha una versione più nuova.\",\"mk.updating\":{\"one\":\"Aggiorno un modulo…\",\"other\":\"Aggiorno {n} moduli…\"},\"mk.updated\":\"Aggiornato\",\"mk.updatedText\":\"I programmi attivi prendono le versioni nuove quando ripartono (Riavvia ora in I miei programmi).\",\"mk.sourcesText\":\"Repository git con una cartella di moduli di Logic Studio e il suo catalog.json. Ogni utente può installare dalle fonti accese.\",\"mk.srcOn\":\"Accendi\",\"mk.srcOff\":\"Spegni\",\"mk.srcRemove\":\"Rimuovi\",\"mk.srcRemoveConfirm\":\"Rimuovere la fonte?\",\"mk.srcName\":\"Nome\",\"mk.srcUrl\":\"Indirizzo del repository\",\"mk.srcPath\":\"Cartella dei moduli\",\"mk.srcAdd\":\"Aggiungi la fonte\",\"mk.srcFailed\":\"La fonte non è cambiata\",\"mk.close\":\"Chiudi\",\"mk.cat.base\":\"Base\",\"mk.cat.math\":\"Matematica\",\"mk.cat.signals\":\"Segnali\",\"mk.cat.ui\":\"Componenti UI\",\"mk.cat.charts\":\"Grafici\",\"mk.cat.data\":\"Dati\",\"mk.cat.net\":\"Rete\",\"mk.cat.lilos\":\"lilOS\",\"mk.cat.hardware\":\"Hardware\",\"mk.cat.other\":\"Altro\",\"mk.cap.net\":\"fare richieste in rete\",\"mk.capShort.net\":\"rete\",\"mk.cap.files\":\"leggere e cambiare i file di chi esegue il programma\",\"mk.capShort.files\":\"file\",\"mk.cap.notifications\":\"mandare notifiche\",\"mk.capShort.notifications\":\"notifiche\",\"mk.cap.events\":\"mandare eventi a lilOS\",\"mk.capShort.events\":\"eventi\",\"mk.cap.hardware\":\"usare l'hardware del computer su cui gira lilOS\",\"mk.capShort.hardware\":\"hardware\",\"mk.cap.processes\":\"avviare programmi del computer su cui gira lilOS\",\"mk.capShort.processes\":\"programmi\",\"home.restart\":\"Riavvia ora\",\"home.restartHint\":\"Lo fa ripartire con i moduli come sono ora\",\"home.restartFailed\":\"Non è ripartito\",\"tb.market\":\"Moduli di blocchi e componenti da installare, per te o per tutti\",\"mk.missingTitle\":\"Moduli mancanti per questo progetto\",\"mk.missingText\":\"{n} tipi di blocchi o componenti di questo progetto non sono in nessun modulo installato per te. Questi moduli del Marketplace li hanno:\",\"mk.missingNone\":\"{n} tipi di blocchi o componenti di questo progetto non sono in nessun modulo installato per te, e nessuna fonte del Marketplace li ha.\",\"mk.missingOld\":\"installato, una versione più nuova li ha\",\"mk.missingUnknown\":\"Nessun modulo ha questi:\",\"palette.more\":\"Altri moduli\",\"@entrypoints.panel.label\":\"Logic Studio\",\"explorer.new.tests\":\"Nuovo test\",\"group.tests\":\"Test\",\"cmd.runTest\":\"Esegui un test o fermalo\",\"bar.guide.test\":\"Guida ai test\",\"bar.guide.report\":\"Guida ai test\",\"cat.blocks.test\":\"Test\",\"problems.testOnly\":\"{block} è un blocco dei test: va solo nella versione di test di uno schema\",\"model.notTest\":\"Questo non è un test di Logic Studio (.lstest)\",\"model.insteadOf\":\"al posto di {name}\",\"test.addCase\":\"Aggiungi caso\",\"test.addCheck\":\"Aggiungi verifica\",\"test.addColumn\":\"Aggiungi colonna\",\"test.addColumnText\":\"Un ingresso dato alla parte, o un'uscita letta da lei: blocco.porta, o schema/blocco.porta.\",\"test.addLink\":\"Aggiungi collegamento\",\"test.addProbe\":\"Aggiungi sonda\",\"test.addScenario\":\"Aggiungi scenario\",\"test.addStep\":\"Aggiungi passo\",\"test.after\":\"Dopo (s)\",\"test.amplitude\":\"Ampiezza\",\"test.autoReplace\":\"Sostituisci subito i blocchi reali che toccano il mondo\",\"test.autoReplaceHint\":\"Le letture diventano sensori simulati, le chiamate verso fuori catture; puoi cambiarli dopo.\",\"test.badColumn\":\"Colonna non valida\",\"test.badColumnText\":\"Scrivi blocco.porta (per esempio cmp.result) o schema/blocco.porta.\",\"test.banner\":\"Versione di test di «{name}» nel test «{test}» (blocchi sostituiti: {n}, aggiunti: {added}). I blocchi reali si sostituiscono, non si cambiano.\",\"test.bannerModel\":\"Modello «{name}» del test «{test}»: esiste solo nel test.\",\"test.block\":\"Blocco\",\"test.case\":\"Caso\",\"test.caseN\":\"Caso {n}\",\"test.caseName\":\"Nome\",\"test.casePlaceholder\":\"atteso\",\"test.cases\":\"Tabella dei casi\",\"test.casesHint\":\"Ogni riga dà dei valori agli ingressi e dice come devono essere le uscite: un valore, 1..5 (tra), errore, errore: testo, niente. Ogni riga gira da sola, il più veloce possibile.\",\"test.changes\":\"{n} sostituiti · {added} aggiunti · {kept} lasciati veri\",\"test.checkNamed\":\"Verifica «{name}»\",\"test.checks\":\"Verifiche\",\"test.col.check\":\"Verifica\",\"test.col.expected\":\"Atteso\",\"test.col.message\":\"Messaggio\",\"test.col.mode\":\"Quando\",\"test.col.passes\":\"Passate\",\"test.col.phase\":\"Fase\",\"test.col.step\":\"Passo\",\"test.col.time\":\"Tempo\",\"test.col.values\":\"Valori\",\"test.col.verdict\":\"Esito\",\"test.column\":\"Colonna\",\"test.columnIn\":\"Ingresso (dato)\",\"test.columnKey\":\"Blocco e porta\",\"test.columnLabel\":\"Titolo (facoltativo)\",\"test.columnOut\":\"Uscita (verificata)\",\"test.columnSide\":\"Tipo\",\"test.component\":\"Componente\",\"test.console\":\"Console\",\"test.consoleNamed\":\"Console {name}\",\"test.coverage\":\"Copertura\",\"test.coverageMissing\":\"Blocchi che non hanno mai girato: {list}\",\"test.coverageText\":\"Hanno girato {ran} blocchi del progetto su {total} ({pct}%).\",\"test.dataTooBig\":\"I file di dati dei test (test/dati) sono troppo grandi: al massimo 4 MB in tutto\",\"test.defaultName\":\"Test\",\"test.do.check\":\"Verifica\",\"test.do.csv\":\"Da un file CSV\",\"test.do.fault\":\"Guasto\",\"test.do.note\":\"Nota\",\"test.do.ramp\":\"Rampa\",\"test.do.repeat\":\"Ripeti\",\"test.do.set\":\"Imposta\",\"test.do.ui\":\"Usa un componente\",\"test.do.wait\":\"Aspetta\",\"test.do.wave\":\"Onda\",\"test.docs\":\"Guida\",\"test.down\":\"Sposta giù\",\"test.every\":\"Ogni (s)\",\"test.expected\":\"Atteso\",\"test.expectedGot\":\"atteso {expected}, ottenuto {got}\",\"test.fault\":\"Guasto\",\"test.fault.dropout\":\"Muto (nessuna lettura)\",\"test.fault.noise\":\"Rumore dieci volte più forte\",\"test.fault.none\":\"Nessuno\",\"test.fault.offline\":\"Irraggiungibile (Exception)\",\"test.fault.spike\":\"Un picco\",\"test.fault.stuck\":\"Bloccato (sempre la stessa lettura)\",\"test.file\":\"File\",\"test.forSeconds\":\"Per (s)\",\"test.from\":\"Da\",\"test.general\":\"Generale\",\"test.group\":\"Test\",\"test.instead\":\"al posto di {name}\",\"test.isolated\":\"Test isolato\",\"test.isolatedHint\":\"Un test isolato non parte finché resta un blocco reale che tocca il mondo (rete, file, hardware…): sostituiscilo, o lascialo vero di proposito.\",\"test.keep\":\"Lascia vero\",\"tsx.cycle\":\"Ciclo atteso (ms)\",\"tsx.cycleHint\":\"Il ciclo che serve al banco: il report dice il ciclo misurato (medio e ritardo massimo). 0: non misurato. Si misura solo a velocità ×1, non in pausa.\",\"tsx.stepMenu\":\"Opzioni del passo\",\"tsx.badge.breakpoint\":\"si ferma qui\",\"tsx.badge.skip\":\"saltato\",\"tsx.badge.pass\":\"forzato passato\",\"tsx.badge.fail\":\"forzato fallito\",\"tsx.badge.until\":\"finché passa (max {n})\",\"tsx.badge.times\":\"×{n}\",\"tsx.mode.normal\":\"Normale\",\"tsx.mode.skip\":\"Salta\",\"tsx.mode.pass\":\"Forza passato\",\"tsx.mode.fail\":\"Forza fallito\",\"tsx.repeat.times\":\"Ripeti N volte…\",\"tsx.repeat.until\":\"Ripeti finché passa…\",\"tsx.repeat.once\":\"Una volta sola\",\"tsx.repeat.timesText\":\"Il passo gira questo numero di volte: fallisce se una volta fallisce.\",\"tsx.repeat.untilText\":\"Il passo gira di nuovo finché passa, al massimo questo numero di volte.\",\"tsx.repeat.n\":\"Volte\",\"tsx.repeat.max\":\"Al massimo\",\"tsx.breakpoint\":\"Fermati qui\",\"tsx.during\":\"Per (s)\",\"tsx.configs\":\"Configurazioni\",\"tsx.configsHint\":\"Gli stessi scenari su un altro banco: in ogni configurazione un blocco sostituito resta simulato o è vero, con le impostazioni che cambi qui (per esempio la porta COM3). La configurazione si sceglie quando esegui il test.\",\"tsx.addConfig\":\"Nuova configurazione\",\"tsx.configName\":\"Configurazione {n}\",\"tsx.uses\":\"Usa davvero: {list}\",\"tsx.allSimulated\":\"Tutto simulato\",\"tsx.simulated\":\"Simulato\",\"tsx.real\":\"Vero\",\"tsx.noReplaced\":\"Il test non sostituisce blocchi: sostituiscine uno nella versione di test di uno schema per sceglierlo qui.\",\"tsx.noSettings\":\"Nessuna impostazione da cambiare\",\"tsx.asProject\":\"Come nel progetto ({value})\",\"tsx.yes\":\"Sì\",\"tsx.no\":\"No\",\"tsx.safety\":\"Sicurezza\",\"tsx.safetyHint\":\"Una configurazione con blocchi veri ha bisogno di almeno un allarme e dello stato sicuro. Quando un allarme è vero (per i secondi indicati) lo scenario fallisce e viene mandato lo stato sicuro.\",\"tsx.unsafe\":\"{list}: blocchi veri senza un allarme o senza lo stato sicuro. Il test non parte: servono almeno un allarme e lo stato sicuro.\",\"tsx.alarms\":\"Allarmi di sicurezza\",\"tsx.noAlarms\":\"Nessun allarme.\",\"tsx.addAlarm\":\"Aggiungi allarme\",\"tsx.alarmName\":\"Allarme {n}\",\"tsx.safe\":\"Stato sicuro\",\"tsx.safeHint\":\"I valori mandati ai blocchi quando scatta un allarme, alla fine di ogni scenario, con Ferma, in caso di errore, quando l'IDE si chiude e quando il motore si ferma.\",\"tsx.noSafe\":\"Nessuno stato sicuro.\",\"tsx.addSafe\":\"Aggiungi valore\",\"test.lastReport\":\"Ultimo report\",\"rep.group\":\"Report\",\"rep.compare\":\"Confronta con…\",\"rep.compareGo\":\"Confronta\",\"rep.comparePick\":\"Report con cui confrontare\",\"rep.compareNone\":\"Non c'è ancora un altro report di questo test.\",\"rep.compareOff\":\"Togli il confronto\",\"rep.compareTitle\":\"Confronto con «{name}»\",\"rep.compareChanged\":{\"one\":\"1 esito cambiato\",\"other\":\"{n} esiti cambiati\"},\"rep.compareSame\":\"Nessun esito è cambiato.\",\"rep.compareCoverage\":\"copertura {before} → {now}\",\"rep.compareDuration\":\"durata {before} → {now}\",\"rep.col.what\":\"Cosa\",\"rep.col.before\":\"Prima\",\"rep.col.now\":\"Adesso\",\"rep.col.change\":\"Cambio\",\"rep.change.newFail\":\"Ora fallisce\",\"rep.change.newPass\":\"Ora passa\",\"rep.change.changed\":\"Cambiato\",\"rep.change.same\":\"Uguale\",\"rep.change.added\":\"Nuovo\",\"rep.change.removed\":\"Non c'è più\",\"rep.exportHtml\":\"Esporta HTML\",\"rep.exportCsv\":\"Dati CSV\",\"rep.savedTitle\":\"Esportato\",\"rep.saved\":\"Salvato in {path}.\",\"rep.toComputer\":\"Salva sul computer\",\"rep.exportFailed\":\"L'esportazione non è riuscita\",\"rep.redo\":\"Rifai questo scenario\",\"rep.forcedShort\":\"forzato\",\"rep.forcedActual\":\"Esito vero: {verdict}\",\"rep.manual\":\"A mano\",\"rep.tries\":{\"one\":\"(1 tentativo)\",\"other\":\"({n} tentativi)\"},\"rep.config\":\"Configurazione: {name}\",\"rep.configReal\":\"Blocchi veri: {list}\",\"rep.timing\":\"Ciclo chiesto {cycle} ms · medio {avg} ms · ritardo massimo {max} ms\",\"rep.timingLate\":\"Il ciclo chiesto non è stato tenuto: il banco è troppo lento.\",\"rep.safety\":\"{message}, a {at}\",\"rep.safeState\":\"È stato applicato lo stato sicuro.\",\"rep.coverageMissingTitle\":\"Blocchi mai eseguiti:\",\"rep.coverageHint\":\"Apre lo schema sul blocco\",\"rep.more\":\"e altri {n}\",\"rep.htmlFooter\":\"Fatto da Logic Studio dal report del test.\",\"rep.csv.type\":\"tipo\",\"rep.csv.scenario\":\"scenario\",\"rep.csv.name\":\"nome\",\"rep.csv.time\":\"tempo (s)\",\"rep.csv.value\":\"valore\",\"rep.csv.expected\":\"atteso\",\"rep.csv.got\":\"ottenuto\",\"rep.csv.verdict\":\"esito\",\"rep.csv.kind.value\":\"valore\",\"rep.csv.kind.step\":\"passo\",\"rep.csv.kind.check\":\"verifica\",\"rep.csv.kind.case\":\"caso\",\"tpan.title\":\"Pannello del test\",\"tpan.stepHint\":\"Esegue il prossimo passo, poi si ferma di nuovo\",\"tpan.step\":\"Passo\",\"tpan.speed\":\"Velocità\",\"tpan.pause\":\"Pausa\",\"tpan.resume\":\"Riprendi\",\"tpan.paused\":\"In pausa\",\"tpan.atBreakpoint\":\"Fermo qui (punto di arresto)\",\"tpan.timeHint\":\"Il tempo del test in questo scenario\",\"tpan.between\":\"Tra uno scenario e l'altro\",\"tpan.stepOf\":\"passo {n} di {of} · prossimo: {what}\",\"tpan.stepOfPhase\":\"{phase} · passo {n} di {of} · prossimo: {what}\",\"tpan.sources\":\"Sorgenti simulate\",\"tpan.noSources\":\"Nessun sensore simulato, comando o cattura nella versione di test.\",\"tpan.trueValue\":\"Valore vero\",\"tpan.fault\":\"Guasto\",\"tpan.value\":\"Valore\",\"tpan.valueHint\":\"Un numero, true/false, un testo o JSON\",\"tpan.reply\":\"Risposta\",\"tpan.replyHint\":\"{ \\\"uscita\\\": valore } o un valore\",\"tpan.noNet\":\"Niente rete (fallisce)\",\"tpan.noNetError\":\"Rete non raggiungibile (simulato dal pannello del test)\",\"tpan.delay\":\"Risponde dopo (s)\",\"tpan.stubSet\":\"Valori delle sue uscite\",\"tpan.probes\":\"Sonde e catture\",\"tpan.noProbes\":\"Nessuna sonda o cattura nella versione di test.\",\"tpan.calls\":\"{n} chiamate · ultima {last}\",\"tpan.forced\":\"Collegamenti forzati\",\"tpan.noForced\":\"Nessun collegamento forzato.\",\"tpan.forceLink\":\"Forza un collegamento…\",\"tpan.forceLinkMenu\":\"Forza un valore su questo collegamento…\",\"tpan.forceProbe\":\"Forza il valore che arriva alla sonda…\",\"tpan.force\":\"Forza\",\"tpan.release\":\"Libera\",\"tpan.link\":\"Collegamento\",\"tpan.forceText\":\"Finché non lo liberi, il collegamento porta questo valore invece di quello che manda il suo blocco. Solo nei test: il report lo segna.\",\"tpan.linkNotInRun\":\"Questo collegamento non c'è nell'esecuzione del test (la versione di test dello schema l'ha cambiato).\",\"tpan.alarm\":\"Allarme di sicurezza «{name}»: {message}. Lo scenario si è fermato ed è stato applicato lo stato sicuro.\",\"tpan.byHand\":\"a mano\",\"tpan.forcedBadge\":\"forzato\",\"tpan.forcedHint\":\"Esito forzato nel test; sarebbe stato: {actual}\",\"tpan.tries\":\"{n} tentativi\",\"tpan.configBadge\":\"configurazione «{name}»\",\"tpan.testWindow\":\"Finestra di test\",\"test.windowClash\":\"La finestra di test «{name}» ha il nome di una finestra del progetto: rinominane una.\",\"test.config\":\"Configurazione\",\"test.configText\":\"Quale configurazione? Simulata: ogni blocco vero sostituito come nella versione di test. Una configurazione può usare dei blocchi veri (un banco di prova).\",\"test.configNone\":\"Simulata (nessuna configurazione)\",\"test.realTitle\":\"«{name}» usa blocchi veri\",\"test.realText\":\"La configurazione «{name}» usa davvero: {blocks}. Gli allarmi di sicurezza sorvegliano l'esecuzione; a un allarme, a Ferma, a un errore e alla fine di ogni scenario il motore applica lo stato sicuro.\",\"test.realGo\":\"Esegui con i blocchi veri\",\"test.realNoSafety\":\"«{name}» usa blocchi veri: prima servono almeno un allarme di sicurezza e un valore dello stato sicuro (sezione Sicurezza del test).\",\"test.newWindow\":\"Nuova finestra di test\",\"test.newWindowText\":\"Una finestra disegnata come quelle del progetto, che si apre solo mentre gira un test. I suoi componenti si raggiungono con gli oggetti nelle versioni di test degli schemi.\",\"test.lastRun\":\"Ultima esecuzione\",\"test.links\":\"Collegamenti tra schemi\",\"test.linksHint\":\"Collegamenti che il test aggiunge dall'uscita di uno schema all'ingresso di un altro, per esempio per chiudere l'anello con un modello.\",\"test.maxSeconds\":\"Tempo massimo (s)\",\"test.maxSecondsHint\":\"Tempo del test dopo il quale uno scenario si ferma come fallito.\",\"test.measure\":\"Misura\",\"test.measure.count\":\"Chiamate\",\"test.measure.value\":\"Ultimo valore\",\"test.mode.each\":\"Ogni valore\",\"test.mode.last\":\"L'ultimo valore\",\"test.mode.never\":\"Mai verificata\",\"test.mode.once\":\"Almeno una volta\",\"test.model\":\"modello\",\"test.modelBlocks\":\"{n} blocchi\",\"test.modelGone\":\"Il modello «{name}» non c'è più nel test\",\"test.modelHint\":\"Uno schema modello esiste solo nel test: l'impianto, il mondo intorno al programma.\",\"test.modelName\":\"Impianto\",\"test.new\":\"Nuovo test\",\"test.newModel\":\"Nuovo modello\",\"test.newText\":\"Un test fa girare il progetto, o una sua parte, con blocchi di test al posto di quelli reali, attraverso i suoi scenari e i suoi casi.\",\"test.noData\":\"Nessun file in test/dati\",\"test.noProbes\":\"Nessuna sonda negli schemi\",\"test.noReports\":\"Ancora nessun report: esegui il test.\",\"test.noRun\":\"Ancora nessun test eseguito.\",\"test.noScenarios\":\"Nessuno scenario: aggiungine uno.\",\"test.noSchemaPorts\":\"Nessuno schema ha blocchi Uscita di schema e Ingresso di schema con un nome.\",\"test.noSteps\":\"Nessun passo.\",\"test.none\":\"Nessun test\",\"test.noneText\":\"Il progetto non ha ancora test. Ne fai uno?\",\"test.notReport\":\"Questo non è un report di un test di Logic Studio (.lsrep)\",\"test.offset\":\"Scostamento\",\"test.op\":\"Confronto\",\"test.op.any\":\"arriva\",\"test.op.contains\":\"contiene\",\"test.op.eq\":\"=\",\"test.op.ge\":\"≥\",\"test.op.gt\":\">\",\"test.op.le\":\"≤\",\"test.op.lt\":\"<\",\"test.op.matches\":\"corrisponde (espressione regolare)\",\"test.op.ne\":\"≠\",\"test.op.none\":\"non arriva\",\"test.op.range\":\"tra\",\"test.op.type\":\"è del tipo\",\"test.openReport\":\"Apri il report\",\"test.openTest\":\"Apri il test\",\"test.openView\":\"Apri la versione di test\",\"test.partBlocks\":\"Blocchi della parte: {list}\",\"test.partFromSelection\":\"Prendi i blocchi selezionati nello schema\",\"test.partNoSelection\":\"Apri prima lo schema «{name}» e seleziona i blocchi della parte.\",\"test.partSchema\":\"Schema\",\"test.period\":\"Periodo (s)\",\"test.phase.cleanup\":\"Pulizia\",\"test.phase.cleanup.hint\":\"sempre alla fine, anche dopo un errore\",\"test.phase.setup\":\"Preparazione\",\"test.phase.setup.hint\":\"prima dei passi\",\"test.phase.steps\":\"Passi\",\"test.phase.steps.hint\":\"quello che lo scenario fa e verifica\",\"test.port\":\"Porta\",\"test.portAuto\":\"automatica\",\"test.probe\":\"Sonda\",\"test.problem.linkGone\":\"Un collegamento aggiunto dal test arriva a un blocco che non c'è più\",\"test.problem.modelName\":\"Il modello {schema} ha il nome di uno schema del progetto\",\"test.problem.replacedGone\":\"Il blocco reale {block} sostituito nel test non c'è più nel suo schema\",\"test.problem.scopeGone\":\"Lo schema {schema} del test non c'è più nel progetto\",\"test.removeModel\":\"Togliere il modello «{name}»?\",\"test.removeScenario\":\"Togliere lo scenario «{name}»?\",\"test.repeatFrom\":\"Dal passo\",\"test.replace\":\"Sostituisci nel test\",\"test.replacedGone\":\"Blocchi sostituiti che non ci sono più nello schema: {list}\",\"test.reportFailed\":\"Il report del test non si è potuto salvare: {error}\",\"test.reportGone\":\"Il report non c'è più\",\"test.reportRun\":\"Velocità {speed} · seme {seed}\",\"test.reportWhen\":\"Iniziato {start} · durato {seconds}\",\"test.reports\":\"Report\",\"test.reportsHint\":\"Ogni esecuzione del test salva un report in test/report (gli ultimi 20).\",\"test.restore\":\"Torna al blocco reale\",\"test.run\":\"Esegui test\",\"test.runAgain\":\"Esegui di nuovo\",\"test.runScenario\":\"Esegui questo scenario\",\"test.running\":\"Test {name}: {time}\",\"test.scenarioTime\":\"{simulated} di tempo del test in {real}\",\"test.scenarios\":\"Scenari\",\"test.scenariosHint\":\"Ogni scenario fa ripartire il programma: Preparazione, poi Passi, poi Pulizia (sempre, anche dopo un errore).\",\"test.schemaGone\":\"Lo schema «{name}» non c'è più nel progetto\",\"test.schemas\":\"Schemi e modelli\",\"test.schemasHint\":\"Apri la versione di test di uno schema per sostituire blocchi reali e aggiungere sonde e verifiche.\",\"test.schemasPartHint\":\"Un test di una parte fa girare solo i blocchi scelti; i suoi ingressi e le sue uscite sono le colonne della tabella dei casi.\",\"test.scope.hint.part\":\"Girano solo alcuni blocchi di uno schema, come uno unit test.\",\"test.scope.hint.project\":\"Girano tutti gli schemi del progetto, come in Prova.\",\"test.scope.hint.schemas\":\"Girano solo gli schemi scelti.\",\"test.scope.kind.part\":\"Una parte di uno schema\",\"test.scope.kind.project\":\"Tutto il progetto\",\"test.scope.kind.schemas\":\"Alcuni schemi\",\"test.scope.label\":\"Cosa prova\",\"test.scope.part\":{\"one\":\"Il blocco selezionato in «{name}»\",\"other\":\"I {n} blocchi selezionati in «{name}»\"},\"test.scope.project\":\"Tutto il progetto\",\"test.scope.schema\":\"Lo schema «{name}»\",\"test.seconds\":\"Secondi\",\"test.seed\":\"Seme\",\"test.seedHint\":\"Lo stesso seme dà gli stessi numeri a caso: stesso test, stesso risultato.\",\"test.shape\":\"Forma\",\"test.shape.saw\":\"Dente di sega\",\"test.shape.sine\":\"Seno\",\"test.shape.square\":\"Quadra\",\"test.shape.triangle\":\"Triangolo\",\"test.source\":\"Da\",\"test.source.capture\":\"Una cattura\",\"test.source.console\":\"Una console\",\"test.source.port\":\"Una porta\",\"test.source.probe\":\"Una sonda\",\"test.source.ui\":\"Un componente\",\"test.speed\":\"Velocità\",\"test.speed.0\":\"Il più veloce possibile\",\"test.speed.1\":\"Tempo reale (×1)\",\"test.speed.10\":\"×10\",\"test.speed.100\":\"×100\",\"test.speedHint\":\"Il tempo del test: a ×10 dieci minuti passano in uno; il più veloce possibile salta le attese.\",\"test.statusScenarios\":{\"one\":\"1 scenario\",\"other\":\"{n} scenari\"},\"test.statusCases\":{\"one\":\"1 caso\",\"other\":\"{n} casi\"},\"test.stop\":\"Ferma\",\"test.tab\":\"Test\",\"test.tabLabel\":\"{name} · test {test}\",\"test.target\":\"Blocco\",\"test.text\":\"Testo\",\"test.timeColumn\":\"Colonna del tempo\",\"test.times\":\"Volte\",\"test.to\":\"A\",\"test.tolerance\":\"Tolleranza\",\"test.touching\":\"{block} in {schema} tocca il mondo ({effects})\",\"test.unkeep\":\"Non lasciarlo più vero\",\"test.unknownEffects\":\"I moduli di questi blocchi non dicono cosa toccano, quindi il test non li ha potuti controllare: {list}\",\"test.up\":\"Sposta su\",\"test.value\":\"Valore\",\"test.values\":\"Valori\",\"test.verdict.empty\":\"Niente da eseguire\",\"test.verdict.ending\":\"In chiusura\",\"test.verdict.error\":\"Errore\",\"test.verdict.failed\":\"Fallito\",\"test.verdict.ok\":\"Fatto\",\"test.verdict.passed\":\"Passato\",\"test.verdict.running\":\"In corso\",\"test.verdict.skipped\":\"Saltato\",\"test.verdict.stopped\":\"Fermato\",\"test.verdict.waiting\":\"In attesa\",\"test.violation.groups\":\"I gruppi sono del progetto: cambiali nello schema vero\",\"test.violation.realChanged\":\"Le impostazioni di un blocco reale sono del progetto: cambiale nello schema vero\",\"test.violation.realLinked\":\"Un collegamento nuovo tra due blocchi reali va nello schema vero, non nel test\",\"test.violation.realRemoved\":\"In un test un blocco reale non si toglie: sostituiscilo\",\"test.violation.realUnlinked\":\"Un collegamento tra blocchi reali è del progetto: resta\",\"test.when\":\"Quando\",\"test.when.during\":\"Per tutto (s)\",\"test.when.now\":\"Adesso\",\"test.when.within\":\"Entro (s)\",\"test.which\":\"Test\",\"test.window\":\"Finestra\",\"open.testAlone\":\"Questo test non è in un progetto\",\"open.testAloneText\":\"Un test (.lstest) o un report (.lsrep) si apre con il suo progetto: nella sua cartella e in quelle sopra non c'è un .lsproj.\"}}")
+	en: /* @__PURE__ */ JSON.parse("{\"strings\":{\"@name\":\"Logic Studio IDE\",\"@description\":\"Logic blocks linked together, as in OpenBack: schemas, projects with windows made of UI components, consoles. The engine runs them in lilOS, also with lilOS closed; the Marketplace installs the modules of blocks.\",\"app.name\":\"Logic Studio IDE\",\"tabs.label\":\"Open editors\",\"tabs.home\":\"Home\",\"tabs.map\":\"{name} · Map\",\"left.project\":\"Project\",\"left.blocks\":\"Blocks\",\"left.components\":\"Components\",\"left.resize\":\"Resize the panel\",\"side.collapse\":\"Hide the panel\",\"side.expand\":\"Show the panel\",\"block.obsolete\":\"Obsolete block: it still works, but it is no longer in the list of blocks.\",\"common.save\":\"Save\",\"common.create\":\"Create\",\"common.ok\":\"OK\",\"tb.undo\":\"Undo\",\"tb.redo\":\"Redo\",\"tb.test\":\"Test\",\"tb.stop\":\"Stop\",\"tb.activate\":\"Activate\",\"tb.activateHint\":\"Run the saved project as an active program: it goes on with lilOS closed\",\"tb.map\":\"Map\",\"tb.home\":\"Home\",\"empty.text\":\"No open tabs.\",\"tb.options\":\"Project options\",\"tb.fit\":\"Fit\",\"tb.zoomIn\":\"Zoom in\",\"tb.zoomOut\":\"Zoom out\",\"tb.zoomReset\":\"Actual size\",\"tb.align\":\"Align\",\"tb.alignHint\":\"Line up the selected blocks, horizontally or vertically (select at least 2)\",\"align.left\":\"Left edges\",\"align.center\":\"Centres (horizontally)\",\"align.right\":\"Right edges\",\"align.spreadX\":\"Spread horizontally\",\"align.top\":\"Top edges\",\"align.middle\":\"Middles (vertically)\",\"align.bottom\":\"Bottom edges\",\"align.spreadY\":\"Spread vertically\",\"status.engine\":\"Logic Studio Engine · {n} modules\",\"status.noEngine\":\"The engine does not answer\",\"status.project\":\"Project {name}\",\"status.single\":\"A schema alone\",\"status.schema\":\"Blocks {blocks} / {maxBlocks} · links {links} / {maxLinks} · {zoom}%\",\"status.map\":\"{schemas} schemas · {windows} windows · {links} links between schemas\",\"open.uiAlone\":\"This window is not in a project\",\"open.uiAloneText\":\"A window (.lsui) opens with its project: no .lsproj was found in its folder or above.\",\"open.failed\":\"It could not be opened\",\"open.pick\":\"Open a project or a schema\",\"new.title\":\"New project\",\"new.text\":\"The project is a folder in «{folder}», with the folders schemi, ui and risorse.\",\"new.folder\":\"Logic Studio\",\"new.name\":\"Name\",\"new.default\":\"My project\",\"new.create\":\"Create\",\"close.unsaved\":\"«{name}» has changes not saved\",\"close.unsavedText\":\"If you do not save them, they are lost.\",\"close.discard\":\"Do not save\",\"close.project\":\"The project «{name}» has changes not saved\",\"close.saveAll\":\"Save all\",\"save.failed\":\"Saving failed\",\"ws.gone\":\"The file is not there any more\",\"ws.notLogic\":\"It is not a project (.lsproj) or a schema (.lsch) of Logic Studio\",\"ws.noName\":\"The project needs a name\",\"ws.missingFile\":\"The file {path} is missing\",\"ws.nameTaken\":\"The project already has an element called «{name}»\",\"ws.newFolder\":\"New folder\",\"explorer.none\":\"Open or create a project from Home.\",\"group.schemas\":\"Schemas\",\"group.windows\":\"Windows\",\"group.resources\":\"Resources\",\"explorer.new.schemas\":\"New schema\",\"explorer.new.windows\":\"New window\",\"explorer.new.resources\":\"Add a resource\",\"explorer.newFolder\":\"New folder\",\"explorer.open\":\"Open\",\"explorer.rename\":\"Rename\",\"explorer.remove\":\"Remove\",\"explorer.makeMain\":\"Make it the main window\",\"explorer.main\":\"Main window: opens from the apps menu\",\"explorer.unsaved\":\"Not saved\",\"explorer.name\":\"Name\",\"explorer.badName\":\"A name without / \\\\ : * ? \\\" < > |\",\"explorer.failed\":\"It could not be done\",\"explorer.removeItem\":\"Remove «{name}»?\",\"explorer.removeItemText\":\"It goes to the trash. Its links in the project are removed.\",\"explorer.removeFolder\":\"Remove the folder «{name}»?\",\"explorer.removeFolderText\":\"It goes to the trash with everything inside.\",\"entry.none\":\"Opens only from other windows of the app\",\"entry.file\":\"Opens a type of file\",\"entry.action\":\"Item in the menu of files\",\"entry.call\":\"Called by other apps\",\"entry.login\":\"When the user signs in\",\"entry.main\":\"Apps menu (main window)\",\"entry.extPlaceholder\":\"Extensions: csv, txt\",\"entry.label\":\"Label\",\"cat.blocks.value\":\"Values\",\"cat.blocks.constMath\":\"Math constants\",\"cat.blocks.constPhysics\":\"Physical constants\",\"cat.blocks.constAstro\":\"Astronomical constants\",\"cat.blocks.logic\":\"Logic\",\"cat.blocks.math\":\"Math\",\"cat.blocks.text\":\"Text\",\"cat.blocks.object\":\"Objects\",\"cat.blocks.list\":\"Lists\",\"cat.blocks.matrix\":\"Matrices\",\"cat.blocks.units\":\"Unit conversions\",\"cat.blocks.signal\":\"Signals\",\"cat.blocks.control\":\"Automatic control\",\"cat.blocks.geometry\":\"Geometry\",\"cat.blocks.trig\":\"Trigonometry\",\"cat.blocks.functions\":\"Functions\",\"cat.blocks.integrals\":\"Integrals\",\"cat.blocks.analysis\":\"Numerical analysis\",\"cat.blocks.hardware\":\"Hardware\",\"cat.blocks.time\":\"Time\",\"cat.blocks.console\":\"Console\",\"cat.blocks.schema\":\"Schema ports\",\"cat.blocks.ui\":\"UI components\",\"cat.blocks.lilos\":\"lilOS\",\"cat.blocks.net\":\"Network\",\"cat.blocks.db\":\"Databases\",\"cat.blocks.exception\":\"Exceptions\",\"cat.blocks.other\":\"Other\",\"cat.components.text\":\"Text\",\"cat.components.values\":\"Text and values\",\"cat.components.commands\":\"Commands\",\"cat.components.containers\":\"Containers\",\"cat.components.charts\":\"Charts\",\"cat.components.other\":\"Other\",\"cat.blocks.draw\":\"Drawing\",\"cat.components.draw\":\"Drawing\",\"menu.editText\":\"Write the text\",\"inspector.drawingHint\":\"A drawing on the schema: it has no ports and the program does not run it. Drag its corner to resize it; double click on it to write its text.\",\"field.themeColor\":\"theme colour\",\"field.pickColor\":\"Choose a colour\",\"palette.search\":\"Search…\",\"palette.empty\":\"No module installed\",\"palette.noMatch\":\"Nothing found\",\"palette.noEngine\":\"The engine of Logic Studio does not answer\",\"palette.collapse\":\"Collapse\",\"palette.expand\":\"Expand\",\"palette.collapseAll\":\"Collapse all\",\"palette.expandAll\":\"Expand all\",\"palette.collapseSubs\":\"Collapse the groups of this category\",\"palette.expandSubs\":\"Expand the groups of this category\",\"palette.otherSub\":\"Others\",\"port.error\":\"Exception\",\"block.missing\":\"The module is missing\",\"block.missingText\":\"This block ({type}) comes from a module that is not installed. Install it from the Marketplace, or remove the block.\",\"limit.blocks\":\"At most {n} blocks per schema\",\"menu.duplicate\":\"Duplicate\",\"menu.mirror\":\"Mirror\",\"menu.label\":\"Label…\",\"menu.labelText\":\"A name for this block, shown on it instead of its kind.\",\"menu.openWindow\":\"Open its window\",\"menu.removeBlock\":\"Remove the block\",\"menu.removeBlocks\":{\"one\":\"Remove the block\",\"other\":\"Remove {n} blocks\"},\"menu.removeLink\":\"Remove the link\",\"menu.addHere\":\"Add a block here\",\"menu.selectAll\":\"Select all\",\"inspector.title\":\"Properties\",\"inspector.nothing\":\"Nothing selected\",\"inspector.many\":{\"one\":\"1 block selected\",\"other\":\"{n} blocks selected\"},\"inspector.links\":{\"one\":\"1 link selected\",\"other\":\"{n} links selected\"},\"inspector.schema\":\"Schema\",\"inspector.name\":\"Name\",\"inspector.blocks\":\"Blocks\",\"inspector.schemaPorts\":\"Schema ports\",\"inspector.noSchemaPorts\":\"No ports: add a Parameter (schema input) or Return (schema output) block to link this schema to the others of the project.\",\"inspector.schemaHint\":\"Schemas of a project are linked only through their schema ports, in the map.\",\"inspector.label\":\"Label\",\"inspector.settings\":\"Settings\",\"inspector.ports\":\"Ports\",\"inspector.block\":\"Block\",\"inspector.inputs\":\"Inputs\",\"inspector.outputs\":\"Outputs\",\"inspector.addInput\":\"Add input\",\"inspector.addOutput\":\"Add output\",\"inspector.addedCount\":\"Added: {n} of {max}\",\"inspector.basePort\":\"Base port: it cannot be removed\",\"inspector.ofComponent\":\"of the component\",\"inspector.up\":\"Move up\",\"inspector.down\":\"Move down\",\"inspector.removePort\":\"Remove\",\"inspector.portSettings\":\"Settings of this port\",\"inspector.portSettingsClose\":\"Close the settings of this port\",\"inspector.hidePort\":\"Hide on the drawing\",\"inspector.showPort\":\"Show on the drawing\",\"inspector.linkedPort\":\"Linked: it cannot be hidden\",\"inspector.starts\":\"starts it\",\"inspector.startValue\":\"at start\",\"inspector.removeQ\":\"Remove the port «{name}»?\",\"inspector.removeLinks\":{\"one\":\"It has 1 link, which is removed too. Ctrl+Z puts them back.\",\"other\":\"It has {n} links, which are removed too. Ctrl+Z puts them back.\"},\"inspector.componentRemoveLinks\":{\"one\":\"It has 1 link in the schemas, which is removed too.\",\"other\":\"It has {n} links in the schemas, which are removed too.\"},\"inspector.componentPortsHint\":\"The added ports belong to the component in its window: every object of it in the schemas has them.\",\"inspector.aloneHint\":\"In a project, this port can be linked to other schemas in the map.\",\"inspector.projectLinks\":\"Links in the project\",\"inspector.noProjectLinks\":\"Not linked yet: link it in the map.\",\"inspector.unlink\":\"Unlink\",\"inspector.linkSetting\":\"Link: it becomes an input of the block\",\"inspector.unlinkSetting\":\"Unlink: a fixed setting again\",\"inspector.notLinkable\":\"This setting cannot be linked (a password, code, a console, a setting read only at the start, or the block does not allow it)\",\"inspector.settingLinked\":\"The value written here is the one at the start: while the program runs, the input «{name}» changes it\",\"inspector.settingInput\":\"The block's input «{name}» sets it while the program runs\",\"inspector.unlinkSettingQ\":\"Unlink «{name}»?\",\"inspector.unlinkShort\":\"Unlink\",\"inspector.secretSaved\":\"Saved, encrypted: type to change it\",\"inspector.secretEmpty\":\"Not set\",\"inspector.secretClear\":\"Clear\",\"inspector.secretFailed\":\"The password was not saved: {message}\",\"inspector.inMap\":\"In the map\",\"inspector.component\":\"UI component\",\"inspector.componentAlone\":\"A schema alone has no windows.\",\"inspector.window\":\"Window\",\"inspector.componentName\":\"Component\",\"type.number\":\"number\",\"opt.type.number\":\"number\",\"type.bool\":\"yes/no\",\"opt.type.bool\":\"yes/no\",\"type.text\":\"text\",\"opt.type.text\":\"text\",\"type.object\":\"object\",\"opt.type.object\":\"object\",\"type.list\":\"list\",\"opt.type.list\":\"list\",\"type.matrix\":\"matrix\",\"opt.type.matrix\":\"matrix\",\"type.any\":\"any\",\"opt.type.any\":\"any\",\"type.pulse\":\"pulse\",\"opt.type.pulse\":\"pulse\",\"opt.op.eq\":\"a = b\",\"opt.op.ne\":\"a ≠ b\",\"opt.op.gt\":\"a > b\",\"opt.op.ge\":\"a ≥ b\",\"opt.op.lt\":\"a < b\",\"opt.op.le\":\"a ≤ b\",\"opt.op.min\":\"minimum\",\"opt.op.max\":\"maximum\",\"opt.op.avg\":\"average\",\"opt.op.abs\":\"absolute value\",\"opt.op.round\":\"round\",\"opt.op.floor\":\"round down\",\"opt.op.ceil\":\"round up\",\"opt.op.sqrt\":\"square root\",\"opt.op.neg\":\"change sign\",\"opt.op.sin\":\"sine\",\"opt.op.cos\":\"cosine\",\"opt.op.log\":\"natural log\",\"opt.op.exp\":\"exponential\",\"opt.op.upper\":\"UPPER CASE\",\"opt.op.lower\":\"lower case\",\"opt.op.trim\":\"trim spaces\",\"opt.op.length\":\"length\",\"opt.op.contains\":\"contains\",\"opt.op.replace\":\"replace\",\"opt.op.sum\":\"sum\",\"opt.level.normal\":\"normal\",\"opt.level.info\":\"information\",\"opt.level.warning\":\"warning\",\"opt.level.error\":\"error\",\"opt.format.text\":\"text\",\"opt.format.json\":\"readable JSON\",\"opt.kind.number\":\"number\",\"opt.kind.text\":\"text\",\"opt.kind.bool\":\"yes/no\",\"opt.kind.json\":\"JSON\",\"opt.kind.key\":\"a key\",\"opt.to.number\":\"number\",\"opt.to.text\":\"text\",\"opt.to.bool\":\"yes/no\",\"opt.to.json\":\"JSON text\",\"opt.to.parse\":\"from JSON text\",\"opt.order.asc\":\"ascending\",\"opt.order.desc\":\"descending\",\"opt.where.append\":\"at the end\",\"opt.where.prepend\":\"at the start\",\"kind.text\":\"text\",\"kind.number\":\"number\",\"kind.bool\":\"yes/no\",\"kind.key\":\"a key\",\"kind.test\":\"Test\",\"kind.active\":\"Active\",\"state.starting\":\"Starting\",\"state.running\":\"Running\",\"state.stopped\":\"Stopped\",\"state.failed\":\"Stopped by an error\",\"state.waiting\":\"Waiting for a module\",\"console.main\":\"Main\",\"console.mainHint\":\"The main console: it is always there and gets the exceptions no block handles\",\"console.asking\":\"Waiting for an answer\",\"console.detach\":\"Detach\",\"console.expand\":\"Show the panel\",\"console.collapse\":\"Hide the panel\",\"console.add\":\"New console\",\"console.idle\":\"Test the project to see its consoles here.\",\"console.hint\":\"Enter sends · Esc cancels\",\"console.windowTitle\":\"Console {name}\",\"problems.title\":\"Problems\",\"problems.none\":\"No problems\",\"problems.missingBlock\":\"The block {block} ({type}) comes from a module that is not installed\",\"problems.noWindow\":\"The block {block} stands for a component of the window «{window}», which is not there\",\"problems.noComponent\":\"The block {block} stands for the component «{component}», which is not there\",\"problems.noPortName\":\"A schema port has no name\",\"problems.noMain\":\"The project has windows but no main window\",\"run.testing\":\"Testing {time}\",\"run.saveFirst\":\"Save before activating?\",\"run.saveFirstText\":\"An active program runs the saved project.\",\"run.alreadyActive\":\"«{name}» is already active\",\"run.alreadyActiveText\":\"The active program stops and starts again with the project as it is now.\",\"run.replace\":\"Replace\",\"run.activated\":\"«{name}» is active\",\"run.activatedText\":\"It runs in lilOS also with this window and lilOS closed, until you stop it from Home.\",\"cat.blocks.program\":\"Program\",\"tb.args\":\"Arguments\",\"tb.argsHint\":\"The command line of the tests (read by the blocks Arguments and Option)\",\"args.title\":\"Arguments of the tests\",\"args.text\":\"As if the program were run with lilos logic run FILE followed by these. Spaces separate them; put one with spaces between quotes.\",\"args.label\":\"Arguments\",\"args.placeholder\":\"e.g. report.csv --verbose --port=8080 -o \\\"My file.txt\\\"\",\"args.save\":\"Keep\",\"run.closed\":\"Closed by the program with the value {value}\",\"home.intro\":\"Logic blocks linked together: data go along the links and each block does something with them. A project groups schemas and windows; the engine runs it in lilOS.\",\"home.new\":\"New project\",\"home.open\":\"Open…\",\"home.recent\":\"Recent\",\"home.noRecent\":\"No project opened yet\",\"home.programs\":\"My programs\",\"home.noPrograms\":\"Nothing running: test a project, or activate it\",\"home.noEngine\":\"The engine of Logic Studio (module logicstudio-engine) is not installed or does not answer.\",\"home.appstore\":\"Open the AppStore\",\"home.colName\":\"Program\",\"home.colKind\":\"Kind\",\"home.colState\":\"State\",\"home.colSince\":\"Since\",\"home.openProject\":\"Open the project\",\"home.stop\":\"Stop\",\"home.forget\":\"Remove\",\"home.stopQ\":\"Stop «{name}»?\",\"home.stopText\":\"It does not start again with lilOS until you activate it again.\",\"home.usage\":\"What I use\",\"usage.active\":\"Active programs\",\"usage.tests\":\"Tests\",\"usage.net\":\"Network requests this minute\",\"usage.log\":\"Log\",\"usage.cpuMem\":\"At most {cpu}% of the CPU and {mem} MB of memory for all my programs.\",\"map.objectsIn\":\"{n} components · objects in {list}\",\"map.noObjects\":\"{n} components · no object in the schemas\",\"map.project\":\"Project\",\"map.main\":\"Main window\",\"map.links\":\"Links between schemas\",\"map.noLinks\":\"No links yet\",\"map.hint\":\"Drag from an output of a schema to an input of another to link them. Windows are reached through the objects of their components in the schemas.\",\"options.title\":\"Project options\",\"options.general\":\"General\",\"options.windows\":\"Windows\",\"options.consoles\":\"Consoles\",\"options.app\":\"The app and its windows\",\"options.name\":\"Name\",\"options.version\":\"Version\",\"options.versionHint\":\"Three numbers: 1.0.0\",\"options.description\":\"Description\",\"options.windowsHint\":\"lilOS opens the windows of the project. The main window is required: it opens from the apps menu.\",\"options.noWindows\":\"The project has no windows yet.\",\"options.main\":\"Main window\",\"options.mainHint\":\"It can be changed, never removed.\",\"options.window\":\"Window\",\"options.opensFrom\":\"Opens from\",\"options.unlinkedHint\":\"A window with no entry point opens only from another window of the app (a button with «Open a window»).\",\"options.consoleList\":\"Consoles of the project\",\"options.consoleName\":\"Name\",\"options.color\":\"Color\",\"options.keep\":\"Lines kept\",\"options.mainConsole\":\"fixed: renamed, never removed\",\"options.remove\":\"Remove\",\"options.removeHint\":\"Removing a console, its blocks write to the main one.\",\"options.newConsole\":\"Console {n}\",\"options.removeConsoleQ\":\"Remove the console «{name}»?\",\"options.outside\":\"Outside the IDE\",\"outside.all\":\"Show them all\",\"outside.all.hint\":\"each console opens in a window when the project starts\",\"outside.onInput\":\"Only when they ask for something\",\"outside.onInput.hint\":\"a console opens when an Input (readline) block waits\",\"outside.hidden\":\"Do not show them\",\"outside.hidden.hint\":\"nothing on screen: lines go to the log as «Copy to the log» says, questions get their default value\",\"outside.main\":\"All in the main console\",\"outside.main.hint\":\"one window, each line with the name of its console\",\"options.details\":\"Details\",\"options.closeAfter\":\"Close the console after the answer\",\"options.notify\":\"A notification when a console asks for something and the project has no windows open\",\"options.copyToLog\":\"Copy to the log of the project\",\"log.none\":\"nothing\",\"log.warnings\":\"warnings and errors\",\"log.all\":\"every line\",\"options.mainOpens\":\"With «All in the main console», the main one opens\",\"mainOpens.start\":\"when the project starts\",\"mainOpens.onInput\":\"when it asks for something\",\"options.consoleQuota\":\"Lines kept in memory count in your memory quota; lines copied to the log count in your log quota.\",\"options.appHint\":\"What the windows of the project share while it runs: also in the app made from it.\",\"options.keepValues\":\"A window opened again shows the last values at once\",\"options.keepValuesHint\":\"The engine keeps the last value sent to each component.\",\"options.syncCopies\":\"Copies of the same window stay in step\",\"options.syncCopiesHint\":\"The same window open on two devices shows the same values; a change on one shows on the other.\",\"options.commandsHint\":\"Buttons, switches and sliders send something only when someone uses them in an open window: nothing is pressed again when a window opens.\",\"status.window\":\"{n} components / {max} · {w} × {h}\",\"window.design\":\"Design\",\"window.preview\":\"Preview\",\"window.previewOf\":\"Preview\",\"window.window\":\"Window\",\"window.title\":\"Title\",\"window.width\":\"Width (px)\",\"window.height\":\"Height (px)\",\"window.resizable\":\"The user can resize it\",\"window.resize\":\"Drag to resize the window\",\"window.resizeHint\":\"Or drag the right edge, the bottom edge or the corner of the window. The size is that of its content, without the title bar.\",\"window.opening\":\"When it opens\",\"window.state\":\"State\",\"window.state.normal\":\"Normal\",\"window.state.maximized\":\"Maximized\",\"window.modal\":\"Dialog\",\"window.modalHint\":\"While it is open, the other windows of the app opened before it cannot be used: a click on them brings this one forward.\",\"window.onTop\":\"Always on top\",\"window.flag.modal\":\"Dialog\",\"window.flag.onTop\":\"On top\",\"window.opens\":\"Opens from\",\"window.hint\":\"Add components from the palette on the left: a click puts it into the container selected, dragging puts it where the blue line shows.\",\"window.missing\":\"This component ({type}) comes from a module that is not installed.\",\"window.portsHint\":\"← what a schema sets, → what the user does. The schemas reach the component through its object.\",\"window.object\":\"Objects in the schemas\",\"window.openObject\":\"Open it in the schema\",\"window.noObject\":\"No schema has its object yet: without it the component shows and does nothing.\",\"window.testObject\":\"A test window: the object of its components goes in the test version of a schema (open the test, then «Open the test version»), never in the project's schema.\",\"window.inSchema\":\"In the schema\",\"window.makeObject\":\"Make its object\",\"window.inOtherSchema\":\"Also in the schema\",\"window.makeObjectToo\":\"Put it in this schema too\",\"window.askTitle\":\"Where does the logic block of «{name}» go?\",\"window.askText\":\"Every UI component has its object in a schema: the other blocks of that schema link to it. You can also make it later in Properties.\",\"window.newSchema\":\"New schema…\",\"window.later\":\"Later\",\"window.remove\":\"Remove the component\",\"window.removeQ\":\"Remove the component?\",\"window.removeLinked\":\"Its objects in the schemas go too, and they are linked to other blocks: {list}. Those links will be removed.\",\"window.linkedOne\":\"«{schema}» (1 link)\",\"window.linkedMany\":\"«{schema}» ({n} links)\",\"limit.components\":\"At most {n} components per window\",\"action.none\":\"Nothing\",\"action.open\":\"Open a window\",\"action.close\":\"Close this window\",\"action.hint\":\"It also sends «pressed» to its object in the schema.\",\"opt.size.small\":\"small\",\"opt.size.normal\":\"normal\",\"opt.size.title\":\"title\",\"opt.align.start\":\"start\",\"opt.align.center\":\"center\",\"opt.align.end\":\"end\",\"opt.align.stretch\":\"stretch\",\"opt.variant.primary\":\"primary\",\"opt.variant.normal\":\"normal\",\"opt.variant.danger\":\"danger\",\"opt.color.green\":\"green\",\"opt.color.red\":\"red\",\"opt.color.yellow\":\"yellow\",\"opt.color.blue\":\"blue\",\"opt.fit.contain\":\"whole image\",\"opt.fit.cover\":\"fill the space\",\"opt.kind.date\":\"date\",\"opt.kind.time\":\"time\",\"opt.kind.datetime-local\":\"date and time\",\"opt.kind.file\":\"a file\",\"opt.kind.folder\":\"a folder\",\"opt.kind.line\":\"line\",\"opt.kind.space\":\"space\",\"home.openWindow\":\"Open its window\",\"tb.createApp\":\"Make app…\",\"tb.createAppHint\":\"Make a lilOS app from the project, and run it\",\"app.title\":\"Make an app from «{name}»\",\"app.text\":\"The app has the windows of the project and uses the engine of this lilOS. For now it is not installed: it runs from its folder, only for you, while its windows are open.\",\"app.where\":\"The package goes into {folder}<id>: open its .lsapp file to run it again.\",\"app.folder\":\"Apps made\",\"app.id\":\"Id\",\"app.badId\":\"Lower-case letters, digits and -, starting with a letter\",\"app.version\":\"Version\",\"app.description\":\"Description\",\"app.icon\":\"Icon\",\"app.color\":\"Color\",\"app.color.green\":\"green\",\"app.color.blue\":\"blue\",\"app.color.violet\":\"violet\",\"app.color.teal\":\"teal\",\"app.color.orange\":\"orange\",\"app.color.red\":\"red\",\"app.create\":\"Make\",\"app.createRun\":\"Make and run\",\"app.done\":\"«{name}» is ready\",\"app.doneText\":\"The package is in {path}. Open its .lsapp file to run it.\",\"app.failed\":\"The app could not be made\",\"app.appName\":\"Name of the app\",\"kind.app\":\"App (not installed)\",\"kind.cli\":\"Command line\",\"kind.suite\":\"Tests\",\"tb.docs\":\"Documentation\",\"menu.docs\":\"Documentation\",\"menu.docsSchema\":\"Documentation of the schema editor\",\"menu.docsWindow\":\"Documentation of the window editor\",\"menu.openObject\":\"Show its object in the schema\",\"palette.add\":\"Add\",\"docs.title\":\"Logic Studio documentation\",\"docs.back\":\"Back (Alt+←)\",\"docs.forward\":\"Forward (Alt+→)\",\"docs.home\":\"Start page\",\"docs.search\":\"Search the documentation\",\"docs.contents\":\"Contents\",\"docs.loading\":\"Loading…\",\"docs.failed\":\"The page could not be read: {error}\",\"docs.missingTitle\":\"Page not found\",\"docs.missingType\":\"«{name}» ({type}) has no documentation page yet.\",\"docs.missing\":\"There is no page at «{address}».\",\"docs.packIndex\":\"Go to the module's page\",\"docs.ide\":\"Guide to the IDE\",\"docs.overview\":\"Overview\",\"docs.noResults\":\"Nothing found.\",\"group.run\":\"Run\",\"group.name\":\"Group\",\"group.blocks\":\"{n} blocks\",\"group.thread\":\"Thread\",\"group.collapse\":\"Collapse\",\"group.expand\":\"Expand\",\"group.runOff\":\"Nothing is linked to Run: the blocks of the group do not start\",\"group.runOn\":\"Run is linked ({n}): at every pulse the group starts again, from its blocks that go by themselves (such as Value)\",\"group.runInside\":\"Inside the group, Run sends its pulse to {n} ports\",\"group.make\":\"Group\",\"group.addTo\":\"Add to group\",\"group.takeOut\":\"Take out of the group\",\"group.rename\":\"Rename group\",\"group.threadToggle\":\"Run in a thread of its own\",\"group.ungroup\":\"Ungroup\",\"group.remove\":\"Remove the group and its blocks\",\"group.manySel\":\"{blocks} blocks and {groups} groups selected\",\"group.collapsedField\":\"Collapsed into one block\",\"group.threadField\":\"Run in a thread of its own\",\"group.threadHint\":\"The blocks of the group run apart from the rest of the program: a slow block does not slow down the others. Each thread has half of your memory quota.\",\"group.threadNo\":\"Schema inputs and outputs and UI objects cannot be in a group with a thread of its own: the engine refuses the schema.\",\"group.exposed\":\"Exposed ports\",\"group.noExposed\":\"No port exposed: nothing outside the group reaches its blocks.\",\"group.exposeHint\":\"To expose a port, link it from outside the group, or use the button beside its eye in the properties of the block.\",\"group.expose\":\"Expose outside the group\",\"group.unexpose\":\"Do not expose\",\"group.unexposeQ\":\"Stop exposing «{name}»?\",\"group.inGroup\":\"In the group «{name}»\",\"group.show\":\"Show the group\",\"settings.loading\":\"Reading…\",\"settings.noEngine\":\"The engine of Logic Studio (module logicstudio-engine) is not installed or does not answer.\",\"settings.mine.label\":\"My use\",\"settings.mine.usage\":\"What my programs use\",\"settings.mine.programs\":\"My programs\",\"settings.admin.title\":\"Administration\",\"settings.admin.where\":\"Limits, quotas, everybody's programs and hardware\",\"settings.admin.whereHint\":\"What administrators decide for every user of Logic Studio is in Control Panel → Logic Studio.\",\"settings.admin.open\":\"Open Control Panel\",\"settings.active\":\"Active programs\",\"settings.activeHint\":\"They run also with lilOS closed.\",\"settings.tests\":\"Tests running\",\"settings.testsHint\":\"A test stops by itself after {min} minutes.\",\"settings.net\":\"Network requests this minute\",\"settings.log\":\"Log\",\"settings.cpuMem\":\"CPU and memory\",\"settings.cpuMemValue\":\"at most {cpu}% · {mem} MB\",\"settings.noPrograms\":\"No programs\",\"settings.program\":\"Program\",\"settings.kind\":\"Kind\",\"settings.state\":\"State\",\"settings.since\":\"Since\",\"settings.kind.test\":\"Test\",\"settings.kind.active\":\"Active\",\"settings.state.starting\":\"Starting\",\"settings.state.running\":\"Running\",\"settings.state.stopped\":\"Stopped\",\"settings.state.failed\":\"Stopped by an error\",\"settings.state.waiting\":\"Waiting for a module\",\"settings.stop\":\"Stop\",\"settings.stopConfirm\":\"Stop it\",\"settings.forget\":\"Remove\",\"settings.packages.label\":\"Modules\",\"settings.packages.title\":\"Modules of blocks and components\",\"settings.packages.counts\":\"{blocks} blocks · {components} components\",\"settings.packages.more\":\"More modules\",\"settings.packages.moreHint\":\"New blocks and components come with Logic Studio modules: install them from the Marketplace.\",\"settings.kind.app\":\"App (not installed)\",\"settings.kind.cli\":\"Command line\",\"settings.kind.suite\":\"Tests\",\"settings.title\":\"Logic Studio settings\",\"settings.mine.description\":\"What your programs use of your quota, and your programs.\",\"settings.packages.description\":\"The modules of blocks and components you see: yours and those installed for everybody.\",\"tb.settings\":\"Logic Studio settings\",\"home.settings\":\"Settings\",\"pw.foot\":\"Click: add · Drag into the editor · F1: help\",\"pw.searchIn\":\"Search in {group}…\",\"pw.searchAllBlocks\":\"Search all blocks…\",\"pw.searchAllComponents\":\"Search all components…\",\"pw.scopeGroup\":\"Searches only in {group}\",\"pw.scopeAll\":\"Searches everywhere\",\"pw.groups\":\"Groups\",\"pw.count\":\"{groups} groups · {items}\",\"pw.open\":\"Open ›\",\"pw.noMatch\":\"Nothing matches «{q}»\",\"pw.noMatchIn\":\"Nothing matches «{q}» in {group}\",\"pw.alsoElsewhere\":\"Also in other groups: {n}\",\"pw.searchEverywhere\":\"Search everywhere\",\"settings.palette.label\":\"Blocks and components\",\"settings.palette.description\":\"Where you pick the blocks of schemas and the components of windows, and how you see them.\",\"settings.palette.where\":\"Where they are\",\"settings.palette.show\":\"Show blocks and components\",\"settings.palette.panel\":\"In the left panel\",\"settings.palette.window\":\"In a window, as icons\",\"settings.palette.panelHint\":\"A list by category, beside the project.\",\"settings.palette.windowHint\":\"Groups and icons in a window of their own; the left panel keeps only the project. Ctrl+B opens and closes it.\",\"settings.palette.windowTitle\":\"The window\",\"settings.palette.iconSize\":\"Icon size\",\"settings.palette.size.s\":\"Small\",\"settings.palette.size.m\":\"Medium\",\"settings.palette.size.l\":\"Large\",\"settings.palette.names\":\"Name under the icon\",\"settings.palette.namesHint\":\"Many blocks share an icon: without the name they look alike\",\"settings.palette.onTop\":\"Always on top\",\"settings.palette.onTopHint\":\"The window does not go behind the editor\",\"settings.palette.autoOpen\":\"Open by itself\",\"settings.palette.autoOpenHint\":\"When you open a schema or a window of the project\",\"settings.panels.label\":\"Panels\",\"settings.panels.description\":\"When the Properties panel and the consoles open by themselves.\",\"settings.panels.title\":\"Panels that open by themselves\",\"settings.panels.auto\":\"Open the panels when needed\",\"settings.panels.autoHint\":\"Properties and the consoles start folded: Properties opens when you select a block, a link, a component or an element of the map; the consoles open when a line arrives. Questions and problems always open the consoles. Off, the panels stay as you leave them.\",\"settings.schemas.label\":\"Schemas\",\"settings.schemas.description\":\"How the schemas show values, links and the colours of the types.\",\"settings.schemas.values\":\"Values during a test\",\"settings.schemas.portValues\":\"Values on the ports\",\"settings.schemas.portValuesHint\":\"The last value that reached an input, next to its name.\",\"settings.schemas.linkValues\":\"Values on the links\",\"settings.schemas.linkValuesHint\":\"A label halfway along each link with the last value that passed. With values on the ports or on the links, the pointer over a link shows its value too.\",\"settings.schemas.hidden\":\"Values hidden\",\"settings.schemas.hiddenHint\":\"With both off, the values are not shown anywhere, not even with the pointer over a link: the engine does not even send them, so the test does less work.\",\"settings.schemas.links\":\"Links\",\"settings.schemas.arrows\":\"Direction of the links\",\"settings.schemas.arrowsHint\":\"Small arrows show which way the value goes: 20 px from the blocks in view, 50 px from the edge of the view on the side of a block out of view.\",\"settings.schemas.flow\":\"Animated links\",\"settings.schemas.flowHint\":\"During a test, the dashes of the links a value has gone through run in the direction of the value. Off: the dashes stand still.\",\"settings.schemas.colors\":\"Colours of the types\",\"settings.schemas.type.number\":\"Number\",\"settings.schemas.type.bool\":\"Yes/No\",\"settings.schemas.type.text\":\"Text\",\"settings.schemas.type.object\":\"Object\",\"settings.schemas.type.list\":\"List\",\"settings.schemas.type.matrix\":\"Matrix\",\"settings.schemas.type.any\":\"Any\",\"settings.schemas.type.pulse\":\"Pulse\",\"settings.schemas.type.error\":\"Error\",\"settings.schemas.reset\":\"Default colours\",\"settings.schemas.resetHint\":\"The colours of all the types go back to the starting ones.\",\"settings.schemas.resetButton\":\"Reset the colours\",\"settings.palette.openNow\":\"The window of blocks\",\"settings.palette.openButton\":\"Open\",\"cmd.save\":\"Save all\",\"cmd.test\":\"Test or stop\",\"cmd.docs\":\"Documentation\",\"cmd.palette\":\"Blocks in a window\",\"bar.file\":\"File\",\"bar.home\":\"Home\",\"bar.undo\":\"Undo\",\"bar.run\":\"Run\",\"bar.view\":\"View\",\"bar.help\":\"Help\",\"bar.new\":\"New\",\"bar.open\":\"Open\",\"bar.save\":\"Save\",\"bar.tab\":\"Tab\",\"bar.newProject\":\"New project…\",\"bar.openProject\":\"Open project…\",\"bar.recent\":\"Open recent\",\"bar.saveAll\":\"Save all\",\"bar.closeTab\":\"Close tab\",\"bar.test\":\"Test\",\"bar.service\":\"Service\",\"bar.zoom\":\"Zoom\",\"bar.leftPanel\":\"Project and blocks\",\"bar.rightPanel\":\"Properties\",\"bar.consoles\":\"Consoles\",\"bar.blocksWindow\":\"Blocks in a window\",\"bar.componentsWindow\":\"Components in a window\",\"bar.panels\":\"Panels\",\"bar.links\":\"Links\",\"bar.portValues\":\"Values on the ports\",\"bar.portValuesHint\":\"During a test, the last value of each input next to its name\",\"bar.linkValues\":\"Values on the links\",\"bar.linkValuesHint\":\"During a test, the last value on each link. Both values off: hidden, the engine does not send them\",\"bar.linkArrows\":\"Direction\",\"bar.linkArrowsHint\":\"Small arrows with the direction of the links\",\"bar.linkFlow\":\"Animation\",\"bar.linkFlowHint\":\"During a test, the dashes of the links with a value run along them\",\"bar.goTo\":\"Go to\",\"bar.guide.schema\":\"Guide to schemas\",\"bar.guide.window\":\"Guide to windows\",\"bar.guide.map\":\"Guide to projects\",\"bar.guideIde\":\"Logic Studio guide\",\"bar.shortcuts\":\"Keyboard shortcuts\",\"bar.selection\":\"Selection\",\"bar.remove\":\"Delete\",\"bar.blocks\":\"Blocks\",\"bar.addBlock\":\"Add block\",\"bar.components\":\"Components\",\"bar.addComponent\":\"Add component\",\"bar.arrange\":\"Arrange\",\"bar.mode\":\"Mode\",\"bar.project\":\"Project\",\"bar.ctx.block\":\"Block\",\"bar.ctx.link\":\"Link\",\"bar.ctx.component\":\"Component\",\"bar.ctx.element\":\"Element\",\"bar.group\":\"Group\",\"bar.blockDocs\":\"Block documentation\",\"bar.removeBlocks\":\"Delete\",\"bar.groupCollapsed\":\"Collapsed\",\"bar.groupDocs\":\"Group documentation\",\"bar.linkDocs\":\"Link documentation\",\"bar.componentDocs\":\"Component documentation\",\"clip.group\":\"Clipboard\",\"clip.cut\":\"Cut\",\"clip.copy\":\"Copy\",\"clip.paste\":\"Paste\",\"clip.pasteHere\":\"Paste here\",\"cat.blocks.templates\":\"Templates\",\"cat.components.templates\":\"Templates\",\"tpl.group\":\"Templates\",\"tpl.pack\":\"Template\",\"tpl.saveAs\":\"Save as template…\",\"tpl.saveAsHint\":\"The schema or window shown (on the map, the whole project) as a template, to use it again\",\"tpl.saveWindow\":\"Save the window as template…\",\"tpl.saveSelection\":\"Save the selection as template…\",\"tpl.saveSelectionShort\":\"Save as template\",\"tpl.saveProject\":\"Save the project as template…\",\"tpl.manager\":\"My templates\",\"tpl.saveTitle\":\"Save as template\",\"tpl.name\":\"Name\",\"tpl.description\":\"Description\",\"tpl.category\":\"Category\",\"tpl.noCategory\":\"— none —\",\"tpl.replaceQ\":\"Replace the template «{name}»?\",\"tpl.replaceText\":\"There is already a template with this name in this category: it is replaced by the new one.\",\"tpl.replace\":\"Replace\",\"tpl.saved\":\"Template «{name}» saved.\",\"tpl.saveFailed\":\"The template could not be saved\",\"tpl.useFailed\":\"The template could not be used\",\"tpl.openFailed\":\"The template could not be opened\",\"tpl.notTemplate\":\"This is not a Logic Studio template (.lstpl)\",\"tpl.gone\":\"The template file is no longer there\",\"tpl.tooBig\":\"The template file is too big\",\"tpl.warn.secrets\":{\"one\":\"The password of 1 block is not saved: it is asked again where the template is used.\",\"other\":\"The passwords of {n} blocks are not saved: they are asked again where the template is used.\"},\"tpl.warn.linkOne\":\"1 link to blocks outside the selection is not saved.\",\"tpl.warn.links\":\"{n} links to blocks outside the selection are not saved.\",\"tpl.warn.objects\":\"The objects of UI components get their window and component chosen again where they do not fit.\",\"tpl.warn.resources\":\"Too big to go into the template (more than 10 MB together), left out: {list}\",\"tpl.warn.opens\":\"Buttons that open another window do nothing where the project has no window with that name.\",\"tpl.note.components\":{\"one\":\"1 object of a UI component needs its component chosen again (Properties).\",\"other\":\"{n} objects of UI components need their component chosen again (Properties).\"},\"tpl.note.consoles\":\"Consoles missing in this project, the main one is used instead: {list}.\",\"tpl.note.missing\":\"Modules not installed (their blocks are dashed): {list}.\",\"tpl.note.actions\":{\"one\":\"1 button opened a window this project does not have: now it does nothing.\",\"other\":\"{n} buttons opened a window this project does not have: now they do nothing.\"},\"tpl.note.noResources\":\"A schema alone has no risorse/ folder: the images of the template were not copied.\",\"tpl.sum.blocks\":{\"one\":\"1 block\",\"other\":\"{n} blocks\"},\"tpl.sum.groups\":{\"one\":\"1 group\",\"other\":\"{n} groups\"},\"tpl.sum.links\":{\"one\":\"1 link\",\"other\":\"{n} links\"},\"tpl.sum.components\":{\"one\":\"1 component\",\"other\":\"{n} components\"},\"tpl.sum.schemas\":{\"one\":\"1 schema\",\"other\":\"{n} schemas\"},\"tpl.sum.windows\":{\"one\":\"1 window\",\"other\":\"{n} windows\"},\"tpl.sum.files\":{\"one\":\"1 file of risorse/\",\"other\":\"{n} files of risorse/\"},\"tpl.addQ\":\"Add the template «{name}» to yours?\",\"tpl.add\":\"Add\",\"tpl.filters\":\"Show\",\"tpl.import\":\"Import…\",\"tpl.showFolder\":\"Open the folder\",\"tpl.all\":\"All\",\"tpl.categories\":\"Categories\",\"tpl.none\":\"No templates yet. Save one with «Save as template…» from a schema, a window or the project.\",\"tpl.kind.test\":\"Test\",\"tpl.kinds.test\":\"Tests\",\"tpl.kind.testScenario\":\"Test scenario\",\"tpl.kinds.testScenario\":\"Test scenarios\",\"tpl.kind.testCases\":\"Table of cases\",\"tpl.kinds.testCases\":\"Tables of cases\",\"tpl.useHint.test\":\"Open a project to make a test from it (New test → Start from).\",\"tpl.useHint.testScenario\":\"Open a test to add the scenario to it.\",\"tpl.useHint.testCases\":\"Open a test to add the table of cases to it.\",\"tplt.category\":\"Test\",\"tplt.startEmpty\":\"An empty test\",\"tplt.builtin\":\"Built in\",\"tplt.fromTemplate\":\"From a template…\",\"tplt.addScenario\":\"Add a scenario from a template\",\"tplt.addCases\":\"Add columns and cases from a template\",\"tplt.noneOfKind\":\"No templates of this kind yet\",\"tplt.askTitle\":\"Use «{name}»\",\"tplt.askText\":\"Choose what each placeholder of the template is in this project.\",\"tplt.rules\":\"Replacements → rules\",\"tplt.rulesHint\":\"In another project the template does this to every block of that type.\",\"tplt.everyBlock\":\"Every block\",\"tplt.becomes\":\"becomes\",\"tplt.keepReal\":\"Stays real\",\"tplt.placeholders\":\"Placeholders\",\"tplt.placeholdersHint\":\"The blocks the steps point to: chosen when the template is used.\",\"tplt.values\":\"Values\",\"tplt.valuesHint\":\"Give a name to a value to choose it when the template is used; without a name it stays as it is.\",\"tplt.valueName\":\"Placeholder\",\"tplt.valueFixed\":\"fixed\",\"tplt.warn.conflicts\":\"Blocks of the same type are replaced in different ways ({list}): the rule takes the first one.\",\"tplt.warn.leftOut\":\"The blocks added in the test versions, the model schemas and the links between schemas do not go into the template.\",\"tplt.warn.probes\":\"Some steps check a probe: in the project where you use the template, add a probe with the same name.\",\"tplt.sum.rules\":{\"one\":\"1 rule\",\"other\":\"{n} rules\"},\"tplt.sum.placeholders\":{\"one\":\"1 placeholder\",\"other\":\"{n} placeholders\"},\"tplt.ph.sensor\":\"Simulated sensor\",\"tplt.ph.remote\":\"Value read from the network (simulated sensor)\",\"tplt.ph.output\":\"Output to watch\",\"tplt.ph.input\":\"Input of the cases\",\"tplt.ph.value\":\"True value of the sensor\",\"tplt.ph.expected\":\"Expected output\",\"tplt.ph.seconds\":\"Seconds of each fault\",\"tplt.ph.down\":\"Seconds without network\",\"tplt.ph.back\":\"Seconds to come back\",\"tplt.ph.mean\":\"Mean value of the day\",\"tplt.ph.swing\":\"Swing (±)\",\"tplt.b.noisy\":\"Noisy sensor\",\"tplt.b.noisy.text\":\"Noise and spikes on a simulated sensor: the output must stay as expected.\",\"tplt.b.noisy.s1\":\"Noise\",\"tplt.b.noisy.s2\":\"Spike\",\"tplt.b.network\":\"Network that drops and comes back\",\"tplt.b.network.text\":\"A value read from the network stops arriving for a while: when it is back, the output must move again.\",\"tplt.b.cases\":\"Table of cases\",\"tplt.b.cases.text\":\"A starting table: one input, one output, three cases to fill in.\",\"tplt.b.day\":\"Accelerated day\",\"tplt.b.day.text\":\"A day of a sensor (day and night) at ×100: at the end the output must be as expected.\",\"tpl.noneHere\":\"None here.\",\"tpl.broken\":\"Unreadable file\",\"tpl.use\":\"Use\",\"tpl.editDescription\":\"Description…\",\"tpl.moveTo\":\"Category…\",\"tpl.showFile\":\"Show in File Manager\",\"tpl.pick\":\"Choose a template.\",\"tpl.kindLabel\":\"Kind\",\"tpl.uses\":\"Uses\",\"tpl.savedAt\":\"Saved\",\"tpl.file\":\"File\",\"tpl.useHint.fragment\":\"Open a schema to put it there.\",\"tpl.useHint.schema\":\"Open a schema to put it there, or choose it in New schema.\",\"tpl.useHint.window\":\"Open a window in Design to put its components there, or choose it in New window.\",\"tpl.useHint.windowPart\":\"Open a window in Design to put it there.\",\"tpl.nameTaken\":\"There is already a template with this name in this category\",\"tpl.removeQ\":\"Remove the template «{name}»?\",\"tpl.removeText\":\"Its file goes to the trash.\",\"tpl.startFrom\":\"Start from\",\"ptype.label\":\"Project type\",\"ptype.choose\":\"Type of project or project template\",\"ptype.types\":\"Types of project\",\"ptype.templates\":\"Project templates\",\"ptype.open\":\"App with windows\",\"ptype.open.hint\":\"Its windows open from the applications menu; «Make app…» makes a lilOS app of it.\",\"ptype.service\":\"Service\",\"ptype.service.hint\":\"No windows: «Activate» runs it in the kernel, also with lilOS closed in the browser, and it starts again with lilOS.\",\"ptype.cli\":\"Command-line program\",\"ptype.cli.hint\":\"Gets arguments and gives back a value (Exit): run it from a terminal with lilos logic run.\",\"ptype.service.appTitle\":\"«{name}» is a service\",\"ptype.service.appText\":\"A service has no app to open: «Activate» runs it in the kernel, also with lilOS closed. You can make the app all the same, if the project has windows.\",\"ptype.cli.appTitle\":\"«{name}» is a command-line program\",\"ptype.cli.appText\":\"Run it from a terminal:\\n\\n{command} ARGUMENTS…\\n\\nYou can make the app all the same, if the project has windows.\",\"ptype.appAnyway\":\"Make the app anyway\",\"tpl.startEmptySchema\":\"Empty schema\",\"tpl.startEmptyWindow\":\"Empty window\",\"tpl.kind.fragment\":\"Part of a schema\",\"tpl.kinds.fragment\":\"Parts of schemas\",\"tpl.kind.schema\":\"Schema\",\"tpl.kinds.schema\":\"Schemas\",\"tpl.kind.window\":\"Window\",\"tpl.kinds.window\":\"Windows\",\"tpl.kind.windowPart\":\"Part of a window\",\"tpl.kinds.windowPart\":\"Parts of windows\",\"tpl.kind.project\":\"Project\",\"tpl.kinds.project\":\"Projects\",\"model.noGrow\":\"This one does not allow adding ports\",\"model.maxAdded\":\"At most {n} added ports\",\"model.unknownBlock\":\"Unknown block\",\"model.onlyAdded\":\"Only added ports can be removed\",\"model.notSchema\":\"This is not a Logic Studio schema (.lsch)\",\"model.notWindow\":\"This is not a Logic Studio window (.lsui)\",\"model.notProject\":\"This is not a Logic Studio project (.lsproj)\",\"model.intoContainer\":\"Components go only inside a container\",\"model.unknownComponent\":\"Unknown component\",\"model.mainConsole\":\"The main console cannot be removed\",\"model.error\":\"Exception\",\"model.missing\":\"The module is missing\",\"liveConsole.hint\":\"Enter sends · Esc cancels\",\"liveConsole.answer\":\"Answer\",\"liveConsole.text\":\"text\",\"liveConsole.number\":\"number\",\"liveConsole.bool\":\"yes/no\",\"liveConsole.key\":\"a key\",\"host.consoleTitle\":\"Console {name}\",\"host.consoleAll\":\"Console\",\"host.noWindows\":\"{name} has no windows\",\"host.notRunning\":\"{name} is not running: activate it in Logic Studio\",\"host.gone\":\"The program is not there any more\",\"host.badApp\":\"This is not an app made by Logic Studio, or its files are missing\",\"host.consentTitle\":\"Run «{name}»?\",\"host.consentText\":\"This app was made with Logic Studio and runs as you. It can:\",\"host.consentFrom\":\"From {path}. Run it only if you trust who made it.\",\"host.capFiles\":\"read and change your files\",\"host.capNet\":\"make requests on the internet\",\"host.capNotify\":\"send you notifications\",\"host.capEvents\":\"send events to your lilOS\",\"host.capHardware\":\"use the hardware of the computer that runs lilOS (serial ports, USB, webcam, audio…)\",\"host.run\":\"Run\",\"host.cancel\":\"Cancel\",\"host.appFailed\":\"{name} did not start: {error}\",\"cp.label\":\"Logic Studio\",\"cp.description\":\"For administrators: limits, quotas, programs and hardware of every user of Logic Studio.\",\"cp.loading\":\"Reading…\",\"cp.noEngine\":\"The engine of Logic Studio (module logicstudio-engine) is not installed or does not answer.\",\"cp.noSettings\":\"Only an administrator sees the settings of the engine.\",\"cp.noPrograms\":\"No programs\",\"cp.program\":\"Program\",\"cp.user\":\"User\",\"cp.kind\":\"Kind\",\"cp.state\":\"State\",\"cp.since\":\"Since\",\"cp.kind.test\":\"Test\",\"cp.kind.active\":\"Active\",\"cp.state.starting\":\"Starting\",\"cp.state.running\":\"Running\",\"cp.state.stopped\":\"Stopped\",\"cp.state.failed\":\"Stopped by an error\",\"cp.state.waiting\":\"Waiting for a module\",\"cp.stop\":\"Stop\",\"cp.stopConfirm\":\"Stop it\",\"cp.forget\":\"Remove\",\"cp.limits.label\":\"Limits\",\"cp.limits.all\":\"For all users\",\"cp.limits.schemas\":\"Schemas\",\"cp.limits.projects\":\"Projects\",\"cp.limits.when\":\"When they count\",\"cp.limits.whenHint\":\"For the programs that start from now: the running ones keep the limits they started with.\",\"cp.quota.label\":\"Quotas\",\"cp.quota.defaults\":\"Quotas of every user\",\"cp.quota.users\":\"A user's own quotas\",\"cp.quota.usersHint\":\"Empty: the quota of every user (shown in grey). A number: that user's own.\",\"cp.quota.maxActive\":\"Active\",\"cp.quota.maxTests\":\"Tests\",\"cp.quota.cpuPercent\":\"CPU %\",\"cp.quota.memoryMb\":\"Memory MB\",\"cp.quota.netPerMinute\":\"Requests/min\",\"cp.quota.logMb\":\"Log MB\",\"cp.reset\":\"Default\",\"cp.running.label\":\"Running\",\"cp.running.title\":\"Programs of every user\",\"cp.hw.label\":\"Hardware\",\"cp.hw.missing\":\"The Hardware module is not installed\",\"cp.hw.missingHint\":\"Install the module Hardware from the Marketplace of Logic Studio, for everybody, to let the blocks use serial ports, USB, webcams, audio and the other devices of this computer.\",\"cp.hw.error\":\"The Hardware module does not answer\",\"cp.hw.everybody\":\"Allowed to everybody\",\"cp.hw.admins\":\"Administrators\",\"cp.hw.adminsHint\":\"Administrators may always use every device. The others only what is turned on here or allowed to them below.\",\"cp.hw.perUser\":\"Allowed to a user\",\"cp.hw.perUserHint\":\"«As everybody» follows the switches above; «Yes» and «No» decide for that user alone.\",\"cp.hw.noUsers\":\"There are no users other than administrators.\",\"cp.hw.asAll\":\"As everybody\",\"cp.hw.yes\":\"Yes\",\"cp.hw.no\":\"No\",\"cp.hw.tools\":\"Found on this computer\",\"cp.hw.found\":\"Found\",\"cp.hw.notFound\":\"Not found\",\"cp.hw.library\":\"Library of the module\",\"cp.hw.tool\":\"Program of the system\",\"cp.hw.refresh\":\"Look again\",\"cp.hw.refreshHint\":\"After installing a program (for example ffmpeg) or plugging in a device.\",\"cp.hw.refreshButton\":\"Look again\",\"cp.hw.class.serial\":\"Serial ports\",\"cp.hw.class.usb\":\"USB\",\"cp.hw.class.hid\":\"HID devices\",\"cp.hw.class.camera\":\"Webcams\",\"cp.hw.class.audio\":\"Audio\",\"cp.hw.class.midi\":\"MIDI\",\"cp.hw.class.system\":\"System information\",\"cp.hw.class.gpio\":\"GPIO and I²C\",\"cp.hw.classHint.serial\":\"COM ports and USB-serial adapters: reading, writing, DTR and RTS.\",\"cp.hw.classHint.usb\":\"List of USB devices, plugged/unplugged events, raw transfers.\",\"cp.hw.classHint.hid\":\"Gamepads, badge readers, custom boards: reading and writing reports.\",\"cp.hw.classHint.camera\":\"Photos, frames and videos from the webcams (needs ffmpeg).\",\"cp.hw.classHint.audio\":\"Playing sounds and tones, speech, recording, microphone level, system volume.\",\"cp.hw.classHint.midi\":\"MIDI messages in and out.\",\"cp.hw.classHint.system\":\"CPU, memory, temperatures, battery, disks, network interfaces, printers.\",\"cp.hw.classHint.gpio\":\"Pins, I²C buses (Linux only, for example a Raspberry Pi).\",\"cp.kind.app\":\"App (not installed)\",\"cp.kind.cli\":\"Command line\",\"cp.kind.suite\":\"Tests\",\"cp.group.mine\":\"General\",\"cp.group.admin\":\"Administration\",\"cp.limits.description\":\"The limits of the engine, the same for all users.\",\"cp.quota.description\":\"What each user may use: the quotas of every user, and a user's own.\",\"cp.running.description\":\"The programs of every user, to stop them.\",\"cp.hw.description\":\"Who may use which devices of this computer through the Hardware blocks.\",\"cp.mods.label\":\"Modules\",\"cp.mods.all\":\"For everybody\",\"cp.mods.allHint\":\"The Logic Studio modules installed for every user. Administrators install them from the Marketplace of Logic Studio.\",\"cp.mods.module\":\"Module\",\"cp.mods.version\":\"Version\",\"cp.mods.state\":\"State\",\"cp.mods.running\":\"Running\",\"cp.mods.failed\":\"Did not start\",\"cp.mods.stopped\":\"Stopped\",\"cp.mods.newer\":\"{version} available\",\"cp.mods.update\":\"Update\",\"cp.mods.remove\":\"Remove\",\"cp.mods.removeConfirm\":\"Remove it for everybody?\",\"cp.mods.none\":\"No module installed for everybody\",\"cp.mods.market\":\"Open the Marketplace\",\"cp.mods.users\":\"Installed by users for themselves\",\"cp.mods.usersHint\":\"Each user may install modules only for themselves, from the sources the administrators turned on.\",\"cp.mods.noneUsers\":\"No user installed modules for themselves\",\"cp.mods.settingsOf\":\"Settings of {module}\",\"cp.mods.legacy\":\"Old packages to replace\",\"cp.mods.legacyHint\":\"Blocks that were kernel modules of lilOS: each one is now a Logic Studio module. Replace it, then remove the old package.\",\"cp.mods.legacyBy\":\"Replaced by the module {module}\",\"cp.mods.legacyDone\":\"The module {module} replaces it: you can remove it\",\"cp.mods.legacyNone\":\"No source offers a module that replaces it\",\"cp.mods.legacyReplace\":\"Replace\",\"cp.mods.legacyRemove\":\"Remove the old package\",\"cp.mods.legacyRemoveConfirm\":\"Remove the old package? lilOS removes it at its next restart.\",\"cp.mods.busy\":\"Working on {module}…\",\"cp.mods.error\":\"Something did not work\",\"cp.credits.label\":\"Credits\",\"cp.credits.title\":\"Libraries of the modules\",\"cp.credits.hint\":\"The external libraries of the Logic Studio modules installed, with their licenses.\",\"cp.credits.none\":\"The modules installed use no external libraries\",\"cp.credits.library\":\"Library\",\"cp.credits.license\":\"License\",\"cp.credits.usedBy\":\"Used by\",\"mk.title\":\"Marketplace\",\"mk.search\":\"Search modules\",\"mk.category\":\"Category\",\"mk.allCategories\":\"All categories\",\"mk.show\":\"Show\",\"mk.show.all\":\"All the modules\",\"mk.show.installed\":\"Installed\",\"mk.show.updates\":\"With updates\",\"mk.check\":\"Check again\",\"mk.updateAll\":\"Update all\",\"mk.sources\":\"Sources\",\"mk.reading\":\"Reading the sources…\",\"mk.oldEngine\":\"The engine of Logic Studio has no Marketplace: update it (logicstudio-engine 2.0.0 or later)\",\"mk.sourceError\":\"The source {source} cannot be read: {error}\",\"mk.checked\":\"Sources read {when}\",\"mk.none\":\"No module here\",\"mk.forMe\":\"Mine {version}\",\"mk.forAll\":\"For everybody {version}\",\"mk.failed\":\"Did not start\",\"mk.notOffered\":\"No source offers it any more\",\"mk.installMe\":\"Install for me\",\"mk.installAll\":\"Install for everybody\",\"mk.ask\":\"Ask for everybody\",\"mk.updateMe\":\"Update to {version}\",\"mk.updateAllOne\":\"Update for everybody to {version}\",\"mk.removeMe\":\"Remove\",\"mk.removeAll\":\"Remove for everybody\",\"mk.blocks\":{\"one\":\"{n} block\",\"other\":\"{n} blocks\"},\"mk.components\":{\"one\":\"{n} component\",\"other\":\"{n} components\"},\"mk.from\":\"from {source}\",\"mk.capsLine\":\"It may: {caps}\",\"mk.cannot\":\"{module} cannot be installed\",\"mk.confirmMe\":\"Install {module} for you?\",\"mk.confirmMeText\":\"Only you will see its blocks and components.\",\"mk.confirmAll\":\"Install {module} for everybody?\",\"mk.confirmAllText\":\"Every user of this lilOS will see its blocks and components.\",\"mk.withIt\":\"It also installs:\",\"mk.mayDo\":\"Its blocks may:\",\"mk.install\":\"Install\",\"mk.removeMeQ\":\"Remove {module}?\",\"mk.removeAllQ\":\"Remove {module} for everybody?\",\"mk.removeText\":\"Programs that use its blocks stop working until it is installed again. Active programs keep the version they started with until they start again.\",\"mk.remove\":\"Remove\",\"mk.asked\":\"Request sent\",\"mk.askedText\":{\"one\":\"An administrator got a notification.\",\"other\":\"{n} administrators got a notification.\"},\"mk.askFailed\":\"The request was not sent\",\"mk.working\":\"Working on {module}…\",\"mk.failedTitle\":\"Something did not work\",\"mk.upToDate\":\"Everything is up to date\",\"mk.upToDateText\":\"No module has a newer version.\",\"mk.updating\":{\"one\":\"Updating a module…\",\"other\":\"Updating {n} modules…\"},\"mk.updated\":\"Updated\",\"mk.updatedText\":\"Active programs take the new versions when they start again (Riavvia ora in My programs).\",\"mk.sourcesText\":\"Git repositories with a folder of Logic Studio modules and its catalog.json. Every user may install from the sources turned on.\",\"mk.srcOn\":\"Turn on\",\"mk.srcOff\":\"Turn off\",\"mk.srcRemove\":\"Remove\",\"mk.srcRemoveConfirm\":\"Remove the source?\",\"mk.srcName\":\"Name\",\"mk.srcUrl\":\"Repository address\",\"mk.srcPath\":\"Folder of the modules\",\"mk.srcAdd\":\"Add the source\",\"mk.srcFailed\":\"The source did not change\",\"mk.close\":\"Close\",\"mk.cat.base\":\"Base\",\"mk.cat.math\":\"Math\",\"mk.cat.signals\":\"Signals\",\"mk.cat.ui\":\"UI components\",\"mk.cat.charts\":\"Charts\",\"mk.cat.data\":\"Data\",\"mk.cat.net\":\"Network\",\"mk.cat.lilos\":\"lilOS\",\"mk.cat.hardware\":\"Hardware\",\"mk.cat.other\":\"Other\",\"mk.cap.net\":\"make requests on the network\",\"mk.capShort.net\":\"network\",\"mk.cap.files\":\"read and change the files of whoever runs the program\",\"mk.capShort.files\":\"files\",\"mk.cap.notifications\":\"send notifications\",\"mk.capShort.notifications\":\"notifications\",\"mk.cap.events\":\"send events to lilOS\",\"mk.capShort.events\":\"events\",\"mk.cap.hardware\":\"use the hardware of the computer that runs lilOS\",\"mk.capShort.hardware\":\"hardware\",\"mk.cap.processes\":\"start programs of the computer that runs lilOS\",\"mk.capShort.processes\":\"programs\",\"home.restart\":\"Restart now\",\"home.restartHint\":\"Starts it again with the modules as they are now\",\"home.restartFailed\":\"It did not start again\",\"tb.market\":\"Modules of blocks and components to install, for you or for everybody\",\"mk.missingTitle\":\"Modules missing for this project\",\"mk.missingText\":\"{n} kinds of blocks or components of this project are in no module installed for you. These modules of the Marketplace have them:\",\"mk.missingNone\":\"{n} kinds of blocks or components of this project are in no module installed for you, and no source of the Marketplace has them.\",\"mk.missingOld\":\"installed, a newer version has them\",\"mk.missingUnknown\":\"No module has these:\",\"palette.more\":\"More modules\",\"@entrypoints.panel.label\":\"Logic Studio\",\"explorer.new.tests\":\"New test\",\"group.tests\":\"Tests\",\"cmd.runTest\":\"Run a test or stop it\",\"bar.guide.test\":\"Guide to tests\",\"bar.guide.report\":\"Guide to tests\",\"cat.blocks.test\":\"Test\",\"problems.testOnly\":\"{block} is a test block: it goes only in the test version of a schema\",\"model.notTest\":\"This is not a Logic Studio test (.lstest)\",\"model.insteadOf\":\"instead of {name}\",\"test.addCase\":\"Add case\",\"test.addCheck\":\"Add check\",\"test.addColumn\":\"Add column\",\"test.addColumnText\":\"An input given to the part, or an output read from it: block.port, or schema/block.port.\",\"test.addLink\":\"Add link\",\"test.addProbe\":\"Add probe\",\"test.addScenario\":\"Add scenario\",\"test.addStep\":\"Add step\",\"test.after\":\"After (s)\",\"test.amplitude\":\"Amplitude\",\"test.autoReplace\":\"Replace at once the real blocks that touch the world\",\"test.autoReplaceHint\":\"Readings become simulated sensors, calls out become captures; you can change them later.\",\"test.badColumn\":\"Column not valid\",\"test.badColumnText\":\"Write block.port (for example cmp.result) or schema/block.port.\",\"test.banner\":\"Test version of «{name}» in the test «{test}» (blocks replaced: {n}, added: {added}). Real blocks are replaced, never changed.\",\"test.bannerModel\":\"Model «{name}» of the test «{test}»: it exists only in the test.\",\"test.block\":\"Block\",\"test.case\":\"Case\",\"test.caseN\":\"Case {n}\",\"test.caseName\":\"Name\",\"test.casePlaceholder\":\"expected\",\"test.cases\":\"Table of cases\",\"test.casesHint\":\"Each row gives values to the inputs and says what the outputs must be: a value, 1..5 (between), error, error: text, nothing. Each row runs alone, as fast as possible.\",\"test.changes\":\"{n} replaced · {added} added · {kept} kept real\",\"test.checkNamed\":\"Check «{name}»\",\"test.checks\":\"Checks\",\"test.col.check\":\"Check\",\"test.col.expected\":\"Expected\",\"test.col.message\":\"Message\",\"test.col.mode\":\"When\",\"test.col.passes\":\"Passed\",\"test.col.phase\":\"Phase\",\"test.col.step\":\"Step\",\"test.col.time\":\"Time\",\"test.col.values\":\"Values\",\"test.col.verdict\":\"Result\",\"test.column\":\"Column\",\"test.columnIn\":\"Input (given)\",\"test.columnKey\":\"Block and port\",\"test.columnLabel\":\"Title (optional)\",\"test.columnOut\":\"Output (checked)\",\"test.columnSide\":\"Kind\",\"test.component\":\"Component\",\"test.console\":\"Console\",\"test.consoleNamed\":\"Console {name}\",\"test.coverage\":\"Coverage\",\"test.coverageMissing\":\"Blocks that never ran: {list}\",\"test.coverageText\":\"{ran} of {total} blocks of the project ran ({pct}%).\",\"test.dataTooBig\":\"The data files of the tests (test/dati) are too big: at most 4 MB together\",\"test.defaultName\":\"Test\",\"test.do.check\":\"Check\",\"test.do.csv\":\"From a CSV file\",\"test.do.fault\":\"Fault\",\"test.do.note\":\"Note\",\"test.do.ramp\":\"Ramp\",\"test.do.repeat\":\"Repeat\",\"test.do.set\":\"Set\",\"test.do.ui\":\"Use a component\",\"test.do.wait\":\"Wait\",\"test.do.wave\":\"Wave\",\"test.docs\":\"Guide\",\"test.down\":\"Move down\",\"test.every\":\"Every (s)\",\"test.expected\":\"Expected\",\"test.expectedGot\":\"expected {expected}, got {got}\",\"test.fault\":\"Fault\",\"test.fault.dropout\":\"Silent (no readings)\",\"test.fault.noise\":\"Ten times the noise\",\"test.fault.none\":\"None\",\"test.fault.offline\":\"Unreachable (Exception)\",\"test.fault.spike\":\"One spike\",\"test.fault.stuck\":\"Stuck (always the same reading)\",\"test.file\":\"File\",\"test.forSeconds\":\"For (s)\",\"test.from\":\"From\",\"test.general\":\"General\",\"test.group\":\"Tests\",\"test.instead\":\"instead of {name}\",\"test.isolated\":\"Isolated test\",\"test.isolatedHint\":\"An isolated test does not run while a real block that touches the world (network, files, hardware…) is still there: replace it, or keep it real on purpose.\",\"test.keep\":\"Keep real\",\"tsx.cycle\":\"Expected cycle (ms)\",\"tsx.cycleHint\":\"The cycle the bench needs: the report says the cycle measured (average and longest delay). 0: not measured. Measured only at speed ×1, not while paused.\",\"tsx.stepMenu\":\"Step options\",\"tsx.badge.breakpoint\":\"stops here\",\"tsx.badge.skip\":\"skipped\",\"tsx.badge.pass\":\"forced passed\",\"tsx.badge.fail\":\"forced failed\",\"tsx.badge.until\":\"until it passes (max {n})\",\"tsx.badge.times\":\"×{n}\",\"tsx.mode.normal\":\"Normal\",\"tsx.mode.skip\":\"Skip\",\"tsx.mode.pass\":\"Force passed\",\"tsx.mode.fail\":\"Force failed\",\"tsx.repeat.times\":\"Repeat N times…\",\"tsx.repeat.until\":\"Repeat until it passes…\",\"tsx.repeat.once\":\"Run once\",\"tsx.repeat.timesText\":\"The step runs this many times: it fails if one time fails.\",\"tsx.repeat.untilText\":\"The step runs again until it passes, at most this many times.\",\"tsx.repeat.n\":\"Times\",\"tsx.repeat.max\":\"At most\",\"tsx.breakpoint\":\"Stop here\",\"tsx.during\":\"For (s)\",\"tsx.configs\":\"Configurations\",\"tsx.configsHint\":\"The same scenarios on another bench: in each configuration a replaced block stays simulated or is real, with the settings you change here (e.g. the port COM3). Choose the configuration when you run the test.\",\"tsx.addConfig\":\"New configuration\",\"tsx.configName\":\"Configuration {n}\",\"tsx.uses\":\"Really uses: {list}\",\"tsx.allSimulated\":\"Everything simulated\",\"tsx.simulated\":\"Simulated\",\"tsx.real\":\"Real\",\"tsx.noReplaced\":\"The test replaces no blocks: replace one in the test version of a schema to choose it here.\",\"tsx.noSettings\":\"No settings to change\",\"tsx.asProject\":\"As in the project ({value})\",\"tsx.yes\":\"Yes\",\"tsx.no\":\"No\",\"tsx.safety\":\"Safety\",\"tsx.safetyHint\":\"A configuration with real blocks needs at least one alarm and the safe state. When an alarm is true (for the seconds given) the scenario fails and the safe state is sent.\",\"tsx.unsafe\":\"{list}: real blocks without an alarm or without the safe state. The test does not start: at least one alarm and the safe state are needed.\",\"tsx.alarms\":\"Safety alarms\",\"tsx.noAlarms\":\"No alarms.\",\"tsx.addAlarm\":\"Add alarm\",\"tsx.alarmName\":\"Alarm {n}\",\"tsx.safe\":\"Safe state\",\"tsx.safeHint\":\"The values sent to the blocks when an alarm trips, at the end of every scenario, on Stop, on an error, when the IDE closes and when the engine stops.\",\"tsx.noSafe\":\"No safe state.\",\"tsx.addSafe\":\"Add value\",\"test.lastReport\":\"Last report\",\"rep.group\":\"Report\",\"rep.compare\":\"Compare with…\",\"rep.compareGo\":\"Compare\",\"rep.comparePick\":\"Report to compare with\",\"rep.compareNone\":\"There is no other report of this test yet.\",\"rep.compareOff\":\"Hide the comparison\",\"rep.compareTitle\":\"Compared with «{name}»\",\"rep.compareChanged\":{\"one\":\"1 verdict changed\",\"other\":\"{n} verdicts changed\"},\"rep.compareSame\":\"No verdict changed.\",\"rep.compareCoverage\":\"coverage {before} → {now}\",\"rep.compareDuration\":\"duration {before} → {now}\",\"rep.col.what\":\"What\",\"rep.col.before\":\"Before\",\"rep.col.now\":\"Now\",\"rep.col.change\":\"Change\",\"rep.change.newFail\":\"Fails now\",\"rep.change.newPass\":\"Passes now\",\"rep.change.changed\":\"Changed\",\"rep.change.same\":\"Same\",\"rep.change.added\":\"New\",\"rep.change.removed\":\"Gone\",\"rep.exportHtml\":\"Export HTML\",\"rep.exportCsv\":\"Data CSV\",\"rep.savedTitle\":\"Exported\",\"rep.saved\":\"Saved in {path}.\",\"rep.toComputer\":\"Save on the computer\",\"rep.exportFailed\":\"The export did not work\",\"rep.redo\":\"Run this scenario again\",\"rep.forcedShort\":\"forced\",\"rep.forcedActual\":\"Real verdict: {verdict}\",\"rep.manual\":\"By hand\",\"rep.tries\":{\"one\":\"(1 try)\",\"other\":\"({n} tries)\"},\"rep.config\":\"Configuration: {name}\",\"rep.configReal\":\"Real blocks: {list}\",\"rep.timing\":\"Cycle asked {cycle} ms · average {avg} ms · longest delay {max} ms\",\"rep.timingLate\":\"The cycle asked was not kept: the bench is too slow for it.\",\"rep.safety\":\"{message}, at {at}\",\"rep.safeState\":\"The safe state was applied.\",\"rep.coverageMissingTitle\":\"Blocks that never ran:\",\"rep.coverageHint\":\"Opens the schema on the block\",\"rep.more\":\"and {n} more\",\"rep.htmlFooter\":\"Made by Logic Studio from the report of the test.\",\"rep.csv.type\":\"type\",\"rep.csv.scenario\":\"scenario\",\"rep.csv.name\":\"name\",\"rep.csv.time\":\"time (s)\",\"rep.csv.value\":\"value\",\"rep.csv.expected\":\"expected\",\"rep.csv.got\":\"got\",\"rep.csv.verdict\":\"verdict\",\"rep.csv.kind.value\":\"value\",\"rep.csv.kind.step\":\"step\",\"rep.csv.kind.check\":\"check\",\"rep.csv.kind.case\":\"case\",\"tpan.title\":\"Test panel\",\"tpan.stepHint\":\"Runs the next step, then pauses again\",\"tpan.step\":\"Step\",\"tpan.speed\":\"Speed\",\"tpan.pause\":\"Pause\",\"tpan.resume\":\"Resume\",\"tpan.paused\":\"Paused\",\"tpan.atBreakpoint\":\"Stopped here (breakpoint)\",\"tpan.timeHint\":\"The test's time in this scenario\",\"tpan.between\":\"Between scenarios\",\"tpan.stepOf\":\"step {n} of {of} · next: {what}\",\"tpan.stepOfPhase\":\"{phase} · step {n} of {of} · next: {what}\",\"tpan.sources\":\"Simulated sources\",\"tpan.noSources\":\"No simulated sensors, commands or captures in the test version.\",\"tpan.trueValue\":\"True value\",\"tpan.fault\":\"Fault\",\"tpan.value\":\"Value\",\"tpan.valueHint\":\"A number, true/false, text or JSON\",\"tpan.reply\":\"Answer\",\"tpan.replyHint\":\"{ \\\"output\\\": value } or a value\",\"tpan.noNet\":\"No network (it fails)\",\"tpan.noNetError\":\"Network unreachable (simulated by the test panel)\",\"tpan.delay\":\"Answers after (s)\",\"tpan.stubSet\":\"Values of its outputs\",\"tpan.probes\":\"Probes and captures\",\"tpan.noProbes\":\"No probes or captures in the test version.\",\"tpan.calls\":\"{n} calls · last {last}\",\"tpan.forced\":\"Forced links\",\"tpan.noForced\":\"No link forced.\",\"tpan.forceLink\":\"Force a link…\",\"tpan.forceLinkMenu\":\"Force a value on this link…\",\"tpan.forceProbe\":\"Force the value that reaches the probe…\",\"tpan.force\":\"Force\",\"tpan.release\":\"Release\",\"tpan.link\":\"Link\",\"tpan.forceText\":\"Until you release it, the link carries this value instead of what its block sends. Only in tests: the report marks it.\",\"tpan.linkNotInRun\":\"This link is not in the test's run (the test version of the schema changed it).\",\"tpan.alarm\":\"Safety alarm «{name}»: {message}. The scenario stopped and the safe state was applied.\",\"tpan.byHand\":\"by hand\",\"tpan.forcedBadge\":\"forced\",\"tpan.forcedHint\":\"Verdict forced in the test; it would have been: {actual}\",\"tpan.tries\":\"{n} tries\",\"tpan.configBadge\":\"configuration «{name}»\",\"tpan.testWindow\":\"Test window\",\"test.windowClash\":\"The test window «{name}» has the name of a window of the project: rename one of them.\",\"test.config\":\"Configuration\",\"test.configText\":\"Which configuration? Simulated: every real block replaced as in the test version. A configuration may use some real blocks (a test bench).\",\"test.configNone\":\"Simulated (no configuration)\",\"test.realTitle\":\"«{name}» uses real blocks\",\"test.realText\":\"The configuration «{name}» really uses: {blocks}. The safety alarms watch the run; on an alarm, Stop, an error or the end of each scenario the engine applies the safe state.\",\"test.realGo\":\"Run with the real blocks\",\"test.realNoSafety\":\"«{name}» uses real blocks: the test needs at least one safety alarm and a value of the safe state first (Safety section of the test).\",\"test.newWindow\":\"New test window\",\"test.newWindowText\":\"A window drawn like the project's ones, which opens only while a test runs. Its components are reached by objects in the test versions of the schemas.\",\"test.lastRun\":\"Last run\",\"test.links\":\"Links between schemas\",\"test.linksHint\":\"Links the test adds from a schema's output to another schema's input, for example to close the loop with a model.\",\"test.maxSeconds\":\"Longest time (s)\",\"test.maxSecondsHint\":\"Test time after which a scenario stops as failed.\",\"test.measure\":\"Measure\",\"test.measure.count\":\"Calls\",\"test.measure.value\":\"Last value\",\"test.mode.each\":\"Every value\",\"test.mode.last\":\"The last value\",\"test.mode.never\":\"Never checked\",\"test.mode.once\":\"At least once\",\"test.model\":\"model\",\"test.modelBlocks\":\"{n} blocks\",\"test.modelGone\":\"The model «{name}» is no longer in the test\",\"test.modelHint\":\"A model schema exists only in the test: the plant, the world around the program.\",\"test.modelName\":\"Plant\",\"test.new\":\"New test\",\"test.newModel\":\"New model\",\"test.newText\":\"A test runs the project, or a part of it, with test blocks in the place of the real ones, through its scenarios and its cases.\",\"test.noData\":\"No files in test/dati\",\"test.noProbes\":\"No probe in the schemas\",\"test.noReports\":\"No reports yet: run the test.\",\"test.noRun\":\"No test run yet.\",\"test.noScenarios\":\"No scenario: add one.\",\"test.noSchemaPorts\":\"No schema has Schema output and Schema input blocks with a name.\",\"test.noSteps\":\"No steps.\",\"test.none\":\"No tests\",\"test.noneText\":\"The project has no tests yet. Make one?\",\"test.notReport\":\"This is not a report of a Logic Studio test (.lsrep)\",\"test.offset\":\"Offset\",\"test.op\":\"Comparison\",\"test.op.any\":\"arrives\",\"test.op.contains\":\"contains\",\"test.op.eq\":\"=\",\"test.op.ge\":\"≥\",\"test.op.gt\":\">\",\"test.op.le\":\"≤\",\"test.op.lt\":\"<\",\"test.op.matches\":\"matches (regular expression)\",\"test.op.ne\":\"≠\",\"test.op.none\":\"does not arrive\",\"test.op.range\":\"between\",\"test.op.type\":\"is of the type\",\"test.openReport\":\"Open the report\",\"test.openTest\":\"Open the test\",\"test.openView\":\"Open the test version\",\"test.partBlocks\":\"Blocks of the part: {list}\",\"test.partFromSelection\":\"Take the blocks selected in the schema\",\"test.partNoSelection\":\"Open the schema «{name}» and select the blocks of the part first.\",\"test.partSchema\":\"Schema\",\"test.period\":\"Period (s)\",\"test.phase.cleanup\":\"Cleanup\",\"test.phase.cleanup.hint\":\"always at the end, even after a failure\",\"test.phase.setup\":\"Setup\",\"test.phase.setup.hint\":\"before the steps\",\"test.phase.steps\":\"Steps\",\"test.phase.steps.hint\":\"what the scenario does and checks\",\"test.port\":\"Port\",\"test.portAuto\":\"automatic\",\"test.probe\":\"Probe\",\"test.problem.linkGone\":\"A link added by the test reaches a block that is no longer there\",\"test.problem.modelName\":\"The model {schema} has the name of a schema of the project\",\"test.problem.replacedGone\":\"The real block {block} replaced in the test is no longer in its schema\",\"test.problem.scopeGone\":\"The schema {schema} of the test is no longer in the project\",\"test.removeModel\":\"Remove the model «{name}»?\",\"test.removeScenario\":\"Remove the scenario «{name}»?\",\"test.repeatFrom\":\"From step\",\"test.replace\":\"Replace in the test\",\"test.replacedGone\":\"Replaced blocks no longer in the schema: {list}\",\"test.reportFailed\":\"The report of the test could not be saved: {error}\",\"test.reportGone\":\"The report is no longer there\",\"test.reportRun\":\"Speed {speed} · seed {seed}\",\"test.reportWhen\":\"Started {start} · lasted {seconds}\",\"test.reports\":\"Reports\",\"test.reportsHint\":\"Each run of the test saves a report in test/report (the last 20).\",\"test.restore\":\"Back to the real block\",\"test.run\":\"Run test\",\"test.runAgain\":\"Run again\",\"test.runScenario\":\"Run this scenario\",\"test.running\":\"Test {name}: {time}\",\"test.scenarioTime\":\"{simulated} of test time in {real}\",\"test.scenarios\":\"Scenarios\",\"test.scenariosHint\":\"Each scenario starts the program again: Setup, then Steps, then Cleanup (always, even after a failure).\",\"test.schemaGone\":\"The schema «{name}» is no longer in the project\",\"test.schemas\":\"Schemas and models\",\"test.schemasHint\":\"Open the test version of a schema to replace real blocks and add probes and checks.\",\"test.schemasPartHint\":\"A test of a part runs only the blocks chosen; its inputs and outputs are the columns of the table of cases.\",\"test.scope.hint.part\":\"Only some blocks of a schema run, like a unit test.\",\"test.scope.hint.project\":\"Every schema of the project runs, as in Run.\",\"test.scope.hint.schemas\":\"Only the schemas chosen run.\",\"test.scope.kind.part\":\"A part of a schema\",\"test.scope.kind.project\":\"The whole project\",\"test.scope.kind.schemas\":\"Some schemas\",\"test.scope.label\":\"What it tests\",\"test.scope.part\":{\"one\":\"The block selected in «{name}»\",\"other\":\"The {n} blocks selected in «{name}»\"},\"test.scope.project\":\"The whole project\",\"test.scope.schema\":\"The schema «{name}»\",\"test.seconds\":\"Seconds\",\"test.seed\":\"Seed\",\"test.seedHint\":\"The same seed gives the same random numbers: the same test, the same result.\",\"test.shape\":\"Shape\",\"test.shape.saw\":\"Sawtooth\",\"test.shape.sine\":\"Sine\",\"test.shape.square\":\"Square\",\"test.shape.triangle\":\"Triangle\",\"test.source\":\"From\",\"test.source.capture\":\"A capture\",\"test.source.console\":\"A console\",\"test.source.port\":\"A port\",\"test.source.probe\":\"A probe\",\"test.source.ui\":\"A component\",\"test.speed\":\"Speed\",\"test.speed.0\":\"As fast as possible\",\"test.speed.1\":\"Real time (×1)\",\"test.speed.10\":\"×10\",\"test.speed.100\":\"×100\",\"test.speedHint\":\"The test's time: at ×10 ten minutes pass in one; as fast as possible skips the waits.\",\"test.statusScenarios\":{\"one\":\"1 scenario\",\"other\":\"{n} scenarios\"},\"test.statusCases\":{\"one\":\"1 case\",\"other\":\"{n} cases\"},\"test.stop\":\"Stop\",\"test.tab\":\"Tests\",\"test.tabLabel\":\"{name} · test {test}\",\"test.target\":\"Block\",\"test.text\":\"Text\",\"test.timeColumn\":\"Time column\",\"test.times\":\"Times\",\"test.to\":\"To\",\"test.tolerance\":\"Tolerance\",\"test.touching\":\"{block} in {schema} touches the world ({effects})\",\"test.unkeep\":\"No longer keep real\",\"test.unknownEffects\":\"The modules of these blocks do not say what they touch, so the test could not check them: {list}\",\"test.up\":\"Move up\",\"test.value\":\"Value\",\"test.values\":\"Values\",\"test.verdict.empty\":\"Nothing to run\",\"test.verdict.ending\":\"Ending\",\"test.verdict.error\":\"Error\",\"test.verdict.failed\":\"Failed\",\"test.verdict.ok\":\"Done\",\"test.verdict.passed\":\"Passed\",\"test.verdict.running\":\"Running\",\"test.verdict.skipped\":\"Skipped\",\"test.verdict.stopped\":\"Stopped\",\"test.verdict.waiting\":\"Waiting\",\"test.violation.groups\":\"The groups belong to the project: change them in the real schema\",\"test.violation.realChanged\":\"The settings of a real block belong to the project: change them in the real schema\",\"test.violation.realLinked\":\"A new link between two real blocks goes in the real schema, not in the test\",\"test.violation.realRemoved\":\"A real block cannot be removed in a test: replace it instead\",\"test.violation.realUnlinked\":\"A link between real blocks belongs to the project: it stays\",\"test.when\":\"When\",\"test.when.during\":\"For (s)\",\"test.when.now\":\"Now\",\"test.when.within\":\"Within (s)\",\"test.which\":\"Test\",\"test.window\":\"Window\",\"open.testAlone\":\"This test is not in a project\",\"open.testAloneText\":\"A test (.lstest) or a report (.lsrep) opens with its project: no .lsproj was found in its folder or above.\"}}"),
+	it: /* @__PURE__ */ JSON.parse("{\"strings\":{\"@name\":\"Logic Studio IDE\",\"@description\":\"Blocchi logici collegati tra loro, come in OpenBack: schemi, progetti con finestre fatte di componenti UI, console. Il motore li fa girare in lilOS, anche a lilOS chiuso; il Marketplace installa i moduli di blocchi.\",\"app.name\":\"Logic Studio IDE\",\"tabs.label\":\"Editor aperti\",\"tabs.home\":\"Home\",\"tabs.map\":\"{name} · Mappa\",\"left.project\":\"Progetto\",\"left.blocks\":\"Blocchi\",\"left.components\":\"Componenti\",\"left.resize\":\"Ridimensiona il pannello\",\"side.collapse\":\"Nascondi il pannello\",\"side.expand\":\"Mostra il pannello\",\"block.obsolete\":\"Blocco obsoleto: funziona ancora, ma non è più nell'elenco dei blocchi.\",\"common.save\":\"Salva\",\"common.create\":\"Crea\",\"common.ok\":\"OK\",\"tb.undo\":\"Annulla\",\"tb.redo\":\"Ripeti\",\"tb.test\":\"Prova\",\"tb.stop\":\"Ferma\",\"tb.activate\":\"Attiva\",\"tb.activateHint\":\"Fa girare il progetto salvato come programma attivo: va avanti anche a lilOS chiuso\",\"tb.map\":\"Mappa\",\"tb.home\":\"Home\",\"empty.text\":\"Nessuna scheda aperta.\",\"tb.options\":\"Opzioni del progetto\",\"tb.fit\":\"Adatta\",\"tb.zoomIn\":\"Ingrandisci\",\"tb.zoomOut\":\"Rimpicciolisci\",\"tb.zoomReset\":\"Dimensione reale\",\"tb.align\":\"Allinea\",\"tb.alignHint\":\"Mette in fila i blocchi selezionati, in orizzontale o in verticale (selezionane almeno 2)\",\"align.left\":\"Bordi a sinistra\",\"align.center\":\"Centri (in orizzontale)\",\"align.right\":\"Bordi a destra\",\"align.spreadX\":\"Distribuisci in orizzontale\",\"align.top\":\"Bordi in alto\",\"align.middle\":\"Centri (in verticale)\",\"align.bottom\":\"Bordi in basso\",\"align.spreadY\":\"Distribuisci in verticale\",\"status.engine\":\"Logic Studio Engine · {n} moduli\",\"status.noEngine\":\"Il motore non risponde\",\"status.project\":\"Progetto {name}\",\"status.single\":\"Uno schema da solo\",\"status.schema\":\"Blocchi {blocks} / {maxBlocks} · collegamenti {links} / {maxLinks} · {zoom}%\",\"status.map\":\"{schemas} schemi · {windows} finestre · {links} collegamenti tra schemi\",\"open.uiAlone\":\"Questa finestra non è in un progetto\",\"open.uiAloneText\":\"Una finestra (.lsui) si apre con il suo progetto: nella sua cartella e in quelle sopra non c'è un .lsproj.\",\"open.failed\":\"Non si è potuto aprire\",\"open.pick\":\"Apri un progetto o uno schema\",\"new.title\":\"Nuovo progetto\",\"new.text\":\"Il progetto è una cartella in «{folder}», con le cartelle schemi, ui e risorse.\",\"new.folder\":\"Logic Studio\",\"new.name\":\"Nome\",\"new.default\":\"Il mio progetto\",\"new.create\":\"Crea\",\"close.unsaved\":\"«{name}» ha modifiche non salvate\",\"close.unsavedText\":\"Se non le salvi, si perdono.\",\"close.discard\":\"Non salvare\",\"close.project\":\"Il progetto «{name}» ha modifiche non salvate\",\"close.saveAll\":\"Salva tutto\",\"save.failed\":\"Salvataggio non riuscito\",\"ws.gone\":\"Il file non c'è più\",\"ws.notLogic\":\"Non è un progetto (.lsproj) o uno schema (.lsch) di Logic Studio\",\"ws.noName\":\"Il progetto ha bisogno di un nome\",\"ws.missingFile\":\"Manca il file {path}\",\"ws.nameTaken\":\"Il progetto ha già un elemento che si chiama «{name}»\",\"ws.newFolder\":\"Nuova cartella\",\"explorer.none\":\"Apri o crea un progetto dalla Home.\",\"group.schemas\":\"Schemi\",\"group.windows\":\"Finestre\",\"group.resources\":\"Risorse\",\"explorer.new.schemas\":\"Nuovo schema\",\"explorer.new.windows\":\"Nuova finestra\",\"explorer.new.resources\":\"Aggiungi una risorsa\",\"explorer.newFolder\":\"Nuova cartella\",\"explorer.open\":\"Apri\",\"explorer.rename\":\"Rinomina\",\"explorer.remove\":\"Elimina\",\"explorer.makeMain\":\"Rendila la finestra main\",\"explorer.main\":\"Finestra main: si apre dal menu applicazioni\",\"explorer.unsaved\":\"Non salvato\",\"explorer.name\":\"Nome\",\"explorer.badName\":\"Un nome senza / \\\\ : * ? \\\" < > |\",\"explorer.failed\":\"Non si è potuto fare\",\"explorer.removeItem\":\"Eliminare «{name}»?\",\"explorer.removeItemText\":\"Va nel cestino. I suoi collegamenti nel progetto vengono tolti.\",\"explorer.removeFolder\":\"Eliminare la cartella «{name}»?\",\"explorer.removeFolderText\":\"Va nel cestino con tutto quello che contiene.\",\"entry.none\":\"Si apre solo da altre finestre dell'app\",\"entry.file\":\"Apre un tipo di file\",\"entry.action\":\"Voce nel menu dei file\",\"entry.call\":\"Chiamata da altre app\",\"entry.login\":\"All'ingresso dell'utente\",\"entry.main\":\"Menu applicazioni (finestra main)\",\"entry.extPlaceholder\":\"Estensioni: csv, txt\",\"entry.label\":\"Etichetta\",\"cat.blocks.value\":\"Valori\",\"cat.blocks.constMath\":\"Costanti matematiche\",\"cat.blocks.constPhysics\":\"Costanti fisiche\",\"cat.blocks.constAstro\":\"Costanti astronomiche\",\"cat.blocks.logic\":\"Logica\",\"cat.blocks.math\":\"Matematica\",\"cat.blocks.text\":\"Testo\",\"cat.blocks.object\":\"Oggetti\",\"cat.blocks.list\":\"Liste\",\"cat.blocks.matrix\":\"Matrici\",\"cat.blocks.units\":\"Conversioni unità di misura\",\"cat.blocks.signal\":\"Segnali\",\"cat.blocks.control\":\"Controlli automatici\",\"cat.blocks.geometry\":\"Geometria\",\"cat.blocks.trig\":\"Trigonometria\",\"cat.blocks.functions\":\"Funzioni\",\"cat.blocks.integrals\":\"Integrali\",\"cat.blocks.analysis\":\"Analisi numerica\",\"cat.blocks.hardware\":\"Hardware\",\"cat.blocks.time\":\"Tempo\",\"cat.blocks.console\":\"Console\",\"cat.blocks.schema\":\"Porte di schema\",\"cat.blocks.ui\":\"Componenti UI\",\"cat.blocks.lilos\":\"lilOS\",\"cat.blocks.net\":\"Rete\",\"cat.blocks.db\":\"Database\",\"cat.blocks.exception\":\"Eccezioni\",\"cat.blocks.other\":\"Altro\",\"cat.components.text\":\"Testo\",\"cat.components.values\":\"Testo e valori\",\"cat.components.commands\":\"Comandi\",\"cat.components.containers\":\"Contenitori\",\"cat.components.charts\":\"Grafici\",\"cat.components.other\":\"Altro\",\"cat.blocks.draw\":\"Disegno\",\"cat.components.draw\":\"Disegno\",\"menu.editText\":\"Scrivi il testo\",\"inspector.drawingHint\":\"Un disegno sullo schema: non ha porte e il programma non lo esegue. Trascina il suo angolo per ridimensionarlo; doppio clic per scriverne il testo.\",\"field.themeColor\":\"colore del tema\",\"field.pickColor\":\"Scegli un colore\",\"palette.search\":\"Cerca…\",\"palette.empty\":\"Nessun modulo installato\",\"palette.noMatch\":\"Non c'è niente\",\"palette.noEngine\":\"Il motore di Logic Studio non risponde\",\"palette.collapse\":\"Comprimi\",\"palette.expand\":\"Espandi\",\"palette.collapseAll\":\"Comprimi tutte\",\"palette.expandAll\":\"Espandi tutte\",\"palette.collapseSubs\":\"Comprimi i gruppi di questa categoria\",\"palette.expandSubs\":\"Espandi i gruppi di questa categoria\",\"palette.otherSub\":\"Altri\",\"port.error\":\"Exception\",\"block.missing\":\"Manca il modulo\",\"block.missingText\":\"Questo blocco ({type}) viene da un modulo che non è installato. Installalo dal Marketplace, o togli il blocco.\",\"limit.blocks\":\"Al massimo {n} blocchi per schema\",\"menu.duplicate\":\"Duplica\",\"menu.mirror\":\"Specchia\",\"menu.label\":\"Etichetta…\",\"menu.labelText\":\"Un nome per questo blocco, che si vede al posto del suo tipo.\",\"menu.openWindow\":\"Apri la sua finestra\",\"menu.removeBlock\":\"Elimina il blocco\",\"menu.removeBlocks\":{\"one\":\"Elimina il blocco\",\"other\":\"Elimina {n} blocchi\"},\"menu.removeLink\":\"Elimina il collegamento\",\"menu.addHere\":\"Aggiungi un blocco qui\",\"menu.selectAll\":\"Seleziona tutto\",\"inspector.title\":\"Proprietà\",\"inspector.nothing\":\"Niente di selezionato\",\"inspector.many\":{\"one\":\"1 blocco selezionato\",\"other\":\"{n} blocchi selezionati\"},\"inspector.links\":{\"one\":\"1 collegamento selezionato\",\"other\":\"{n} collegamenti selezionati\"},\"inspector.schema\":\"Schema\",\"inspector.name\":\"Nome\",\"inspector.blocks\":\"Blocchi\",\"inspector.schemaPorts\":\"Porte di schema\",\"inspector.noSchemaPorts\":\"Nessuna porta: aggiungi un blocco Parametro (ingresso di schema) o Return (uscita di schema) per collegare questo schema agli altri del progetto.\",\"inspector.schemaHint\":\"Gli schemi di un progetto si collegano solo con le loro porte di schema, nella mappa.\",\"inspector.label\":\"Etichetta\",\"inspector.settings\":\"Impostazioni\",\"inspector.ports\":\"Porte\",\"inspector.block\":\"Blocco\",\"inspector.inputs\":\"Ingressi\",\"inspector.outputs\":\"Uscite\",\"inspector.addInput\":\"Aggiungi ingresso\",\"inspector.addOutput\":\"Aggiungi uscita\",\"inspector.addedCount\":\"Aggiunte: {n} di {max}\",\"inspector.basePort\":\"Porta di base: non si toglie\",\"inspector.ofComponent\":\"della componente\",\"inspector.up\":\"Sposta su\",\"inspector.down\":\"Sposta giù\",\"inspector.removePort\":\"Togli\",\"inspector.portSettings\":\"Impostazioni di questa porta\",\"inspector.portSettingsClose\":\"Chiudi le impostazioni di questa porta\",\"inspector.hidePort\":\"Nascondi nel disegno\",\"inspector.showPort\":\"Mostra nel disegno\",\"inspector.linkedPort\":\"Collegata: non si può nascondere\",\"inspector.starts\":\"lo avvia\",\"inspector.startValue\":\"iniziale\",\"inspector.removeQ\":\"Togliere la porta «{name}»?\",\"inspector.removeLinks\":{\"one\":\"Ha 1 collegamento, che viene tolto. Ctrl+Z li rimette.\",\"other\":\"Ha {n} collegamenti, che vengono tolti. Ctrl+Z li rimette.\"},\"inspector.componentRemoveLinks\":{\"one\":\"Ha 1 collegamento negli schemi, che viene tolto.\",\"other\":\"Ha {n} collegamenti negli schemi, che vengono tolti.\"},\"inspector.componentPortsHint\":\"Le porte aggiunte sono della componente nella sua finestra: le ha ogni suo oggetto negli schemi.\",\"inspector.aloneHint\":\"In un progetto, questa porta si collega agli altri schemi nella mappa.\",\"inspector.projectLinks\":\"Collegamenti nel progetto\",\"inspector.noProjectLinks\":\"Non ancora collegata: collegala nella mappa.\",\"inspector.unlink\":\"Scollega\",\"inspector.linkSetting\":\"Collega: diventa un ingresso del blocco\",\"inspector.unlinkSetting\":\"Scollega: torna un'impostazione fissa\",\"inspector.notLinkable\":\"Questa impostazione non si collega (una password, del codice, una console, un'impostazione letta solo all'avvio, o il blocco non lo permette)\",\"inspector.settingLinked\":\"Il valore scritto qui è quello di partenza: mentre il programma gira lo cambia l'ingresso «{name}»\",\"inspector.settingInput\":\"Mentre il programma gira la imposta l'ingresso «{name}» del blocco\",\"inspector.unlinkSettingQ\":\"Scollegare «{name}»?\",\"inspector.unlinkShort\":\"Scollega\",\"inspector.secretSaved\":\"Salvata, cifrata: scrivi per cambiarla\",\"inspector.secretEmpty\":\"Non impostata\",\"inspector.secretClear\":\"Cancella\",\"inspector.secretFailed\":\"La password non è stata salvata: {message}\",\"inspector.inMap\":\"Nella mappa\",\"inspector.component\":\"Componente UI\",\"inspector.componentAlone\":\"Uno schema da solo non ha finestre.\",\"inspector.window\":\"Finestra\",\"inspector.componentName\":\"Componente\",\"type.number\":\"numero\",\"opt.type.number\":\"numero\",\"type.bool\":\"sì/no\",\"opt.type.bool\":\"sì/no\",\"type.text\":\"testo\",\"opt.type.text\":\"testo\",\"type.object\":\"oggetto\",\"opt.type.object\":\"oggetto\",\"type.list\":\"lista\",\"opt.type.list\":\"lista\",\"type.matrix\":\"matrice\",\"opt.type.matrix\":\"matrice\",\"type.any\":\"qualsiasi\",\"opt.type.any\":\"qualsiasi\",\"type.pulse\":\"impulso\",\"opt.type.pulse\":\"impulso\",\"opt.op.eq\":\"a = b\",\"opt.op.ne\":\"a ≠ b\",\"opt.op.gt\":\"a > b\",\"opt.op.ge\":\"a ≥ b\",\"opt.op.lt\":\"a < b\",\"opt.op.le\":\"a ≤ b\",\"opt.op.min\":\"minimo\",\"opt.op.max\":\"massimo\",\"opt.op.avg\":\"media\",\"opt.op.abs\":\"valore assoluto\",\"opt.op.round\":\"arrotonda\",\"opt.op.floor\":\"arrotonda per difetto\",\"opt.op.ceil\":\"arrotonda per eccesso\",\"opt.op.sqrt\":\"radice quadrata\",\"opt.op.neg\":\"cambia segno\",\"opt.op.sin\":\"seno\",\"opt.op.cos\":\"coseno\",\"opt.op.log\":\"logaritmo naturale\",\"opt.op.exp\":\"esponenziale\",\"opt.op.upper\":\"MAIUSCOLO\",\"opt.op.lower\":\"minuscolo\",\"opt.op.trim\":\"togli gli spazi ai lati\",\"opt.op.length\":\"lunghezza\",\"opt.op.contains\":\"contiene\",\"opt.op.replace\":\"sostituisci\",\"opt.op.sum\":\"somma\",\"opt.level.normal\":\"normale\",\"opt.level.info\":\"informazione\",\"opt.level.warning\":\"avviso\",\"opt.level.error\":\"errore\",\"opt.format.text\":\"testo\",\"opt.format.json\":\"JSON leggibile\",\"opt.kind.number\":\"numero\",\"opt.kind.text\":\"testo\",\"opt.kind.bool\":\"sì/no\",\"opt.kind.json\":\"JSON\",\"opt.kind.key\":\"un tasto\",\"opt.to.number\":\"numero\",\"opt.to.text\":\"testo\",\"opt.to.bool\":\"sì/no\",\"opt.to.json\":\"testo JSON\",\"opt.to.parse\":\"da testo JSON\",\"opt.order.asc\":\"crescente\",\"opt.order.desc\":\"decrescente\",\"opt.where.append\":\"in fondo\",\"opt.where.prepend\":\"all'inizio\",\"kind.text\":\"testo\",\"kind.number\":\"numero\",\"kind.bool\":\"sì/no\",\"kind.key\":\"un tasto\",\"kind.test\":\"Prova\",\"kind.active\":\"Attivo\",\"state.starting\":\"Si avvia\",\"state.running\":\"In esecuzione\",\"state.stopped\":\"Fermo\",\"state.failed\":\"Fermo per un errore\",\"state.waiting\":\"Aspetta un modulo\",\"console.main\":\"Principale\",\"console.mainHint\":\"La console principale: c'è sempre e riceve le eccezioni che nessun blocco gestisce\",\"console.asking\":\"Aspetta una risposta\",\"console.detach\":\"Stacca\",\"console.expand\":\"Mostra il pannello\",\"console.collapse\":\"Nascondi il pannello\",\"console.add\":\"Nuova console\",\"console.idle\":\"Prova il progetto per vedere qui le sue console.\",\"console.hint\":\"Invio manda · Esc annulla\",\"console.windowTitle\":\"Console {name}\",\"problems.title\":\"Problemi\",\"problems.none\":\"Nessun problema\",\"problems.missingBlock\":\"Il blocco {block} ({type}) viene da un modulo che non è installato\",\"problems.noWindow\":\"Il blocco {block} rappresenta una componente della finestra «{window}», che non c'è\",\"problems.noComponent\":\"Il blocco {block} rappresenta la componente «{component}», che non c'è\",\"problems.noPortName\":\"Una porta di schema non ha nome\",\"problems.noMain\":\"Il progetto ha finestre ma nessuna finestra main\",\"run.testing\":\"Prova in corso {time}\",\"run.saveFirst\":\"Salvare prima di attivare?\",\"run.saveFirstText\":\"Un programma attivo fa girare il progetto salvato.\",\"run.alreadyActive\":\"«{name}» è già attivo\",\"run.alreadyActiveText\":\"Il programma attivo si ferma e riparte con il progetto com'è adesso.\",\"run.replace\":\"Sostituisci\",\"run.activated\":\"«{name}» è attivo\",\"run.activatedText\":\"Gira in lilOS anche con questa finestra e lilOS chiusi, finché non lo fermi dalla Home.\",\"cat.blocks.program\":\"Programma\",\"tb.args\":\"Argomenti\",\"tb.argsHint\":\"La riga di comando delle prove (la leggono i blocchi Argomenti e Opzione)\",\"args.title\":\"Argomenti delle prove\",\"args.text\":\"Come se il programma partisse con lilos logic run FILE seguito da questi. Gli spazi li separano; uno con degli spazi va tra virgolette.\",\"args.label\":\"Argomenti\",\"args.placeholder\":\"per esempio report.csv --verbose --port=8080 -o \\\"Il mio file.txt\\\"\",\"args.save\":\"Tieni\",\"run.closed\":\"Chiuso dal programma con il valore {value}\",\"home.intro\":\"Blocchi logici collegati tra loro: i dati passano sui collegamenti e ogni blocco ci fa qualcosa. Un progetto riunisce schemi e finestre; il motore lo fa girare in lilOS.\",\"home.new\":\"Nuovo progetto\",\"home.open\":\"Apri…\",\"home.recent\":\"Recenti\",\"home.noRecent\":\"Nessun progetto aperto finora\",\"home.programs\":\"I miei programmi\",\"home.noPrograms\":\"Niente in esecuzione: prova un progetto, o attivalo\",\"home.noEngine\":\"Il motore di Logic Studio (modulo logicstudio-engine) non è installato o non risponde.\",\"home.appstore\":\"Apri l'AppStore\",\"home.colName\":\"Programma\",\"home.colKind\":\"Tipo\",\"home.colState\":\"Stato\",\"home.colSince\":\"Da\",\"home.openProject\":\"Apri il progetto\",\"home.stop\":\"Ferma\",\"home.forget\":\"Togli\",\"home.stopQ\":\"Fermare «{name}»?\",\"home.stopText\":\"Non riparte con lilOS finché non lo attivi di nuovo.\",\"home.usage\":\"Quello che uso\",\"usage.active\":\"Programmi attivi\",\"usage.tests\":\"Prove\",\"usage.net\":\"Richieste di rete in questo minuto\",\"usage.log\":\"Registro\",\"usage.cpuMem\":\"Al massimo il {cpu}% della CPU e {mem} MB di memoria per tutti i miei programmi.\",\"map.objectsIn\":\"{n} componenti · oggetti in {list}\",\"map.noObjects\":\"{n} componenti · nessun oggetto negli schemi\",\"map.project\":\"Progetto\",\"map.main\":\"Finestra main\",\"map.links\":\"Collegamenti tra schemi\",\"map.noLinks\":\"Nessun collegamento\",\"map.hint\":\"Trascina da un'uscita di uno schema a un ingresso di un altro per collegarli. Le finestre si raggiungono con gli oggetti delle loro componenti negli schemi.\",\"options.title\":\"Opzioni del progetto\",\"options.general\":\"Generale\",\"options.windows\":\"Finestre\",\"options.consoles\":\"Console\",\"options.app\":\"L'app e le sue finestre\",\"options.name\":\"Nome\",\"options.version\":\"Versione\",\"options.versionHint\":\"Tre numeri: 1.0.0\",\"options.description\":\"Descrizione\",\"options.windowsHint\":\"Le finestre del progetto le apre lilOS. La finestra main è obbligatoria: si apre dal menu applicazioni.\",\"options.noWindows\":\"Il progetto non ha ancora finestre.\",\"options.main\":\"Finestra main\",\"options.mainHint\":\"Si cambia, non si toglie.\",\"options.window\":\"Finestra\",\"options.opensFrom\":\"Si apre da\",\"options.unlinkedHint\":\"Una finestra senza punto d'ingresso si apre solo da un'altra finestra dell'app (un pulsante con «Apri una finestra»).\",\"options.consoleList\":\"Console del progetto\",\"options.consoleName\":\"Nome\",\"options.color\":\"Colore\",\"options.keep\":\"Righe tenute\",\"options.mainConsole\":\"fissa: si rinomina, non si toglie\",\"options.remove\":\"Togli\",\"options.removeHint\":\"Togliendo una console, i suoi blocchi passano alla principale.\",\"options.newConsole\":\"Console {n}\",\"options.removeConsoleQ\":\"Togliere la console «{name}»?\",\"options.outside\":\"Fuori dall'IDE\",\"outside.all\":\"Mostrale tutte\",\"outside.all.hint\":\"ogni console si apre in una finestra quando parte il progetto\",\"outside.onInput\":\"Solo quando chiedono un dato\",\"outside.onInput.hint\":\"una console si apre quando un blocco Input (readline) aspetta\",\"outside.hidden\":\"Non mostrarle\",\"outside.hidden.hint\":\"niente sullo schermo: le righe vanno nel registro come dice «Copia nel registro», le domande prendono il valore predefinito\",\"outside.main\":\"Tutte nella console principale\",\"outside.main.hint\":\"una finestra, ogni riga con il nome della sua console\",\"options.details\":\"Dettagli\",\"options.closeAfter\":\"Chiudi la console dopo la risposta\",\"options.notify\":\"Una notifica quando una console chiede un dato e il progetto non ha finestre aperte\",\"options.copyToLog\":\"Copia nel registro del progetto\",\"log.none\":\"niente\",\"log.warnings\":\"avvisi ed errori\",\"log.all\":\"tutte le righe\",\"options.mainOpens\":\"Con «Tutte nella principale», la principale si apre\",\"mainOpens.start\":\"all'avvio\",\"mainOpens.onInput\":\"quando chiede un dato\",\"options.consoleQuota\":\"Le righe tenute in memoria contano nella tua quota di memoria; quelle copiate nel registro nella quota del registro.\",\"options.appHint\":\"Cosa condividono le finestre del progetto mentre gira: anche nell'app fatta da questo progetto.\",\"options.keepValues\":\"Una finestra riaperta mostra subito gli ultimi valori\",\"options.keepValuesHint\":\"Il motore tiene l'ultimo valore mandato a ogni componente.\",\"options.syncCopies\":\"Le copie della stessa finestra restano allineate\",\"options.syncCopiesHint\":\"La stessa finestra aperta su due dispositivi mostra gli stessi valori; un cambiamento su una si vede sull'altra.\",\"options.commandsHint\":\"Pulsanti, interruttori e cursori mandano qualcosa solo quando qualcuno li usa in una finestra aperta: quando una finestra si apre non viene «ripremuto» niente.\",\"status.window\":\"{n} componenti / {max} · {w} × {h}\",\"window.design\":\"Progetta\",\"window.preview\":\"Anteprima\",\"window.previewOf\":\"Anteprima\",\"window.window\":\"Finestra\",\"window.title\":\"Titolo\",\"window.width\":\"Larghezza (px)\",\"window.height\":\"Altezza (px)\",\"window.resizable\":\"L'utente può ridimensionarla\",\"window.resize\":\"Trascina per ridimensionare la finestra\",\"window.resizeHint\":\"Oppure trascina il bordo destro, il bordo in basso o l'angolo della finestra. La dimensione è quella del contenuto, senza la barra del titolo.\",\"window.opening\":\"All'apertura\",\"window.state\":\"Stato\",\"window.state.normal\":\"Normale\",\"window.state.maximized\":\"Estesa\",\"window.modal\":\"Finestra di dialogo\",\"window.modalHint\":\"Finché è aperta, le altre finestre dell'app aperte prima non si possono usare: un clic su di loro porta avanti questa.\",\"window.onTop\":\"Sempre in primo piano\",\"window.flag.modal\":\"Dialogo\",\"window.flag.onTop\":\"In primo piano\",\"window.opens\":\"Si apre da\",\"window.hint\":\"Aggiungi le componenti dalla tavolozza a sinistra: un clic la mette nel contenitore selezionato, trascinandola va dove mostra la linea blu.\",\"window.missing\":\"Questa componente ({type}) viene da un modulo che non è installato.\",\"window.portsHint\":\"← quello che imposta uno schema, → quello che fa l'utente. Gli schemi raggiungono la componente con il suo oggetto.\",\"window.object\":\"Oggetti negli schemi\",\"window.openObject\":\"Aprilo nello schema\",\"window.noObject\":\"Nessuno schema ha ancora il suo oggetto: senza, la componente si vede ma non fa niente.\",\"window.testObject\":\"Una finestra di test: l'oggetto delle sue componenti va nella versione di test di uno schema (apri il test, poi «Apri la versione di test»), mai nello schema del progetto.\",\"window.inSchema\":\"Nello schema\",\"window.makeObject\":\"Crea il suo oggetto\",\"window.inOtherSchema\":\"Anche nello schema\",\"window.makeObjectToo\":\"Mettilo anche in questo schema\",\"window.askTitle\":\"In quale schema va il blocco logico di «{name}»?\",\"window.askText\":\"Ogni componente UI ha il suo oggetto in uno schema: gli altri blocchi di quello schema si collegano a lui. Puoi crearlo anche dopo, in Proprietà.\",\"window.newSchema\":\"Nuovo schema…\",\"window.later\":\"Dopo\",\"window.remove\":\"Elimina la componente\",\"window.removeQ\":\"Eliminare la componente?\",\"window.removeLinked\":\"Si eliminano anche i suoi oggetti negli schemi, e sono collegati ad altri blocchi: {list}. Quei collegamenti verranno tolti.\",\"window.linkedOne\":\"«{schema}» (1 collegamento)\",\"window.linkedMany\":\"«{schema}» ({n} collegamenti)\",\"limit.components\":\"Al massimo {n} componenti per finestra\",\"action.none\":\"Niente\",\"action.open\":\"Apri una finestra\",\"action.close\":\"Chiudi questa finestra\",\"action.hint\":\"Manda anche «premuto» al suo oggetto nello schema.\",\"opt.size.small\":\"piccolo\",\"opt.size.normal\":\"normale\",\"opt.size.title\":\"titolo\",\"opt.align.start\":\"inizio\",\"opt.align.center\":\"centro\",\"opt.align.end\":\"fine\",\"opt.align.stretch\":\"tutta la larghezza\",\"opt.variant.primary\":\"principale\",\"opt.variant.normal\":\"normale\",\"opt.variant.danger\":\"pericolo\",\"opt.color.green\":\"verde\",\"opt.color.red\":\"rosso\",\"opt.color.yellow\":\"giallo\",\"opt.color.blue\":\"blu\",\"opt.fit.contain\":\"tutta l'immagine\",\"opt.fit.cover\":\"riempi lo spazio\",\"opt.kind.date\":\"data\",\"opt.kind.time\":\"ora\",\"opt.kind.datetime-local\":\"data e ora\",\"opt.kind.file\":\"un file\",\"opt.kind.folder\":\"una cartella\",\"opt.kind.line\":\"linea\",\"opt.kind.space\":\"spazio\",\"home.openWindow\":\"Apri la finestra\",\"tb.createApp\":\"Crea app…\",\"tb.createAppHint\":\"Fa un'app di lilOS dal progetto, e la esegue\",\"app.title\":\"Crea un'app da «{name}»\",\"app.text\":\"L'app ha le finestre del progetto e usa il motore di questo lilOS. Per ora non si installa: gira dalla sua cartella, solo per te, mentre le sue finestre sono aperte.\",\"app.where\":\"Il pacchetto va in {folder}<id>: apri il suo file .lsapp per eseguirla di nuovo.\",\"app.folder\":\"App create\",\"app.id\":\"Id\",\"app.badId\":\"Lettere minuscole, cifre e -, iniziando con una lettera\",\"app.version\":\"Versione\",\"app.description\":\"Descrizione\",\"app.icon\":\"Icona\",\"app.color\":\"Colore\",\"app.color.green\":\"verde\",\"app.color.blue\":\"blu\",\"app.color.violet\":\"viola\",\"app.color.teal\":\"verde acqua\",\"app.color.orange\":\"arancione\",\"app.color.red\":\"rosso\",\"app.create\":\"Crea\",\"app.createRun\":\"Crea ed esegui\",\"app.done\":\"«{name}» è pronta\",\"app.doneText\":\"Il pacchetto è in {path}. Apri il suo file .lsapp per eseguirla.\",\"app.failed\":\"Non si è potuta creare l'app\",\"app.appName\":\"Nome dell'app\",\"kind.app\":\"App (non installata)\",\"kind.cli\":\"Riga di comando\",\"kind.suite\":\"Test\",\"tb.docs\":\"Documentazione\",\"menu.docs\":\"Documentazione\",\"menu.docsSchema\":\"Documentazione dell'editor degli schemi\",\"menu.docsWindow\":\"Documentazione dell'editor delle finestre\",\"menu.openObject\":\"Mostra il suo oggetto nello schema\",\"palette.add\":\"Aggiungi\",\"docs.title\":\"Documentazione di Logic Studio\",\"docs.back\":\"Indietro (Alt+←)\",\"docs.forward\":\"Avanti (Alt+→)\",\"docs.home\":\"Pagina iniziale\",\"docs.search\":\"Cerca nella documentazione\",\"docs.contents\":\"Indice\",\"docs.loading\":\"Caricamento…\",\"docs.failed\":\"Non è stato possibile leggere la pagina: {error}\",\"docs.missingTitle\":\"Pagina non trovata\",\"docs.missingType\":\"«{name}» ({type}) non ha ancora una pagina di documentazione.\",\"docs.missing\":\"Non c'è nessuna pagina all'indirizzo «{address}».\",\"docs.packIndex\":\"Vai alla pagina del modulo\",\"docs.ide\":\"Guida dell'IDE\",\"docs.overview\":\"Panoramica\",\"docs.noResults\":\"Nessun risultato.\",\"group.run\":\"Run\",\"group.name\":\"Gruppo\",\"group.blocks\":\"{n} blocchi\",\"group.thread\":\"Thread\",\"group.collapse\":\"Comprimi\",\"group.expand\":\"Espandi\",\"group.runOff\":\"Run non è collegata: i blocchi del gruppo non partono\",\"group.runOn\":\"Run è collegata ({n}): a ogni impulso il gruppo riparte, dai blocchi che partono da soli (come Valore)\",\"group.runInside\":\"Dentro il gruppo, Run manda il suo impulso a {n} porte\",\"group.make\":\"Raggruppa\",\"group.addTo\":\"Aggiungi al gruppo\",\"group.takeOut\":\"Togli dal gruppo\",\"group.rename\":\"Rinomina il gruppo\",\"group.threadToggle\":\"Esegui in un thread a parte\",\"group.ungroup\":\"Sciogli il gruppo\",\"group.remove\":\"Elimina il gruppo e i suoi blocchi\",\"group.manySel\":\"{blocks} blocchi e {groups} gruppi selezionati\",\"group.collapsedField\":\"Compresso in un blocco\",\"group.threadField\":\"Esegui in un thread a parte\",\"group.threadHint\":\"I blocchi del gruppo girano a parte dal resto del programma: un blocco lento non rallenta gli altri. Ogni thread ha metà della tua quota di memoria.\",\"group.threadNo\":\"Ingressi e Uscite di schema e oggetti della UI non possono stare in un gruppo con un thread a parte: il motore rifiuta lo schema.\",\"group.exposed\":\"Porte esposte\",\"group.noExposed\":\"Nessuna porta esposta: niente fuori dal gruppo raggiunge i suoi blocchi.\",\"group.exposeHint\":\"Per esporre una porta collegala da fuori del gruppo, oppure usa il pulsante accanto al suo occhio nelle proprietà del blocco.\",\"group.expose\":\"Esponi fuori dal gruppo\",\"group.unexpose\":\"Non esporre\",\"group.unexposeQ\":\"Non esporre più «{name}»?\",\"group.inGroup\":\"Nel gruppo «{name}»\",\"group.show\":\"Mostra il gruppo\",\"settings.loading\":\"Lettura…\",\"settings.noEngine\":\"Il motore di Logic Studio (modulo logicstudio-engine) non è installato o non risponde.\",\"settings.mine.label\":\"Il mio uso\",\"settings.mine.usage\":\"Quello che usano i miei programmi\",\"settings.mine.programs\":\"I miei programmi\",\"settings.admin.title\":\"Amministrazione\",\"settings.admin.where\":\"Limiti, quote, programmi di tutti e hardware\",\"settings.admin.whereHint\":\"Quello che gli amministratori decidono per tutti gli utenti di Logic Studio è in Pannello di controllo → Logic Studio.\",\"settings.admin.open\":\"Apri il Pannello di controllo\",\"settings.active\":\"Programmi attivi\",\"settings.activeHint\":\"Girano anche a lilOS chiuso.\",\"settings.tests\":\"Prove in corso\",\"settings.testsHint\":\"Una prova si ferma da sola dopo {min} minuti.\",\"settings.net\":\"Richieste di rete in questo minuto\",\"settings.log\":\"Registro\",\"settings.cpuMem\":\"CPU e memoria\",\"settings.cpuMemValue\":\"al massimo {cpu}% · {mem} MB\",\"settings.noPrograms\":\"Nessun programma\",\"settings.program\":\"Programma\",\"settings.kind\":\"Tipo\",\"settings.state\":\"Stato\",\"settings.since\":\"Da\",\"settings.kind.test\":\"Prova\",\"settings.kind.active\":\"Attivo\",\"settings.state.starting\":\"Si avvia\",\"settings.state.running\":\"In esecuzione\",\"settings.state.stopped\":\"Fermo\",\"settings.state.failed\":\"Fermo per un errore\",\"settings.state.waiting\":\"Aspetta un modulo\",\"settings.stop\":\"Ferma\",\"settings.stopConfirm\":\"Fermalo\",\"settings.forget\":\"Togli\",\"settings.packages.label\":\"Moduli\",\"settings.packages.title\":\"Moduli di blocchi e componenti\",\"settings.packages.counts\":\"{blocks} blocchi · {components} componenti\",\"settings.packages.more\":\"Altri moduli\",\"settings.packages.moreHint\":\"Blocchi e componenti nuovi arrivano con i moduli di Logic Studio: installali dal Marketplace.\",\"settings.kind.app\":\"App (non installata)\",\"settings.kind.cli\":\"Riga di comando\",\"settings.kind.suite\":\"Test\",\"settings.title\":\"Impostazioni di Logic Studio\",\"settings.mine.description\":\"Quanto usano i tuoi programmi della tua quota, e i tuoi programmi.\",\"settings.packages.description\":\"I moduli di blocchi e componenti che vedi: i tuoi e quelli installati per tutti.\",\"tb.settings\":\"Impostazioni di Logic Studio\",\"home.settings\":\"Impostazioni\",\"pw.foot\":\"Clic: aggiungi · Trascina nell'editor · F1: guida\",\"pw.searchIn\":\"Cerca in {group}…\",\"pw.searchAllBlocks\":\"Cerca in tutti i blocchi…\",\"pw.searchAllComponents\":\"Cerca in tutti i componenti…\",\"pw.scopeGroup\":\"Cerca solo in {group}\",\"pw.scopeAll\":\"Cerca ovunque\",\"pw.groups\":\"Gruppi\",\"pw.count\":\"{groups} gruppi · {items}\",\"pw.open\":\"Apri ›\",\"pw.noMatch\":\"Nessun risultato per «{q}»\",\"pw.noMatchIn\":\"Nessun risultato per «{q}» in {group}\",\"pw.alsoElsewhere\":\"Anche in altri gruppi: {n}\",\"pw.searchEverywhere\":\"Cerca ovunque\",\"settings.palette.label\":\"Blocchi e componenti\",\"settings.palette.description\":\"Dove scegli i blocchi degli schemi e i componenti delle finestre, e come li vedi.\",\"settings.palette.where\":\"Dove sono\",\"settings.palette.show\":\"Mostra blocchi e componenti\",\"settings.palette.panel\":\"Nel pannello a sinistra\",\"settings.palette.window\":\"In una finestra, come icone\",\"settings.palette.panelHint\":\"Un elenco per categorie, accanto al progetto.\",\"settings.palette.windowHint\":\"Gruppi e icone in una finestra a parte; il pannello a sinistra tiene solo il progetto. Ctrl+B la apre e la chiude.\",\"settings.palette.windowTitle\":\"La finestra\",\"settings.palette.iconSize\":\"Dimensione delle icone\",\"settings.palette.size.s\":\"Piccole\",\"settings.palette.size.m\":\"Medie\",\"settings.palette.size.l\":\"Grandi\",\"settings.palette.names\":\"Nome sotto l'icona\",\"settings.palette.namesHint\":\"Molti blocchi hanno la stessa icona: senza il nome si confondono\",\"settings.palette.onTop\":\"Sempre in primo piano\",\"settings.palette.onTopHint\":\"La finestra non finisce dietro l'editor\",\"settings.palette.autoOpen\":\"Apri da sola\",\"settings.palette.autoOpenHint\":\"Quando apri uno schema o una finestra del progetto\",\"settings.panels.label\":\"Pannelli\",\"settings.panels.description\":\"Quando il pannello Proprietà e le console si aprono da soli.\",\"settings.panels.title\":\"Pannelli che si aprono da soli\",\"settings.panels.auto\":\"Apri i pannelli quando servono\",\"settings.panels.autoHint\":\"Proprietà e le console partono chiusi: Proprietà si apre quando selezioni un blocco, un collegamento, una componente o un elemento della mappa; le console si aprono quando arriva una riga. Domande e problemi aprono sempre le console. Se lo spegni, i pannelli restano come li lasci.\",\"settings.schemas.label\":\"Schemi\",\"settings.schemas.description\":\"Come gli schemi mostrano i valori, i collegamenti e i colori dei tipi.\",\"settings.schemas.values\":\"Valori durante la prova\",\"settings.schemas.portValues\":\"Valori sulle porte\",\"settings.schemas.portValuesHint\":\"L'ultimo valore arrivato a un ingresso, accanto al suo nome.\",\"settings.schemas.linkValues\":\"Valori sui collegamenti\",\"settings.schemas.linkValuesHint\":\"Un'etichetta a metà di ogni collegamento con l'ultimo valore passato. Con i valori sulle porte o sui collegamenti, il valore compare anche passando il mouse su un collegamento.\",\"settings.schemas.hidden\":\"Valori nascosti\",\"settings.schemas.hiddenHint\":\"Con tutti e due spenti i valori non si vedono da nessuna parte, nemmeno passando il mouse su un collegamento: il motore non li manda nemmeno, e la prova lavora meno.\",\"settings.schemas.links\":\"Collegamenti\",\"settings.schemas.arrows\":\"Direzione dei collegamenti\",\"settings.schemas.arrowsHint\":\"Piccole frecce indicano in che verso passa il valore: a 20 px dai blocchi visibili, a 50 px dal bordo della vista dal lato di un blocco fuori vista.\",\"settings.schemas.flow\":\"Collegamenti animati\",\"settings.schemas.flowHint\":\"Durante la prova, il tratteggio dei collegamenti su cui è passato un valore scorre nel verso del valore. Spento: il tratteggio sta fermo.\",\"settings.schemas.colors\":\"Colori dei tipi\",\"settings.schemas.type.number\":\"Numero\",\"settings.schemas.type.bool\":\"Sì/No\",\"settings.schemas.type.text\":\"Testo\",\"settings.schemas.type.object\":\"Oggetto\",\"settings.schemas.type.list\":\"Lista\",\"settings.schemas.type.matrix\":\"Matrice\",\"settings.schemas.type.any\":\"Qualsiasi\",\"settings.schemas.type.pulse\":\"Impulso\",\"settings.schemas.type.error\":\"Errore\",\"settings.schemas.reset\":\"Colori di partenza\",\"settings.schemas.resetHint\":\"I colori di tutti i tipi tornano quelli di partenza.\",\"settings.schemas.resetButton\":\"Ripristina i colori\",\"settings.palette.openNow\":\"La finestra dei blocchi\",\"settings.palette.openButton\":\"Apri\",\"cmd.save\":\"Salva tutto\",\"cmd.test\":\"Prova o ferma\",\"cmd.docs\":\"Documentazione\",\"cmd.palette\":\"Blocchi in una finestra\",\"bar.file\":\"File\",\"bar.home\":\"Home\",\"bar.undo\":\"Annulla\",\"bar.run\":\"Esegui\",\"bar.view\":\"Visualizza\",\"bar.help\":\"Aiuto\",\"bar.new\":\"Nuovo\",\"bar.open\":\"Apri\",\"bar.save\":\"Salva\",\"bar.tab\":\"Scheda\",\"bar.newProject\":\"Nuovo progetto…\",\"bar.openProject\":\"Apri progetto…\",\"bar.recent\":\"Apri recenti\",\"bar.saveAll\":\"Salva tutto\",\"bar.closeTab\":\"Chiudi scheda\",\"bar.test\":\"Prova\",\"bar.service\":\"Servizio\",\"bar.zoom\":\"Zoom\",\"bar.leftPanel\":\"Progetto e blocchi\",\"bar.rightPanel\":\"Proprietà\",\"bar.consoles\":\"Console\",\"bar.blocksWindow\":\"Blocchi in una finestra\",\"bar.componentsWindow\":\"Componenti in una finestra\",\"bar.panels\":\"Pannelli\",\"bar.links\":\"Collegamenti\",\"bar.portValues\":\"Valori sulle porte\",\"bar.portValuesHint\":\"Durante la prova, l'ultimo valore di ogni ingresso accanto al suo nome\",\"bar.linkValues\":\"Valori sui collegamenti\",\"bar.linkValuesHint\":\"Durante la prova, l'ultimo valore su ogni collegamento. Tutti e due spenti: nascosti, il motore non li manda\",\"bar.linkArrows\":\"Direzione\",\"bar.linkArrowsHint\":\"Piccole frecce con la direzione dei collegamenti\",\"bar.linkFlow\":\"Animazione\",\"bar.linkFlowHint\":\"Durante la prova, il tratteggio dei collegamenti con un valore scorre\",\"bar.goTo\":\"Vai a\",\"bar.guide.schema\":\"Guida degli schemi\",\"bar.guide.window\":\"Guida delle finestre\",\"bar.guide.map\":\"Guida dei progetti\",\"bar.guideIde\":\"Guida di Logic Studio\",\"bar.shortcuts\":\"Scorciatoie da tastiera\",\"bar.selection\":\"Selezione\",\"bar.remove\":\"Elimina\",\"bar.blocks\":\"Blocchi\",\"bar.addBlock\":\"Aggiungi blocco\",\"bar.components\":\"Componenti\",\"bar.addComponent\":\"Aggiungi componente\",\"bar.arrange\":\"Disponi\",\"bar.mode\":\"Modalità\",\"bar.project\":\"Progetto\",\"bar.ctx.block\":\"Blocco\",\"bar.ctx.link\":\"Collegamento\",\"bar.ctx.component\":\"Componente\",\"bar.ctx.element\":\"Elemento\",\"bar.group\":\"Gruppo\",\"bar.blockDocs\":\"Documentazione del blocco\",\"bar.removeBlocks\":\"Elimina\",\"bar.groupCollapsed\":\"Ridotto\",\"bar.groupDocs\":\"Documentazione dei gruppi\",\"bar.linkDocs\":\"Documentazione dei collegamenti\",\"bar.componentDocs\":\"Documentazione del componente\",\"clip.group\":\"Appunti\",\"clip.cut\":\"Taglia\",\"clip.copy\":\"Copia\",\"clip.paste\":\"Incolla\",\"clip.pasteHere\":\"Incolla qui\",\"cat.blocks.templates\":\"Template\",\"cat.components.templates\":\"Template\",\"tpl.group\":\"Template\",\"tpl.pack\":\"Template\",\"tpl.saveAs\":\"Salva come template…\",\"tpl.saveAsHint\":\"Lo schema o la finestra mostrati (nella mappa, tutto il progetto) come template, da usare di nuovo\",\"tpl.saveWindow\":\"Salva la finestra come template…\",\"tpl.saveSelection\":\"Salva la selezione come template…\",\"tpl.saveSelectionShort\":\"Salva come template\",\"tpl.saveProject\":\"Salva il progetto come template…\",\"tpl.manager\":\"I miei template\",\"tpl.saveTitle\":\"Salva come template\",\"tpl.name\":\"Nome\",\"tpl.description\":\"Descrizione\",\"tpl.category\":\"Categoria\",\"tpl.noCategory\":\"— nessuna —\",\"tpl.replaceQ\":\"Sostituire il template «{name}»?\",\"tpl.replaceText\":\"In questa categoria c'è già un template con questo nome: viene sostituito da quello nuovo.\",\"tpl.replace\":\"Sostituisci\",\"tpl.saved\":\"Template «{name}» salvato.\",\"tpl.saveFailed\":\"Non si è potuto salvare il template\",\"tpl.useFailed\":\"Non si è potuto usare il template\",\"tpl.openFailed\":\"Non si è potuto aprire il template\",\"tpl.notTemplate\":\"Non è un template di Logic Studio (.lstpl)\",\"tpl.gone\":\"Il file del template non c'è più\",\"tpl.tooBig\":\"Il file del template è troppo grande\",\"tpl.warn.secrets\":{\"one\":\"La password di 1 blocco non viene salvata: la si scrive di nuovo dove si usa il template.\",\"other\":\"Le password di {n} blocchi non vengono salvate: le si scrive di nuovo dove si usa il template.\"},\"tpl.warn.linkOne\":\"1 collegamento verso blocchi fuori dalla selezione non viene salvato.\",\"tpl.warn.links\":\"{n} collegamenti verso blocchi fuori dalla selezione non vengono salvati.\",\"tpl.warn.objects\":\"Gli oggetti delle componenti UI, dove non vanno bene, avranno Finestra e Componente da scegliere di nuovo.\",\"tpl.warn.resources\":\"Troppo grandi per il template (oltre 10 MB in tutto), lasciati fuori: {list}\",\"tpl.warn.opens\":\"I pulsanti che aprono un'altra finestra non fanno niente dove il progetto non ha una finestra con quel nome.\",\"tpl.note.components\":{\"one\":\"1 oggetto di una componente UI ha la componente da scegliere di nuovo (Proprietà).\",\"other\":\"{n} oggetti di componenti UI hanno la componente da scegliere di nuovo (Proprietà).\"},\"tpl.note.consoles\":\"Console che questo progetto non ha, al loro posto c'è la principale: {list}.\",\"tpl.note.missing\":\"Moduli non installati (i loro blocchi sono tratteggiati): {list}.\",\"tpl.note.actions\":{\"one\":\"1 pulsante apriva una finestra che questo progetto non ha: ora non fa niente.\",\"other\":\"{n} pulsanti aprivano una finestra che questo progetto non ha: ora non fanno niente.\"},\"tpl.note.noResources\":\"Uno schema da solo non ha la cartella risorse/: le immagini del template non sono state copiate.\",\"tpl.sum.blocks\":{\"one\":\"1 blocco\",\"other\":\"{n} blocchi\"},\"tpl.sum.groups\":{\"one\":\"1 gruppo\",\"other\":\"{n} gruppi\"},\"tpl.sum.links\":{\"one\":\"1 collegamento\",\"other\":\"{n} collegamenti\"},\"tpl.sum.components\":{\"one\":\"1 componente\",\"other\":\"{n} componenti\"},\"tpl.sum.schemas\":{\"one\":\"1 schema\",\"other\":\"{n} schemi\"},\"tpl.sum.windows\":{\"one\":\"1 finestra\",\"other\":\"{n} finestre\"},\"tpl.sum.files\":{\"one\":\"1 file di risorse/\",\"other\":\"{n} file di risorse/\"},\"tpl.addQ\":\"Aggiungere il template «{name}» ai tuoi?\",\"tpl.add\":\"Aggiungi\",\"tpl.filters\":\"Mostra\",\"tpl.import\":\"Importa…\",\"tpl.showFolder\":\"Apri la cartella\",\"tpl.all\":\"Tutti\",\"tpl.categories\":\"Categorie\",\"tpl.none\":\"Nessun template per ora. Salvane uno con «Salva come template…» da uno schema, una finestra o il progetto.\",\"tpl.kind.test\":\"Test\",\"tpl.kinds.test\":\"Test\",\"tpl.kind.testScenario\":\"Scenario di test\",\"tpl.kinds.testScenario\":\"Scenari di test\",\"tpl.kind.testCases\":\"Tabella dei casi\",\"tpl.kinds.testCases\":\"Tabelle dei casi\",\"tpl.useHint.test\":\"Apri un progetto per farne un test (Nuovo test → Parti da).\",\"tpl.useHint.testScenario\":\"Apri un test per aggiungerci lo scenario.\",\"tpl.useHint.testCases\":\"Apri un test per aggiungerci la tabella dei casi.\",\"tplt.category\":\"Test\",\"tplt.startEmpty\":\"Un test vuoto\",\"tplt.builtin\":\"Di serie\",\"tplt.fromTemplate\":\"Da template…\",\"tplt.addScenario\":\"Aggiungi uno scenario da un template\",\"tplt.addCases\":\"Aggiungi colonne e casi da un template\",\"tplt.noneOfKind\":\"Nessun template di questo tipo per ora\",\"tplt.askTitle\":\"Usa «{name}»\",\"tplt.askText\":\"Scegli che cosa è in questo progetto ogni segnaposto del template.\",\"tplt.rules\":\"Sostituzioni → regole\",\"tplt.rulesHint\":\"In un altro progetto il template fa così con ogni blocco di quel tipo.\",\"tplt.everyBlock\":\"Ogni blocco\",\"tplt.becomes\":\"diventa\",\"tplt.keepReal\":\"Resta vero\",\"tplt.placeholders\":\"Segnaposti\",\"tplt.placeholdersHint\":\"I blocchi a cui puntano i passi: si scelgono quando il template si usa.\",\"tplt.values\":\"Valori\",\"tplt.valuesHint\":\"Dai un nome a un valore per sceglierlo quando il template si usa; senza nome resta così.\",\"tplt.valueName\":\"Segnaposto\",\"tplt.valueFixed\":\"fisso\",\"tplt.warn.conflicts\":\"Blocchi dello stesso tipo sono sostituiti in modi diversi ({list}): la regola prende il primo.\",\"tplt.warn.leftOut\":\"I blocchi aggiunti nelle versioni di test, gli schemi del modello e i collegamenti tra schemi non entrano nel template.\",\"tplt.warn.probes\":\"Alcuni passi verificano una sonda: nel progetto dove usi il template aggiungi una sonda con lo stesso nome.\",\"tplt.sum.rules\":{\"one\":\"1 regola\",\"other\":\"{n} regole\"},\"tplt.sum.placeholders\":{\"one\":\"1 segnaposto\",\"other\":\"{n} segnaposti\"},\"tplt.ph.sensor\":\"Sensore simulato\",\"tplt.ph.remote\":\"Valore letto dalla rete (sensore simulato)\",\"tplt.ph.output\":\"Uscita da tenere d'occhio\",\"tplt.ph.input\":\"Ingresso dei casi\",\"tplt.ph.value\":\"Valore vero del sensore\",\"tplt.ph.expected\":\"Uscita attesa\",\"tplt.ph.seconds\":\"Secondi di ogni guasto\",\"tplt.ph.down\":\"Secondi senza rete\",\"tplt.ph.back\":\"Secondi per tornare\",\"tplt.ph.mean\":\"Valore medio della giornata\",\"tplt.ph.swing\":\"Escursione (±)\",\"tplt.b.noisy\":\"Sensore rumoroso\",\"tplt.b.noisy.text\":\"Rumore e picchi su un sensore simulato: l'uscita deve restare come atteso.\",\"tplt.b.noisy.s1\":\"Rumore\",\"tplt.b.noisy.s2\":\"Picco\",\"tplt.b.network\":\"Rete che cade e torna\",\"tplt.b.network.text\":\"Un valore letto dalla rete smette di arrivare per un po': quando torna, l'uscita deve muoversi di nuovo.\",\"tplt.b.cases\":\"Tabella di casi\",\"tplt.b.cases.text\":\"Una tabella per partire: un ingresso, un'uscita, tre casi da completare.\",\"tplt.b.day\":\"Giornata accelerata\",\"tplt.b.day.text\":\"Una giornata di un sensore (giorno e notte) a ×100: alla fine l'uscita deve essere come atteso.\",\"tpl.noneHere\":\"Nessuno qui.\",\"tpl.broken\":\"File non leggibile\",\"tpl.use\":\"Usa\",\"tpl.editDescription\":\"Descrizione…\",\"tpl.moveTo\":\"Categoria…\",\"tpl.showFile\":\"Mostra nel File Manager\",\"tpl.pick\":\"Scegli un template.\",\"tpl.kindLabel\":\"Tipo\",\"tpl.uses\":\"Usa\",\"tpl.savedAt\":\"Salvato\",\"tpl.file\":\"File\",\"tpl.useHint.fragment\":\"Apri uno schema per metterlo lì.\",\"tpl.useHint.schema\":\"Apri uno schema per metterlo lì, o sceglilo in Nuovo schema.\",\"tpl.useHint.window\":\"Apri una finestra in Progetta per metterci le sue componenti, o sceglilo in Nuova finestra.\",\"tpl.useHint.windowPart\":\"Apri una finestra in Progetta per metterlo lì.\",\"tpl.nameTaken\":\"In questa categoria c'è già un template con questo nome\",\"tpl.removeQ\":\"Eliminare il template «{name}»?\",\"tpl.removeText\":\"Il suo file va nel cestino.\",\"tpl.startFrom\":\"Parti da\",\"ptype.label\":\"Tipo di progetto\",\"ptype.choose\":\"Tipo di progetto o template di progetto\",\"ptype.types\":\"Tipi di progetto\",\"ptype.templates\":\"Template di progetto\",\"ptype.open\":\"App con finestre\",\"ptype.open.hint\":\"Le sue finestre si aprono dal menu applicazioni; «Crea app…» ne fa un'app di lilOS.\",\"ptype.service\":\"Servizio\",\"ptype.service.hint\":\"Senza finestre: «Attiva» lo fa girare nel kernel, anche con lilOS chiuso nel browser, e riparte con lilOS.\",\"ptype.cli\":\"Programma da riga di comando\",\"ptype.cli.hint\":\"Riceve argomenti e restituisce un valore (Exit): si esegue da un terminale con lilos logic run.\",\"ptype.service.appTitle\":\"«{name}» è un servizio\",\"ptype.service.appText\":\"Un servizio non ha un'app da aprire: «Attiva» lo fa girare nel kernel, anche con lilOS chiuso. Puoi fare l'app lo stesso, se il progetto ha delle finestre.\",\"ptype.cli.appTitle\":\"«{name}» è un programma da riga di comando\",\"ptype.cli.appText\":\"Eseguilo da un terminale:\\n\\n{command} ARGOMENTI…\\n\\nPuoi fare l'app lo stesso, se il progetto ha delle finestre.\",\"ptype.appAnyway\":\"Crea l'app lo stesso\",\"tpl.startEmptySchema\":\"Schema vuoto\",\"tpl.startEmptyWindow\":\"Finestra vuota\",\"tpl.kind.fragment\":\"Parte di schema\",\"tpl.kinds.fragment\":\"Parti di schema\",\"tpl.kind.schema\":\"Schema\",\"tpl.kinds.schema\":\"Schemi\",\"tpl.kind.window\":\"Finestra\",\"tpl.kinds.window\":\"Finestre\",\"tpl.kind.windowPart\":\"Parte di finestra\",\"tpl.kinds.windowPart\":\"Parti di finestra\",\"tpl.kind.project\":\"Progetto\",\"tpl.kinds.project\":\"Progetti\",\"model.noGrow\":\"Questo non permette di aggiungere porte\",\"model.maxAdded\":\"Al massimo {n} porte aggiunte\",\"model.unknownBlock\":\"Blocco sconosciuto\",\"model.onlyAdded\":\"Si possono togliere solo le porte aggiunte\",\"model.notSchema\":\"Questo non è uno schema di Logic Studio (.lsch)\",\"model.notWindow\":\"Questa non è una finestra di Logic Studio (.lsui)\",\"model.notProject\":\"Questo non è un progetto di Logic Studio (.lsproj)\",\"model.intoContainer\":\"I componenti vanno solo dentro un contenitore\",\"model.unknownComponent\":\"Componente sconosciuto\",\"model.mainConsole\":\"La console principale non si può togliere\",\"model.error\":\"Exception\",\"model.missing\":\"Il modulo non c'è\",\"liveConsole.hint\":\"Invio manda · Esc annulla\",\"liveConsole.answer\":\"Risposta\",\"liveConsole.text\":\"testo\",\"liveConsole.number\":\"numero\",\"liveConsole.bool\":\"sì/no\",\"liveConsole.key\":\"un tasto\",\"host.consoleTitle\":\"Console {name}\",\"host.consoleAll\":\"Console\",\"host.noWindows\":\"{name} non ha finestre\",\"host.notRunning\":\"{name} non è in esecuzione: attivalo in Logic Studio\",\"host.gone\":\"Il programma non c'è più\",\"host.badApp\":\"Questa non è un'app creata da Logic Studio, oppure mancano i suoi file\",\"host.consentTitle\":\"Eseguire «{name}»?\",\"host.consentText\":\"Questa app è stata fatta con Logic Studio e gira a tuo nome. Può:\",\"host.consentFrom\":\"Da {path}. Eseguila solo se ti fidi di chi l'ha fatta.\",\"host.capFiles\":\"leggere e cambiare i tuoi file\",\"host.capNet\":\"fare richieste su internet\",\"host.capNotify\":\"mandarti notifiche\",\"host.capEvents\":\"mandare eventi al tuo lilOS\",\"host.capHardware\":\"usare l’hardware del computer su cui gira lilOS (porte seriali, USB, webcam, audio…)\",\"host.run\":\"Esegui\",\"host.cancel\":\"Annulla\",\"host.appFailed\":\"{name} non è partito: {error}\",\"cp.label\":\"Logic Studio\",\"cp.description\":\"Per gli amministratori: limiti, quote, programmi e hardware di tutti gli utenti di Logic Studio.\",\"cp.loading\":\"Lettura…\",\"cp.noEngine\":\"Il motore di Logic Studio (modulo logicstudio-engine) non è installato o non risponde.\",\"cp.noSettings\":\"Solo un amministratore vede le impostazioni del motore.\",\"cp.noPrograms\":\"Nessun programma\",\"cp.program\":\"Programma\",\"cp.user\":\"Utente\",\"cp.kind\":\"Tipo\",\"cp.state\":\"Stato\",\"cp.since\":\"Da\",\"cp.kind.test\":\"Prova\",\"cp.kind.active\":\"Attivo\",\"cp.state.starting\":\"Si avvia\",\"cp.state.running\":\"In esecuzione\",\"cp.state.stopped\":\"Fermo\",\"cp.state.failed\":\"Fermo per un errore\",\"cp.state.waiting\":\"Aspetta un modulo\",\"cp.stop\":\"Ferma\",\"cp.stopConfirm\":\"Fermalo\",\"cp.forget\":\"Togli\",\"cp.limits.label\":\"Limiti\",\"cp.limits.all\":\"Per tutti gli utenti\",\"cp.limits.schemas\":\"Schemi\",\"cp.limits.projects\":\"Progetti\",\"cp.limits.when\":\"Quando contano\",\"cp.limits.whenHint\":\"Per i programmi che partono da ora: quelli in esecuzione tengono i limiti con cui sono partiti.\",\"cp.quota.label\":\"Quote\",\"cp.quota.defaults\":\"Quote di ogni utente\",\"cp.quota.users\":\"Le quote di un utente\",\"cp.quota.usersHint\":\"Vuoto: la quota di ogni utente (in grigio). Un numero: quella sua.\",\"cp.quota.maxActive\":\"Attivi\",\"cp.quota.maxTests\":\"Prove\",\"cp.quota.cpuPercent\":\"CPU %\",\"cp.quota.memoryMb\":\"Memoria MB\",\"cp.quota.netPerMinute\":\"Richieste/min\",\"cp.quota.logMb\":\"Registro MB\",\"cp.reset\":\"Predefinita\",\"cp.running.label\":\"In esecuzione\",\"cp.running.title\":\"Programmi di tutti gli utenti\",\"cp.hw.label\":\"Hardware\",\"cp.hw.missing\":\"Il modulo Hardware non è installato\",\"cp.hw.missingHint\":\"Installa il modulo Hardware dal Marketplace di Logic Studio, per tutti, per far usare ai blocchi porte seriali, USB, webcam, audio e gli altri dispositivi di questo computer.\",\"cp.hw.error\":\"Il modulo Hardware non risponde\",\"cp.hw.everybody\":\"Permesso a tutti\",\"cp.hw.admins\":\"Amministratori\",\"cp.hw.adminsHint\":\"Gli amministratori possono sempre usare ogni dispositivo. Gli altri solo quello che è acceso qui o permesso a loro qui sotto.\",\"cp.hw.perUser\":\"Permesso a un utente\",\"cp.hw.perUserHint\":\"«Come tutti» segue gli interruttori qui sopra; «Sì» e «No» decidono solo per quell'utente.\",\"cp.hw.noUsers\":\"Non ci sono utenti oltre agli amministratori.\",\"cp.hw.asAll\":\"Come tutti\",\"cp.hw.yes\":\"Sì\",\"cp.hw.no\":\"No\",\"cp.hw.tools\":\"Trovati su questo computer\",\"cp.hw.found\":\"Trovato\",\"cp.hw.notFound\":\"Non trovato\",\"cp.hw.library\":\"Libreria del modulo\",\"cp.hw.tool\":\"Programma del sistema\",\"cp.hw.refresh\":\"Cerca di nuovo\",\"cp.hw.refreshHint\":\"Dopo aver installato un programma (per esempio ffmpeg) o collegato un dispositivo.\",\"cp.hw.refreshButton\":\"Cerca di nuovo\",\"cp.hw.class.serial\":\"Porte seriali\",\"cp.hw.class.usb\":\"USB\",\"cp.hw.class.hid\":\"Dispositivi HID\",\"cp.hw.class.camera\":\"Webcam\",\"cp.hw.class.audio\":\"Audio\",\"cp.hw.class.midi\":\"MIDI\",\"cp.hw.class.system\":\"Informazioni di sistema\",\"cp.hw.class.gpio\":\"GPIO e I²C\",\"cp.hw.classHint.serial\":\"Porte COM e adattatori USB-seriale: leggere, scrivere, DTR e RTS.\",\"cp.hw.classHint.usb\":\"Elenco dei dispositivi USB, eventi di collegamento e scollegamento, trasferimenti diretti.\",\"cp.hw.classHint.hid\":\"Gamepad, lettori di badge, schede su misura: leggere e scrivere report.\",\"cp.hw.classHint.camera\":\"Foto, fotogrammi e video dalle webcam (serve ffmpeg).\",\"cp.hw.classHint.audio\":\"Suoni e toni, sintesi vocale, registrazione, livello del microfono, volume di sistema.\",\"cp.hw.classHint.midi\":\"Messaggi MIDI in ingresso e in uscita.\",\"cp.hw.classHint.system\":\"CPU, memoria, temperature, batteria, dischi, interfacce di rete, stampanti.\",\"cp.hw.classHint.gpio\":\"Piedini e bus I²C (solo Linux, per esempio un Raspberry Pi).\",\"cp.kind.app\":\"App (non installata)\",\"cp.kind.cli\":\"Riga di comando\",\"cp.kind.suite\":\"Test\",\"cp.group.mine\":\"Generale\",\"cp.group.admin\":\"Amministrazione\",\"cp.limits.description\":\"I limiti del motore, uguali per tutti gli utenti.\",\"cp.quota.description\":\"Quanto può usare ogni utente: le quote di tutti e quelle di un singolo utente.\",\"cp.running.description\":\"I programmi di tutti gli utenti, da fermare.\",\"cp.hw.description\":\"Chi può usare quali dispositivi di questo computer con i blocchi Hardware.\",\"cp.mods.label\":\"Moduli\",\"cp.mods.all\":\"Per tutti\",\"cp.mods.allHint\":\"I moduli di Logic Studio installati per ogni utente. Gli amministratori li installano dal Marketplace di Logic Studio.\",\"cp.mods.module\":\"Modulo\",\"cp.mods.version\":\"Versione\",\"cp.mods.state\":\"Stato\",\"cp.mods.running\":\"Attivo\",\"cp.mods.failed\":\"Non partito\",\"cp.mods.stopped\":\"Fermo\",\"cp.mods.newer\":\"{version} disponibile\",\"cp.mods.update\":\"Aggiorna\",\"cp.mods.remove\":\"Rimuovi\",\"cp.mods.removeConfirm\":\"Rimuoverlo per tutti?\",\"cp.mods.none\":\"Nessun modulo installato per tutti\",\"cp.mods.market\":\"Apri il Marketplace\",\"cp.mods.users\":\"Installati dagli utenti per sé\",\"cp.mods.usersHint\":\"Ogni utente può installare moduli solo per sé, dalle fonti accese dagli amministratori.\",\"cp.mods.noneUsers\":\"Nessun utente ha installato moduli per sé\",\"cp.mods.settingsOf\":\"Impostazioni di {module}\",\"cp.mods.legacy\":\"Vecchi pacchetti da sostituire\",\"cp.mods.legacyHint\":\"Blocchi che erano moduli del kernel di lilOS: ora ognuno è un modulo di Logic Studio. Sostituiscilo, poi togli il vecchio pacchetto.\",\"cp.mods.legacyBy\":\"Lo sostituisce il modulo {module}\",\"cp.mods.legacyDone\":\"Il modulo {module} lo sostituisce: puoi toglierlo\",\"cp.mods.legacyNone\":\"Nessuna fonte offre un modulo che lo sostituisce\",\"cp.mods.legacyReplace\":\"Sostituisci\",\"cp.mods.legacyRemove\":\"Togli il vecchio pacchetto\",\"cp.mods.legacyRemoveConfirm\":\"Togliere il vecchio pacchetto? lilOS lo toglie al prossimo riavvio.\",\"cp.mods.busy\":\"Lavoro su {module}…\",\"cp.mods.error\":\"Qualcosa non ha funzionato\",\"cp.credits.label\":\"Riconoscimenti\",\"cp.credits.title\":\"Librerie dei moduli\",\"cp.credits.hint\":\"Le librerie esterne dei moduli di Logic Studio installati, con le loro licenze.\",\"cp.credits.none\":\"I moduli installati non usano librerie esterne\",\"cp.credits.library\":\"Libreria\",\"cp.credits.license\":\"Licenza\",\"cp.credits.usedBy\":\"Usata da\",\"mk.title\":\"Marketplace\",\"mk.search\":\"Cerca moduli\",\"mk.category\":\"Categoria\",\"mk.allCategories\":\"Tutte le categorie\",\"mk.show\":\"Mostra\",\"mk.show.all\":\"Tutti i moduli\",\"mk.show.installed\":\"Installati\",\"mk.show.updates\":\"Con aggiornamenti\",\"mk.check\":\"Controlla di nuovo\",\"mk.updateAll\":\"Aggiorna tutto\",\"mk.sources\":\"Fonti\",\"mk.reading\":\"Leggo le fonti…\",\"mk.oldEngine\":\"Il motore di Logic Studio non ha il Marketplace: aggiornalo (logicstudio-engine 2.0.0 o successivo)\",\"mk.sourceError\":\"La fonte {source} non si legge: {error}\",\"mk.checked\":\"Fonti lette {when}\",\"mk.none\":\"Nessun modulo qui\",\"mk.forMe\":\"Per me {version}\",\"mk.forAll\":\"Per tutti {version}\",\"mk.failed\":\"Non partito\",\"mk.notOffered\":\"Nessuna fonte lo offre più\",\"mk.installMe\":\"Installa per me\",\"mk.installAll\":\"Installa per tutti\",\"mk.ask\":\"Chiedi per tutti\",\"mk.updateMe\":\"Aggiorna a {version}\",\"mk.updateAllOne\":\"Aggiorna per tutti a {version}\",\"mk.removeMe\":\"Rimuovi\",\"mk.removeAll\":\"Rimuovi per tutti\",\"mk.blocks\":{\"one\":\"{n} blocco\",\"other\":\"{n} blocchi\"},\"mk.components\":{\"one\":\"{n} componente\",\"other\":\"{n} componenti\"},\"mk.from\":\"da {source}\",\"mk.capsLine\":\"Può: {caps}\",\"mk.cannot\":\"{module} non si può installare\",\"mk.confirmMe\":\"Installare {module} per te?\",\"mk.confirmMeText\":\"Solo tu vedrai i suoi blocchi e componenti.\",\"mk.confirmAll\":\"Installare {module} per tutti?\",\"mk.confirmAllText\":\"Ogni utente di questo lilOS vedrà i suoi blocchi e componenti.\",\"mk.withIt\":\"Installa anche:\",\"mk.mayDo\":\"I suoi blocchi possono:\",\"mk.install\":\"Installa\",\"mk.removeMeQ\":\"Rimuovere {module}?\",\"mk.removeAllQ\":\"Rimuovere {module} per tutti?\",\"mk.removeText\":\"I programmi che usano i suoi blocchi non funzionano finché non lo installi di nuovo. I programmi attivi tengono la versione con cui sono partiti finché non ripartono.\",\"mk.remove\":\"Rimuovi\",\"mk.asked\":\"Richiesta inviata\",\"mk.askedText\":{\"one\":\"Un amministratore ha ricevuto una notifica.\",\"other\":\"{n} amministratori hanno ricevuto una notifica.\"},\"mk.askFailed\":\"La richiesta non è partita\",\"mk.working\":\"Lavoro su {module}…\",\"mk.failedTitle\":\"Qualcosa non ha funzionato\",\"mk.upToDate\":\"È tutto aggiornato\",\"mk.upToDateText\":\"Nessun modulo ha una versione più nuova.\",\"mk.updating\":{\"one\":\"Aggiorno un modulo…\",\"other\":\"Aggiorno {n} moduli…\"},\"mk.updated\":\"Aggiornato\",\"mk.updatedText\":\"I programmi attivi prendono le versioni nuove quando ripartono (Riavvia ora in I miei programmi).\",\"mk.sourcesText\":\"Repository git con una cartella di moduli di Logic Studio e il suo catalog.json. Ogni utente può installare dalle fonti accese.\",\"mk.srcOn\":\"Accendi\",\"mk.srcOff\":\"Spegni\",\"mk.srcRemove\":\"Rimuovi\",\"mk.srcRemoveConfirm\":\"Rimuovere la fonte?\",\"mk.srcName\":\"Nome\",\"mk.srcUrl\":\"Indirizzo del repository\",\"mk.srcPath\":\"Cartella dei moduli\",\"mk.srcAdd\":\"Aggiungi la fonte\",\"mk.srcFailed\":\"La fonte non è cambiata\",\"mk.close\":\"Chiudi\",\"mk.cat.base\":\"Base\",\"mk.cat.math\":\"Matematica\",\"mk.cat.signals\":\"Segnali\",\"mk.cat.ui\":\"Componenti UI\",\"mk.cat.charts\":\"Grafici\",\"mk.cat.data\":\"Dati\",\"mk.cat.net\":\"Rete\",\"mk.cat.lilos\":\"lilOS\",\"mk.cat.hardware\":\"Hardware\",\"mk.cat.other\":\"Altro\",\"mk.cap.net\":\"fare richieste in rete\",\"mk.capShort.net\":\"rete\",\"mk.cap.files\":\"leggere e cambiare i file di chi esegue il programma\",\"mk.capShort.files\":\"file\",\"mk.cap.notifications\":\"mandare notifiche\",\"mk.capShort.notifications\":\"notifiche\",\"mk.cap.events\":\"mandare eventi a lilOS\",\"mk.capShort.events\":\"eventi\",\"mk.cap.hardware\":\"usare l'hardware del computer su cui gira lilOS\",\"mk.capShort.hardware\":\"hardware\",\"mk.cap.processes\":\"avviare programmi del computer su cui gira lilOS\",\"mk.capShort.processes\":\"programmi\",\"home.restart\":\"Riavvia ora\",\"home.restartHint\":\"Lo fa ripartire con i moduli come sono ora\",\"home.restartFailed\":\"Non è ripartito\",\"tb.market\":\"Moduli di blocchi e componenti da installare, per te o per tutti\",\"mk.missingTitle\":\"Moduli mancanti per questo progetto\",\"mk.missingText\":\"{n} tipi di blocchi o componenti di questo progetto non sono in nessun modulo installato per te. Questi moduli del Marketplace li hanno:\",\"mk.missingNone\":\"{n} tipi di blocchi o componenti di questo progetto non sono in nessun modulo installato per te, e nessuna fonte del Marketplace li ha.\",\"mk.missingOld\":\"installato, una versione più nuova li ha\",\"mk.missingUnknown\":\"Nessun modulo ha questi:\",\"palette.more\":\"Altri moduli\",\"@entrypoints.panel.label\":\"Logic Studio\",\"explorer.new.tests\":\"Nuovo test\",\"group.tests\":\"Test\",\"cmd.runTest\":\"Esegui un test o fermalo\",\"bar.guide.test\":\"Guida ai test\",\"bar.guide.report\":\"Guida ai test\",\"cat.blocks.test\":\"Test\",\"problems.testOnly\":\"{block} è un blocco dei test: va solo nella versione di test di uno schema\",\"model.notTest\":\"Questo non è un test di Logic Studio (.lstest)\",\"model.insteadOf\":\"al posto di {name}\",\"test.addCase\":\"Aggiungi caso\",\"test.addCheck\":\"Aggiungi verifica\",\"test.addColumn\":\"Aggiungi colonna\",\"test.addColumnText\":\"Un ingresso dato alla parte, o un'uscita letta da lei: blocco.porta, o schema/blocco.porta.\",\"test.addLink\":\"Aggiungi collegamento\",\"test.addProbe\":\"Aggiungi sonda\",\"test.addScenario\":\"Aggiungi scenario\",\"test.addStep\":\"Aggiungi passo\",\"test.after\":\"Dopo (s)\",\"test.amplitude\":\"Ampiezza\",\"test.autoReplace\":\"Sostituisci subito i blocchi reali che toccano il mondo\",\"test.autoReplaceHint\":\"Le letture diventano sensori simulati, le chiamate verso fuori catture; puoi cambiarli dopo.\",\"test.badColumn\":\"Colonna non valida\",\"test.badColumnText\":\"Scrivi blocco.porta (per esempio cmp.result) o schema/blocco.porta.\",\"test.banner\":\"Versione di test di «{name}» nel test «{test}» (blocchi sostituiti: {n}, aggiunti: {added}). I blocchi reali si sostituiscono, non si cambiano.\",\"test.bannerModel\":\"Modello «{name}» del test «{test}»: esiste solo nel test.\",\"test.block\":\"Blocco\",\"test.case\":\"Caso\",\"test.caseN\":\"Caso {n}\",\"test.caseName\":\"Nome\",\"test.casePlaceholder\":\"atteso\",\"test.cases\":\"Tabella dei casi\",\"test.casesHint\":\"Ogni riga dà dei valori agli ingressi e dice come devono essere le uscite: un valore, 1..5 (tra), errore, errore: testo, niente. Ogni riga gira da sola, il più veloce possibile.\",\"test.changes\":\"{n} sostituiti · {added} aggiunti · {kept} lasciati veri\",\"test.checkNamed\":\"Verifica «{name}»\",\"test.checks\":\"Verifiche\",\"test.col.check\":\"Verifica\",\"test.col.expected\":\"Atteso\",\"test.col.message\":\"Messaggio\",\"test.col.mode\":\"Quando\",\"test.col.passes\":\"Passate\",\"test.col.phase\":\"Fase\",\"test.col.step\":\"Passo\",\"test.col.time\":\"Tempo\",\"test.col.values\":\"Valori\",\"test.col.verdict\":\"Esito\",\"test.column\":\"Colonna\",\"test.columnIn\":\"Ingresso (dato)\",\"test.columnKey\":\"Blocco e porta\",\"test.columnLabel\":\"Titolo (facoltativo)\",\"test.columnOut\":\"Uscita (verificata)\",\"test.columnSide\":\"Tipo\",\"test.component\":\"Componente\",\"test.console\":\"Console\",\"test.consoleNamed\":\"Console {name}\",\"test.coverage\":\"Copertura\",\"test.coverageMissing\":\"Blocchi che non hanno mai girato: {list}\",\"test.coverageText\":\"Hanno girato {ran} blocchi del progetto su {total} ({pct}%).\",\"test.dataTooBig\":\"I file di dati dei test (test/dati) sono troppo grandi: al massimo 4 MB in tutto\",\"test.defaultName\":\"Test\",\"test.do.check\":\"Verifica\",\"test.do.csv\":\"Da un file CSV\",\"test.do.fault\":\"Guasto\",\"test.do.note\":\"Nota\",\"test.do.ramp\":\"Rampa\",\"test.do.repeat\":\"Ripeti\",\"test.do.set\":\"Imposta\",\"test.do.ui\":\"Usa un componente\",\"test.do.wait\":\"Aspetta\",\"test.do.wave\":\"Onda\",\"test.docs\":\"Guida\",\"test.down\":\"Sposta giù\",\"test.every\":\"Ogni (s)\",\"test.expected\":\"Atteso\",\"test.expectedGot\":\"atteso {expected}, ottenuto {got}\",\"test.fault\":\"Guasto\",\"test.fault.dropout\":\"Muto (nessuna lettura)\",\"test.fault.noise\":\"Rumore dieci volte più forte\",\"test.fault.none\":\"Nessuno\",\"test.fault.offline\":\"Irraggiungibile (Exception)\",\"test.fault.spike\":\"Un picco\",\"test.fault.stuck\":\"Bloccato (sempre la stessa lettura)\",\"test.file\":\"File\",\"test.forSeconds\":\"Per (s)\",\"test.from\":\"Da\",\"test.general\":\"Generale\",\"test.group\":\"Test\",\"test.instead\":\"al posto di {name}\",\"test.isolated\":\"Test isolato\",\"test.isolatedHint\":\"Un test isolato non parte finché resta un blocco reale che tocca il mondo (rete, file, hardware…): sostituiscilo, o lascialo vero di proposito.\",\"test.keep\":\"Lascia vero\",\"tsx.cycle\":\"Ciclo atteso (ms)\",\"tsx.cycleHint\":\"Il ciclo che serve al banco: il report dice il ciclo misurato (medio e ritardo massimo). 0: non misurato. Si misura solo a velocità ×1, non in pausa.\",\"tsx.stepMenu\":\"Opzioni del passo\",\"tsx.badge.breakpoint\":\"si ferma qui\",\"tsx.badge.skip\":\"saltato\",\"tsx.badge.pass\":\"forzato passato\",\"tsx.badge.fail\":\"forzato fallito\",\"tsx.badge.until\":\"finché passa (max {n})\",\"tsx.badge.times\":\"×{n}\",\"tsx.mode.normal\":\"Normale\",\"tsx.mode.skip\":\"Salta\",\"tsx.mode.pass\":\"Forza passato\",\"tsx.mode.fail\":\"Forza fallito\",\"tsx.repeat.times\":\"Ripeti N volte…\",\"tsx.repeat.until\":\"Ripeti finché passa…\",\"tsx.repeat.once\":\"Una volta sola\",\"tsx.repeat.timesText\":\"Il passo gira questo numero di volte: fallisce se una volta fallisce.\",\"tsx.repeat.untilText\":\"Il passo gira di nuovo finché passa, al massimo questo numero di volte.\",\"tsx.repeat.n\":\"Volte\",\"tsx.repeat.max\":\"Al massimo\",\"tsx.breakpoint\":\"Fermati qui\",\"tsx.during\":\"Per (s)\",\"tsx.configs\":\"Configurazioni\",\"tsx.configsHint\":\"Gli stessi scenari su un altro banco: in ogni configurazione un blocco sostituito resta simulato o è vero, con le impostazioni che cambi qui (per esempio la porta COM3). La configurazione si sceglie quando esegui il test.\",\"tsx.addConfig\":\"Nuova configurazione\",\"tsx.configName\":\"Configurazione {n}\",\"tsx.uses\":\"Usa davvero: {list}\",\"tsx.allSimulated\":\"Tutto simulato\",\"tsx.simulated\":\"Simulato\",\"tsx.real\":\"Vero\",\"tsx.noReplaced\":\"Il test non sostituisce blocchi: sostituiscine uno nella versione di test di uno schema per sceglierlo qui.\",\"tsx.noSettings\":\"Nessuna impostazione da cambiare\",\"tsx.asProject\":\"Come nel progetto ({value})\",\"tsx.yes\":\"Sì\",\"tsx.no\":\"No\",\"tsx.safety\":\"Sicurezza\",\"tsx.safetyHint\":\"Una configurazione con blocchi veri ha bisogno di almeno un allarme e dello stato sicuro. Quando un allarme è vero (per i secondi indicati) lo scenario fallisce e viene mandato lo stato sicuro.\",\"tsx.unsafe\":\"{list}: blocchi veri senza un allarme o senza lo stato sicuro. Il test non parte: servono almeno un allarme e lo stato sicuro.\",\"tsx.alarms\":\"Allarmi di sicurezza\",\"tsx.noAlarms\":\"Nessun allarme.\",\"tsx.addAlarm\":\"Aggiungi allarme\",\"tsx.alarmName\":\"Allarme {n}\",\"tsx.safe\":\"Stato sicuro\",\"tsx.safeHint\":\"I valori mandati ai blocchi quando scatta un allarme, alla fine di ogni scenario, con Ferma, in caso di errore, quando l'IDE si chiude e quando il motore si ferma.\",\"tsx.noSafe\":\"Nessuno stato sicuro.\",\"tsx.addSafe\":\"Aggiungi valore\",\"test.lastReport\":\"Ultimo report\",\"rep.group\":\"Report\",\"rep.compare\":\"Confronta con…\",\"rep.compareGo\":\"Confronta\",\"rep.comparePick\":\"Report con cui confrontare\",\"rep.compareNone\":\"Non c'è ancora un altro report di questo test.\",\"rep.compareOff\":\"Togli il confronto\",\"rep.compareTitle\":\"Confronto con «{name}»\",\"rep.compareChanged\":{\"one\":\"1 esito cambiato\",\"other\":\"{n} esiti cambiati\"},\"rep.compareSame\":\"Nessun esito è cambiato.\",\"rep.compareCoverage\":\"copertura {before} → {now}\",\"rep.compareDuration\":\"durata {before} → {now}\",\"rep.col.what\":\"Cosa\",\"rep.col.before\":\"Prima\",\"rep.col.now\":\"Adesso\",\"rep.col.change\":\"Cambio\",\"rep.change.newFail\":\"Ora fallisce\",\"rep.change.newPass\":\"Ora passa\",\"rep.change.changed\":\"Cambiato\",\"rep.change.same\":\"Uguale\",\"rep.change.added\":\"Nuovo\",\"rep.change.removed\":\"Non c'è più\",\"rep.exportHtml\":\"Esporta HTML\",\"rep.exportCsv\":\"Dati CSV\",\"rep.savedTitle\":\"Esportato\",\"rep.saved\":\"Salvato in {path}.\",\"rep.toComputer\":\"Salva sul computer\",\"rep.exportFailed\":\"L'esportazione non è riuscita\",\"rep.redo\":\"Rifai questo scenario\",\"rep.forcedShort\":\"forzato\",\"rep.forcedActual\":\"Esito vero: {verdict}\",\"rep.manual\":\"A mano\",\"rep.tries\":{\"one\":\"(1 tentativo)\",\"other\":\"({n} tentativi)\"},\"rep.config\":\"Configurazione: {name}\",\"rep.configReal\":\"Blocchi veri: {list}\",\"rep.timing\":\"Ciclo chiesto {cycle} ms · medio {avg} ms · ritardo massimo {max} ms\",\"rep.timingLate\":\"Il ciclo chiesto non è stato tenuto: il banco è troppo lento.\",\"rep.safety\":\"{message}, a {at}\",\"rep.safeState\":\"È stato applicato lo stato sicuro.\",\"rep.coverageMissingTitle\":\"Blocchi mai eseguiti:\",\"rep.coverageHint\":\"Apre lo schema sul blocco\",\"rep.more\":\"e altri {n}\",\"rep.htmlFooter\":\"Fatto da Logic Studio dal report del test.\",\"rep.csv.type\":\"tipo\",\"rep.csv.scenario\":\"scenario\",\"rep.csv.name\":\"nome\",\"rep.csv.time\":\"tempo (s)\",\"rep.csv.value\":\"valore\",\"rep.csv.expected\":\"atteso\",\"rep.csv.got\":\"ottenuto\",\"rep.csv.verdict\":\"esito\",\"rep.csv.kind.value\":\"valore\",\"rep.csv.kind.step\":\"passo\",\"rep.csv.kind.check\":\"verifica\",\"rep.csv.kind.case\":\"caso\",\"tpan.title\":\"Pannello del test\",\"tpan.stepHint\":\"Esegue il prossimo passo, poi si ferma di nuovo\",\"tpan.step\":\"Passo\",\"tpan.speed\":\"Velocità\",\"tpan.pause\":\"Pausa\",\"tpan.resume\":\"Riprendi\",\"tpan.paused\":\"In pausa\",\"tpan.atBreakpoint\":\"Fermo qui (punto di arresto)\",\"tpan.timeHint\":\"Il tempo del test in questo scenario\",\"tpan.between\":\"Tra uno scenario e l'altro\",\"tpan.stepOf\":\"passo {n} di {of} · prossimo: {what}\",\"tpan.stepOfPhase\":\"{phase} · passo {n} di {of} · prossimo: {what}\",\"tpan.sources\":\"Sorgenti simulate\",\"tpan.noSources\":\"Nessun sensore simulato, comando o cattura nella versione di test.\",\"tpan.trueValue\":\"Valore vero\",\"tpan.fault\":\"Guasto\",\"tpan.value\":\"Valore\",\"tpan.valueHint\":\"Un numero, true/false, un testo o JSON\",\"tpan.reply\":\"Risposta\",\"tpan.replyHint\":\"{ \\\"uscita\\\": valore } o un valore\",\"tpan.noNet\":\"Niente rete (fallisce)\",\"tpan.noNetError\":\"Rete non raggiungibile (simulato dal pannello del test)\",\"tpan.delay\":\"Risponde dopo (s)\",\"tpan.stubSet\":\"Valori delle sue uscite\",\"tpan.probes\":\"Sonde e catture\",\"tpan.noProbes\":\"Nessuna sonda o cattura nella versione di test.\",\"tpan.calls\":\"{n} chiamate · ultima {last}\",\"tpan.forced\":\"Collegamenti forzati\",\"tpan.noForced\":\"Nessun collegamento forzato.\",\"tpan.forceLink\":\"Forza un collegamento…\",\"tpan.forceLinkMenu\":\"Forza un valore su questo collegamento…\",\"tpan.forceProbe\":\"Forza il valore che arriva alla sonda…\",\"tpan.force\":\"Forza\",\"tpan.release\":\"Libera\",\"tpan.link\":\"Collegamento\",\"tpan.forceText\":\"Finché non lo liberi, il collegamento porta questo valore invece di quello che manda il suo blocco. Solo nei test: il report lo segna.\",\"tpan.linkNotInRun\":\"Questo collegamento non c'è nell'esecuzione del test (la versione di test dello schema l'ha cambiato).\",\"tpan.alarm\":\"Allarme di sicurezza «{name}»: {message}. Lo scenario si è fermato ed è stato applicato lo stato sicuro.\",\"tpan.byHand\":\"a mano\",\"tpan.forcedBadge\":\"forzato\",\"tpan.forcedHint\":\"Esito forzato nel test; sarebbe stato: {actual}\",\"tpan.tries\":\"{n} tentativi\",\"tpan.configBadge\":\"configurazione «{name}»\",\"tpan.testWindow\":\"Finestra di test\",\"test.windowClash\":\"La finestra di test «{name}» ha il nome di una finestra del progetto: rinominane una.\",\"test.config\":\"Configurazione\",\"test.configText\":\"Quale configurazione? Simulata: ogni blocco vero sostituito come nella versione di test. Una configurazione può usare dei blocchi veri (un banco di prova).\",\"test.configNone\":\"Simulata (nessuna configurazione)\",\"test.realTitle\":\"«{name}» usa blocchi veri\",\"test.realText\":\"La configurazione «{name}» usa davvero: {blocks}. Gli allarmi di sicurezza sorvegliano l'esecuzione; a un allarme, a Ferma, a un errore e alla fine di ogni scenario il motore applica lo stato sicuro.\",\"test.realGo\":\"Esegui con i blocchi veri\",\"test.realNoSafety\":\"«{name}» usa blocchi veri: prima servono almeno un allarme di sicurezza e un valore dello stato sicuro (sezione Sicurezza del test).\",\"test.newWindow\":\"Nuova finestra di test\",\"test.newWindowText\":\"Una finestra disegnata come quelle del progetto, che si apre solo mentre gira un test. I suoi componenti si raggiungono con gli oggetti nelle versioni di test degli schemi.\",\"test.lastRun\":\"Ultima esecuzione\",\"test.links\":\"Collegamenti tra schemi\",\"test.linksHint\":\"Collegamenti che il test aggiunge dall'uscita di uno schema all'ingresso di un altro, per esempio per chiudere l'anello con un modello.\",\"test.maxSeconds\":\"Tempo massimo (s)\",\"test.maxSecondsHint\":\"Tempo del test dopo il quale uno scenario si ferma come fallito.\",\"test.measure\":\"Misura\",\"test.measure.count\":\"Chiamate\",\"test.measure.value\":\"Ultimo valore\",\"test.mode.each\":\"Ogni valore\",\"test.mode.last\":\"L'ultimo valore\",\"test.mode.never\":\"Mai verificata\",\"test.mode.once\":\"Almeno una volta\",\"test.model\":\"modello\",\"test.modelBlocks\":\"{n} blocchi\",\"test.modelGone\":\"Il modello «{name}» non c'è più nel test\",\"test.modelHint\":\"Uno schema modello esiste solo nel test: l'impianto, il mondo intorno al programma.\",\"test.modelName\":\"Impianto\",\"test.new\":\"Nuovo test\",\"test.newModel\":\"Nuovo modello\",\"test.newText\":\"Un test fa girare il progetto, o una sua parte, con blocchi di test al posto di quelli reali, attraverso i suoi scenari e i suoi casi.\",\"test.noData\":\"Nessun file in test/dati\",\"test.noProbes\":\"Nessuna sonda negli schemi\",\"test.noReports\":\"Ancora nessun report: esegui il test.\",\"test.noRun\":\"Ancora nessun test eseguito.\",\"test.noScenarios\":\"Nessuno scenario: aggiungine uno.\",\"test.noSchemaPorts\":\"Nessuno schema ha blocchi Uscita di schema e Ingresso di schema con un nome.\",\"test.noSteps\":\"Nessun passo.\",\"test.none\":\"Nessun test\",\"test.noneText\":\"Il progetto non ha ancora test. Ne fai uno?\",\"test.notReport\":\"Questo non è un report di un test di Logic Studio (.lsrep)\",\"test.offset\":\"Scostamento\",\"test.op\":\"Confronto\",\"test.op.any\":\"arriva\",\"test.op.contains\":\"contiene\",\"test.op.eq\":\"=\",\"test.op.ge\":\"≥\",\"test.op.gt\":\">\",\"test.op.le\":\"≤\",\"test.op.lt\":\"<\",\"test.op.matches\":\"corrisponde (espressione regolare)\",\"test.op.ne\":\"≠\",\"test.op.none\":\"non arriva\",\"test.op.range\":\"tra\",\"test.op.type\":\"è del tipo\",\"test.openReport\":\"Apri il report\",\"test.openTest\":\"Apri il test\",\"test.openView\":\"Apri la versione di test\",\"test.partBlocks\":\"Blocchi della parte: {list}\",\"test.partFromSelection\":\"Prendi i blocchi selezionati nello schema\",\"test.partNoSelection\":\"Apri prima lo schema «{name}» e seleziona i blocchi della parte.\",\"test.partSchema\":\"Schema\",\"test.period\":\"Periodo (s)\",\"test.phase.cleanup\":\"Pulizia\",\"test.phase.cleanup.hint\":\"sempre alla fine, anche dopo un errore\",\"test.phase.setup\":\"Preparazione\",\"test.phase.setup.hint\":\"prima dei passi\",\"test.phase.steps\":\"Passi\",\"test.phase.steps.hint\":\"quello che lo scenario fa e verifica\",\"test.port\":\"Porta\",\"test.portAuto\":\"automatica\",\"test.probe\":\"Sonda\",\"test.problem.linkGone\":\"Un collegamento aggiunto dal test arriva a un blocco che non c'è più\",\"test.problem.modelName\":\"Il modello {schema} ha il nome di uno schema del progetto\",\"test.problem.replacedGone\":\"Il blocco reale {block} sostituito nel test non c'è più nel suo schema\",\"test.problem.scopeGone\":\"Lo schema {schema} del test non c'è più nel progetto\",\"test.removeModel\":\"Togliere il modello «{name}»?\",\"test.removeScenario\":\"Togliere lo scenario «{name}»?\",\"test.repeatFrom\":\"Dal passo\",\"test.replace\":\"Sostituisci nel test\",\"test.replacedGone\":\"Blocchi sostituiti che non ci sono più nello schema: {list}\",\"test.reportFailed\":\"Il report del test non si è potuto salvare: {error}\",\"test.reportGone\":\"Il report non c'è più\",\"test.reportRun\":\"Velocità {speed} · seme {seed}\",\"test.reportWhen\":\"Iniziato {start} · durato {seconds}\",\"test.reports\":\"Report\",\"test.reportsHint\":\"Ogni esecuzione del test salva un report in test/report (gli ultimi 20).\",\"test.restore\":\"Torna al blocco reale\",\"test.run\":\"Esegui test\",\"test.runAgain\":\"Esegui di nuovo\",\"test.runScenario\":\"Esegui questo scenario\",\"test.running\":\"Test {name}: {time}\",\"test.scenarioTime\":\"{simulated} di tempo del test in {real}\",\"test.scenarios\":\"Scenari\",\"test.scenariosHint\":\"Ogni scenario fa ripartire il programma: Preparazione, poi Passi, poi Pulizia (sempre, anche dopo un errore).\",\"test.schemaGone\":\"Lo schema «{name}» non c'è più nel progetto\",\"test.schemas\":\"Schemi e modelli\",\"test.schemasHint\":\"Apri la versione di test di uno schema per sostituire blocchi reali e aggiungere sonde e verifiche.\",\"test.schemasPartHint\":\"Un test di una parte fa girare solo i blocchi scelti; i suoi ingressi e le sue uscite sono le colonne della tabella dei casi.\",\"test.scope.hint.part\":\"Girano solo alcuni blocchi di uno schema, come uno unit test.\",\"test.scope.hint.project\":\"Girano tutti gli schemi del progetto, come in Prova.\",\"test.scope.hint.schemas\":\"Girano solo gli schemi scelti.\",\"test.scope.kind.part\":\"Una parte di uno schema\",\"test.scope.kind.project\":\"Tutto il progetto\",\"test.scope.kind.schemas\":\"Alcuni schemi\",\"test.scope.label\":\"Cosa prova\",\"test.scope.part\":{\"one\":\"Il blocco selezionato in «{name}»\",\"other\":\"I {n} blocchi selezionati in «{name}»\"},\"test.scope.project\":\"Tutto il progetto\",\"test.scope.schema\":\"Lo schema «{name}»\",\"test.seconds\":\"Secondi\",\"test.seed\":\"Seme\",\"test.seedHint\":\"Lo stesso seme dà gli stessi numeri a caso: stesso test, stesso risultato.\",\"test.shape\":\"Forma\",\"test.shape.saw\":\"Dente di sega\",\"test.shape.sine\":\"Seno\",\"test.shape.square\":\"Quadra\",\"test.shape.triangle\":\"Triangolo\",\"test.source\":\"Da\",\"test.source.capture\":\"Una cattura\",\"test.source.console\":\"Una console\",\"test.source.port\":\"Una porta\",\"test.source.probe\":\"Una sonda\",\"test.source.ui\":\"Un componente\",\"test.speed\":\"Velocità\",\"test.speed.0\":\"Il più veloce possibile\",\"test.speed.1\":\"Tempo reale (×1)\",\"test.speed.10\":\"×10\",\"test.speed.100\":\"×100\",\"test.speedHint\":\"Il tempo del test: a ×10 dieci minuti passano in uno; il più veloce possibile salta le attese.\",\"test.statusScenarios\":{\"one\":\"1 scenario\",\"other\":\"{n} scenari\"},\"test.statusCases\":{\"one\":\"1 caso\",\"other\":\"{n} casi\"},\"test.stop\":\"Ferma\",\"test.tab\":\"Test\",\"test.tabLabel\":\"{name} · test {test}\",\"test.target\":\"Blocco\",\"test.text\":\"Testo\",\"test.timeColumn\":\"Colonna del tempo\",\"test.times\":\"Volte\",\"test.to\":\"A\",\"test.tolerance\":\"Tolleranza\",\"test.touching\":\"{block} in {schema} tocca il mondo ({effects})\",\"test.unkeep\":\"Non lasciarlo più vero\",\"test.unknownEffects\":\"I moduli di questi blocchi non dicono cosa toccano, quindi il test non li ha potuti controllare: {list}\",\"test.up\":\"Sposta su\",\"test.value\":\"Valore\",\"test.values\":\"Valori\",\"test.verdict.empty\":\"Niente da eseguire\",\"test.verdict.ending\":\"In chiusura\",\"test.verdict.error\":\"Errore\",\"test.verdict.failed\":\"Fallito\",\"test.verdict.ok\":\"Fatto\",\"test.verdict.passed\":\"Passato\",\"test.verdict.running\":\"In corso\",\"test.verdict.skipped\":\"Saltato\",\"test.verdict.stopped\":\"Fermato\",\"test.verdict.waiting\":\"In attesa\",\"test.violation.groups\":\"I gruppi sono del progetto: cambiali nello schema vero\",\"test.violation.realChanged\":\"Le impostazioni di un blocco reale sono del progetto: cambiale nello schema vero\",\"test.violation.realLinked\":\"Un collegamento nuovo tra due blocchi reali va nello schema vero, non nel test\",\"test.violation.realRemoved\":\"In un test un blocco reale non si toglie: sostituiscilo\",\"test.violation.realUnlinked\":\"Un collegamento tra blocchi reali è del progetto: resta\",\"test.when\":\"Quando\",\"test.when.during\":\"Per tutto (s)\",\"test.when.now\":\"Adesso\",\"test.when.within\":\"Entro (s)\",\"test.which\":\"Test\",\"test.window\":\"Finestra\",\"open.testAlone\":\"Questo test non è in un progetto\",\"open.testAloneText\":\"Un test (.lstest) o un report (.lsrep) si apre con il suo progetto: nella sua cartella e in quelle sopra non c'è un .lsproj.\"}}")
 }), { t: E } = T, he = E, D = Object.freeze({
 	project: "lilos-lsproj/1",
 	schema: "lilos-lsch/1",
@@ -1544,16 +1544,17 @@ function et(e, t = {}) {
 		typeof r == "string" && $e.test(r) ? e.style.setProperty(`--lt-${n}`, r) : e.style.removeProperty(`--lt-${n}`);
 	}
 }
-function tt(e) {
+var tt = 600;
+function nt(e) {
 	return typeof e == "number" ? "number" : typeof e == "boolean" ? "bool" : typeof e == "string" ? "text" : Array.isArray(e) ? e.length && e.every((e) => Array.isArray(e)) ? "matrix" : "list" : e && typeof e == "object" ? "object" : null;
 }
-var nt = 16, rt = 28, it = null, at = Object.freeze({
+var rt = 16, it = 28, at = null, ot = Object.freeze({
 	write: (e) => {
-		it = JSON.parse(JSON.stringify(e));
+		at = JSON.parse(JSON.stringify(e));
 	},
-	read: () => it ? JSON.parse(JSON.stringify(it)) : null,
-	has: () => !!it?.blocks?.length
-}), ot = class extends t {
+	read: () => at ? JSON.parse(JSON.stringify(at)) : null,
+	has: () => !!at?.blocks?.length
+}), st = class extends t {
 	el;
 	#e;
 	#t;
@@ -1588,15 +1589,16 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 	#E = {
 		portValues: !0,
 		linkValues: !0,
-		arrows: !0
+		arrows: !0,
+		flow: !0
 	};
-	#D = at;
+	#D = ot;
 	#O = null;
 	#k = null;
 	#A = !1;
 	#j = !1;
 	#M = [];
-	constructor({ schema: e, catalog: t, lang: n = "en", componentOf: r = () => null, labels: i = {}, readOnly: a = !1, display: o = {}, typeColors: s = null, clipboard: c = at } = {}) {
+	constructor({ schema: e, catalog: t, lang: n = "en", componentOf: r = () => null, labels: i = {}, readOnly: a = !1, display: o = {}, typeColors: s = null, clipboard: c = ot } = {}) {
 		if (super(), this.#D = c || null, this.#r = e, this.#i = n, this.#a = r, this.#o = {
 			error: he("model.error"),
 			missing: he("model.missing"),
@@ -1666,9 +1668,10 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 		for (let t of [
 			"portValues",
 			"linkValues",
-			"arrows"
+			"arrows",
+			"flow"
 		]) typeof e?.[t] == "boolean" && (this.#E[t] = e[t]);
-		this.el.classList.toggle("lgc-noportv", !this.#E.portValues);
+		this.el.classList.toggle("lgc-noportv", !this.#E.portValues), this.el.classList.toggle("lgc-noflow", !this.#E.flow);
 	}
 	get #F() {
 		return this.#E.portValues || this.#E.linkValues;
@@ -1751,7 +1754,7 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 			inputs: o.inputs.filter((e) => !e.hidden || s.has(e.name)),
 			outputs: o.outputs.filter((e) => !e.hidden || c.has(e.name))
 		}, { title: u, kind: d, sub: p } = this.#z(e, t, n), h = /* @__PURE__ */ new Map(), g = (t, n) => {
-			let r = st(t, n, e.id, t.name, (n === "in" ? s : c).has(t.name));
+			let r = ct(t, n, e.id, t.name, (n === "in" ? s : c).has(t.name));
 			return n === "in" && (t.setting ? !t.trigger : e.ports?.[t.name]?.trigger === !1) && r.classList.add("notrigger"), t.setting && r.classList.add("setting", ...t === l.inputs.find((e) => e.setting) ? ["first"] : []), i.has(`${n}:${t.name}`) && r.classList.add("exposed"), h.set(`${n}:${t.name}`, r), r;
 		};
 		return {
@@ -1839,7 +1842,7 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 		if (this.#s || !n || !r || i?.role !== "drawing") return;
 		e.preventDefault(), e.stopPropagation();
 		let a = r.el.dataset.draw === "shape", o = a ? Number(n.config.w) || 200 : Number(n.config.w) || r.el.offsetWidth, s = Number(n.config.h) || 120, c = e.clientX, l = e.clientY, u = null, d = (e) => {
-			let t = e.altKey ? (e) => Math.round(e) : ct, d = Math.min(4e3, Math.max(a ? 4 : 20, t(o + (e.clientX - c) / this.#u.zoom))), f = Math.min(4e3, Math.max(4, t(s + (e.clientY - l) / this.#u.zoom)));
+			let t = e.altKey ? (e) => Math.round(e) : lt, d = Math.min(4e3, Math.max(a ? 4 : 20, t(o + (e.clientX - c) / this.#u.zoom))), f = Math.min(4e3, Math.max(4, t(s + (e.clientY - l) / this.#u.zoom)));
 			u = {
 				w: d,
 				h: f
@@ -1862,7 +1865,7 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 		addEventListener("pointermove", d), addEventListener("pointerup", f);
 	}
 	#z(e, t, n) {
-		let r = this.#i, i = t ? t.label?.[r] ?? t.label?.en ?? t.type : e.type, a = e.label || i, o = "", s = t ? dt(e, t, r) : this.#o.missing;
+		let r = this.#i, i = t ? t.label?.[r] ?? t.label?.en ?? t.type : e.type, a = e.label || i, o = "", s = t ? ft(e, t, r) : this.#o.missing;
 		if ((t?.role === "schemaIn" || t?.role === "schemaOut") && (a = e.config.port || i, o = i, s = ""), t?.role === "component" && (a = `UI > ${e.label || n?.def?.label?.[r] || n?.def?.label?.en || i}`, s = `${e.config.window ?? ""} › ${e.config.component ?? ""}`), e.replaces) {
 			let n = t?.realLabel ? t.realLabel[r] ?? t.realLabel.en : e.replaces.type;
 			a = e.label || n, o = i, s = (this.#o.instead ?? he("model.insteadOf")).replace("{name}", n);
@@ -1908,7 +1911,7 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 		]);
 	}
 	#H(e, t, n) {
-		let r = /* @__PURE__ */ new Map(), i = st({
+		let r = /* @__PURE__ */ new Map(), i = ct({
 			name: "run",
 			label: this.#o.run,
 			type: "pulse"
@@ -1916,7 +1919,7 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 		i.classList.add("lgc-run"), n || (i.title = this.#o.runOff ?? ""), r.set("in:run", i);
 		let a = [i], o = this.#B(e);
 		for (let e of ["in", "out"]) for (let n of o.filter((t) => t.side === e)) {
-			let i = st(n, e, n.block, n.port, !!t.get(n.block)?.has(`${e}:${n.port}`));
+			let i = ct(n, e, n.block, n.port, !!t.get(n.block)?.has(`${e}:${n.port}`));
 			i.title = `${n.title} › ${n.port}`, r.set(`${e}:${n.block}.${n.port}`, i), a.push(i);
 		}
 		return {
@@ -1931,13 +1934,13 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 		};
 	}
 	#U(e, t, n) {
-		let r = /* @__PURE__ */ new Map(), i = st({
+		let r = /* @__PURE__ */ new Map(), i = ct({
 			name: "run",
 			label: this.#o.run,
 			type: "pulse"
 		}, "in", e.id, "run", t);
 		i.classList.add("lgc-run");
-		let a = st({
+		let a = ct({
 			name: "run",
 			label: "",
 			type: "pulse"
@@ -1976,13 +1979,13 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 			let t = this.#d.get(e.id)?.el;
 			r = Math.min(r, e.x), i = Math.min(i, e.y), a = Math.max(a, e.x + (t?.offsetWidth || 140)), o = Math.max(o, e.y + (t?.offsetHeight || 60));
 		}
-		t.x = r - nt, t.y = i - nt - rt;
+		t.x = r - rt, t.y = i - rt - it;
 		let s = t.el.firstElementChild, c = (e) => e.offsetWidth ?? e.getBoundingClientRect().width / this.#u.zoom, l = s ? [...s.children].reduce((e, t) => e + c(t), 0) + 6 * s.children.length + 10 : 0;
 		Object.assign(t.el.style, {
 			left: `${t.x}px`,
 			top: `${t.y}px`,
 			width: `${Math.max(a - r + 32, l)}px`,
-			height: `${o - i + 32 + rt}px`
+			height: `${o - i + 32 + it}px`
 		});
 	}
 	#G() {
@@ -2041,7 +2044,7 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 			if (this.#J(t)) continue;
 			let n = this.#q(t.from[0], "out", t.from[1]), r = this.#q(t.to[0], "in", t.to[1]);
 			if (!n || !r) continue;
-			let i = P(t), a = this.#K(t.from[0], "out", t.from[1])?.dataset.type ?? "any", o = this.#K(t.to[0], "in", t.to[1])?.dataset.type ?? "any", s = this.#v.get(`${t.from[0]}.${t.from[1]}`), c = a === "any" ? o === "any" ? tt(s) ?? "any" : o : a, l = lt(n, r), u = document.createElementNS(e, "path");
+			let i = P(t), a = this.#K(t.from[0], "out", t.from[1])?.dataset.type ?? "any", o = this.#K(t.to[0], "in", t.to[1])?.dataset.type ?? "any", s = this.#v.get(`${t.from[0]}.${t.from[1]}`), c = a === "any" ? o === "any" ? nt(s) ?? "any" : o : a, l = ut(n, r), u = document.createElementNS(e, "path");
 			u.setAttribute("d", l), u.setAttribute("class", "lgc-hit"), u.dataset.link = i;
 			let d = document.createElementNS(e, "path");
 			if (d.setAttribute("d", l), d.setAttribute("class", `lgc-link t-${c}${this.#m.has(i) ? " sel" : ""}${t.from[1] === "error" ? " error" : ""}${De(a, o) ? "" : " mismatch"}`), d.dataset.link = i, this.#t.append(u, d), this.#T.push({
@@ -2051,7 +2054,7 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 				from: [t.from[0], t.from[1]],
 				to: [t.to[0], t.to[1]]
 			}), s !== void 0) {
-				d.classList.add("live");
+				d.classList.add("live"), d.style.animationDelay = `-${Math.round(performance.now() % tt)}ms`;
 				let i = document.createElementNS(e, "title");
 				if (i.textContent = Ie(s, this.#i), u.append(i), this.#E.linkValues) {
 					let e = f("span", {
@@ -2077,7 +2080,7 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 		for (let e of this.#T) {
 			let n = s(o(e.a));
 			if (n === s(o(e.b))) continue;
-			let r = (t) => o(ut(e.a, e.b, n ? t : 1 - t)), i = 0, a = 1;
+			let r = (t) => o(dt(e.a, e.b, n ? t : 1 - t)), i = 0, a = 1;
 			for (let e = 1; e <= 24; e++) {
 				if (!s(r(e / 24))) {
 					a = e / 24;
@@ -2159,7 +2162,7 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 		for (let t of this.#T) {
 			let a = r(t.a), l = r(t.b), u = i(a), d = i(l), f = Math.min(400, Math.max(24, Math.ceil(Math.hypot(l.x - a.x, l.y - a.y) / 4))), p = [], m = 0;
 			for (let e = 0; e <= f; e++) {
-				let n = r(ut(t.a, t.b, e / f));
+				let n = r(dt(t.a, t.b, e / f));
 				e && (m += Math.hypot(n.x - p[e - 1].x, n.y - p[e - 1].y)), p.push({
 					x: n.x,
 					y: n.y,
@@ -2329,7 +2332,7 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 		if (this.#s) return null;
 		let n = e ?? this.#D?.read(this.#r);
 		if (!n?.blocks?.length) return null;
-		let r = t ?? this.#O ?? this.center(), i = ct(r.x), a = ct(r.y);
+		let r = t ?? this.#O ?? this.center(), i = lt(r.x), a = lt(r.y);
 		if (!t) for (; this.#r.data.blocks.some((e) => Math.abs(e.x - i) < 16 && Math.abs(e.y - a) < 16);) i += 30, a += 30;
 		let o = this.#r.insert(n, {
 			x: i,
@@ -2347,7 +2350,7 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 	}
 	place(e, t = null) {
 		if (this.#s) return null;
-		let n = t ?? this.center(), r = ct(n.x - 70), i = ct(n.y - 20);
+		let n = t ?? this.center(), r = lt(n.x - 70), i = lt(n.y - 20);
 		if (!t) for (; this.#r.data.blocks.some((e) => Math.abs(e.x - r) < 16 && Math.abs(e.y - i) < 16);) r += 30, i += 30;
 		let a = this.#r.addBlock(e, {
 			x: r,
@@ -2560,7 +2563,7 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 				for (let [r, i] of a) {
 					let a = this.#r.block(r);
 					if (!a) continue;
-					a.x = e.altKey ? i.x + t : ct(i.x + t), a.y = e.altKey ? i.y + n : ct(i.y + n);
+					a.x = e.altKey ? i.x + t : lt(i.x + t), a.y = e.altKey ? i.y + n : lt(i.y + n);
 					let o = this.#d.get(r);
 					o && (o.el.style.left = `${a.x}px`, o.el.style.top = `${a.y}px`);
 				}
@@ -2605,7 +2608,7 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 				let t = this.#q(n.bid, n.side, n.port);
 				if (!t) return;
 				let i = this.toWorld(e.clientX, e.clientY);
-				r.setAttribute("d", n.side === "out" ? lt(t, i) : lt({
+				r.setAttribute("d", n.side === "out" ? ut(t, i) : ut({
 					...i,
 					dir: 1
 				}, t));
@@ -2643,7 +2646,7 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 				let [n, r] = this.#pe(e.first, t), i = this.#q(n[0], "out", n[1]), a = this.#q(r[0], "in", r[1]);
 				if (!i || !a) continue;
 				let o = document.createElementNS("http://www.w3.org/2000/svg", "path");
-				o.setAttribute("d", lt(i, a)), o.setAttribute("class", `lgc-link temp t-${this.#K(n[0], "out", n[1])?.dataset.type ?? "any"}`), this.#t.append(o);
+				o.setAttribute("d", ut(i, a)), o.setAttribute("class", `lgc-link temp t-${this.#K(n[0], "out", n[1])?.dataset.type ?? "any"}`), this.#t.append(o);
 			}
 			this.#t.append(e.rubber);
 		}
@@ -2663,13 +2666,13 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 		let o = this.#q(i[0], "out", i[1]);
 		if (!o) return;
 		let s = document.createElementNS("http://www.w3.org/2000/svg", "path");
-		s.setAttribute("class", `lgc-link temp t-${this.#K(i[0], "out", i[1])?.dataset.type ?? "any"}`), s.setAttribute("d", lt(o, this.toWorld(e.clientX, e.clientY))), this.#S = s, this.#t.append(s), a && (this.#r.data.links = this.#r.data.links.filter((e) => e !== a), this.#Y()), this.el.classList.add("lgc-linking");
+		s.setAttribute("class", `lgc-link temp t-${this.#K(i[0], "out", i[1])?.dataset.type ?? "any"}`), s.setAttribute("d", ut(o, this.toWorld(e.clientX, e.clientY))), this.#S = s, this.#t.append(s), a && (this.#r.data.links = this.#r.data.links.filter((e) => e !== a), this.#Y()), this.el.classList.add("lgc-linking");
 		let c = (e) => {
 			let t = document.elementFromPoint(e.clientX, e.clientY)?.closest?.(".lgc-p.in");
 			return t && this.el.contains(t) ? t : null;
 		}, l = (e) => {
 			let t = this.toWorld(e.clientX, e.clientY);
-			s.setAttribute("d", lt(o, t));
+			s.setAttribute("d", ut(o, t));
 			for (let e of this.el.querySelectorAll(".lgc-p.target")) e.classList.remove("target");
 			let n = c(e);
 			n && this.#r.canLink(i, [n.dataset.bid, n.dataset.port]) && n.classList.add("target");
@@ -2687,7 +2690,7 @@ var nt = 16, rt = 28, it = null, at = Object.freeze({
 		addEventListener("pointermove", l), addEventListener("pointerup", u);
 	}
 };
-function st(e, t, n, r, i) {
+function ct(e, t, n, r, i) {
 	return f("div", {
 		class: `lgc-p ${t} t-${e.type}${e.added ? " added" : ""}${e.error ? " error" : ""}${i ? " on" : ""}${e.error && !i ? " dim" : ""}`,
 		dataset: {
@@ -2699,12 +2702,12 @@ function st(e, t, n, r, i) {
 		}
 	}, f("i", { class: "lgc-dot" }), e.label ? f("span", {}, e.label) : null, f("em", { class: "lgc-v" }));
 }
-var ct = (e) => Math.round(e / (Ke / 2)) * (Ke / 2);
-function lt(e, t) {
+var lt = (e) => Math.round(e / (Ke / 2)) * (Ke / 2);
+function ut(e, t) {
 	let n = Math.max(40, Math.abs(t.x - e.x) / 2), r = e.dir ?? 1, i = t.dir ?? -1;
 	return `M${e.x} ${e.y} C${e.x + n * r} ${e.y}, ${t.x + n * i} ${t.y}, ${t.x} ${t.y}`;
 }
-function ut(e, t, n) {
+function dt(e, t, n) {
 	let r = Math.max(40, Math.abs(t.x - e.x) / 2), i = {
 		x: e.x + r * (e.dir ?? 1),
 		y: e.y
@@ -2717,7 +2720,7 @@ function ut(e, t, n) {
 		y: o * o * o * e.y + 3 * o * o * n * i.y + 3 * o * n * n * a.y + n * n * n * t.y
 	};
 }
-function dt(e, t, n) {
+function ft(e, t, n) {
 	let r = [];
 	for (let n of t.config ?? []) {
 		if (r.length >= 2) break;
@@ -2728,7 +2731,7 @@ function dt(e, t, n) {
 	return i.length > 34 ? `${i.slice(0, 33)}…` : i;
 }
 // shared/TabBar.js
-var ft = class extends t {
+var pt = class extends t {
 	#e;
 	#t = /* @__PURE__ */ new Map();
 	#n = /* @__PURE__ */ new Map();
@@ -2896,15 +2899,15 @@ var ft = class extends t {
 			index: e.index
 		}));
 	}
-}, pt = Object.freeze([
+}, mt = Object.freeze([
 	"open",
 	"service",
 	"cli"
-]), mt = Object.freeze({
+]), ht = Object.freeze({
 	open: "window",
 	service: "power",
 	cli: "terminal"
-}), ht = (e) => pt.includes(e?.app?.runs) ? e.app.runs : "open", gt = Object.freeze([
+}), gt = (e) => mt.includes(e?.app?.runs) ? e.app.runs : "open", _t = Object.freeze([
 	{
 		key: "schemas",
 		folder: "schemi",
@@ -2925,7 +2928,7 @@ var ft = class extends t {
 		folder: "test",
 		ext: O.test
 	}
-]), _t = "dati", vt = 20, yt = 4 << 20, bt = {
+]), vt = "dati", yt = 20, bt = 4 << 20, xt = {
 	format: D.schema,
 	name: "main",
 	blocks: [{
@@ -2961,7 +2964,7 @@ var ft = class extends t {
 		y: 0,
 		zoom: 1
 	}
-}, xt = (e) => e.includes(".") ? e.slice(e.lastIndexOf(".") + 1).toLowerCase() : "", St = (e) => e.includes(".") ? e.slice(0, e.lastIndexOf(".")) : e, Ct = class e extends t {
+}, St = (e) => e.includes(".") ? e.slice(e.lastIndexOf(".") + 1).toLowerCase() : "", Ct = (e) => e.includes(".") ? e.slice(0, e.lastIndexOf(".")) : e, wt = class e extends t {
 	project = null;
 	projectFile = null;
 	folder = null;
@@ -2971,7 +2974,7 @@ var ft = class extends t {
 	static async open(t) {
 		let n = d.get(t);
 		if (!n) throw Error(E("ws.gone"));
-		let r = new e(), i = xt(n.name);
+		let r = new e(), i = St(n.name);
 		if (i === O.project) r.project = Pe.parse(await d.read(t)), r.projectFile = t, r.folder = n.parent, r.#n(r.project, t), await r.#r();
 		else if (i === O.schema) {
 			r.single = t, r.folder = n.parent;
@@ -2983,15 +2986,15 @@ var ft = class extends t {
 	static async create(e, t, n = "open") {
 		let r = d.cleanName(String(t ?? ""));
 		if (!r) throw Error(E("ws.noName"));
-		let i = pt.includes(n) ? n : "open", a = d.uniqueName(e, r), o = d.create(e, {
+		let i = mt.includes(n) ? n : "open", a = d.uniqueName(e, r), o = d.create(e, {
 			type: "folder",
 			name: a
 		});
-		for (let e of gt.filter((e) => e.key !== "tests")) d.create(o.id, {
+		for (let e of _t.filter((e) => e.key !== "tests")) d.create(o.id, {
 			type: "folder",
 			name: e.folder
 		});
-		let s = Pe.create(a), c = i === "cli" ? N.parse(bt) : N.create("main"), l = d.create(F(o.id, "schemi").id, {
+		let s = Pe.create(a), c = i === "cli" ? N.parse(xt) : N.create("main"), l = d.create(F(o.id, "schemi").id, {
 			type: "file",
 			name: "main.lsch"
 		});
@@ -3015,10 +3018,10 @@ var ft = class extends t {
 		return await d.write(u.id, s.toText()), u.id;
 	}
 	get name() {
-		return this.project?.data.name ?? St(d.get(this.single)?.name ?? "");
+		return this.project?.data.name ?? Ct(d.get(this.single)?.name ?? "");
 	}
 	get groups() {
-		return gt.map((e) => ({
+		return _t.map((e) => ({
 			...e,
 			folder: this.project ? F(this.folder, e.folder)?.id ?? null : null
 		}));
@@ -3036,7 +3039,7 @@ var ft = class extends t {
 		return d.get(t);
 	}
 	kindOf(e) {
-		let t = xt(e);
+		let t = St(e);
 		return {
 			[O.schema]: "schemas",
 			[O.window]: "windows",
@@ -3110,8 +3113,8 @@ var ft = class extends t {
 				let i = new Set(Object.values(t[n]));
 				for (let [r, a] of e[n]) {
 					if (i.has(r)) continue;
-					let e = St(a.name);
-					for (let r = 2; e in t[n]; r++) e = `${St(a.name)} ${r}`;
+					let e = Ct(a.name);
+					for (let r = 2; e in t[n]; r++) e = `${Ct(a.name)} ${r}`;
 					t[n][e] = r;
 				}
 			}
@@ -3119,7 +3122,7 @@ var ft = class extends t {
 		}, { record: !1 });
 	}
 	async createElement(e, t, n) {
-		let r = gt.find((t) => t.key === e), i = String(n).trim() || (e === "schemas" ? "schema" : "finestra");
+		let r = _t.find((t) => t.key === e), i = String(n).trim() || (e === "schemas" ? "schema" : "finestra");
 		if (i in this.project.data[e]) throw Error(E("ws.nameTaken", { name: i }));
 		let a = d.uniqueName(t, `${i}.${r.ext}`), o = d.create(t, {
 			type: "file",
@@ -3144,7 +3147,7 @@ var ft = class extends t {
 				"dati",
 				"ui"
 			].includes(i.name.toLowerCase()) || n(i.id, r + 1) : this.kindOf(i.name) === "tests" && t.push({
-				name: St(i.name),
+				name: Ct(i.name),
 				path: this.relative(i.id),
 				node: i
 			});
@@ -3165,7 +3168,7 @@ var ft = class extends t {
 		if (!e) return [];
 		let t = [], n = (e) => {
 			for (let r of d.children(e)) r.type === "folder" ? n(r.id) : this.kindOf(r.name) === "windows" && t.push({
-				name: St(r.name),
+				name: Ct(r.name),
 				path: this.relative(r.id),
 				node: r
 			});
@@ -3215,7 +3218,7 @@ var ft = class extends t {
 			name: d.uniqueName(r, `${e} ${o}.${O.report}`)
 		});
 		await d.write(s.id, `${JSON.stringify(t)}\n`);
-		let c = this.reports(e).slice(vt);
+		let c = this.reports(e).slice(yt);
 		return c.length && d.trash(c.map((e) => e.id)), this.emit("change"), s.id;
 	}
 	async testData() {
@@ -3229,11 +3232,11 @@ var ft = class extends t {
 				}
 				if (!/\.(csv|tsv|txt)$/i.test(a.name)) continue;
 				let e = String(await d.read(a.id) ?? "");
-				if (n += e.length, n > yt) throw Error(E("test.dataTooBig"));
+				if (n += e.length, n > bt) throw Error(E("test.dataTooBig"));
 				t[`${i}${a.name}`] = e;
 			}
 		};
-		return await r(e, `${_t}/`), t;
+		return await r(e, `${vt}/`), t;
 	}
 	testDataFiles() {
 		let e = this.testFolder() && F(this.testFolder(), "dati")?.id;
@@ -3241,7 +3244,7 @@ var ft = class extends t {
 		let t = [], n = (e, r) => {
 			for (let i of d.children(e)) i.type === "folder" ? n(i.id, `${r}${i.name}/`) : /\.(csv|tsv|txt)$/i.test(i.name) && t.push(`${r}${i.name}`);
 		};
-		return n(e, `${_t}/`), t.sort();
+		return n(e, `${vt}/`), t.sort();
 	}
 	createFolder(e, t) {
 		let n = d.create(e, {
@@ -3259,8 +3262,8 @@ var ft = class extends t {
 			} else {
 				let r = this.kindOf(n.name), i = this.relative(e), a = String(t).trim();
 				if (r === "tests") {
-					if (a.toLowerCase() !== St(n.name).toLowerCase() && this.tests().some((e) => e.name.toLowerCase() === a.toLowerCase())) throw Error(E("ws.nameTaken", { name: a }));
-					d.rename(e, `${a}.${xt(n.name)}`);
+					if (a.toLowerCase() !== Ct(n.name).toLowerCase() && this.tests().some((e) => e.name.toLowerCase() === a.toLowerCase())) throw Error(E("ws.nameTaken", { name: a }));
+					d.rename(e, `${a}.${St(n.name)}`);
 					let t = this.#e.get(i);
 					t && (this.#e.delete(i), this.#e.set(this.relative(e), t), t.edit("rename", (e) => {
 						e.name = a;
@@ -3268,7 +3271,7 @@ var ft = class extends t {
 				} else if (r === "schemas" || r === "windows") {
 					let t = this.nameOf(r, i);
 					if (a !== t && a in this.project.data[r]) throw Error(E("ws.nameTaken", { name: a }));
-					d.rename(e, `${a}.${xt(n.name)}`);
+					d.rename(e, `${a}.${St(n.name)}`);
 					let o = this.#e.get(i);
 					o && (this.#e.delete(i), this.#e.set(this.relative(e), o)), this.project.renameElement(r, t, a, this.relative(e)), await this.save(this.project);
 				} else d.rename(e, a);
@@ -3303,8 +3306,8 @@ function F(e, t) {
 	return d.children(e).find((e) => e.name.toLowerCase() === String(t).toLowerCase()) ?? null;
 }
 // shared/logic-test.js
-var wt = "lilos-lstest/1", I = (e) => !!e && typeof e == "object" && !Array.isArray(e), L = (e) => e === void 0 ? void 0 : JSON.parse(JSON.stringify(e)), Tt = (e) => `${e.from[0]}.${e.from[1]}>${e.to[0]}.${e.to[1]}`;
-function Et(e) {
+var Tt = "lilos-lstest/1", I = (e) => !!e && typeof e == "object" && !Array.isArray(e), L = (e) => e === void 0 ? void 0 : JSON.parse(JSON.stringify(e)), Et = (e) => `${e.from[0]}.${e.from[1]}>${e.to[0]}.${e.to[1]}`;
+function Dt(e) {
 	let t = I(e) ? L(e) : {}, n = I(t.scope) ? t.scope : {}, r = [
 		"project",
 		"schemas",
@@ -3313,12 +3316,12 @@ function Et(e) {
 	for (let [e, n] of Object.entries(I(t.schemas) ? t.schemas : {})) I(n) && (i[e] = {
 		replace: I(n.replace) ? Object.fromEntries(Object.entries(n.replace).filter(([, e]) => I(e) && typeof e.type == "string")) : {},
 		blocks: Array.isArray(n.blocks) ? n.blocks.filter((e) => I(e) && typeof e.id == "string") : [],
-		links: Array.isArray(n.links) ? n.links.filter(Nt) : [],
+		links: Array.isArray(n.links) ? n.links.filter(Pt) : [],
 		keep: Array.isArray(n.keep) ? n.keep.filter((e) => typeof e == "string") : []
 	});
 	let a = Number(t.time?.speed);
 	return {
-		format: wt,
+		format: Tt,
 		name: String(t.name ?? "Test").slice(0, 80),
 		description: String(t.description ?? "").slice(0, 2e3),
 		scope: r === "schemas" ? {
@@ -3337,22 +3340,22 @@ function Et(e) {
 			10,
 			100
 		].includes(a) ? a : 1 },
-		maxSeconds: Pt(t.maxSeconds, 1, 2592e3, 3600),
+		maxSeconds: Ft(t.maxSeconds, 1, 2592e3, 3600),
 		schemas: i,
 		models: I(t.models) ? Object.fromEntries(Object.entries(t.models).filter(([, e]) => I(e))) : {},
 		links: Array.isArray(t.links) ? t.links.filter((e) => I(e) && typeof e.from == "string" && typeof e.to == "string") : [],
-		scenarios: Array.isArray(t.scenarios) ? t.scenarios.filter(I).map(Ft) : [],
-		cases: It(t.cases),
-		configs: At(t.configs),
-		safety: jt(t.safety),
-		cycleMs: Pt(t.cycleMs, 0, 6e4, 0)
+		scenarios: Array.isArray(t.scenarios) ? t.scenarios.filter(I).map(It) : [],
+		cases: Lt(t.cases),
+		configs: jt(t.configs),
+		safety: Mt(t.safety),
+		cycleMs: Ft(t.cycleMs, 0, 6e4, 0)
 	};
 }
-var Dt = 20, Ot = 20, kt = 100;
-function At(e) {
+var Ot = 20, kt = 20, At = 100;
+function jt(e) {
 	if (!Array.isArray(e)) return [];
 	let t = [], n = /* @__PURE__ */ new Set();
-	for (let [r, i] of e.filter(I).slice(0, Dt).entries()) {
+	for (let [r, i] of e.filter(I).slice(0, Ot).entries()) {
 		let e = typeof i.id == "string" && i.id && !n.has(i.id) ? i.id.slice(0, 40) : `c${r + 1}`;
 		n.add(e);
 		let a = {};
@@ -3365,19 +3368,19 @@ function At(e) {
 	}
 	return t;
 }
-function jt(e) {
+function Mt(e) {
 	let t = I(e) ? e : {};
 	return {
-		alarms: (Array.isArray(t.alarms) ? t.alarms : []).filter((e) => I(e) && I(e.source)).slice(0, Ot).map((e, t) => ({
+		alarms: (Array.isArray(t.alarms) ? t.alarms : []).filter((e) => I(e) && I(e.source)).slice(0, kt).map((e, t) => ({
 			name: String(e.name ?? `Allarme ${t + 1}`).slice(0, 80),
 			source: e.source,
-			op: Wt.includes(e.op) ? e.op : "gt",
+			op: Gt.includes(e.op) ? e.op : "gt",
 			value: e.value,
 			value2: e.value2,
 			tolerance: Number(e.tolerance) || 0,
 			during: Math.max(0, Number(e.during) || 0)
 		})),
-		safe: (Array.isArray(t.safe) ? t.safe : []).filter((e) => I(e) && I(e.target) && typeof e.target.block == "string").slice(0, kt).map((e) => ({
+		safe: (Array.isArray(t.safe) ? t.safe : []).filter((e) => I(e) && I(e.target) && typeof e.target.block == "string").slice(0, At).map((e) => ({
 			target: {
 				schema: String(e.target.schema ?? ""),
 				block: e.target.block,
@@ -3387,8 +3390,8 @@ function jt(e) {
 		}))
 	};
 }
-var Mt = (e, t) => t ? e?.configs?.find((e) => e.id === t) ?? null : null, Nt = (e) => I(e) && Array.isArray(e.from) && Array.isArray(e.to) && e.from.length === 2 && e.to.length === 2, Pt = (e, t, n, r) => Number.isFinite(Number(e)) ? Math.min(n, Math.max(t, Math.round(Number(e)))) : r;
-function Ft(e, t) {
+var Nt = (e, t) => t ? e?.configs?.find((e) => e.id === t) ?? null : null, Pt = (e) => I(e) && Array.isArray(e.from) && Array.isArray(e.to) && e.from.length === 2 && e.to.length === 2, Ft = (e, t, n, r) => Number.isFinite(Number(e)) ? Math.min(n, Math.max(t, Math.round(Number(e)))) : r;
+function It(e, t) {
 	let n = (e) => Array.isArray(e) ? e.filter((e) => I(e) && typeof e.do == "string") : [];
 	return {
 		id: String(e.id ?? `s${t + 1}`),
@@ -3398,7 +3401,7 @@ function Ft(e, t) {
 		cleanup: n(e.cleanup)
 	};
 }
-function It(e) {
+function Lt(e) {
 	let t = (e) => Array.isArray(e) ? e.filter((e) => I(e) && typeof e.key == "string").map((e) => ({
 		key: e.key,
 		label: String(e.label ?? e.key),
@@ -3415,7 +3418,7 @@ function It(e) {
 		})) : []
 	};
 }
-function Lt(e, t) {
+function Rt(e, t) {
 	let n = {
 		...L(e),
 		type: t.type,
@@ -3429,7 +3432,7 @@ function Lt(e, t) {
 	};
 	return typeof t.label == "string" && t.label && (n.label = t.label), n;
 }
-function Rt(e, t) {
+function zt(e, t) {
 	let n = L(e), r = t ?? {}, i = [];
 	n.blocks = Array.isArray(n.blocks) ? n.blocks : [], n.links = Array.isArray(n.links) ? n.links : [];
 	let a = new Set(n.blocks.map((e) => e.id));
@@ -3439,7 +3442,7 @@ function Rt(e, t) {
 			code: "replacedGone",
 			block: e,
 			type: t.type
-		}) : n.blocks[r] = Lt(n.blocks[r], t);
+		}) : n.blocks[r] = Rt(n.blocks[r], t);
 	}
 	let o = {};
 	for (let e of r.blocks ?? []) {
@@ -3454,7 +3457,7 @@ function Rt(e, t) {
 			id: t
 		});
 	}
-	let s = ([e, t]) => [o[e] ?? e, t], c = new Set(n.links.map(Tt));
+	let s = ([e, t]) => [o[e] ?? e, t], c = new Set(n.links.map(Et));
 	for (let e of r.links ?? []) {
 		let t = {
 			from: s(e.from),
@@ -3463,7 +3466,7 @@ function Rt(e, t) {
 		!a.has(t.from[0]) || !a.has(t.to[0]) ? i.push({
 			code: "linkGone",
 			link: t
-		}) : c.has(Tt(t)) || (n.links.push(t), c.add(Tt(t)));
+		}) : c.has(Et(t)) || (n.links.push(t), c.add(Et(t)));
 	}
 	return {
 		schema: n,
@@ -3471,7 +3474,7 @@ function Rt(e, t) {
 		renamed: o
 	};
 }
-function zt(e, t, n = []) {
+function Bt(e, t, n = []) {
 	let r = new Map((t.blocks ?? []).map((e) => [e.id, e])), i = new Map((e.blocks ?? []).map((e) => [e.id, e])), a = {
 		replace: {},
 		blocks: [],
@@ -3485,7 +3488,7 @@ function zt(e, t, n = []) {
 			v: n.v ?? 1,
 			config: L(n.config ?? {}),
 			...n.label && n.label !== t.label && { label: n.label }
-		}, s.add(e)) : Bt(n, t) || o.push({
+		}, s.add(e)) : Vt(n, t) || o.push({
 			code: "realChanged",
 			block: e
 		}) : o.push({
@@ -3498,12 +3501,12 @@ function zt(e, t, n = []) {
 		let { replaces: n, ...i } = t;
 		a.blocks.push(L(i)), s.add(e);
 	}
-	let c = new Set((t.links ?? []).map(Tt)), l = new Set((e.links ?? []).map(Tt));
-	for (let e of t.links ?? []) !l.has(Tt(e)) && i.has(e.from[0]) && i.has(e.to[0]) && o.push({
+	let c = new Set((t.links ?? []).map(Et)), l = new Set((e.links ?? []).map(Et));
+	for (let e of t.links ?? []) !l.has(Et(e)) && i.has(e.from[0]) && i.has(e.to[0]) && o.push({
 		code: "realUnlinked",
 		link: e
 	});
-	for (let t of e.links ?? []) c.has(Tt(t)) || (s.has(t.from[0]) || s.has(t.to[0]) ? a.links.push(L(t)) : o.push({
+	for (let t of e.links ?? []) c.has(Et(t)) || (s.has(t.from[0]) || s.has(t.to[0]) ? a.links.push(L(t)) : o.push({
 		code: "realLinked",
 		link: t
 	}));
@@ -3512,13 +3515,13 @@ function zt(e, t, n = []) {
 		violations: o
 	};
 }
-function Bt(e, t) {
+function Vt(e, t) {
 	let n = ({ x: e, y: t, ...n }) => n;
 	return JSON.stringify(n(e)) === JSON.stringify(n(t));
 }
-var Vt = (e) => !e || !Object.keys(e.replace ?? {}).length && !(e.blocks ?? []).length && !(e.links ?? []).length && !(e.keep ?? []).length;
-function Ht(e, t, { config: n = null } = {}) {
-	let r = Et(t), i = [], a = Mt(r, n);
+var Ht = (e) => !e || !Object.keys(e.replace ?? {}).length && !(e.blocks ?? []).length && !(e.links ?? []).length && !(e.keep ?? []).length;
+function Ut(e, t, { config: n = null } = {}) {
+	let r = Dt(t), i = [], a = Nt(r, n);
 	if (n && !a && i.push({
 		code: "configGone",
 		config: n
@@ -3564,7 +3567,7 @@ function Ht(e, t, { config: n = null } = {}) {
 	}));
 	let l = {};
 	for (let e of c) {
-		let { schema: t, problems: n } = Rt(o.schemas[e], r.schemas[e]);
+		let { schema: t, problems: n } = zt(o.schemas[e], r.schemas[e]);
 		for (let t of n) i.push({
 			...t,
 			schema: e
@@ -3573,7 +3576,7 @@ function Ht(e, t, { config: n = null } = {}) {
 	}
 	let u = null;
 	if (r.scope.kind === "part" && l[r.scope.schema]) {
-		let e = Ut(l[r.scope.schema], r.scope.blocks);
+		let e = Wt(l[r.scope.schema], r.scope.blocks);
 		l[r.scope.schema] = e.schema, u = {
 			schema: r.scope.schema,
 			inputs: e.inputs,
@@ -3600,7 +3603,7 @@ function Ht(e, t, { config: n = null } = {}) {
 		config: a
 	};
 }
-function Ut(e, t) {
+function Wt(e, t) {
 	let n = new Set(t);
 	for (let t of e.groups ?? []) if (n.has(t.id)) for (let e of t.blocks ?? []) n.add(e);
 	let r = (e.blocks ?? []).filter((e) => n.has(e.id)), i = new Set(r.map((e) => e.id)), a = [], o = [], s = [], c = /* @__PURE__ */ new Set();
@@ -3632,7 +3635,7 @@ function Ut(e, t) {
 		outputs: s
 	};
 }
-var Wt = Object.freeze([
+var Gt = Object.freeze([
 	"eq",
 	"ne",
 	"lt",
@@ -3645,9 +3648,9 @@ var Wt = Object.freeze([
 	"type",
 	"any",
 	"none"
-]), Gt = (e) => typeof e == "number" && Number.isFinite(e), Kt = (e) => Gt(e) ? e : typeof e == "boolean" ? Number(e) : typeof e == "string" && e.trim() !== "" && Number.isFinite(Number(e.trim().replace(",", "."))) ? Number(e.trim().replace(",", ".")) : NaN;
-function qt(e, t = "it") {
-	let { op: n = "eq", value: r, value2: i, tolerance: a } = e ?? {}, o = Jt(r), s = t === "it", c = Number(a) ? ` ± ${a}` : "";
+]), Kt = (e) => typeof e == "number" && Number.isFinite(e), qt = (e) => Kt(e) ? e : typeof e == "boolean" ? Number(e) : typeof e == "string" && e.trim() !== "" && Number.isFinite(Number(e.trim().replace(",", "."))) ? Number(e.trim().replace(",", ".")) : NaN;
+function Jt(e, t = "it") {
+	let { op: n = "eq", value: r, value2: i, tolerance: a } = e ?? {}, o = Yt(r), s = t === "it", c = Number(a) ? ` ± ${a}` : "";
 	switch (n) {
 		case "eq": return `= ${o}${c}`;
 		case "ne": return `≠ ${o}${c}`;
@@ -3655,7 +3658,7 @@ function qt(e, t = "it") {
 		case "le": return `≤ ${o}`;
 		case "gt": return `> ${o}`;
 		case "ge": return `≥ ${o}`;
-		case "range": return s ? `tra ${o} e ${Jt(i)}` : `between ${o} and ${Jt(i)}`;
+		case "range": return s ? `tra ${o} e ${Yt(i)}` : `between ${o} and ${Yt(i)}`;
 		case "contains": return s ? `contiene ${o}` : `contains ${o}`;
 		case "matches": return s ? `corrisponde a /${r ?? ""}/` : `matches /${r ?? ""}/`;
 		case "type": return s ? `è di tipo ${o}` : `is of type ${o}`;
@@ -3664,35 +3667,35 @@ function qt(e, t = "it") {
 		default: return n;
 	}
 }
-function Jt(e, t = 80) {
+function Yt(e, t = 80) {
 	if (e === void 0) return "—";
 	let n = typeof e == "string" ? `«${e}»` : JSON.stringify(e) ?? String(e);
 	return n.length > t ? `${n.slice(0, t - 1)}…` : n;
 }
-function Yt(e) {
+function Xt(e) {
 	if (typeof e != "string") return e;
 	let t = e.trim();
 	if (t === "") return "";
 	try {
 		return JSON.parse(t);
 	} catch {}
-	let n = Kt(t);
+	let n = qt(t);
 	return Number.isFinite(n) && /^-?\d+(,\d+)?$/.test(t) ? n : t;
 }
 // app/lib/testTemplate.js
-var Xt = Object.freeze([
+var Zt = Object.freeze([
 	"test",
 	"testScenario",
 	"testCases"
-]), Zt = Object.freeze([
+]), Qt = Object.freeze([
 	"block",
 	"port",
 	"value"
-]), Qt = 200, $t = 50, en = 20, tn = 200, nn = 500, rn = /^[\p{L}\p{N}_-]{1,40}$/u, an = /^[a-z0-9_-]+(\.[A-Za-z0-9_-]+)+$/, R = (e) => !!e && typeof e == "object" && !Array.isArray(e), on = (e) => e === void 0 ? void 0 : JSON.parse(JSON.stringify(e)), sn = (e) => `{${e}}`, z = (e) => typeof e == "string" && /^\{[^{}]+\}$/.test(e) ? e.slice(1, -1) : null;
-function cn(e, t) {
-	let n = R(t) ? t : {}, r = fn(n.placeholders);
+]), $t = 200, en = 50, tn = 20, nn = 200, rn = 500, an = /^[\p{L}\p{N}_-]{1,40}$/u, on = /^[a-z0-9_-]+(\.[A-Za-z0-9_-]+)+$/, R = (e) => !!e && typeof e == "object" && !Array.isArray(e), sn = (e) => e === void 0 ? void 0 : JSON.parse(JSON.stringify(e)), cn = (e) => `{${e}}`, z = (e) => typeof e == "string" && /^\{[^{}]+\}$/.test(e) ? e.slice(1, -1) : null;
+function ln(e, t) {
+	let n = R(t) ? t : {}, r = pn(n.placeholders);
 	if (e === "test") {
-		let e = Et({
+		let e = Dt({
 			...R(n.test) ? n.test : {},
 			name: "template"
 		});
@@ -3704,82 +3707,82 @@ function cn(e, t) {
 				time: e.time,
 				maxSeconds: e.maxSeconds,
 				scope: { kind: e.scope.kind },
-				scenarios: e.scenarios.slice(0, en).map(ln),
-				cases: un(e.cases)
+				scenarios: e.scenarios.slice(0, tn).map(un),
+				cases: dn(e.cases)
 			},
-			rules: dn(n.rules),
+			rules: fn(n.rules),
 			placeholders: r
 		};
 	}
 	if (e === "testScenario") {
-		let e = Et({ scenarios: R(n.scenario) ? [n.scenario] : [] }).scenarios[0];
+		let e = Dt({ scenarios: R(n.scenario) ? [n.scenario] : [] }).scenarios[0];
 		if (!e) throw Error("scenario");
-		let { id: t, ...i } = ln(e);
+		let { id: t, ...i } = un(e);
 		return {
 			scenario: i,
 			placeholders: r
 		};
 	}
 	if (e === "testCases") return {
-		cases: un(Et({ cases: n.cases }).cases),
+		cases: dn(Dt({ cases: n.cases }).cases),
 		placeholders: r
 	};
 	throw Error("kind");
 }
-var ln = (e) => ({
+var un = (e) => ({
 	...e,
-	setup: e.setup.slice(0, tn),
-	steps: e.steps.slice(0, tn),
-	cleanup: e.cleanup.slice(0, tn)
-}), un = (e) => ({
+	setup: e.setup.slice(0, nn),
+	steps: e.steps.slice(0, nn),
+	cleanup: e.cleanup.slice(0, nn)
+}), dn = (e) => ({
 	inputs: e.inputs.slice(0, 50),
 	outputs: e.outputs.slice(0, 50),
-	rows: e.rows.slice(0, nn)
+	rows: e.rows.slice(0, rn)
 });
-function dn(e) {
+function fn(e) {
 	let t = [];
 	for (let n of Array.isArray(e) ? e : []) {
-		if (t.length >= Qt) break;
-		R(n) && typeof n.from == "string" && an.test(n.from) && !t.some((e) => e.from === n.from) && (n.keep === !0 ? t.push({
+		if (t.length >= $t) break;
+		R(n) && typeof n.from == "string" && on.test(n.from) && !t.some((e) => e.from === n.from) && (n.keep === !0 ? t.push({
 			from: n.from,
 			keep: !0
-		}) : R(n.to) && typeof n.to.type == "string" && an.test(n.to.type) && t.push({
+		}) : R(n.to) && typeof n.to.type == "string" && on.test(n.to.type) && t.push({
 			from: n.from,
 			to: {
 				type: n.to.type,
 				v: Number.isInteger(n.to.v) ? n.to.v : 1,
-				config: R(n.to.config) ? on(n.to.config) : {},
+				config: R(n.to.config) ? sn(n.to.config) : {},
 				...typeof n.to.label == "string" && n.to.label && { label: n.to.label.slice(0, 80) }
 			}
 		}));
 	}
 	return t;
 }
-function fn(e) {
+function pn(e) {
 	let t = [];
 	for (let n of Array.isArray(e) ? e : []) {
-		if (!R(n) || typeof n.key != "string" || !rn.test(n.key) || !Zt.includes(n.kind) || t.some((e) => e.key === n.key)) continue;
+		if (!R(n) || typeof n.key != "string" || !an.test(n.key) || !Qt.includes(n.kind) || t.some((e) => e.key === n.key)) continue;
 		let e = {
 			key: n.key,
 			kind: n.kind,
 			label: String(n.label ?? n.key).slice(0, 80)
 		};
-		if (n.kind !== "value" && (e.types = Array.isArray(n.types) ? n.types.filter((e) => typeof e == "string" && an.test(e)).slice(0, 20) : [], typeof n.real == "string" && an.test(n.real) && (e.real = n.real)), n.kind === "port" && (e.side = n.side === "outputs" ? "outputs" : "inputs"), n.kind === "value" && n.value !== void 0 && JSON.stringify(n.value).length <= 2e3 && (e.value = on(n.value)), t.push(e), t.length >= $t) break;
+		if (n.kind !== "value" && (e.types = Array.isArray(n.types) ? n.types.filter((e) => typeof e == "string" && on.test(e)).slice(0, 20) : [], typeof n.real == "string" && on.test(n.real) && (e.real = n.real)), n.kind === "port" && (e.side = n.side === "outputs" ? "outputs" : "inputs"), n.kind === "value" && n.value !== void 0 && JSON.stringify(n.value).length <= 2e3 && (e.value = sn(n.value)), t.push(e), t.length >= en) break;
 	}
 	return t;
 }
-function pn(e) {
+function mn(e) {
 	let t = [], n = (e) => {
 		R(e) && typeof e.block == "string" && typeof e.schema == "string" && t.push(e);
 	};
 	return n(e.target), ["port", "capture"].includes(e.source?.kind) && n(e.source), ["port", "capture"].includes(e.when?.source?.kind) && n(e.when.source), t;
 }
-var mn = (e) => [
+var hn = (e) => [
 	...e.setup ?? [],
 	...e.steps ?? [],
 	...e.cleanup ?? []
 ];
-function hn(e, t = null) {
+function gn(e, t = null) {
 	let n = e.indexOf("/"), r = n >= 0 ? e.slice(0, n) : t, i = n >= 0 ? e.slice(n + 1) : e, a = i.lastIndexOf(".");
 	return !r || a <= 0 ? null : {
 		schema: r,
@@ -3787,17 +3790,17 @@ function hn(e, t = null) {
 		port: i.slice(a + 1)
 	};
 }
-function gn(e, t) {
+function _n(e, t) {
 	let n = String(e ?? "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, "_").replace(/^_+|_+$/g, "").slice(0, 30) || "blocco", r = n;
 	for (let e = 2; t.has(r); e++) r = `${n}_${e}`;
 	return t.add(r), r;
 }
-function _n({ scenarios: e = [], cases: t = null }, n, r = null, i = /* @__PURE__ */ new Set()) {
+function vn({ scenarios: e = [], cases: t = null }, n, r = null, i = /* @__PURE__ */ new Set()) {
 	let a = /* @__PURE__ */ new Map(), o = (e, t) => {
 		let r = `${e}/${t}`;
 		if (a.has(r)) return a.get(r);
 		let o = n(e, t) ?? {}, s = {
-			key: gn(o.label || t, i),
+			key: _n(o.label || t, i),
 			kind: "block",
 			label: o.label || t,
 			types: o.type ? [o.type] : [],
@@ -3805,17 +3808,17 @@ function _n({ scenarios: e = [], cases: t = null }, n, r = null, i = /* @__PURE_
 		};
 		return a.set(r, s), s;
 	};
-	for (let t of e) for (let e of mn(t)) for (let t of pn(e)) {
+	for (let t of e) for (let e of hn(t)) for (let t of mn(e)) {
 		if (z(t.block)) continue;
 		let e = o(t.schema, t.block);
-		t.schema = sn(e.key), t.block = sn(e.key);
+		t.schema = cn(e.key), t.block = cn(e.key);
 	}
 	if (t) {
 		let e = /* @__PURE__ */ new Map();
 		for (let n of [...t.inputs, ...t.outputs]) {
-			let t = hn(n.key, r);
+			let t = gn(n.key, r);
 			if (!t || z(t.block)) continue;
-			let i = `${sn(o(t.schema, t.block).key)}.${t.port}`;
+			let i = `${cn(o(t.schema, t.block).key)}.${t.port}`;
 			e.set(n.key, i), n.key = i;
 		}
 		for (let n of t.rows) for (let t of [
@@ -3826,7 +3829,7 @@ function _n({ scenarios: e = [], cases: t = null }, n, r = null, i = /* @__PURE_
 	}
 	return { placeholders: [...a.values()] };
 }
-var vn = [
+var yn = [
 	"value",
 	"value2",
 	"from",
@@ -3838,25 +3841,25 @@ var vn = [
 	"within",
 	"during"
 ];
-function yn(e) {
+function bn(e) {
 	let t = /* @__PURE__ */ new Map(), n = (e) => {
 		if (typeof e != "boolean" && (typeof e != "number" || !Number.isFinite(e)) && (typeof e != "string" || !e.trim() || z(e) || e.length > 80)) return;
 		let n = JSON.stringify(e);
 		t.has(n) || t.set(n, e);
 	};
-	for (let t of e) for (let e of mn(t)) if (e.do !== "note" && e.do !== "repeat") {
-		for (let t of vn) n(e[t]);
+	for (let t of e) for (let e of hn(t)) if (e.do !== "note" && e.do !== "repeat") {
+		for (let t of yn) n(e[t]);
 		e.when && (n(e.when.value), n(e.when.value2));
 	}
 	return [...t.values()];
 }
-function bn(e, t) {
+function xn(e, t) {
 	let n = [];
 	for (let r of t) {
 		let t = JSON.stringify(r.value), i = (e) => {
-			for (let n of vn) e && e[n] !== void 0 && JSON.stringify(e[n]) === t && (e[n] = sn(r.key));
+			for (let n of yn) e && e[n] !== void 0 && JSON.stringify(e[n]) === t && (e[n] = cn(r.key));
 		};
-		for (let t of e) for (let e of mn(t)) e.do !== "note" && e.do !== "repeat" && (i(e), i(e.when));
+		for (let t of e) for (let e of hn(t)) e.do !== "note" && e.do !== "repeat" && (i(e), i(e.when));
 		n.push({
 			key: r.key,
 			kind: "value",
@@ -3866,7 +3869,7 @@ function bn(e, t) {
 	}
 	return n;
 }
-function xn(e, t) {
+function Sn(e, t) {
 	let n = [], r = /* @__PURE__ */ new Set();
 	for (let [i, a] of Object.entries(e.schemas ?? {})) {
 		let e = t[i];
@@ -3878,7 +3881,7 @@ function xn(e, t) {
 			let a = {
 				type: t.type,
 				v: t.v ?? 1,
-				config: on(t.config ?? {}),
+				config: sn(t.config ?? {}),
 				...t.label && { label: t.label }
 			}, s = n.find((e) => e.from === i);
 			s ? (s.keep || JSON.stringify(s.to) !== JSON.stringify(a)) && r.add(i) : n.push({
@@ -3899,21 +3902,21 @@ function xn(e, t) {
 		conflicts: [...r]
 	};
 }
-function Sn(e) {
+function Cn(e) {
 	return {
 		added: Object.values(e.schemas ?? {}).reduce((e, t) => e + (t.blocks?.length ?? 0), 0),
 		models: Object.keys(e.models ?? {}).length,
 		links: (e.links ?? []).length
 	};
 }
-function Cn(e, t, n = null) {
+function wn(e, t, n = null) {
 	let r = {};
 	for (let [i, a] of Object.entries(t)) {
 		let t = {}, o = [];
 		for (let r of a.blocks ?? []) {
 			if (n && !n.has(r.id)) continue;
 			let i = e.find((e) => e.from === r.type);
-			i && (i.keep ? o.push(r.id) : t[r.id] = on(i.to));
+			i && (i.keep ? o.push(r.id) : t[r.id] = sn(i.to));
 		}
 		(Object.keys(t).length || o.length) && (r[i] = {
 			replace: t,
@@ -3922,14 +3925,14 @@ function Cn(e, t, n = null) {
 	}
 	return r;
 }
-function wn(e, t) {
+function Tn(e, t) {
 	let n = t.filter((t) => (e.types ?? []).includes(t.type) || e.real && (t.real === e.real || t.type === e.real));
 	return n.length ? n : t;
 }
-function Tn(e, t = {}) {
+function En(e, t = {}) {
 	let n = [];
 	for (let [r, i] of Object.entries(e)) {
-		let { schema: e } = Rt(i, t[r] ?? null);
+		let { schema: e } = zt(i, t[r] ?? null);
 		for (let t of e.blocks) n.push({
 			schema: r,
 			id: t.id,
@@ -3943,7 +3946,7 @@ function Tn(e, t = {}) {
 	}
 	return n;
 }
-function En(e, t, n) {
+function Dn(e, t, n) {
 	let r = new Map(t.map((e) => [e.key, e.kind])), i = t.filter((e) => e.kind === "value").map((e) => e.key), a = (e) => {
 		let t = z(e.block);
 		if (!t || !R(n[t])) return;
@@ -3951,12 +3954,12 @@ function En(e, t, n) {
 		e.schema = i.schema, e.block = i.block, r.get(t) === "port" && i.port && (e.port === void 0 || z(e.port) === t) && (e.port = i.port);
 	}, o = (e) => {
 		let t = z(e);
-		return t && i.includes(t) && n[t] !== void 0 ? on(n[t]) : typeof e != "string" || !e.includes("{") ? e : i.reduce((e, t) => n[t] === void 0 ? e : e.split(sn(t)).join(typeof n[t] == "string" ? n[t] : JSON.stringify(n[t])), e);
+		return t && i.includes(t) && n[t] !== void 0 ? sn(n[t]) : typeof e != "string" || !e.includes("{") ? e : i.reduce((e, t) => n[t] === void 0 ? e : e.split(cn(t)).join(typeof n[t] == "string" ? n[t] : JSON.stringify(n[t])), e);
 	}, s = (e) => {
 		if (Array.isArray(e)) for (let t = 0; t < e.length; t++) typeof e[t] == "string" ? e[t] = o(e[t]) : s(e[t]);
 		else if (R(e)) for (let [t, n] of Object.entries(e)) typeof n == "string" ? e[t] = o(n) : s(n);
 	}, c = e.scenarios ?? (e.scenario ? [e.scenario] : []);
-	for (let e of c) for (let t of mn(e)) for (let e of pn(t)) a(e);
+	for (let e of c) for (let t of hn(e)) for (let e of mn(t)) a(e);
 	let l = e.cases;
 	if (l) {
 		let e = (e) => {
@@ -3984,28 +3987,28 @@ function En(e, t, n) {
 	if (l) for (let e of l.rows) s(e.in), s(e.out);
 	return e;
 }
-function Dn(e, t) {
+function On(e, t) {
 	let n = JSON.stringify({
 		s: e.scenarios ?? e.scenario ?? null,
 		c: e.cases ?? null
 	});
-	return t.filter((e) => n.includes(sn(e.key)));
+	return t.filter((e) => n.includes(cn(e.key)));
 }
-var On = Object.freeze([
+var kn = Object.freeze([
 	"fragment",
 	"schema",
 	"window",
 	"windowPart",
 	"project",
-	...Xt
-]), kn = 10485760, An = 67108864, B = (e) => !!e && typeof e == "object" && !Array.isArray(e), jn = (e) => JSON.parse(JSON.stringify(e)), Mn = /^[^/\\:*?"<>|\u0000-\u001f]{1,120}$/, Nn = Math.ceil(kn / 3) * 4, Pn = /* @__PURE__ */ new Set([
+	...Zt
+]), An = 10485760, jn = 67108864, B = (e) => !!e && typeof e == "object" && !Array.isArray(e), Mn = (e) => JSON.parse(JSON.stringify(e)), Nn = /^[^/\\:*?"<>|\u0000-\u001f]{1,120}$/, Pn = Math.ceil(An / 3) * 4, Fn = /* @__PURE__ */ new Set([
 	"__proto__",
 	"constructor",
 	"prototype"
-]), Fn = (e) => typeof e == "string" && !Pn.has(e), In = (e, t) => Object.fromEntries(Object.entries(e).filter(([e, n]) => Fn(e) && t(e, n))), Ln = /^ls\d+:/;
-function Rn(e) {
+]), In = (e) => typeof e == "string" && !Fn.has(e), Ln = (e, t) => Object.fromEntries(Object.entries(e).filter(([e, n]) => In(e) && t(e, n))), Rn = /^ls\d+:/;
+function zn(e) {
 	let t = typeof e == "string" ? JSON.parse(e) : e;
-	if (!B(t) || t.format !== D.template || !On.includes(t.kind)) throw Error(E("tpl.notTemplate"));
+	if (!B(t) || t.format !== D.template || !kn.includes(t.kind)) throw Error(E("tpl.notTemplate"));
 	let n = String(t.name ?? "").trim().slice(0, 80);
 	if (!n) throw Error(E("tpl.notTemplate"));
 	let r = {
@@ -4014,42 +4017,42 @@ function Rn(e) {
 		name: n,
 		description: typeof t.description == "string" ? t.description.slice(0, 500) : "",
 		saved: typeof t.saved == "string" ? t.saved : null,
-		uses: B(t.uses) ? In(t.uses, (e, t) => typeof t == "string") : {},
+		uses: B(t.uses) ? Ln(t.uses, (e, t) => typeof t == "string") : {},
 		preview: typeof t.preview == "string" && t.preview.startsWith("data:image/svg+xml") ? t.preview : null,
-		content: Xt.includes(t.kind) ? zn(t.kind, t.content) : B(t.content) ? t.content : {},
+		content: Zt.includes(t.kind) ? Bn(t.kind, t.content) : B(t.content) ? t.content : {},
 		consoles: Array.isArray(t.consoles) ? t.consoles.filter((e) => B(e) && typeof e.id == "string").map((e) => ({
 			id: e.id,
 			name: String(e.name ?? e.id).slice(0, 60),
 			...typeof e.color == "string" && { color: e.color }
 		})) : [],
-		resources: B(t.resources) ? In(t.resources, (e, t) => Bn(e) && typeof t == "string") : {},
-		texts: B(t.texts) ? In(t.texts, (e, t) => B(t)) : {}
+		resources: B(t.resources) ? Ln(t.resources, (e, t) => Vn(e) && typeof t == "string") : {},
+		texts: B(t.texts) ? Ln(t.texts, (e, t) => B(t)) : {}
 	};
-	for (let [e, t] of Object.entries(r.texts)) r.texts[e] = In(t, (e, t) => typeof t == "string");
-	if (Object.values(r.resources).reduce((e, t) => e + t.length, 0) > Nn) throw Error(E("tpl.tooBig"));
+	for (let [e, t] of Object.entries(r.texts)) r.texts[e] = Ln(t, (e, t) => typeof t == "string");
+	if (Object.values(r.resources).reduce((e, t) => e + t.length, 0) > Pn) throw Error(E("tpl.tooBig"));
 	return r;
 }
-function zn(e, t) {
+function Bn(e, t) {
 	try {
-		return cn(e, t);
+		return ln(e, t);
 	} catch {
 		throw Error(E("tpl.notTemplate"));
 	}
 }
-function Bn(e) {
+function Vn(e) {
 	let t = String(e).split("/");
-	return t.length >= 2 && t[0] === "risorse" && t.slice(1).every((e) => e !== "." && e !== ".." && Mn.test(e));
+	return t.length >= 2 && t[0] === "risorse" && t.slice(1).every((e) => e !== "." && e !== ".." && Nn.test(e));
 }
-function Vn(e, t) {
+function Hn(e, t) {
 	let [n, r] = t === "schemas" ? ["schemi", O.schema] : ["ui", O.window], i = String(e).split("/");
-	return i.length >= 2 && i[0] === n && i.slice(1).every((e) => e !== "." && e !== ".." && Mn.test(e)) && i.at(-1).toLowerCase().endsWith(`.${r}`);
+	return i.length >= 2 && i[0] === n && i.slice(1).every((e) => e !== "." && e !== ".." && Nn.test(e)) && i.at(-1).toLowerCase().endsWith(`.${r}`);
 }
-var Hn = (e) => `${JSON.stringify(e, null, 2)}\n`;
-async function Un(e) {
+var Un = (e) => `${JSON.stringify(e, null, 2)}\n`;
+async function Wn(e) {
 	let t = d.get(e);
 	if (!t) throw Error(E("tpl.gone"));
-	if ((t.size ?? 0) > An) throw Error(E("tpl.tooBig"));
-	return Rn(await d.read(e));
+	if ((t.size ?? 0) > jn) throw Error(E("tpl.tooBig"));
+	return zn(await d.read(e));
 }
 var V = new class extends t {
 	#e = [];
@@ -4061,11 +4064,11 @@ var V = new class extends t {
 		return this.#e;
 	}
 	folder(e = !1) {
-		let t = Wn(d.root, E("new.folder")) ?? (e ? d.create(d.root, {
+		let t = Gn(d.root, E("new.folder")) ?? (e ? d.create(d.root, {
 			type: "folder",
 			name: E("new.folder")
 		}) : null);
-		return t ? (Wn(t.id, "Template") ?? (e ? d.create(t.id, {
+		return t ? (Gn(t.id, "Template") ?? (e ? d.create(t.id, {
 			type: "folder",
 			name: "Template"
 		}) : null))?.id ?? null : null;
@@ -4092,8 +4095,8 @@ var V = new class extends t {
 			let t = `${e.modified ?? ""}:${e.size ?? ""}`, i = this.#t.get(e.id)?.stamp === t ? this.#t.get(e.id).meta : null;
 			if (!i) {
 				try {
-					if ((e.size ?? 0) > An) throw Error("too big");
-					let t = Rn(await d.read(e.id));
+					if ((e.size ?? 0) > jn) throw Error("too big");
+					let t = zn(await d.read(e.id));
 					i = {
 						kind: t.kind,
 						name: t.name,
@@ -4101,7 +4104,7 @@ var V = new class extends t {
 						saved: t.saved,
 						uses: t.uses,
 						preview: t.preview,
-						runs: t.kind === "project" ? ht(t.content.project) : null
+						runs: t.kind === "project" ? gt(t.content.project) : null
 					};
 				} catch {
 					i = {
@@ -4129,14 +4132,14 @@ var V = new class extends t {
 		}
 		return r.sort((e, t) => e.name.localeCompare(t.name)), this.#e = r, this.emit("change"), r;
 	}
-	list(e = On) {
+	list(e = kn) {
 		return this.#e.filter((t) => !t.broken && e.includes(t.kind));
 	}
 	get(e) {
 		return this.#e.find((t) => t.id === e) ?? null;
 	}
 	async read(e) {
-		return Un(e);
+		return Wn(e);
 	}
 	find(e, t = null) {
 		let n = String(e).trim().toLowerCase();
@@ -4144,16 +4147,16 @@ var V = new class extends t {
 	}
 	async save(e, t = null, { replace: n = null } = {}) {
 		let r = this.#o(t, !0), i = n && d.get(n) ? n : null;
-		return i && d.get(i).parent !== r && (d.trash([i]), i = null), i ? d.get(i).name !== `${Gn(e.name)}.${O.template}` && d.rename(i, d.uniqueName(r, `${Gn(e.name)}.${O.template}`, i)) : i = d.create(r, {
+		return i && d.get(i).parent !== r && (d.trash([i]), i = null), i ? d.get(i).name !== `${Kn(e.name)}.${O.template}` && d.rename(i, d.uniqueName(r, `${Kn(e.name)}.${O.template}`, i)) : i = d.create(r, {
 			type: "file",
-			name: d.uniqueName(r, `${Gn(e.name)}.${O.template}`)
-		}).id, await d.write(i, Hn(e)), await this.refresh(), i;
+			name: d.uniqueName(r, `${Kn(e.name)}.${O.template}`)
+		}).id, await d.write(i, Un(e)), await this.refresh(), i;
 	}
 	async update(e, { name: t, description: n }) {
 		let r = await this.read(e);
 		typeof t == "string" && t.trim() && (r.name = t.trim().slice(0, 80)), typeof n == "string" && (r.description = n.slice(0, 500));
-		let i = d.get(e), a = `${Gn(r.name)}.${O.template}`;
-		i.name !== a && d.rename(e, d.uniqueName(i.parent, a, e)), await d.write(e, Hn(r)), await this.refresh();
+		let i = d.get(e), a = `${Kn(r.name)}.${O.template}`;
+		i.name !== a && d.rename(e, d.uniqueName(i.parent, a, e)), await d.write(e, Un(r)), await this.refresh();
 	}
 	async move(e, t) {
 		let n = this.#o(t, !0), r = d.get(e);
@@ -4165,7 +4168,7 @@ var V = new class extends t {
 		d.trash([e]), await this.refresh();
 	}
 	async import(e) {
-		let t = await Un(e);
+		let t = await Wn(e);
 		return this.save(t, null);
 	}
 	isInside(e) {
@@ -4174,7 +4177,7 @@ var V = new class extends t {
 	}
 	#o(e, t) {
 		let n = this.folder(t), r = d.cleanName(String(e ?? "").trim()).slice(0, 60);
-		return r ? (Wn(n, r) ?? (t ? d.create(n, {
+		return r ? (Gn(n, r) ?? (t ? d.create(n, {
 			type: "folder",
 			name: r
 		}) : null))?.id ?? n : n;
@@ -4186,11 +4189,11 @@ var V = new class extends t {
 		}));
 	}
 }();
-function Wn(e, t) {
+function Gn(e, t) {
 	return e ? d.children(e).find((e) => e.name.toLowerCase() === String(t).toLowerCase()) ?? null : null;
 }
-var Gn = (e) => d.cleanName(String(e)).slice(0, 80) || "template";
-function Kn(e, t) {
+var Kn = (e) => d.cleanName(String(e)).slice(0, 80) || "template";
+function qn(e, t) {
 	let n = {};
 	for (let r of new Set(t)) {
 		let t = (e.catalog?.packages ?? []).find((e) => e.blocks.some((e) => e.type === r) || e.components.some((e) => e.type === r));
@@ -4198,65 +4201,65 @@ function Kn(e, t) {
 	}
 	return n;
 }
-var qn = (e, t, n) => (e.blockDef(t.type)?.config ?? []).filter((e) => e.type === n), Jn = (e, t, n) => (e.componentDef(t.type)?.props ?? []).filter((e) => e.type === n);
-function Yn(e, t) {
-	let n = new Set(qn(e, t, "secret").filter((e) => t.config?.[e.key]).map((e) => e.key));
-	for (let [e, r] of Object.entries(t.config ?? {})) typeof r == "string" && Ln.test(r) && n.add(e);
+var Jn = (e, t, n) => (e.blockDef(t.type)?.config ?? []).filter((e) => e.type === n), Yn = (e, t, n) => (e.componentDef(t.type)?.props ?? []).filter((e) => e.type === n);
+function Xn(e, t) {
+	let n = new Set(Jn(e, t, "secret").filter((e) => t.config?.[e.key]).map((e) => e.key));
+	for (let [e, r] of Object.entries(t.config ?? {})) typeof r == "string" && Rn.test(r) && n.add(e);
 	return [...n];
 }
-function Xn(e, t) {
+function Zn(e, t) {
 	let n = 0;
 	for (let r of t ?? []) {
-		let t = Yn(e, r);
+		let t = Xn(e, r);
 		for (let e of t) delete r.config[e];
 		t.length && n++;
 	}
 	return n;
 }
-function Zn(e, t = null) {
+function Qn(e, t = null) {
 	return e.ws?.project?.data.consoles.list ?? t?.data.consoles?.list ?? [{
 		id: "main",
 		name: E("console.main")
 	}];
 }
-function Qn(e, t = [], n = [], r = null) {
+function $n(e, t = [], n = [], r = null) {
 	let i = /* @__PURE__ */ new Set();
-	for (let n of t) for (let t of qn(e, n, "console")) i.add(n.config?.[t.key] ?? t.default ?? "main");
-	for (let t of n) for (let n of Jn(e, t, "console")) i.add(t.props?.[n.key] ?? n.default ?? "main");
-	let a = Zn(e, r);
+	for (let n of t) for (let t of Jn(e, n, "console")) i.add(n.config?.[t.key] ?? t.default ?? "main");
+	for (let t of n) for (let n of Yn(e, t, "console")) i.add(t.props?.[n.key] ?? n.default ?? "main");
+	let a = Qn(e, r);
 	return [...i].filter(Boolean).map((e) => a.find((t) => t.id === e) ?? {
 		id: e,
 		name: e
 	});
 }
-var $n = (e, t) => {
-	t(e), (e.children ?? []).forEach((e) => $n(e, t));
-}, er = (e) => {
+var er = (e, t) => {
+	t(e), (e.children ?? []).forEach((e) => er(e, t));
+}, tr = (e) => {
 	let t = [];
-	return $n(e, (e) => t.push(e)), t;
+	return er(e, (e) => t.push(e)), t;
 };
-async function tr(e, t) {
+async function nr(e, t) {
 	let n = e.ws, r = /* @__PURE__ */ new Set();
-	for (let n of t) for (let t of Jn(e, n, "resource")) {
+	for (let n of t) for (let t of Yn(e, n, "resource")) {
 		let e = n.props?.[t.key];
 		typeof e == "string" && e && r.add(e.replace(/^\/+/, ""));
 	}
-	return nr(n, [...r]);
+	return rr(n, [...r]);
 }
-async function nr(e, t) {
+async function rr(e, t) {
 	let n = {}, r = [], i = 0;
 	for (let a of t) {
 		let t = e?.nodeAt?.(a);
-		if (!t || t.type !== "file" || !Bn(a)) continue;
+		if (!t || t.type !== "file" || !Vn(a)) continue;
 		let o = await d.readBlob(t.id);
-		i + o.size > kn ? r.push(a) : (i += o.size, n[a] = await br(o));
+		i + o.size > An ? r.push(a) : (i += o.size, n[a] = await xr(o));
 	}
 	return {
 		resources: n,
 		left: r
 	};
 }
-function rr(e, t) {
+function ir(e, t) {
 	let n = e.ws?.project?.data.texts ?? {}, r = /* @__PURE__ */ new Set();
 	for (let e of t) for (let t of Object.values(e.props ?? {})) typeof t == "string" && t && r.add(t);
 	let i = {};
@@ -4266,7 +4269,7 @@ function rr(e, t) {
 	}
 	return i;
 }
-function ir(e, t, n, r, i = {}) {
+function ar(e, t, n, r, i = {}) {
 	return {
 		format: D.template,
 		kind: e,
@@ -4282,72 +4285,72 @@ function ir(e, t, n, r, i = {}) {
 		...i
 	};
 }
-function ar(e, t, { kind: n = "fragment", name: r = "", description: i = "", schemaDoc: a = null, secrets: o = !1 } = {}) {
-	let s = jn(t), c = o ? 0 : Xn(e, s.blocks);
+function or(e, t, { kind: n = "fragment", name: r = "", description: i = "", schemaDoc: a = null, secrets: o = !1 } = {}) {
+	let s = Mn(t), c = o ? 0 : Zn(e, s.blocks);
 	return {
-		tpl: ir(n, r, i, s, {
-			uses: Kn(e, s.blocks.map((e) => e.type)),
-			consoles: Qn(e, s.blocks, [], a),
-			preview: lr(s)
+		tpl: ar(n, r, i, s, {
+			uses: qn(e, s.blocks.map((e) => e.type)),
+			consoles: $n(e, s.blocks, [], a),
+			preview: ur(s)
 		}),
 		removed: c
 	};
 }
-async function or(e, t, { kind: n = "windowPart", name: r = "", description: i = "" } = {}) {
-	let a = jn(t), o = er(n === "window" ? a.root : a), { resources: s, left: c } = await tr(e, o);
+async function sr(e, t, { kind: n = "windowPart", name: r = "", description: i = "" } = {}) {
+	let a = Mn(t), o = tr(n === "window" ? a.root : a), { resources: s, left: c } = await nr(e, o);
 	return {
-		tpl: ir(n, r, i, a, {
-			uses: Kn(e, o.map((e) => e.type)),
-			consoles: Qn(e, [], o),
+		tpl: ar(n, r, i, a, {
+			uses: qn(e, o.map((e) => e.type)),
+			consoles: $n(e, [], o),
 			resources: s,
-			texts: rr(e, o),
-			preview: ur(n === "window" ? a.root : a)
+			texts: ir(e, o),
+			preview: dr(n === "window" ? a.root : a)
 		}),
 		left: c
 	};
 }
-async function sr(e, { name: t = "", description: n = "" } = {}) {
+async function cr(e, { name: t = "", description: n = "" } = {}) {
 	let r = e.ws, i = r.project.toJSON();
 	i.app = {
 		id: null,
 		glyph: null,
 		color: null,
-		runs: ht(i)
+		runs: gt(i)
 	};
 	let a = {}, o = {}, s = [], c = 0;
 	for (let t of Object.values(i.schemas)) {
 		let n = (await r.doc(t)).toJSON();
-		c += Xn(e, n.blocks), s.push(...n.blocks.map((e) => e.type)), a[t] = n;
+		c += Zn(e, n.blocks), s.push(...n.blocks.map((e) => e.type)), a[t] = n;
 	}
 	let l = [];
 	for (let e of Object.values(i.windows)) {
 		let t = (await r.doc(e)).toJSON();
-		l.push(...er(t.root)), o[e] = t;
+		l.push(...tr(t.root)), o[e] = t;
 	}
 	s.push(...l.map((e) => e.type));
 	let u = r.groups.find((e) => e.key === "resources")?.folder, f = [], p = (e) => {
 		for (let t of d.children(e)) t.type === "folder" ? p(t.id) : f.push(r.relative(t.id));
 	};
 	u && p(u);
-	let { resources: m, left: h } = await nr(r, f);
+	let { resources: m, left: h } = await rr(r, f);
 	return {
-		tpl: ir("project", t, n, {
+		tpl: ar("project", t, n, {
 			project: i,
 			schemas: a,
 			windows: o
 		}, {
-			uses: Kn(e, s),
+			uses: qn(e, s),
 			resources: m,
-			preview: dr(i)
+			preview: fr(i)
 		}),
 		removed: c,
 		left: h
 	};
 }
-var cr = (e) => `data:image/svg+xml;utf8,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 100">${e}</svg>`)}`;
-function lr(e) {
+var lr = (e) => `data:image/svg+xml;utf8,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 100">${e}</svg>`)}`;
+function ur(e) {
 	let t = e?.blocks ?? [];
-	if (!t.length) return cr("");
+	if (!t.length) return lr("");
 	let n = Math.min(...t.map((e) => e.x)), r = Math.min(...t.map((e) => e.y)), i = Math.max(...t.map((e) => e.x + 150)), a = Math.max(...t.map((e) => e.y + 60)), o = Math.min(150 / Math.max(1, i - n), 90 / Math.max(1, a - r), .5), s = (160 - (i - n) * o) / 2, c = (100 - (a - r) * o) / 2, l = new Map(t.map((e) => [e.id, [s + (e.x - n) * o, c + (e.y - r) * o]])), u = 130 * o, d = 40 * o, f = (e.links ?? []).filter((e) => l.has(e.from[0]) && l.has(e.to[0])).map((e) => {
 		let [t, n] = l.get(e.from[0]), [r, i] = l.get(e.to[0]);
 		return `<path d="M${(t + u).toFixed(1)} ${(n + d / 2).toFixed(1)}L${r.toFixed(1)} ${(i + d / 2).toFixed(1)}" stroke="#7aa2f7" stroke-width="1"/>`;
@@ -4355,44 +4358,44 @@ function lr(e) {
 		let [t, n] = l.get(e.id);
 		return `<rect x="${t.toFixed(1)}" y="${n.toFixed(1)}" width="${u.toFixed(1)}" height="${d.toFixed(1)}" rx="2" fill="#fff" stroke="#9aa1ad"/>`;
 	});
-	return cr(f.join("") + p.join(""));
+	return lr(f.join("") + p.join(""));
 }
-function ur(e) {
+function dr(e) {
 	let t = [], n = (e, r, i, a, o, s) => {
 		let c = e.children ?? [], l = Array.isArray(e.children);
 		if (t.push(`<rect x="${r.toFixed(1)}" y="${i.toFixed(1)}" width="${a.toFixed(1)}" height="${o.toFixed(1)}" rx="2" fill="${l ? "none" : e.type === "ui.button" ? "#3b6ef5" : "#fff"}" stroke="${l ? "#c3cad4" : "#9aa1ad"}"${l ? " stroke-dasharray=\"2 1.5\"" : ""}/>`), !c.length || s > 6) return;
 		let u = e.type === "ui.row", d = c.length, f = u ? (a - 3 * (d + 1)) / d : a - 6, p = u ? o - 6 : Math.min(18, (o - 3 * (d + 1)) / d);
 		c.forEach((e, t) => n(e, u ? r + 3 + t * (f + 3) : r + 3, u ? i + 3 : i + 3 + t * (p + 3), Math.max(2, f), Math.max(2, p), s + 1));
 	};
-	return n(e, 4, 4, 152, 92, 0), cr(t.join(""));
+	return n(e, 4, 4, 152, 92, 0), lr(t.join(""));
 }
-function dr(e) {
+function fr(e) {
 	let t = Object.keys(e.schemas ?? {}).slice(0, 6), n = Object.keys(e.windows ?? {}).slice(0, 6), r = (e, t, n, r) => {
 		let i = Math.min(40, (150 - 6 * (t - 1)) / Math.max(1, t));
 		return `<rect x="${(5 + e * (i + 6)).toFixed(1)}" y="${n}" width="${i.toFixed(1)}" height="30" rx="3" fill="${r}" stroke="#9aa1ad"/>`;
 	};
-	return cr([...t.map((e, n) => r(n, t.length, 14, "#fff")), ...n.map((e, t) => r(t, n.length, 56, "#e8eefe"))].join(""));
+	return lr([...t.map((e, n) => r(n, t.length, 14, "#fff")), ...n.map((e, t) => r(t, n.length, 56, "#e8eefe"))].join(""));
 }
-function fr(e, t, n, r = []) {
+function pr(e, t, n, r = []) {
 	let i = [], a = e.ws, o = a?.project?.data ?? null, s = /* @__PURE__ */ new Set();
 	for (let n of t?.data.blocks ?? []) e.blockDef(n.type)?.role === "component" && n.config?.component && s.add(`${n.config.window}\u0000${n.config.component}`);
 	let c = 0;
 	for (let t of n.blocks) {
 		if (e.blockDef(t.type)?.role !== "component") continue;
 		t.config ??= {};
-		let n = t.config.window, r = o && Fn(n) && Object.hasOwn(o.windows, n) ? o.windows[n] : null, i = r ? a.loaded(r) : null, l = `${n}\u0000${t.config.component}`;
+		let n = t.config.window, r = o && In(n) && Object.hasOwn(o.windows, n) ? o.windows[n] : null, i = r ? a.loaded(r) : null, l = `${n}\u0000${t.config.component}`;
 		r ? t.config.component && (s.has(l) || i && !i.find(t.config.component)) ? (t.config.component = "", c++) : t.config.component && s.add(l) : ((n || t.config.component) && c++, t.config.window = "", t.config.component = "");
 	}
 	c && i.push(E("tpl.note.components", { n: c }));
-	let l = pr(e, n.blocks, r, t, (e, t) => e.config?.[t.key] ?? t.default, (e, t, n) => {
+	let l = mr(e, n.blocks, r, t, (e, t) => e.config?.[t.key] ?? t.default, (e, t, n) => {
 		(e.config ??= {})[t.key] = n;
-	}, qn);
+	}, Jn);
 	l.length && i.push(E("tpl.note.consoles", { list: l.join(", ") }));
 	let u = [...new Set(n.blocks.filter((t) => !e.blockDef(t.type)).map((e) => e.type.split(".")[0]))];
 	return u.length && i.push(E("tpl.note.missing", { list: u.join(", ") })), i;
 }
-function pr(e, t, n, r, i, a, o) {
-	let s = Zn(e, r), c = /* @__PURE__ */ new Set();
+function mr(e, t, n, r, i, a, o) {
+	let s = Qn(e, r), c = /* @__PURE__ */ new Set();
 	for (let r of t) for (let t of o(e, r, "console")) {
 		let e = i(r, t);
 		if (!e || s.some((t) => t.id === e && t.name === (n.find((t) => t.id === e)?.name ?? t.name))) continue;
@@ -4401,38 +4404,38 @@ function pr(e, t, n, r, i, a, o) {
 	}
 	return [...c];
 }
-async function mr(e, t, n, { windowName: r = null } = {}) {
-	let i = [], a = e.ws, o = er(t), s = a?.project?.data.windows ?? {}, c = 0;
-	for (let t of o) for (let n of Jn(e, t, "action")) {
+async function hr(e, t, n, { windowName: r = null } = {}) {
+	let i = [], a = e.ws, o = tr(t), s = a?.project?.data.windows ?? {}, c = 0;
+	for (let t of o) for (let n of Yn(e, t, "action")) {
 		let e = t.props?.[n.key];
-		e?.kind !== "open" || Fn(e.window) && Object.hasOwn(s, e.window) && e.window !== r || (t.props[n.key] = { kind: "none" }, c++);
+		e?.kind !== "open" || In(e.window) && Object.hasOwn(s, e.window) && e.window !== r || (t.props[n.key] = { kind: "none" }, c++);
 	}
 	c && i.push(E("tpl.note.actions", { n: c }));
-	let l = pr(e, o, n.consoles ?? [], null, (e, t) => e.props?.[t.key] ?? t.default, (e, t, n) => {
+	let l = mr(e, o, n.consoles ?? [], null, (e, t) => e.props?.[t.key] ?? t.default, (e, t, n) => {
 		(e.props ??= {})[t.key] = n;
-	}, Jn);
+	}, Yn);
 	l.length && i.push(E("tpl.note.consoles", { list: l.join(", ") }));
-	let u = await hr(a, n.resources ?? {});
-	for (let t of o) for (let n of Jn(e, t, "resource")) {
+	let u = await gr(a, n.resources ?? {});
+	for (let t of o) for (let n of Yn(e, t, "resource")) {
 		let e = t.props?.[n.key];
 		typeof e == "string" && u.has(e.replace(/^\/+/, "")) && (t.props[n.key] = u.get(e.replace(/^\/+/, "")));
 	}
-	!a?.project && Object.keys(n.resources ?? {}).length && i.push(E("tpl.note.noResources")), gr(a, n.texts);
+	!a?.project && Object.keys(n.resources ?? {}).length && i.push(E("tpl.note.noResources")), _r(a, n.texts);
 	let d = [...new Set(o.filter((t) => t.id !== "root" && !e.componentDef(t.type)).map((e) => e.type.split(".")[0]))];
 	return d.length && i.push(E("tpl.note.missing", { list: d.join(", ") })), i;
 }
-async function hr(e, t) {
+async function gr(e, t) {
 	let n = /* @__PURE__ */ new Map();
 	if (!e?.project) return n;
 	for (let [r, i] of Object.entries(t)) {
-		if (!Bn(r)) continue;
-		let t = xr(i), a = r.split("/"), o = e.folder;
-		for (let e of a.slice(0, -1)) o = (Wn(o, e) ?? d.create(o, {
+		if (!Vn(r)) continue;
+		let t = Sr(i), a = r.split("/"), o = e.folder;
+		for (let e of a.slice(0, -1)) o = (Gn(o, e) ?? d.create(o, {
 			type: "folder",
 			name: e
 		})).id;
-		let s = a.at(-1), c = Wn(o, s);
-		if (c?.type === "file" && await d.readBlob(c.id).then((e) => e.arrayBuffer()).then((e) => Sr(new Uint8Array(e), t)).catch(() => !1)) continue;
+		let s = a.at(-1), c = Gn(o, s);
+		if (c?.type === "file" && await d.readBlob(c.id).then((e) => e.arrayBuffer()).then((e) => Cr(new Uint8Array(e), t)).catch(() => !1)) continue;
 		let l = c ? d.uniqueName(o, s) : s, u = d.create(o, {
 			type: "file",
 			name: l
@@ -4441,17 +4444,17 @@ async function hr(e, t) {
 	}
 	return n;
 }
-function gr(e, t) {
+function _r(e, t) {
 	let n = e?.project;
 	if (!n || !B(t) || !Object.keys(t).length) return;
-	let r = jn(n.data.texts ?? {}), i = !1;
-	for (let [e, n] of Object.entries(t)) if (Fn(e) && B(n)) {
+	let r = Mn(n.data.texts ?? {}), i = !1;
+	for (let [e, n] of Object.entries(t)) if (In(e) && B(n)) {
 		Object.hasOwn(r, e) && B(r[e]) || (r[e] = {});
-		for (let [t, a] of Object.entries(n)) Fn(t) && typeof a == "string" && !Object.hasOwn(r[e], t) && (r[e][t] = a, i = !0);
+		for (let [t, a] of Object.entries(n)) In(t) && typeof a == "string" && !Object.hasOwn(r[e], t) && (r[e][t] = a, i = !0);
 	}
 	i && (n.setTexts(r), e.save(n).catch(() => {}));
 }
-function _r(e, t = "warning") {
+function vr(e, t = "warning") {
 	let n = (e ?? []).filter(Boolean);
 	n.length && ee.send({
 		app: "logicstudio",
@@ -4459,7 +4462,7 @@ function _r(e, t = "warning") {
 		level: t
 	}).catch(() => {});
 }
-async function vr(e, t, n) {
+async function yr(e, t, n) {
 	let r = d.cleanName(String(t ?? ""));
 	if (!r) throw Error(E("ws.noName"));
 	let i = d.uniqueName(e, r), a = d.create(e, {
@@ -4479,7 +4482,7 @@ async function vr(e, t, n) {
 		format: D.project
 	}), c = async (e, t) => {
 		let n = e.split("/"), r = a.id;
-		for (let e of n.slice(0, -1)) r = (Wn(r, e) ?? d.create(r, {
+		for (let e of n.slice(0, -1)) r = (Gn(r, e) ?? d.create(r, {
 			type: "folder",
 			name: e
 		})).id;
@@ -4494,15 +4497,15 @@ async function vr(e, t, n) {
 	};
 	for (let [e, t] of [["schemas", "schemas"], ["windows", "windows"]]) {
 		let n = B(o[t]) ? o[t] : {};
-		for (let [t, r] of Object.entries(s.data[e])) Vn(r, e) && B(n[r]) && (await c(r, `${JSON.stringify(n[r], null, 2)}\n`), l[e][t] = r);
+		for (let [t, r] of Object.entries(s.data[e])) Hn(r, e) && B(n[r]) && (await c(r, `${JSON.stringify(n[r], null, 2)}\n`), l[e][t] = r);
 	}
-	for (let [e, t] of Object.entries(n.resources ?? {})) Bn(e) && await c(e, xr(t));
+	for (let [e, t] of Object.entries(n.resources ?? {})) Vn(e) && await c(e, Sr(t));
 	s.edit("init", (e) => {
 		e.name = i, e.schemas = l.schemas, e.windows = l.windows, e.main in e.windows || (e.main = Object.keys(e.windows)[0] ?? null), e.app = {
 			id: null,
 			glyph: null,
 			color: null,
-			runs: ht(e)
+			runs: gt(e)
 		};
 	}, { record: !1 });
 	let u = d.create(a.id, {
@@ -4511,13 +4514,13 @@ async function vr(e, t, n) {
 	});
 	return await d.write(u.id, s.toText()), u.id;
 }
-var yr = (e) => N.fragment(e.content);
-async function br(e) {
+var br = (e) => N.fragment(e.content);
+async function xr(e) {
 	let t = new Uint8Array(await e.arrayBuffer()), n = "";
 	for (let e = 0; e < t.length; e += 32768) n += String.fromCharCode(...t.subarray(e, e + 32768));
 	return btoa(n);
 }
-function xr(e) {
+function Sr(e) {
 	try {
 		let t = atob(String(e)), n = new Uint8Array(t.length);
 		for (let e = 0; e < t.length; e++) n[e] = t.charCodeAt(e);
@@ -4526,36 +4529,36 @@ function xr(e) {
 		return /* @__PURE__ */ new Uint8Array();
 	}
 }
-function Sr(e, t) {
+function Cr(e, t) {
 	if (e.length !== t.length) return !1;
 	for (let n = 0; n < e.length; n++) if (e[n] !== t[n]) return !1;
 	return !0;
 }
 // app/testTemplateUi.js
-var Cr = (e) => JSON.parse(JSON.stringify(e)), wr = "builtin:", Tr = (e) => ({
+var wr = (e) => JSON.parse(JSON.stringify(e)), Tr = "builtin:", Er = (e) => ({
 	schema: `{${e}}`,
 	block: `{${e}}`
-}), Er = (e) => ({
+}), Dr = (e) => ({
 	kind: "port",
 	schema: `{${e}}`,
 	block: `{${e}}`,
 	port: `{${e}}`
-}), Dr = () => ({
+}), Or = () => ({
 	key: "sensor",
 	kind: "block",
 	label: E("tplt.ph.sensor"),
 	types: ["test.sensor"]
-}), Or = () => ({
+}), kr = () => ({
 	key: "output",
 	kind: "port",
 	side: "outputs",
 	label: E("tplt.ph.output")
-}), kr = (e, t) => ({
+}), Ar = (e, t) => ({
 	key: e,
 	kind: "value",
 	label: E(`tplt.ph.${e}`),
 	value: t
-}), Ar = (e, t, n, r = {
+}), jr = (e, t, n, r = {
 	inputs: [],
 	outputs: [],
 	rows: []
@@ -4569,18 +4572,18 @@ var Cr = (e) => JSON.parse(JSON.stringify(e)), wr = "builtin:", Tr = (e) => ({
 	scenarios: n,
 	cases: r
 });
-function jr() {
+function Mr() {
 	let e = (e, t, n) => ({
 		format: D.template,
 		kind: t,
-		id: `${wr}${e}`,
+		id: `${Tr}${e}`,
 		builtin: !0,
 		name: E(`tplt.b.${e}`),
 		description: E(`tplt.b.${e}.text`),
 		saved: null,
 		uses: { test: "" },
 		preview: null,
-		content: cn(t, n),
+		content: ln(t, n),
 		consoles: [],
 		resources: {},
 		texts: {}
@@ -4589,17 +4592,17 @@ function jr() {
 		name: t,
 		setup: [{
 			do: "set",
-			target: Tr("sensor"),
+			target: Er("sensor"),
 			value: "{value}"
 		}],
 		steps: [{
 			do: "fault",
-			target: Tr("sensor"),
+			target: Er("sensor"),
 			fault: e,
 			seconds: "{seconds}"
 		}, {
 			do: "check",
-			source: Er("output"),
+			source: Dr("output"),
 			op: "eq",
 			value: "{expected}",
 			during: "{seconds}"
@@ -4608,14 +4611,14 @@ function jr() {
 	});
 	return [
 		e("noisy", "test", {
-			test: Ar(10, 3600, [t("noise", E("tplt.b.noisy.s1")), t("spike", E("tplt.b.noisy.s2"))]),
+			test: jr(10, 3600, [t("noise", E("tplt.b.noisy.s1")), t("spike", E("tplt.b.noisy.s2"))]),
 			rules: [],
 			placeholders: [
-				Dr(),
 				Or(),
-				kr("value", 20),
-				kr("expected", !1),
-				kr("seconds", 60)
+				kr(),
+				Ar("value", 20),
+				Ar("expected", !1),
+				Ar("seconds", 60)
 			]
 		}),
 		e("network", "testScenario", {
@@ -4625,7 +4628,7 @@ function jr() {
 				steps: [
 					{
 						do: "fault",
-						target: Tr("sensor"),
+						target: Er("sensor"),
 						fault: "offline",
 						seconds: "{down}"
 					},
@@ -4635,7 +4638,7 @@ function jr() {
 					},
 					{
 						do: "check",
-						source: Er("output"),
+						source: Dr("output"),
 						op: "any",
 						within: "{back}"
 					}
@@ -4644,12 +4647,12 @@ function jr() {
 			},
 			placeholders: [
 				{
-					...Dr(),
+					...Or(),
 					label: E("tplt.ph.remote")
 				},
-				Or(),
-				kr("down", 60),
-				kr("back", 30)
+				kr(),
+				Ar("down", 60),
+				Ar("back", 30)
 			]
 		}),
 		e("cases", "testCases", {
@@ -4677,16 +4680,16 @@ function jr() {
 				kind: "port",
 				side: "inputs",
 				label: E("tplt.ph.input")
-			}, Or()]
+			}, kr()]
 		}),
 		e("day", "test", {
-			test: Ar(100, 172800, [{
+			test: jr(100, 172800, [{
 				id: "s1",
 				name: E("tplt.b.day"),
 				setup: [],
 				steps: [{
 					do: "wave",
-					target: Tr("sensor"),
+					target: Er("sensor"),
 					shape: "sine",
 					amplitude: "{swing}",
 					offset: "{mean}",
@@ -4695,7 +4698,7 @@ function jr() {
 					every: 300
 				}, {
 					do: "check",
-					source: Er("output"),
+					source: Dr("output"),
 					op: "eq",
 					value: "{expected}"
 				}],
@@ -4703,17 +4706,17 @@ function jr() {
 			}]),
 			rules: [],
 			placeholders: [
-				Dr(),
 				Or(),
-				kr("mean", 20),
-				kr("swing", 4),
-				kr("expected", !1)
+				kr(),
+				Ar("mean", 20),
+				Ar("swing", 4),
+				Ar("expected", !1)
 			]
 		})
 	];
 }
-function Mr(e) {
-	let t = jr().filter((t) => e.includes(t.kind)).map((e) => ({
+function Nr(e) {
+	let t = Mr().filter((t) => e.includes(t.kind)).map((e) => ({
 		value: e.id,
 		label: `${E("tplt.builtin")} › ${e.name}`
 	})), n = V.list(e).map((e) => ({
@@ -4722,17 +4725,17 @@ function Mr(e) {
 	}));
 	return [...t, ...n];
 }
-async function Nr(e) {
-	if (String(e).startsWith(wr)) {
-		let t = jr().find((t) => t.id === e);
+async function Pr(e) {
+	if (String(e).startsWith(Tr)) {
+		let t = Mr().find((t) => t.id === e);
 		if (!t) throw Error(E("tpl.gone"));
 		return t;
 	}
 	let t = await V.read(e);
-	if (!Xt.includes(t.kind)) throw Error(E("tpl.notTemplate"));
+	if (!Zt.includes(t.kind)) throw Error(E("tpl.notTemplate"));
 	return t;
 }
-async function Pr(e, t) {
+async function Fr(e, t) {
 	let n = {};
 	for (let r of t) {
 		let t = e.project.data.schemas[r];
@@ -4742,13 +4745,13 @@ async function Pr(e, t) {
 	}
 	return n;
 }
-function Fr(e, t) {
+function Ir(e, t) {
 	let n = Object.keys(e.project?.data.schemas ?? {});
 	return t?.kind === "schemas" ? n.filter((e) => t.schemas?.includes(e)) : t?.kind === "part" ? n.filter((e) => e === t.schema) : n;
 }
-var Ir = (e, t) => t.label || e.label(e.blockDef(t.real ?? t.type)) || t.id;
-async function Lr(e, t) {
-	let n = e.ws, r = Et(t.doc.toJSON?.() ?? t.doc.data), i = Fr(n, r.scope), a = await Pr(n, [.../* @__PURE__ */ new Set([...i, ...Object.keys(r.schemas)])]), o = new Map(Tn(Object.fromEntries(i.filter((e) => a[e]).map((e) => [e, a[e]])), r.schemas).map((e) => [`${e.schema}/${e.id}`, e]));
+var Lr = (e, t) => t.label || e.label(e.blockDef(t.real ?? t.type)) || t.id;
+async function Rr(e, t) {
+	let n = e.ws, r = Dt(t.doc.toJSON?.() ?? t.doc.data), i = Ir(n, r.scope), a = await Fr(n, [.../* @__PURE__ */ new Set([...i, ...Object.keys(r.schemas)])]), o = new Map(En(Object.fromEntries(i.filter((e) => a[e]).map((e) => [e, a[e]])), r.schemas).map((e) => [`${e.schema}/${e.id}`, e]));
 	for (let [e, t] of Object.entries(r.models ?? {})) for (let n of t.blocks ?? []) o.set(`${e}/${n.id}`, {
 		...n,
 		schema: e,
@@ -4759,7 +4762,7 @@ async function Lr(e, t) {
 		return r ? {
 			type: r.type,
 			real: r.real,
-			label: `${Ir(e, r)}`
+			label: `${Lr(e, r)}`
 		} : null;
 	}, c = r.scope.kind === "part" ? r.scope.schema : null, l = [], d, p, m = /* @__PURE__ */ new Set();
 	if (t.kind === "test") {
@@ -4771,20 +4774,20 @@ async function Lr(e, t) {
 				time: r.time,
 				maxSeconds: r.maxSeconds,
 				scope: { kind: r.scope.kind },
-				scenarios: Cr(r.scenarios),
-				cases: Cr(r.cases)
+				scenarios: wr(r.scenarios),
+				cases: wr(r.cases)
 			},
 			rules: [],
 			placeholders: []
 		};
-		let { rules: e, conflicts: t } = xn(r, a);
+		let { rules: e, conflicts: t } = Sn(r, a);
 		d.rules = e, t.length && l.push(E("tplt.warn.conflicts", { list: t.join(", ") }));
-		let n = Sn(r);
+		let n = Cn(r);
 		(n.added || n.models || n.links) && l.push(E("tplt.warn.leftOut")), p = r.name;
 	} else if (t.kind === "testScenario") {
 		let e = r.scenarios[t.index ?? 0];
 		if (!e) return null;
-		let { id: n, ...i } = Cr(e);
+		let { id: n, ...i } = wr(e);
 		d = {
 			scenario: i,
 			placeholders: []
@@ -4792,16 +4795,16 @@ async function Lr(e, t) {
 	} else {
 		if (!r.cases.inputs.length && !r.cases.outputs.length) return null;
 		d = {
-			cases: Cr(r.cases),
+			cases: wr(r.cases),
 			placeholders: []
 		}, p = `${r.name} · ${E("test.cases")}`;
 	}
-	let h = d.test?.scenarios ?? (d.scenario ? [d.scenario] : []), { placeholders: g } = _n({
+	let h = d.test?.scenarios ?? (d.scenario ? [d.scenario] : []), { placeholders: g } = vn({
 		scenarios: h,
 		cases: d.test?.cases ?? d.cases ?? null
 	}, s, c, m);
 	d.placeholders = g;
-	let _ = yn(h).slice(0, 30);
+	let _ = bn(h).slice(0, 30);
 	h.some((e) => JSON.stringify(e).includes("\"kind\":\"probe\"")) && l.push(E("tplt.warn.probes"));
 	let v = (d.rules ?? []).map((e) => ({
 		on: !0,
@@ -4888,22 +4891,22 @@ async function Lr(e, t) {
 		defaultName: p,
 		content: re,
 		finish: (e) => {
-			let t = Cr(e), n = t.content;
+			let t = wr(e), n = t.content;
 			n.rules &&= v.filter((e) => e.on).map((e) => e.rule);
 			let r = n.test?.scenarios ?? (n.scenario ? [n.scenario] : []), i = new Set(n.placeholders.map((e) => e.key)), a = y.filter((e) => e.key).map((e) => ({
-				key: gn(e.key, i),
+				key: _n(e.key, i),
 				value: e.value,
 				label: e.key
 			}));
-			return n.placeholders.push(...bn(r, a)), t.content = cn(t.kind, n), t;
+			return n.placeholders.push(...xn(r, a)), t.content = ln(t.kind, n), t;
 		}
 	};
 }
-function Rr(e) {
+function zr(e) {
 	let t = e.content ?? {}, n = [], r = t.test?.scenarios?.length ?? +!!t.scenario, i = (t.test?.cases ?? t.cases)?.rows?.length ?? 0;
 	return r && n.push(E("test.statusScenarios", { n: r })), (i || e.kind === "testCases") && n.push(E("test.statusCases", { n: i })), t.rules?.length && n.push(E("tplt.sum.rules", { n: t.rules.length })), t.placeholders?.length && n.push(E("tplt.sum.placeholders", { n: t.placeholders.length })), n;
 }
-async function zr(e, t, n, r) {
+async function Br(e, t, n, r) {
 	if (!t.length) return {};
 	let i = [], a = /* @__PURE__ */ new Map();
 	for (let r of t) {
@@ -4915,10 +4918,10 @@ async function zr(e, t, n, r) {
 			});
 			continue;
 		}
-		let t = wn(r, n), o;
+		let t = Tn(r, n), o;
 		if (r.kind === "block") o = t.map((t) => ({
 			value: `${t.schema}/${t.id}`,
-			label: `${t.schema} › ${Ir(e, t)} (${t.id})`
+			label: `${t.schema} › ${Lr(e, t)} (${t.id})`
 		}));
 		else {
 			o = [];
@@ -4933,10 +4936,10 @@ async function zr(e, t, n, r) {
 						schema: n.schema,
 						block: n.id,
 						port: i.name,
-						label: `${Ir(e, n)} · ${i.label}`
+						label: `${Lr(e, n)} · ${i.label}`
 					}), o.push({
 						value: t,
-						label: `${n.schema} › ${Ir(e, n)} › ${i.label}`
+						label: `${n.schema} › ${Lr(e, n)} › ${i.label}`
 					});
 				}
 			}
@@ -4969,7 +4972,7 @@ async function zr(e, t, n, r) {
 	let s = {};
 	for (let e of t) {
 		let t = o.values[e.key];
-		if (e.kind === "value") s[e.key] = Yt(String(t ?? ""));
+		if (e.kind === "value") s[e.key] = Xt(String(t ?? ""));
 		else if (e.kind === "port") a.has(t) && (s[e.key] = a.get(t));
 		else if (t) {
 			let n = t.indexOf("/");
@@ -4981,10 +4984,10 @@ async function zr(e, t, n, r) {
 	}
 	return s;
 }
-async function Br(e, t, { names: n, inPart: r = null, base: i = {} }) {
-	let a = await Nr(t);
+async function Vr(e, t, { names: n, inPart: r = null, base: i = {} }) {
+	let a = await Pr(t);
 	if (a.kind !== "test") throw Error(E("tpl.notTemplate"));
-	let o = await Pr(e.ws, n), s = Cn(a.content.rules ?? [], o, r), c = {};
+	let o = await Fr(e.ws, n), s = wn(a.content.rules ?? [], o, r), c = {};
 	for (let e of Object.keys(o)) {
 		let t = s[e] ?? {
 			replace: {},
@@ -5001,18 +5004,18 @@ async function Br(e, t, { names: n, inPart: r = null, base: i = {} }) {
 			keep: t.keep
 		};
 	}
-	let l = Tn(o, c);
+	let l = En(o, c);
 	r && (l = l.filter((e) => r.has(e.id)));
-	let u = Cr(a.content.test), d = Dn(u, a.content.placeholders ?? []), f = await zr(e, d, l, E("tplt.askTitle", { name: a.name }));
-	return f ? (En(u, d, f), {
+	let u = wr(a.content.test), d = On(u, a.content.placeholders ?? []), f = await Br(e, d, l, E("tplt.askTitle", { name: a.name }));
+	return f ? (Dn(u, d, f), {
 		overlays: s,
 		fill(e) {
 			u.description && !e.description && (e.description = u.description), e.seed = u.seed, e.time = u.time, e.maxSeconds = u.maxSeconds, e.scenarios = u.scenarios, e.cases = u.cases;
 		}
 	}) : null;
 }
-async function Vr(e, t) {
-	let n = Et(t.doc.toJSON?.() ?? t.doc.data), r = Fr(e.ws, n.scope), i = Tn(await Pr(e.ws, r), n.schemas);
+async function Hr(e, t) {
+	let n = Dt(t.doc.toJSON?.() ?? t.doc.data), r = Ir(e.ws, n.scope), i = En(await Fr(e.ws, r), n.schemas);
 	n.scope.kind === "part" && (i = i.filter((e) => n.scope.blocks.includes(e.id)));
 	for (let [e, t] of Object.entries(n.models ?? {})) for (let n of t.blocks ?? []) i.push({
 		schema: e,
@@ -5026,10 +5029,10 @@ async function Vr(e, t) {
 	});
 	return i;
 }
-async function Hr(e, t, n) {
+async function Ur(e, t, n) {
 	let r;
 	try {
-		r = await Nr(n);
+		r = await Pr(n);
 	} catch (t) {
 		await y(e.win, {
 			icon: "error",
@@ -5039,8 +5042,8 @@ async function Hr(e, t, n) {
 		return;
 	}
 	if (!["testScenario", "testCases"].includes(r.kind)) return;
-	let i = Cr(r.content), a = Dn(i, i.placeholders ?? []), o = await zr(e, a, await Vr(e, t), E("tplt.askTitle", { name: r.name }));
-	o && (En(i, a, o), r.kind === "testScenario" ? t.addFromTemplate("scenario", (e) => {
+	let i = wr(r.content), a = On(i, i.placeholders ?? []), o = await Br(e, a, await Hr(e, t), E("tplt.askTitle", { name: r.name }));
+	o && (Dn(i, a, o), r.kind === "testScenario" ? t.addFromTemplate("scenario", (e) => {
 		let t = new Set(e.scenarios.map((e) => e.id)), n = e.scenarios.length + 1;
 		for (; t.has(`s${n}`);) n++;
 		e.scenarios.push({
@@ -5057,40 +5060,40 @@ async function Hr(e, t, n) {
 		t.rows.push(...i.cases.rows);
 	}));
 }
-function Ur(e, t, n, r) {
-	let i = Mr([n]), a = i.length ? i.map((n) => ({
+function Wr(e, t, n, r) {
+	let i = Nr([n]), a = i.length ? i.map((n) => ({
 		label: n.label,
 		icon: "template",
-		action: () => Hr(e, t, n.value)
+		action: () => Ur(e, t, n.value)
 	})) : [{
 		label: E("tplt.noneOfKind"),
 		disabled: !0
 	}], o = r.currentTarget?.getBoundingClientRect?.();
 	b(o ? o.left : r.clientX, o ? o.bottom : r.clientY, a);
 }
-function Wr(e, t, n, r = !1) {
+function Gr(e, t, n, r = !1) {
 	return f("button", {
 		type: "button",
 		class: r ? "ls-ts-chip add" : "ctl-btn",
 		title: E(n === "testScenario" ? "tplt.addScenario" : "tplt.addCases"),
-		onclick: (r) => Ur(e, t, n, r)
+		onclick: (r) => Wr(e, t, n, r)
 	}, m("template"), r ? null : E("tplt.fromTemplate"));
 }
 // app/tests.js
-function Gr(e) {
+function Kr(e) {
 	return (e.catalog?.packages ?? []).flatMap((e) => e.blocks).filter((e) => e.testOnly && e.substitute);
 }
-function Kr(e) {
+function qr(e) {
 	let t = (e?.outputs ?? []).filter((e) => e.type !== "pulse"), n = (e?.inputs ?? []).filter((e) => !e.hidden);
 	return t.some((e) => e.type === "number") && !n.some((e) => e.type !== "pulse") ? "test.sensor" : n.length ? "test.capture" : "test.stub";
 }
-function qr(e, t) {
+function Jr(e, t) {
 	return (t.blocks ?? []).map((t) => ({
 		block: t,
 		def: e.blockDef(t.type)
 	})).filter((e) => e.def?.effects?.length && !e.def.testOnly);
 }
-var Jr = class {
+var Yr = class {
 	doc;
 	test;
 	path;
@@ -5142,7 +5145,7 @@ var Jr = class {
 		return this.overlay?.keep ?? [];
 	}
 	#a() {
-		let { schema: e, problems: t } = Rt(this.#t.toJSON(), this.overlay);
+		let { schema: e, problems: t } = zt(this.#t.toJSON(), this.overlay);
 		return this.problems = t, {
 			...e,
 			view: this.doc?.data.view ?? e.view
@@ -5163,7 +5166,7 @@ var Jr = class {
 		if (this.#n) return;
 		if (this.model) {
 			let e = this.test.data.models?.[this.schema];
-			if (e && JSON.stringify(Yr(e)) !== JSON.stringify(Yr(this.doc.toJSON()))) {
+			if (e && JSON.stringify(Xr(e)) !== JSON.stringify(Xr(this.doc.toJSON()))) {
 				this.#n = !0;
 				try {
 					this.doc.replace(N.parse({
@@ -5177,8 +5180,8 @@ var Jr = class {
 			}
 			return;
 		}
-		let { overlay: e } = zt(this.doc.toJSON(), this.#t.toJSON(), this.keep);
-		JSON.stringify(Xr(e)) === JSON.stringify(Xr(this.overlay)) ? this.#l() : this.rebuild();
+		let { overlay: e } = Bt(this.doc.toJSON(), this.#t.toJSON(), this.keep);
+		JSON.stringify(Zr(e)) === JSON.stringify(Zr(this.overlay)) ? this.#l() : this.rebuild();
 	}
 	#s(e) {
 		if (this.#n || e?.what === "replace") return;
@@ -5196,13 +5199,13 @@ var Jr = class {
 			}
 			return;
 		}
-		let { overlay: t, violations: n } = zt(this.doc.toJSON(), this.#t.toJSON(), this.keep);
+		let { overlay: t, violations: n } = Bt(this.doc.toJSON(), this.#t.toJSON(), this.keep);
 		if (n.length) this.rebuild(), this.#c(E(`test.violation.${n[0].code}`));
 		else {
 			this.#n = !0;
 			try {
 				this.test.edit("schema", (e) => {
-					e.schemas ??= {}, Vt(t) ? delete e.schemas[this.schema] : e.schemas[this.schema] = t;
+					e.schemas ??= {}, Ht(t) ? delete e.schemas[this.schema] : e.schemas[this.schema] = t;
 				}, { record: !1 });
 			} finally {
 				this.#n = !1;
@@ -5270,7 +5273,7 @@ var Jr = class {
 				links: [],
 				keep: []
 			};
-			n.keep = n.keep?.includes(e) ? n.keep.filter((t) => t !== e) : [...n.keep ?? [], e], Vt(n) && delete t.schemas[this.schema];
+			n.keep = n.keep?.includes(e) ? n.keep.filter((t) => t !== e) : [...n.keep ?? [], e], Ht(n) && delete t.schemas[this.schema];
 		}), this.#l();
 	}
 	addOnLink(e, t) {
@@ -5297,16 +5300,16 @@ var Jr = class {
 			});
 		}), s;
 	}
-}, Yr = (e) => {
+}, Xr = (e) => {
 	let { view: t, ...n } = e ?? {};
 	return n;
-}, Xr = (e) => Vt(e) ? null : {
+}, Zr = (e) => Ht(e) ? null : {
 	replace: e.replace ?? {},
 	blocks: e.blocks ?? [],
 	links: e.links ?? [],
 	keep: e.keep ?? []
 };
-async function Zr(e, t = null, { template: n = "" } = {}) {
+async function Qr(e, t = null, { template: n = "" } = {}) {
 	let r = e.ws;
 	if (!r?.project) return null;
 	let i = e.current, a = i?.kind === "schema" && !i.view.test ? i : null, o = a ? r.nameOf("schemas", a.path) : null, s = a ? a.view.selection.blocks : [], c = [{
@@ -5329,7 +5332,7 @@ async function Zr(e, t = null, { template: n = "" } = {}) {
 	let d = [{
 		value: "",
 		label: E("tplt.startEmpty")
-	}, ...Mr(["test"])], f = await y(e.win, {
+	}, ...Nr(["test"])], f = await y(e.win, {
 		icon: "check",
 		title: E("test.new"),
 		text: E("test.newText"),
@@ -5391,9 +5394,9 @@ async function Zr(e, t = null, { template: n = "" } = {}) {
 	} : { kind: "project" }, _ = p === "project" ? Object.keys(r.project.data.schemas) : [o], v = {};
 	if (h) for (let t of _) {
 		let n = await r.doc(r.project.data.schemas[t]), i = p === "part" ? new Set(s) : null;
-		for (let { block: r, def: a } of qr(e, n.toJSON())) {
+		for (let { block: r, def: a } of Jr(e, n.toJSON())) {
 			if (i && !i.has(r.id)) continue;
-			let n = e.blockDef(Kr(a));
+			let n = e.blockDef(qr(a));
 			n && ((v[t] ??= {})[r.id] = {
 				type: n.type,
 				v: n.version ?? 1,
@@ -5404,7 +5407,7 @@ async function Zr(e, t = null, { template: n = "" } = {}) {
 	let ee = null;
 	if (f.values.from) {
 		try {
-			ee = await Br(e, f.values.from, {
+			ee = await Vr(e, f.values.from, {
 				names: _,
 				inPart: p === "part" ? new Set(s) : null,
 				base: v
@@ -5449,11 +5452,11 @@ async function Zr(e, t = null, { template: n = "" } = {}) {
 	}
 }
 // app/templateUi.js
-var Qr = Object.freeze({
+var $r = Object.freeze({
 	blocks: ["fragment", "schema"],
 	components: ["windowPart", "window"]
 });
-function $r(e) {
+function ei(e) {
 	return {
 		type: `tpl:${e.id}`,
 		category: "templates",
@@ -5474,11 +5477,11 @@ function $r(e) {
 		template: e
 	};
 }
-var ei = (e) => ({
+var ti = (e) => ({
 	name: E("tpl.pack"),
 	version: E(`tpl.kind.${e.kind}`)
 });
-function ti(e, t) {
+function ni(e, t) {
 	let n = V.list(e);
 	return [{
 		value: "",
@@ -5494,31 +5497,31 @@ async function H(e, t) {
 		if (t.kind === "fragment") {
 			let i = t.editor.canvas.selectionFragment();
 			if (!i?.blocks.length) return;
-			({tpl: n} = ar(e, i, { schemaDoc: t.editor.doc }));
-			let a = ni(e, i.blocks);
+			({tpl: n} = or(e, i, { schemaDoc: t.editor.doc }));
+			let a = ri(e, i.blocks);
 			a && r.push(E("tpl.warn.secrets", { n: a }));
 			let o = /* @__PURE__ */ new Set([...i.blocks.map((e) => e.id), ...i.groups.map((e) => e.id)]), s = t.editor.doc.data.links.filter((e) => o.has(e.from[0]) !== o.has(e.to[0])).length;
 			s && r.push(E(s === 1 ? "tpl.warn.linkOne" : "tpl.warn.links", { n: s })), i.blocks.some((t) => e.blockDef(t.type)?.role === "component") && r.push(E("tpl.warn.objects"));
 		} else if (t.kind === "schema") {
 			let a = t.doc, o = a.extract(a.data.blocks.map((e) => e.id), a.groups.map((e) => e.id));
-			({tpl: n} = ar(e, o, {
+			({tpl: n} = or(e, o, {
 				kind: "schema",
 				schemaDoc: a
 			}));
-			let s = ni(e, o.blocks);
+			let s = ri(e, o.blocks);
 			s && r.push(E("tpl.warn.secrets", { n: s })), o.blocks.some((t) => e.blockDef(t.type)?.role === "component") && r.push(E("tpl.warn.objects")), i = t.name;
 		} else if (t.kind === "window" || t.kind === "windowPart") {
 			let a = t.kind === "window" ? t.doc.toJSON() : t.doc.extractNode(t.id);
 			if (!a) return;
-			let o = await or(e, a, { kind: t.kind });
-			n = o.tpl, o.left.length && r.push(E("tpl.warn.resources", { list: o.left.join(", ") })), ri(e, t.kind === "window" ? a.root : a) && r.push(E("tpl.warn.opens")), i = t.kind === "window" ? t.name : e.label(e.componentDef(a.type)) || a.id;
-		} else if (Xt.includes(t.kind)) {
-			let s = await Lr(e, t);
+			let o = await sr(e, a, { kind: t.kind });
+			n = o.tpl, o.left.length && r.push(E("tpl.warn.resources", { list: o.left.join(", ") })), ii(e, t.kind === "window" ? a.root : a) && r.push(E("tpl.warn.opens")), i = t.kind === "window" ? t.name : e.label(e.componentDef(a.type)) || a.id;
+		} else if (Zt.includes(t.kind)) {
+			let s = await Rr(e, t);
 			if (!s) return;
 			({tpl: n, warnings: r, defaultName: i, content: a, finish: o} = s);
 		} else if (t.kind === "project") {
 			if (!e.ws?.project) return;
-			let t = await sr(e);
+			let t = await cr(e);
 			n = t.tpl, t.removed && r.push(E("tpl.warn.secrets", { n: t.removed })), t.left.length && r.push(E("tpl.warn.resources", { list: t.left.join(", ") })), i = e.ws.name;
 		} else return;
 	} catch (t) {
@@ -5533,13 +5536,13 @@ async function H(e, t) {
 	let s = {
 		name: i,
 		description: "",
-		category: Xt.includes(n.kind) ? E("tplt.category") : ""
+		category: Zt.includes(n.kind) ? E("tplt.category") : ""
 	};
 	for (;;) {
 		let t = await y(e.win, {
 			icon: "template",
 			title: E("tpl.saveTitle"),
-			text: ii(n),
+			text: ai(n),
 			content: f("div", { class: "ls-tpl-save" }, n.preview ? f("img", {
 				class: "ls-tpl-prev",
 				src: n.preview,
@@ -5598,7 +5601,7 @@ async function H(e, t) {
 					...e,
 					name: i,
 					description: String(s.description ?? "")
-				}, c, { replace: l?.id ?? null }), _r([E("tpl.saved", { name: i })], "success");
+				}, c, { replace: l?.id ?? null }), vr([E("tpl.saved", { name: i })], "success");
 			} catch (t) {
 				await y(e.win, {
 					icon: "error",
@@ -5610,17 +5613,17 @@ async function H(e, t) {
 		}
 	}
 }
-function ni(e, t) {
-	return t.filter((t) => Yn(e, t).length).length;
-}
 function ri(e, t) {
+	return t.filter((t) => Xn(e, t).length).length;
+}
+function ii(e, t) {
 	let n = 0, r = (t) => {
 		for (let r of e.componentDef(t.type)?.props ?? []) r.type === "action" && t.props?.[r.key]?.kind === "open" && n++;
 		(t.children ?? []).forEach(r);
 	};
 	return r(t), n;
 }
-function ii(e) {
+function ai(e) {
 	let t = e.content ?? {}, n = [E(`tpl.kind.${e.kind}`)];
 	if (e.kind === "fragment" || e.kind === "schema") n.push(E("tpl.sum.blocks", { n: t.blocks?.length ?? 0 })), t.groups?.length && n.push(E("tpl.sum.groups", { n: t.groups.length })), t.links?.length && n.push(E("tpl.sum.links", { n: t.links.length }));
 	else if (e.kind === "window" || e.kind === "windowPart") {
@@ -5628,18 +5631,18 @@ function ii(e) {
 			r++, (e.children ?? []).forEach(i);
 		};
 		e.kind === "window" && t.root ? (t.root.children ?? []).forEach(i) : t.type && i(t), n.push(E("tpl.sum.components", { n: r }));
-	} else e.kind === "project" ? n.push(E(`ptype.${ht(t.project)}`), E("tpl.sum.schemas", { n: Object.keys(t.schemas ?? {}).length }), E("tpl.sum.windows", { n: Object.keys(t.windows ?? {}).length })) : Xt.includes(e.kind) && n.push(...Rr(e));
+	} else e.kind === "project" ? n.push(E(`ptype.${gt(t.project)}`), E("tpl.sum.schemas", { n: Object.keys(t.schemas ?? {}).length }), E("tpl.sum.windows", { n: Object.keys(t.windows ?? {}).length })) : Zt.includes(e.kind) && n.push(...zr(e));
 	let r = Object.keys(e.resources ?? {}).length;
 	return r && n.push(E("tpl.sum.files", { n: r })), n.join(" · ");
 }
-async function ai(e, t) {
+async function oi(e, t) {
 	if (await V.refresh(), V.isInside(t)) {
-		oi(e, t);
+		si(e, t);
 		return;
 	}
 	let n;
 	try {
-		n = await Un(t);
+		n = await Wn(t);
 	} catch (t) {
 		await y(e.win, {
 			icon: "error",
@@ -5651,7 +5654,7 @@ async function ai(e, t) {
 	if (await y(e.win, {
 		icon: "template",
 		title: E("tpl.addQ", { name: n.name }),
-		text: `${ii(n)}${n.description ? `\n\n${n.description}` : ""}`,
+		text: `${ai(n)}${n.description ? `\n\n${n.description}` : ""}`,
 		content: n.preview ? f("div", { class: "ls-tpl-save" }, f("img", {
 			class: "ls-tpl-prev",
 			src: n.preview,
@@ -5663,7 +5666,7 @@ async function ai(e, t) {
 			primary: !0
 		}]
 	}) === "ok") try {
-		oi(e, await V.import(t));
+		si(e, await V.import(t));
 	} catch (t) {
 		await y(e.win, {
 			icon: "error",
@@ -5673,10 +5676,10 @@ async function ai(e, t) {
 	}
 }
 var U = null;
-function oi(e, t = null) {
-	return U && U.win.el.isConnected ? (t && U.select(t), e.openWindow(U.win, "logicstudio-templates"), U) : (U = new si(e, t), e.openWindow(U.win, "logicstudio-templates"), U);
+function si(e, t = null) {
+	return U && U.win.el.isConnected ? (t && U.select(t), e.openWindow(U.win, "logicstudio-templates"), U) : (U = new ci(e, t), e.openWindow(U.win, "logicstudio-templates"), U);
 }
-var si = class {
+var ci = class {
 	win;
 	#e;
 	#t;
@@ -5735,7 +5738,7 @@ var si = class {
 		}, f("span", {}, t), f("small", {}, String(n)));
 		this.#t.replaceChildren(...[
 			r("all", E("tpl.all"), e.length),
-			...On.filter((e) => t(e)).map((e) => r(e, E(`tpl.kinds.${e}`), t(e))),
+			...kn.filter((e) => t(e)).map((e) => r(e, E(`tpl.kinds.${e}`), t(e))),
 			n.length ? f("div", { class: "ls-tm-h" }, E("tpl.categories")) : null,
 			...n.map((t) => r(`cat:${t}`, t, e.filter((e) => e.category === t).length))
 		].filter(Boolean));
@@ -5866,11 +5869,11 @@ var si = class {
 			return;
 		}
 		if (e.kind === "test") {
-			t.ws?.project && await Zr(t, null, { template: e.id });
+			t.ws?.project && await Qr(t, null, { template: e.id });
 			return;
 		}
 		if ((e.kind === "testScenario" || e.kind === "testCases") && t.current?.kind === "test") {
-			await Hr(t, t.current.view, e.id);
+			await Ur(t, t.current.view, e.id);
 			return;
 		}
 		let n = t.current?.view;
@@ -5974,7 +5977,7 @@ var si = class {
 		}
 		this.render();
 	}
-}, ci = class {
+}, li = class {
 	el;
 	#e;
 	#t = /* @__PURE__ */ new Set();
@@ -6258,13 +6261,13 @@ var si = class {
 	}
 	async create(e, t = null) {
 		if (e === "tests") {
-			await Zr(this.#e, t);
+			await Qr(this.#e, t);
 			return;
 		}
 		t ??= this.#e.ws?.groups.find((t) => t.key === e)?.folder ?? null;
 		let n = this.#e.ws;
 		await V.refresh();
-		let r = ti(e === "schemas" ? ["schema", "fragment"] : ["window"], E(e === "schemas" ? "tpl.startEmptySchema" : "tpl.startEmptyWindow")), i = [{
+		let r = ni(e === "schemas" ? ["schema", "fragment"] : ["window"], E(e === "schemas" ? "tpl.startEmptySchema" : "tpl.startEmptyWindow")), i = [{
 			name: "name",
 			label: E("explorer.name"),
 			value: "",
@@ -6306,21 +6309,21 @@ var si = class {
 		let i = this.#e, a = i.ws, o = await V.read(r), s = await a.doc(t), c = [];
 		if (e === "schemas") {
 			for (let e of Object.values(a.project.data.windows)) await a.doc(e).catch(() => null);
-			let e = yr(o), t = i.limits?.maxBlocks ?? 200;
+			let e = br(o), t = i.limits?.maxBlocks ?? 200;
 			if (e.blocks.length > t) throw Error(E("limit.blocks", { n: t }));
-			c = fr(i, s, e, o.consoles), s.insert(e);
+			c = pr(i, s, e, o.consoles), s.insert(e);
 		} else {
 			let e = Ne.parse({
 				...o.content ?? {},
 				format: s.data.format
 			}), t = i.limits?.maxComponents ?? 200;
 			if (e.nodes().length > t + 1) throw Error(E("limit.components", { n: t }));
-			c = await mr(i, e.data.root, o, { windowName: n }), s.replace({
+			c = await hr(i, e.data.root, o, { windowName: n }), s.replace({
 				...e.data,
 				title: n
 			});
 		}
-		s.history.clear(), await a.save(s), _r(c);
+		s.history.clear(), await a.save(s), vr(c);
 	}
 	async #f(e) {
 		let t = await y(this.#e.win, {
@@ -6420,7 +6423,7 @@ var si = class {
 			}
 		});
 	}
-}, li = /* @__PURE__ */ "templates.value.constMath.constPhysics.constAstro.logic.math.text.object.list.matrix.units.signal.control.geometry.trig.functions.integrals.analysis.time.console.schema.ui.lilos.net.hardware.db.exception.program.draw.test.other".split("."), ui = [
+}, ui = /* @__PURE__ */ "templates.value.constMath.constPhysics.constAstro.logic.math.text.object.list.matrix.units.signal.control.geometry.trig.functions.integrals.analysis.time.console.schema.ui.lilos.net.hardware.db.exception.program.draw.test.other".split("."), di = [
 	"templates",
 	"text",
 	"values",
@@ -6429,7 +6432,7 @@ var si = class {
 	"charts",
 	"draw",
 	"other"
-], di = "application/x-logicstudio-item", fi = {
+], fi = "application/x-logicstudio-item", pi = {
 	blocks: {
 		templates: "template",
 		value: "hash",
@@ -6475,34 +6478,34 @@ var si = class {
 		other: "more"
 	}
 };
-function pi(e, t) {
+function mi(e, t) {
 	let n = [];
 	for (let r of e.catalog?.packages ?? []) for (let i of t === "blocks" ? r.blocks : r.components) i.role === "component" || i.testOnly && !e.current?.view?.test || i.obsolete || n.push({
 		def: i,
 		pack: r
 	});
-	for (let e of V.list(Qr[t])) n.push({
-		def: $r(e),
-		pack: ei(e)
+	for (let e of V.list($r[t])) n.push({
+		def: ei(e),
+		pack: ti(e)
 	});
 	return n;
 }
-function mi(e, t, n) {
+function hi(e, t, n) {
 	return !n || e.label(t).toLowerCase().includes(n) || t.type.toLowerCase().includes(n) || (t.glyph ?? "").toLowerCase() === n || (t.template?.description ?? "").toLowerCase().includes(n);
 }
-var hi = (e, t) => (t === "blocks" ? li : ui).includes(e.category) ? e.category : "other";
-function gi(e, t) {
+var gi = (e, t) => (t === "blocks" ? ui : di).includes(e.category) ? e.category : "other";
+function _i(e, t) {
 	let n = /* @__PURE__ */ new Map();
 	for (let r of e) {
-		let e = hi(r.def, t);
+		let e = gi(r.def, t);
 		(n.get(e) ?? n.set(e, []).get(e)).push(r);
 	}
-	return (t === "blocks" ? li : ui).filter((e) => n.has(e)).map((e) => ({
+	return (t === "blocks" ? ui : di).filter((e) => n.has(e)).map((e) => ({
 		cat: e,
 		items: n.get(e)
 	}));
 }
-function _i(e, t) {
+function vi(e, t) {
 	if (!t.some((e) => e.def.subcategory)) return null;
 	let n = /* @__PURE__ */ new Map();
 	return t.forEach((t, r) => {
@@ -6516,11 +6519,11 @@ function _i(e, t) {
 		}), n.get(a).items.push(t);
 	}), [...n.values()].sort((e, t) => e.order - t.order || e.first - t.first);
 }
-var vi = (e) => (t, n) => e.label(t.def).localeCompare(e.label(n.def)), yi = (e, t) => E(`cat.${e}.${t}`);
-function bi(e, t, n) {
+var yi = (e) => (t, n) => e.label(t.def).localeCompare(e.label(n.def)), bi = (e, t) => E(`cat.${e}.${t}`);
+function xi(e, t, n) {
 	let r = () => e.current?.view;
 	t.addEventListener("click", () => r()?.place?.(n)), t.addEventListener("dragstart", (e) => {
-		e.dataTransfer.setData(di, n.type), e.dataTransfer.effectAllowed = "copy";
+		e.dataTransfer.setData(fi, n.type), e.dataTransfer.effectAllowed = "copy";
 	});
 	let i = () => n.template ? "ide/templates" : n.type;
 	return t.addEventListener("contextmenu", (a) => {
@@ -6536,7 +6539,7 @@ function bi(e, t, n) {
 			n.template ? {
 				label: E("tpl.manager"),
 				icon: "template",
-				action: () => oi(e, n.template.id)
+				action: () => si(e, n.template.id)
 			} : null,
 			{
 				label: E("menu.docs"),
@@ -6550,7 +6553,7 @@ function bi(e, t, n) {
 	}), n.template?.description && (t.title = `${t.title}\n${n.template.description}`), t;
 }
 // app/palette.js
-var xi = "logicstudio.palette", Si = class {
+var Si = "logicstudio.palette", Ci = class {
 	el;
 	#e;
 	#t;
@@ -6570,7 +6573,7 @@ var xi = "logicstudio.palette", Si = class {
 		}), this.#t.addEventListener("input", () => {
 			this.#r = this.#t.value.trim().toLowerCase(), this.#a.clear(), this.render();
 		});
-		let t = S.get(xi, {}) ?? {};
+		let t = S.get(Si, {}) ?? {};
 		for (let e of ["blocks", "components"]) Array.isArray(t[e]) && t[e].filter((e) => typeof e == "string").forEach((t) => this.#i[e].add(t));
 		this.#e = f("div", { class: "ls-pal-list" }), this.el = f("div", { class: "ls-pal" }, this.#t, this.#e);
 	}
@@ -6584,7 +6587,7 @@ var xi = "logicstudio.palette", Si = class {
 		let n = this.#o();
 		for (let r of e) t ? n.add(r) : n.delete(r);
 		if (!this.#r) try {
-			S.set(xi, {
+			S.set(Si, {
 				blocks: [...this.#i.blocks],
 				components: [...this.#i.components]
 			});
@@ -6593,7 +6596,7 @@ var xi = "logicstudio.palette", Si = class {
 	}
 	#c(e, t, n) {
 		let r = this.#n;
-		return bi(r, f("button", {
+		return xi(r, f("button", {
 			type: "button",
 			class: `ls-pal-it cat-${e.category}${n ? " nested" : ""}`,
 			draggable: !0,
@@ -6602,7 +6605,7 @@ var xi = "logicstudio.palette", Si = class {
 		}, m(e.icon ?? "blocks"), f("span", {}, r.label(e))), e);
 	}
 	render() {
-		let e = this.#n, t = this.kind, n = this.#r, r = gi(pi(e, t).filter(({ def: t }) => mi(e, t, n)), t), i = [], a = this.#o(), o = r.map((e) => e.cat), s = vi(e);
+		let e = this.#n, t = this.kind, n = this.#r, r = _i(mi(e, t).filter(({ def: t }) => hi(e, t, n)), t), i = [], a = this.#o(), o = r.map((e) => e.cat), s = yi(e);
 		for (let { cat: n, items: c } of r) {
 			let r = a.has(n), l = f("button", {
 				type: "button",
@@ -6613,7 +6616,7 @@ var xi = "logicstudio.palette", Si = class {
 			}, f("span", {
 				class: "tw",
 				"aria-hidden": "true"
-			}, r ? "▸" : "▾"), f("i", { class: "sw" }), f("span", { class: "nm" }, yi(t, n)), f("span", { class: "n" }, String(c.length)));
+			}, r ? "▸" : "▾"), f("i", { class: "sw" }), f("span", { class: "nm" }, bi(t, n)), f("span", { class: "n" }, String(c.length)));
 			if (l.addEventListener("contextmenu", (e) => {
 				e.preventDefault();
 				let t = l.getBoundingClientRect();
@@ -6635,7 +6638,7 @@ var xi = "logicstudio.palette", Si = class {
 					}
 				]);
 			}), i.push(l), r) continue;
-			let u = _i(e, c);
+			let u = vi(e, c);
 			if (!u) {
 				for (let { def: e, pack: t } of c.sort(s)) i.push(this.#c(e, t, !1));
 				continue;
@@ -6681,7 +6684,7 @@ var xi = "logicstudio.palette", Si = class {
 			onclick: () => e.openMarket()
 		}, m("plus"), E("palette.more"))), this.#e.replaceChildren(...i);
 	}
-}, Ci = "logicstudio.prefs", wi = {
+}, wi = "logicstudio.prefs", Ti = {
 	palette: "window",
 	iconSize: "m",
 	names: !0,
@@ -6691,8 +6694,9 @@ var xi = "logicstudio.palette", Si = class {
 	portValues: !0,
 	linkValues: !0,
 	linkArrows: !0,
+	linkFlow: !0,
 	typeColors: {}
-}, Ti = {
+}, Ei = {
 	palette: (e) => e === "panel" || e === "window",
 	iconSize: (e) => e === "s" || e === "m" || e === "l",
 	names: (e) => typeof e == "boolean",
@@ -6702,39 +6706,40 @@ var xi = "logicstudio.palette", Si = class {
 	portValues: (e) => typeof e == "boolean",
 	linkValues: (e) => typeof e == "boolean",
 	linkArrows: (e) => typeof e == "boolean",
+	linkFlow: (e) => typeof e == "boolean",
 	typeColors: (e) => !!e && typeof e == "object" && !Array.isArray(e) && Object.entries(e).every(([e, t]) => e in Qe && typeof t == "string" && /^#[0-9a-f]{6}$/i.test(t))
 }, W = {
 	get() {
-		let e = S.get(Ci, {}) ?? {}, t = { ...wi };
-		for (let [n, r] of Object.entries(Ti)) r(e[n]) && (t[n] = e[n]);
+		let e = S.get(wi, {}) ?? {}, t = { ...Ti };
+		for (let [n, r] of Object.entries(Ei)) r(e[n]) && (t[n] = e[n]);
 		return t;
 	},
 	set(e) {
 		let t = { ...this.get() };
-		for (let [n, r] of Object.entries(e)) Ti[n]?.(r) && (t[n] = r);
+		for (let [n, r] of Object.entries(e)) Ei[n]?.(r) && (t[n] = r);
 		try {
-			S.set(Ci, t);
+			S.set(wi, t);
 		} catch {}
 		return t;
 	}
-}, Ei = "logicstudio.paletteWindow", Di = /^[a-zA-Z]{1,40}$/;
-function Oi() {
-	let e = S.get(Ei, {}) ?? {}, t = (e, t, n) => Number.isFinite(e) && e >= t && e <= n ? e : null;
+}, Di = "logicstudio.paletteWindow", Oi = /^[a-zA-Z]{1,40}$/;
+function ki() {
+	let e = S.get(Di, {}) ?? {}, t = (e, t, n) => Number.isFinite(e) && e >= t && e <= n ? e : null;
 	return {
 		x: t(e.x, -1e4, 1e5),
 		y: t(e.y, -1e4, 1e5),
 		w: t(e.w, 240, 2e3),
 		h: t(e.h, 260, 2e3),
 		page: {
-			blocks: Di.test(e.page?.blocks ?? "") ? e.page.blocks : null,
-			components: Di.test(e.page?.components ?? "") ? e.page.components : null
+			blocks: Oi.test(e.page?.blocks ?? "") ? e.page.blocks : null,
+			components: Oi.test(e.page?.components ?? "") ? e.page.components : null
 		}
 	};
 }
-var ki = (e) => {
+var Ai = (e) => {
 	let t = [...e].length;
 	return t > 3 ? "gl long" : t === 1 ? "gl one" : "gl";
-}, Ai = class {
+}, ji = class {
 	win;
 	#e;
 	#t;
@@ -6747,7 +6752,7 @@ var ki = (e) => {
 	#c = "blocks";
 	constructor(e) {
 		this.#e = e;
-		let t = Oi();
+		let t = ki();
 		this.#o = t.page, this.saved = t, this.win = new a({
 			title: E("left.blocks"),
 			subtitle: E("app.name"),
@@ -6795,7 +6800,7 @@ var ki = (e) => {
 			...t
 		};
 		try {
-			S.set(Ei, t);
+			S.set(Di, t);
 		} catch {}
 	}
 	applyPrefs() {
@@ -6809,8 +6814,8 @@ var ki = (e) => {
 	#l(e, t = !1) {
 		this.#o[this.#c] = e, t || (this.#s = ""), this.#f(), this.#n.focus({ preventScroll: !0 });
 		try {
-			S.set(Ei, {
-				...S.get(Ei, {}),
+			S.set(Di, {
+				...S.get(Di, {}),
 				page: this.#o
 			});
 		} catch {}
@@ -6852,9 +6857,9 @@ var ki = (e) => {
 		o ? o.focus() : a || this.#n.focus();
 	}
 	#f() {
-		let e = this.#e, t = this.#c, n = pi(e, t), r = gi(n, t), i = this.#o[t];
+		let e = this.#e, t = this.#c, n = mi(e, t), r = _i(n, t), i = this.#o[t];
 		i && !r.some((e) => e.cat === i) && (i = null);
-		let a = i ? r.find((e) => e.cat === i) : null, o = this.#s.trim().toLowerCase(), s = a ? yi(t, a.cat) : "";
+		let a = i ? r.find((e) => e.cat === i) : null, o = this.#s.trim().toLowerCase(), s = a ? bi(t, a.cat) : "";
 		this.#n.value !== this.#s && (this.#n.value = this.#s), this.#n.placeholder = a ? E("pw.searchIn", { group: s }) : E(t === "blocks" ? "pw.searchAllBlocks" : "pw.searchAllComponents"), this.#r.replaceChildren(a ? E("pw.scopeGroup", { group: s }) : E("pw.scopeAll")), a ? this.#i.replaceChildren(f("button", {
 			type: "button",
 			class: "ls-pw-back",
@@ -6867,22 +6872,22 @@ var ki = (e) => {
 			groups: r.length,
 			items: n.length
 		})));
-		let c = [], l = vi(e), u = (e) => f("div", { class: "ls-pw-tiles" }, ...e.sort(l).map(({ def: e, pack: t }) => this.#p(e, t)));
+		let c = [], l = yi(e), u = (e) => f("div", { class: "ls-pw-tiles" }, ...e.sort(l).map(({ def: e, pack: t }) => this.#p(e, t)));
 		if (!n.length) c.push(f("p", { class: "ls-empty" }, e.engineError ? E("palette.noEngine") : E("palette.empty")));
 		else if (!a && !o) c.push(f("div", { class: "ls-pw-groups" }, ...r.map(({ cat: e, items: n }) => f("button", {
 			type: "button",
 			class: `ls-pw-grp cat-${e}`,
 			onclick: () => this.#l(e)
-		}, f("span", { class: "gi" }, m(fi[t][e] ?? "more")), f("span", { class: "nm" }, yi(t, e)), f("span", { class: "n" }, String(n.length))))));
+		}, f("span", { class: "gi" }, m(pi[t][e] ?? "more")), f("span", { class: "nm" }, bi(t, e)), f("span", { class: "n" }, String(n.length))))));
 		else if (a) {
-			let t = a.items.filter(({ def: t }) => mi(e, t, o)), n = _i(e, t);
+			let t = a.items.filter(({ def: t }) => hi(e, t, o)), n = vi(e, t);
 			if (n) for (let e of n) c.push(f("div", { class: "ls-pw-sec sub" }, f("span", { class: "nm" }, e.label), f("span", { class: "n" }, String(e.items.length)))), c.push(u(e.items));
 			else t.length && c.push(u(t));
 			if (o && !t.length && c.push(f("p", { class: "ls-empty" }, E("pw.noMatchIn", {
 				q: this.#s.trim(),
 				group: s
 			}))), o) {
-				let t = r.filter((e) => e !== a).reduce((t, n) => t + n.items.filter(({ def: t }) => mi(e, t, o)).length, 0);
+				let t = r.filter((e) => e !== a).reduce((t, n) => t + n.items.filter(({ def: t }) => hi(e, t, o)).length, 0);
 				t && c.push(f("div", { class: "ls-pw-more" }, f("span", {}, E("pw.alsoElsewhere", { n: t })), f("button", {
 					type: "button",
 					onclick: () => this.#l(null, !0)
@@ -6890,8 +6895,8 @@ var ki = (e) => {
 			}
 		} else {
 			for (let { cat: n, items: i } of r) {
-				let r = i.filter(({ def: t }) => mi(e, t, o));
-				r.length && (c.push(f("div", { class: `ls-pw-sec cat-${n}` }, f("i", { class: "ls-pw-sw" }), f("span", { class: "nm" }, yi(t, n)), f("span", { class: "n" }, String(r.length)), f("button", {
+				let r = i.filter(({ def: t }) => hi(e, t, o));
+				r.length && (c.push(f("div", { class: `ls-pw-sec cat-${n}` }, f("i", { class: "ls-pw-sw" }), f("span", { class: "nm" }, bi(t, n)), f("span", { class: "n" }, String(r.length)), f("button", {
 					type: "button",
 					class: "ls-pw-open",
 					onclick: () => this.#l(n, !0)
@@ -6907,7 +6912,7 @@ var ki = (e) => {
 	}
 	#p(e, t) {
 		let n = this.#e, r = n.label(e);
-		return bi(n, f("button", {
+		return xi(n, f("button", {
 			type: "button",
 			class: `ls-pw-tile cat-${e.category}`,
 			draggable: !0,
@@ -6917,12 +6922,12 @@ var ki = (e) => {
 		}, f("span", {
 			class: "ic",
 			"aria-hidden": "true"
-		}, e.glyph ? f("span", { class: ki(e.glyph) }, e.glyph) : m(e.icon ?? "blocks")), f("span", {
+		}, e.glyph ? f("span", { class: Ai(e.glyph) }, e.glyph) : m(e.icon ?? "blocks")), f("span", {
 			class: "nm",
 			"aria-hidden": "true"
 		}, r)), e);
 	}
-}, ji = [
+}, Mi = [
 	"index",
 	"projects",
 	"schemas",
@@ -6941,7 +6946,7 @@ var ki = (e) => {
 	"formats",
 	"shortcuts",
 	"docs"
-], Mi = /* @__PURE__ */ "core.collections.constants.units.signals.control.solid.plane.trig.functions.integrals.numeric.lilos.net.hardware.db.mongodb.redis.influxdb.elasticsearch.ui.charts.cartesian.controlcharts.plot3d.logicstudio-engine".split("."), Ni = (e) => e.startsWith("logicstudio-") && e !== "logicstudio-engine" ? e.slice(12) : e, Pi = /^[a-z][a-z0-9]*\.[a-zA-Z][a-zA-Z0-9]{0,40}$/, Fi = /^[a-z][a-z0-9-]{0,40}$/, Ii = /^[a-z][a-z0-9-]{0,40}$/, Li = /* #__PURE__ */ Object.assign({
+], Ni = /* @__PURE__ */ "core.collections.constants.units.signals.control.solid.plane.trig.functions.integrals.numeric.lilos.net.hardware.db.mongodb.redis.influxdb.elasticsearch.ui.charts.cartesian.controlcharts.plot3d.logicstudio-engine".split("."), Pi = (e) => e.startsWith("logicstudio-") && e !== "logicstudio-engine" ? e.slice(12) : e, Fi = /^[a-z][a-z0-9]*\.[a-zA-Z][a-zA-Z0-9]{0,40}$/, Ii = /^[a-z][a-z0-9-]{0,40}$/, Li = /^[a-z][a-z0-9-]{0,40}$/, Ri = /* #__PURE__ */ Object.assign({
 	"./docs/en/blocks.md": () => import("./blocks-nz6fE0io.js").then((e) => e.default),
 	"./docs/en/components.md": () => import("./components-BEtJ9kt6.js").then((e) => e.default),
 	"./docs/en/consoles.md": () => import("./consoles-Ba8bIC1T.js").then((e) => e.default),
@@ -6951,11 +6956,11 @@ var ki = (e) => {
 	"./docs/en/groups.md": () => import("./groups-CjmwXmas.js").then((e) => e.default),
 	"./docs/en/index.md": () => import("./en-DiRi01YG.js").then((e) => e.default),
 	"./docs/en/linked-settings.md": () => import("./linked-settings-DjBtKBn9.js").then((e) => e.default),
-	"./docs/en/links.md": () => import("./links-DORKDvjJ.js").then((e) => e.default),
+	"./docs/en/links.md": () => import("./links-D0jrCifL.js").then((e) => e.default),
 	"./docs/en/marketplace.md": () => import("./marketplace-D5lYwSrR.js").then((e) => e.default),
 	"./docs/en/projects.md": () => import("./projects-BayER7Oe.js").then((e) => e.default),
-	"./docs/en/run.md": () => import("./run-ixzPIam4.js").then((e) => e.default),
-	"./docs/en/schemas.md": () => import("./schemas-CzJzlxJd.js").then((e) => e.default),
+	"./docs/en/run.md": () => import("./run-CLKz2zRJ.js").then((e) => e.default),
+	"./docs/en/schemas.md": () => import("./schemas-78n_jlIx.js").then((e) => e.default),
 	"./docs/en/shortcuts.md": () => import("./shortcuts-FUV3tYwC.js").then((e) => e.default),
 	"./docs/en/templates.md": () => import("./templates-D-4bAsfV.js").then((e) => e.default),
 	"./docs/en/tests.md": () => import("./tests-CRwxPoz1.js").then((e) => e.default),
@@ -6969,34 +6974,34 @@ var ki = (e) => {
 	"./docs/it/groups.md": () => import("./groups-DOBVwqo9.js").then((e) => e.default),
 	"./docs/it/index.md": () => import("./it-D8RO4Y4w.js").then((e) => e.default),
 	"./docs/it/linked-settings.md": () => import("./linked-settings-Dq33qCXu.js").then((e) => e.default),
-	"./docs/it/links.md": () => import("./links-BgEzDiLd.js").then((e) => e.default),
+	"./docs/it/links.md": () => import("./links-BS0gBe0m.js").then((e) => e.default),
 	"./docs/it/marketplace.md": () => import("./marketplace-Bf6uFQdp.js").then((e) => e.default),
 	"./docs/it/projects.md": () => import("./projects-DIIMNPIB.js").then((e) => e.default),
-	"./docs/it/run.md": () => import("./run-DnyxUOL5.js").then((e) => e.default),
-	"./docs/it/schemas.md": () => import("./schemas-DzOJHHEb.js").then((e) => e.default),
+	"./docs/it/run.md": () => import("./run-BMNrrpA6.js").then((e) => e.default),
+	"./docs/it/schemas.md": () => import("./schemas-BCrTTZn1.js").then((e) => e.default),
 	"./docs/it/shortcuts.md": () => import("./shortcuts-_Tp7Z9pn.js").then((e) => e.default),
 	"./docs/it/templates.md": () => import("./templates-PlthIocj.js").then((e) => e.default),
 	"./docs/it/tests.md": () => import("./tests-DqwWmwX6.js").then((e) => e.default),
 	"./docs/it/windows.md": () => import("./windows-DjntwfCf.js").then((e) => e.default)
-}), Ri = /* @__PURE__ */ new Map(), zi = null;
-function Bi() {
-	return zi ??= Promise.all(ji.map(async (e) => {
+}), zi = /* @__PURE__ */ new Map(), Bi = null;
+function Vi() {
+	return Bi ??= Promise.all(Mi.map(async (e) => {
 		for (let t of [
 			T.lang,
 			"en",
 			"it"
 		]) {
-			let n = Li[`./docs/${t}/${e}.md`];
+			let n = Ri[`./docs/${t}/${e}.md`];
 			if (n) try {
-				Ri.set(e, await n());
+				zi.set(e, await n());
 				return;
 			} catch {}
 		}
 	})).catch(() => {
-		zi = null;
-	}), zi;
+		Bi = null;
+	}), Bi;
 }
-var Vi = (e) => Ri.get(e) ?? null, Hi = (e) => /^#\s+(.+)$/m.exec(e ?? "")?.[1]?.trim() ?? null, Ui = class {
+var Hi = (e) => zi.get(e) ?? null, Ui = (e) => /^#\s+(.+)$/m.exec(e ?? "")?.[1]?.trim() ?? null, Wi = class {
 	win;
 	#e;
 	#t;
@@ -7064,7 +7069,7 @@ var Vi = (e) => Ri.get(e) ?? null, Hi = (e) => /^#\s+(.+)$/m.exec(e ?? "")?.[1]?
 		t && (this.#s.splice(this.#c + 1), this.#s.push(e), this.#c = this.#s.length - 1), this.#m(n, e);
 	}
 	async #d() {
-		await Bi();
+		await Vi();
 		try {
 			this.#o = await w.docIndex(T.lang);
 		} catch {
@@ -7074,11 +7079,11 @@ var Vi = (e) => Ri.get(e) ?? null, Hi = (e) => /^#\s+(.+)$/m.exec(e ?? "")?.[1]?
 	}
 	#f(e) {
 		let t = String(e ?? "").trim();
-		if (t.startsWith("ide/")) return Fi.test(t.slice(4)) ? {
+		if (t.startsWith("ide/")) return Ii.test(t.slice(4)) ? {
 			pack: "ide",
 			page: t.slice(4)
 		} : null;
-		if (Pi.test(t)) {
+		if (Fi.test(t)) {
 			let e = (this.#e.catalog?.packages ?? []).find((e) => e.blocks.some((e) => e.type === t) || e.components.some((e) => e.type === t));
 			return e ? {
 				pack: e.name,
@@ -7089,8 +7094,8 @@ var Vi = (e) => Ri.get(e) ?? null, Hi = (e) => /^#\s+(.+)$/m.exec(e ?? "")?.[1]?
 			};
 		}
 		let [n, r = "index", i] = t.split("/");
-		return i !== void 0 || !Ii.test(n) || !(r === "index" || Fi.test(r) || Pi.test(r)) ? null : {
-			pack: ((e) => (this.#o ?? []).some((t) => t.pack === e))(n) ? n : Ni(n),
+		return i !== void 0 || !Li.test(n) || !(r === "index" || Ii.test(r) || Fi.test(r)) ? null : {
+			pack: ((e) => (this.#o ?? []).some((t) => t.pack === e))(n) ? n : Pi(n),
 			page: r
 		};
 	}
@@ -7099,8 +7104,8 @@ var Vi = (e) => Ri.get(e) ?? null, Hi = (e) => /^#\s+(.+)$/m.exec(e ?? "")?.[1]?
 		this.#u = e, this.#i.disabled = this.#c <= 0, this.#a.disabled = this.#c >= this.#s.length - 1, this.#_();
 		let n = null;
 		if (e?.pack === "ide") {
-			if (await Bi(), this.#u !== e) return;
-			n = Vi(e.page);
+			if (await Vi(), this.#u !== e) return;
+			n = Hi(e.page);
 		} else if (e?.pack) {
 			this.#n.replaceChildren(f("p", { class: "ls-hint" }, E("docs.loading")));
 			try {
@@ -7111,7 +7116,7 @@ var Vi = (e) => Ri.get(e) ?? null, Hi = (e) => /^#\s+(.+)$/m.exec(e ?? "")?.[1]?
 				return;
 			}
 		}
-		this.#u === e && (n ? this.#n.replaceChildren(...v(n, { link: this.#p })) : this.#n.replaceChildren(...this.#h(e, t)), this.#n.parentElement.scrollTop = 0, this.win.setTitle(E("docs.title"), Hi(n) ?? t), this.#t.querySelector(".on")?.scrollIntoView?.({ block: "nearest" }));
+		this.#u === e && (n ? this.#n.replaceChildren(...v(n, { link: this.#p })) : this.#n.replaceChildren(...this.#h(e, t)), this.#n.parentElement.scrollTop = 0, this.win.setTitle(E("docs.title"), Ui(n) ?? t), this.#t.querySelector(".on")?.scrollIntoView?.({ block: "nearest" }));
 	}
 	#h(e, t) {
 		let n = [f("h1", {}, E("docs.missingTitle"))], r = e?.page && (this.#e.blockDef(e.page) ?? this.#e.componentDef(e.page));
@@ -7130,9 +7135,9 @@ var Vi = (e) => Ri.get(e) ?? null, Hi = (e) => /^#\s+(.+)$/m.exec(e ?? "")?.[1]?
 		t < 0 || t >= this.#s.length || (this.#c = t, this.go(this.#s[t], { push: !1 }));
 	}
 	#_() {
-		let e = this.#l, t = (...t) => !e || t.some((t) => String(t ?? "").toLowerCase().includes(e)), n = [], r = ji.filter((e) => Vi(e)).map((e) => ({
+		let e = this.#l, t = (...t) => !e || t.some((t) => String(t ?? "").toLowerCase().includes(e)), n = [], r = Mi.filter((e) => Hi(e)).map((e) => ({
 			address: `ide/${e}`,
-			title: Hi(Vi(e)) ?? e,
+			title: Ui(Hi(e)) ?? e,
 			pack: "ide",
 			page: e
 		}));
@@ -7140,7 +7145,7 @@ var Vi = (e) => Ri.get(e) ?? null, Hi = (e) => /^#\s+(.+)$/m.exec(e ?? "")?.[1]?
 			label: E("docs.ide"),
 			items: r.filter((e) => t(e.title, e.page))
 		});
-		let i = [...this.#o ?? []].sort((e, t) => Wi(e.pack) - Wi(t.pack) || e.pack.localeCompare(t.pack));
+		let i = [...this.#o ?? []].sort((e, t) => Gi(e.pack) - Gi(t.pack) || e.pack.localeCompare(t.pack));
 		for (let e of i) {
 			let r = [];
 			e.pages.find((e) => e.page === "index") && r.push({
@@ -7150,14 +7155,14 @@ var Vi = (e) => Ri.get(e) ?? null, Hi = (e) => /^#\s+(.+)$/m.exec(e ?? "")?.[1]?
 				page: "index",
 				strong: !0
 			});
-			let i = e.pages.filter((e) => e.page !== "index" && !Pi.test(e.page)).sort((e, t) => e.title.localeCompare(t.title));
+			let i = e.pages.filter((e) => e.page !== "index" && !Fi.test(e.page)).sort((e, t) => e.title.localeCompare(t.title));
 			for (let t of i) r.push({
 				address: `${e.pack}/${t.page}`,
 				title: t.title,
 				pack: e.pack,
 				page: t.page
 			});
-			let a = e.pages.filter((e) => Pi.test(e.page)).map((e) => ({
+			let a = e.pages.filter((e) => Fi.test(e.page)).map((e) => ({
 				...e,
 				def: this.#e.blockDef(e.page) ?? this.#e.componentDef(e.page)
 			})), o = /* @__PURE__ */ new Map();
@@ -7226,20 +7231,20 @@ var Vi = (e) => Ri.get(e) ?? null, Hi = (e) => /^#\s+(.+)$/m.exec(e ?? "")?.[1]?
 		}
 		this.#o === null ? o.push(f("p", { class: "ls-hint" }, E("docs.loading"))) : o.length || o.push(f("p", { class: "ls-hint" }, E("docs.noResults"))), this.#t.replaceChildren(...o);
 	}
-}, Wi = (e) => {
-	let t = Mi.indexOf(Ni(e));
-	return t < 0 ? Mi.length : t;
+}, Gi = (e) => {
+	let t = Ni.indexOf(Pi(e));
+	return t < 0 ? Ni.length : t;
 };
-function Gi(e, t = "ide/index") {
+function Ki(e, t = "ide/index") {
 	let n = e.docsViewer;
-	return (!n || n.closed) && (n = e.docsViewer = new Ui(e), n.win.on("destroy", () => {
+	return (!n || n.closed) && (n = e.docsViewer = new Wi(e), n.win.on("destroy", () => {
 		e.docsViewer === n && (e.docsViewer = null);
 	})), n.go(t), e.openWindow(n.win, "docs"), n;
 }
-function Ki(e, t, n) {
+function qi(e, t, n) {
 	return e.blockDef(t?.type)?.role === "component" ? (n?.(t))?.def?.type ?? t.type : t?.type ?? "ide/blocks";
 }
-function qi(e, t) {
+function Ji(e, t) {
 	return f("button", {
 		type: "button",
 		class: "ls-doc-q",
@@ -7249,15 +7254,15 @@ function qi(e, t) {
 	}, m("help"));
 }
 // app/clipboard.js
-var Ji = 10485760, Yi = null, G = new class extends t {
+var Yi = 10485760, Xi = null, G = new class extends t {
 	get kind() {
-		return Yi?.kind ?? null;
+		return Xi?.kind ?? null;
 	}
 	get() {
-		return Yi ? JSON.parse(JSON.stringify(Yi)) : null;
+		return Xi ? JSON.parse(JSON.stringify(Xi)) : null;
 	}
 	set(e, t = e) {
-		Yi = JSON.parse(JSON.stringify(e)), this.emit("change");
+		Xi = JSON.parse(JSON.stringify(e)), this.emit("change");
 		try {
 			let { kind: e, content: n, uses: r, consoles: i, resources: a, texts: o } = t, s = `${JSON.stringify({
 				format: D.clipboard,
@@ -7268,10 +7273,10 @@ var Ji = 10485760, Yi = null, G = new class extends t {
 				resources: a,
 				texts: o
 			}, null, 2)}\n`;
-			s.length <= Ji && navigator.clipboard?.writeText(s).catch(() => {});
+			s.length <= Yi && navigator.clipboard?.writeText(s).catch(() => {});
 		} catch {}
 	}
-}(), Xi = class {
+}(), Zi = class {
 	el;
 	canvas;
 	doc;
@@ -7284,7 +7289,7 @@ var Ji = 10485760, Yi = null, G = new class extends t {
 	};
 	#n = null;
 	constructor(e, t, n, { test: r = null } = {}) {
-		this.#e = e, this.doc = t, this.name = n, this.test = r, this.#n = Promise.all(this.#i().map((t) => e.ws.doc(t).catch(() => null))).catch(() => null), this.canvas = new ot({
+		this.#e = e, this.doc = t, this.name = n, this.test = r, this.#n = Promise.all(this.#i().map((t) => e.ws.doc(t).catch(() => null))).catch(() => null), this.canvas = new st({
 			schema: t,
 			catalog: e.catalog,
 			lang: T.lang,
@@ -7314,7 +7319,7 @@ var Ji = 10485760, Yi = null, G = new class extends t {
 		}), this.el.addEventListener("dragover", (e) => {
 			e.dataTransfer.types.includes("application/x-logicstudio-item") && (e.preventDefault(), e.dataTransfer.dropEffect = "copy");
 		}), this.el.addEventListener("drop", (t) => {
-			let n = t.dataTransfer.getData(di), r = n && e.itemDef(n, "blocks");
+			let n = t.dataTransfer.getData(fi), r = n && e.itemDef(n, "blocks");
 			r && (t.preventDefault(), this.place(r, this.canvas.toWorld(t.clientX, t.clientY)));
 		}), this.#r(), requestAnimationFrame(() => {
 			t.data.blocks.length && t.data.view?.zoom || this.canvas.fit();
@@ -7366,28 +7371,28 @@ var Ji = 10485760, Yi = null, G = new class extends t {
 		};
 	}
 	#a(e) {
-		let t = this.#e, { tpl: n } = ar(t, e, {
+		let t = this.#e, { tpl: n } = or(t, e, {
 			schemaDoc: this.doc,
 			secrets: !0
-		}), { tpl: r } = ar(t, e, { schemaDoc: this.doc });
+		}), { tpl: r } = or(t, e, { schemaDoc: this.doc });
 		G.set(n, r);
 	}
 	#o() {
 		let e = G.kind === "fragment" ? G.get() : null;
-		return e ? this.#s(yr(e), e.consoles) : null;
+		return e ? this.#s(br(e), e.consoles) : null;
 	}
 	#s(e, t = []) {
 		return this.doc.data.blocks.length + e.blocks.length > this.#t.maxBlocks ? (y(this.#e.win, {
 			icon: "warning",
 			title: E("limit.blocks", { n: this.#t.maxBlocks })
-		}), null) : (_r(fr(this.#e, this.doc, e, t)), e);
+		}), null) : (vr(pr(this.#e, this.doc, e, t)), e);
 	}
 	async insertTemplate(e, t = null) {
 		if (!this.canvas.readOnly) try {
 			let n = await V.read(e.id);
 			if (n.kind !== "fragment" && n.kind !== "schema") return;
 			await this.#n;
-			let r = this.#s(yr(n), n.consoles);
+			let r = this.#s(br(n), n.consoles);
 			r && this.canvas.paste(r, t);
 		} catch (e) {
 			y(this.#e.win, {
@@ -7528,7 +7533,7 @@ var Ji = 10485760, Yi = null, G = new class extends t {
 			action: () => n.restore(e.id)
 		});
 		else if (n.isReal(e.id) && !t?.role) {
-			let i = Gr(this.#e);
+			let i = Kr(this.#e);
 			r.push({
 				label: E("test.replace"),
 				icon: "sync",
@@ -7589,7 +7594,7 @@ var Ji = 10485760, Yi = null, G = new class extends t {
 				label: E("menu.docs"),
 				icon: "help",
 				shortcut: "F1",
-				action: () => this.#e.showDoc(Ki(this.#e, r, (e) => this.componentOf(e)))
+				action: () => this.#e.showDoc(qi(this.#e, r, (e) => this.componentOf(e)))
 			}), t.push("-"), t.push({
 				label: E(n.blocks.length > 1 ? "menu.removeBlocks" : "menu.removeBlock", { n: n.blocks.length }),
 				icon: "trash",
@@ -7811,7 +7816,7 @@ var Ji = 10485760, Yi = null, G = new class extends t {
 		let t = new Set(e);
 		return this.doc.data.links.filter((e) => t.has(e.from[0]) || t.has(e.to[0])).map(P);
 	}
-}, Zi = Object.freeze({
+}, Qi = Object.freeze({
 	toggle: ce,
 	checkbox: u,
 	selectField: x,
@@ -7822,7 +7827,7 @@ var Ji = 10485760, Yi = null, G = new class extends t {
 	textField: C,
 	actionButton: o,
 	busyButton: c
-}), Qi = class extends t {
+}), $i = class extends t {
 	el;
 	#e;
 	#t;
@@ -7872,7 +7877,7 @@ var Ji = 10485760, Yi = null, G = new class extends t {
 			last: t?.get(e.id) ?? /* @__PURE__ */ new Map()
 		};
 		this.#o.set(e.id, a);
-		let o = this, s = Object.freeze(ea(n, e.props)), c = Object.freeze({
+		let o = this, s = Object.freeze(ta(n, e.props)), c = Object.freeze({
 			id: e.id,
 			props: s,
 			lang: this.#n,
@@ -7881,7 +7886,7 @@ var Ji = 10485760, Yi = null, G = new class extends t {
 			t: (e) => this.#u(e),
 			h: f,
 			icon: m,
-			controls: Zi,
+			controls: Qi,
 			charts: { chart: l },
 			host: this.#i,
 			added: e.added ?? {
@@ -7957,13 +7962,13 @@ var Ji = 10485760, Yi = null, G = new class extends t {
 		this.detach(), this.el.remove();
 	}
 };
-function $i(e) {
+function ea(e) {
 	let t = {};
 	for (let n of e.props ?? []) n.default !== void 0 && (t[n.key] = n.default);
 	return t;
 }
-function ea(e, t) {
-	let n = $i(e), r = t && typeof t == "object" ? t : {};
+function ta(e, t) {
+	let n = ea(e), r = t && typeof t == "object" ? t : {};
 	for (let t of e.props ?? []) {
 		if (!Object.hasOwn(r, t.key)) continue;
 		let e = r[t.key];
@@ -8014,7 +8019,7 @@ Object.freeze([{
 	}
 }]);
 // app/lib/ui/LogicConsole.js
-var ta = class extends t {
+var na = class extends t {
 	#e;
 	#t = /* @__PURE__ */ new Map();
 	#n = [];
@@ -8061,11 +8066,11 @@ var ta = class extends t {
 	destroy() {
 		this.#n.forEach((e) => e()), this.#n = [];
 	}
-}, na = new Intl.DateTimeFormat(void 0, {
+}, ra = new Intl.DateTimeFormat(void 0, {
 	hour: "2-digit",
 	minute: "2-digit",
 	second: "2-digit"
-}), ra = class {
+}), ia = class {
 	el;
 	#e;
 	#t;
@@ -8146,7 +8151,7 @@ var ta = class extends t {
 			l: e,
 			c: t[0]
 		}));
-		this.#e.replaceChildren(...n.slice(-1e3).map(({ l: t, c: n }) => f("div", { class: `lgcon-line ${t.level}` }, f("span", { class: "t" }, na.format(t.at)), e && !n.main ? f("span", {
+		this.#e.replaceChildren(...n.slice(-1e3).map(({ l: t, c: n }) => f("div", { class: `lgcon-line ${t.level}` }, f("span", { class: "t" }, ra.format(t.at)), e && !n.main ? f("span", {
 			class: "src",
 			style: `background:${n.color || "#6b7280"}`
 		}, n.name) : null, t.text))), this.#l && this.#d();
@@ -8155,7 +8160,7 @@ var ta = class extends t {
 	}
 };
 // app/fields.js
-function ia({ value: e = "", onChange: t, rows: n = 3, maxLength: r = 2e3, mono: i = !1, className: a = "", label: o } = {}) {
+function aa({ value: e = "", onChange: t, rows: n = 3, maxLength: r = 2e3, mono: i = !1, className: a = "", label: o } = {}) {
 	let s = f("textarea", {
 		class: [
 			"ctl-text",
@@ -8169,7 +8174,7 @@ function ia({ value: e = "", onChange: t, rows: n = 3, maxLength: r = 2e3, mono:
 	});
 	return s.value = String(e ?? ""), s.addEventListener("change", () => t?.(s.value)), s;
 }
-function aa({ value: e = "", onChange: t } = {}) {
+function oa({ value: e = "", onChange: t } = {}) {
 	let n = String(e ?? ""), r = /^#[0-9a-f]{6}$/i.test(n) ? n : /^#[0-9a-f]{3}$/i.test(n) ? `#${[...n.slice(1)].map((e) => e + e).join("")}` : "#808080", i = f("input", {
 		type: "color",
 		class: "ls-color-pick",
@@ -8188,22 +8193,22 @@ function aa({ value: e = "", onChange: t } = {}) {
 	}), f("div", { class: "ls-color" }, i, a);
 }
 // app/componentPorts.js
-function oa(e, t, n) {
+function sa(e, t, n) {
 	return Math.min(t?.grow?.[n]?.max ?? 0, e.limits?.maxAddedPorts ?? 32);
 }
-function sa(e, t) {
+function ca(e, t) {
 	let n = e.ws, r = n?.project ? n.windowPath(t) : null;
 	return r ? n.loaded(r) : null;
 }
-function ca(e) {
+function la(e) {
 	for (let t of e.tabs ?? []) t.kind === "schema" && t.view?.canvas?.refresh(!0);
 	e.inspector.render();
 }
-function la(e, t, n, r, { disabled: i = !1 } = {}) {
+function ua(e, t, n, r, { disabled: i = !1 } = {}) {
 	let a = [];
 	for (let s of ["inputs", "outputs"]) {
 		if (!r?.grow?.[s]) continue;
-		let c = n.added?.[s]?.length ?? 0, l = oa(e, r, s);
+		let c = n.added?.[s]?.length ?? 0, l = sa(e, r, s);
 		a.push(o({
 			label: E(s === "inputs" ? "inspector.addInput" : "inspector.addOutput"),
 			icon: m("plus"),
@@ -8222,7 +8227,7 @@ function la(e, t, n, r, { disabled: i = !1 } = {}) {
 					});
 					return;
 				}
-				ca(e);
+				la(e);
 			}
 		})), a.push(f("span", { class: "ls-hint" }, E("inspector.addedCount", {
 			n: c,
@@ -8231,26 +8236,26 @@ function la(e, t, n, r, { disabled: i = !1 } = {}) {
 	}
 	return a.length ? [f("div", { class: "ls-insp-acts col" }, ...a), f("p", { class: "ls-hint" }, E("inspector.componentPortsHint"))] : [];
 }
-function ua(e, t, n, r, i, a, { disabled: o = !1 } = {}) {
+function da(e, t, n, r, i, a, { disabled: o = !1 } = {}) {
 	return r?.grow?.[i]?.name === "user" ? C({
 		value: a.label,
 		maxLength: 60,
 		className: "ls-port-name",
 		disabled: o,
 		onChange: (r) => {
-			t.renamePort(n.id, i, a.name, r), ca(e);
+			t.renamePort(n.id, i, a.name, r), la(e);
 		}
 	}) : f("span", { class: "added" }, a.label);
 }
-function da(e, t, n, r, i, a, { disabled: o = !1 } = {}) {
+function fa(e, t, n, r, i, a, { disabled: o = !1 } = {}) {
 	return f("button", {
 		type: "button",
 		class: "ls-link-btn danger",
 		disabled: o,
-		onclick: () => fa(e, t, n, r, i, a)
+		onclick: () => pa(e, t, n, r, i, a)
 	}, E("inspector.removePort"));
 }
-async function fa(e, t, n, r, i, a) {
+async function pa(e, t, n, r, i, a) {
 	let o = e.ws, s = [];
 	if (o?.project) {
 		for (let e of Object.values(o.project.data.schemas)) o.loaded(e) || await o.doc(e).catch(() => null);
@@ -8280,18 +8285,18 @@ async function fa(e, t, n, r, i, a) {
 		let r = e.groupOf?.(t);
 		r?.expose.some((e) => e.block === t && e.side === l && e.port === a.name) && e.setExposed(r.id, t, l, a.name, !1);
 	}
-	t.removePort(r.id, i, a.name), ca(e);
+	t.removePort(r.id, i, a.name), la(e);
 }
-function pa(e, t) {
+function ma(e, t) {
 	return !e || typeof e != "object" || Object.entries(e).every(([e, n]) => {
 		let r = t(e);
 		return Array.isArray(n) ? n.includes(r) : r === n;
 	});
 }
-function ma(e) {
+function ha(e) {
 	return e.classList.add("ls-off"), e.inert = !0, e;
 }
-function ha(e, t, n, r) {
+function ga(e, t, n, r) {
 	let i = e.label(t), a = (e) => f("label", { class: "ls-field" }, f("span", {}, i), e);
 	switch (t.type) {
 		case "checkbox": return f("div", { class: "ls-field" }, u({
@@ -8318,7 +8323,7 @@ function ha(e, t, n, r) {
 			}),
 			onChange: r
 		}));
-		case "color": return a(aa({
+		case "color": return a(oa({
 			value: n ?? "",
 			onChange: (e) => r(e === "" ? void 0 : e)
 		}));
@@ -8329,17 +8334,17 @@ function ha(e, t, n, r) {
 		}));
 	}
 }
-var ga = (e, t) => (e?.grow?.[t]?.props ?? []).length > 0;
-function _a(e, t, n, r, i, a) {
+var _a = (e, t) => (e?.grow?.[t]?.props ?? []).length > 0;
+function va(e, t, n, r, i, a) {
 	let o = r?.grow?.[i]?.props ?? [], s = n.added?.[i]?.find((e) => e.id === a);
 	if (!o.length || !s) return [];
 	let c = (e) => s.props?.[e] ?? o.find((t) => t.key === e)?.default;
-	return o.filter((e) => pa(e.when, c)).map((r) => {
-		let o = ha(e, r, c(r.key), (e) => t.setPortProp(n.id, i, a, r.key, e));
-		return pa(r.enabledWhen, c) ? o : ma(o);
+	return o.filter((e) => ma(e.when, c)).map((r) => {
+		let o = ga(e, r, c(r.key), (e) => t.setPortProp(n.id, i, a, r.key, e));
+		return ma(r.enabledWhen, c) ? o : ha(o);
 	});
 }
-function va(e, t) {
+function ya(e, t) {
 	let n = E(e ? "inspector.portSettingsClose" : "inspector.portSettings");
 	return f("button", {
 		type: "button",
@@ -8351,14 +8356,14 @@ function va(e, t) {
 	}, m("gear"));
 }
 // app/windowEditor.js
-var ya = 30, ba = {
+var ba = 30, xa = {
 	w: 160,
 	h: 120
-}, xa = 4e3, Sa = [
+}, Sa = 4e3, Ca = [
 	"e",
 	"s",
 	"se"
-], Ca = [
+], wa = [
 	"",
 	"drop",
 	"play",
@@ -8378,7 +8383,7 @@ var ya = 30, ba = {
 	"home",
 	"window",
 	"link"
-], wa = class {
+], Ta = class {
 	el;
 	doc;
 	name;
@@ -8444,14 +8449,14 @@ var ya = 30, ba = {
 	}
 	render() {
 		let e = this.#e, t = this.doc.data, n = this.#i === "design" ? "design" : this.#o ? "live" : "preview";
-		this.#r?.destroy(), this.#l.splice(0).forEach((e) => URL.revokeObjectURL(e)), this.#r = new Qi({
+		this.#r?.destroy(), this.#l.splice(0).forEach((e) => URL.revokeObjectURL(e)), this.#r = new $i({
 			window: t,
 			components: e.components ?? /* @__PURE__ */ new Map(),
 			lang: T.lang,
 			texts: this.#p(),
 			host: this.#m(),
 			mode: n
-		}), n === "live" && this.#r.attach(this.#o, this.name), this.#r.on("action", ({ action: e }) => this.#h(e)), this.#n.style.width = `${t.size.w}px`, this.#n.style.height = `${t.size.h + ya}px`;
+		}), n === "live" && this.#r.attach(this.#o, this.name), this.#r.on("action", ({ action: e }) => this.#h(e)), this.#n.style.width = `${t.size.w}px`, this.#n.style.height = `${t.size.h + ba}px`;
 		let r = [
 			t.state === "maximized" && f("span", {
 				class: "ls-wflag",
@@ -8466,7 +8471,7 @@ var ya = 30, ba = {
 				title: E("window.onTop")
 			}, m("star"), E("window.flag.onTop"))
 		].filter(Boolean);
-		this.#n.replaceChildren(f("div", { class: "ls-wtitle" }, m("window"), f("span", {}, t.title || this.name), ...r, f("span", { class: "sp" }), f("i"), f("i"), f("i")), f("div", { class: "ls-wbody" }, this.#r.el), ...Sa.map((e) => f("div", {
+		this.#n.replaceChildren(f("div", { class: "ls-wtitle" }, m("window"), f("span", {}, t.title || this.name), ...r, f("span", { class: "sp" }), f("i"), f("i"), f("i")), f("div", { class: "ls-wbody" }, this.#r.el), ...Ca.map((e) => f("div", {
 			class: `ls-wresize ${e}`,
 			dataset: { edge: e },
 			title: E("window.resize")
@@ -8476,7 +8481,7 @@ var ya = 30, ba = {
 		let e = this.#e;
 		return {
 			chartPoints: e.limits?.chartPoints,
-			consoleView: (t) => e.runner.consoles ? new ra(e.runner.consoles, { console: t }).el : null,
+			consoleView: (t) => e.runner.consoles ? new ia(e.runner.consoles, { console: t }).el : null,
 			resourceUrl: async (t) => {
 				let n = e.ws?.nodeAt?.(String(t).replace(/^\/+/, ""));
 				if (!n || n.type !== "file") return null;
@@ -8506,13 +8511,13 @@ var ya = 30, ba = {
 			subtitle: E("window.previewOf"),
 			icon: "window",
 			width: i.size.w,
-			height: i.size.h + ya,
+			height: i.size.h + ba,
 			minWidth: Math.min(320, i.size.w),
-			minHeight: Math.min(200, i.size.h + ya),
+			minHeight: Math.min(200, i.size.h + ba),
 			resizable: i.size.resizable !== !1,
 			modal: i.modal === !0,
 			onTop: i.onTop === !0
-		}), s = new Qi({
+		}), s = new $i({
 			window: r.data,
 			components: t.components,
 			lang: T.lang,
@@ -8654,7 +8659,7 @@ var ya = 30, ba = {
 		}), e.addEventListener("dragleave", (t) => {
 			e.contains(t.relatedTarget) || this.#x();
 		}), e.addEventListener("drop", (e) => {
-			let t = e.dataTransfer.getData(di), n = t && this.#e.itemDef(t, "components"), r = this.#c;
+			let t = e.dataTransfer.getData(fi), n = t && this.#e.itemDef(t, "components"), r = this.#c;
 			this.#x(), n && r && (e.preventDefault(), this.place(n, r));
 		}), e.addEventListener("pointerdown", (e) => {
 			if (this.#i !== "design" || e.button !== 0) return;
@@ -8674,8 +8679,8 @@ var ya = 30, ba = {
 		e.preventDefault(), e.stopPropagation();
 		let n = this.#n, r = n.getBoundingClientRect().width / n.offsetWidth || 1, { w: i, h: a } = this.doc.data.size, o = e.clientX, s = e.clientY, c = i, l = a, u = e.target.closest(".ls-wresize"), d = f("div", { class: "ls-wsize" }, `${i} × ${a}`);
 		n.append(d), n.classList.add("resizing"), u.classList.add("on");
-		let p = (e, t) => Math.max(t, Math.min(xa, Math.round(e))), m = (e) => {
-			t.includes("e") && (c = p(i + (e.clientX - o) / r, ba.w)), t.includes("s") && (l = p(a + (e.clientY - s) / r, ba.h)), n.style.width = `${c}px`, n.style.height = `${l + ya}px`, d.textContent = `${c} × ${l}`;
+		let p = (e, t) => Math.max(t, Math.min(Sa, Math.round(e))), m = (e) => {
+			t.includes("e") && (c = p(i + (e.clientX - o) / r, xa.w)), t.includes("s") && (l = p(a + (e.clientY - s) / r, xa.h)), n.style.width = `${c}px`, n.style.height = `${l + ba}px`, d.textContent = `${c} × ${l}`;
 		}, h = () => {
 			removeEventListener("pointermove", m), removeEventListener("pointerup", h), removeEventListener("pointercancel", h), d.remove(), n.classList.remove("resizing"), u.classList.remove("on"), (c !== i || l !== a) && this.doc.setSize({
 				w: c,
@@ -8779,7 +8784,7 @@ var ya = 30, ba = {
 	async copy() {
 		let e = this.#a ? this.doc.extractNode(this.#a) : null;
 		if (!e || this.#i !== "design") return null;
-		let { tpl: t } = await or(this.#e, e, { kind: "windowPart" });
+		let { tpl: t } = await sr(this.#e, e, { kind: "windowPart" });
 		return t.from = {
 			window: this.name,
 			project: this.#e.ws?.folder ?? null
@@ -8832,7 +8837,7 @@ var ya = 30, ba = {
 				children: [r]
 			}
 		}).data.root.children?.length) return;
-		let s = await mr(n, r, e, { windowName: this.name }), c = this.doc.find(t.parent)?.node;
+		let s = await hr(n, r, e, { windowName: this.name }), c = this.doc.find(t.parent)?.node;
 		if (c?.type === "ui.free") {
 			if (t.layout) r.layout = {
 				...r.layout ?? {},
@@ -8860,7 +8865,7 @@ var ya = 30, ba = {
 			});
 			return;
 		}
-		_r(s);
+		vr(s);
 	}
 	saveAsTemplate() {
 		H(this.#e, {
@@ -9017,16 +9022,16 @@ var ya = 30, ba = {
 				n(E("window.width"), C({
 					type: "number",
 					value: e.size.w,
-					min: ba.w,
-					max: xa,
-					onChange: (e) => this.doc.setSize({ w: Math.min(xa, Math.max(ba.w, Number(e) || 480)) })
+					min: xa.w,
+					max: Sa,
+					onChange: (e) => this.doc.setSize({ w: Math.min(Sa, Math.max(xa.w, Number(e) || 480)) })
 				})),
 				n(E("window.height"), C({
 					type: "number",
 					value: e.size.h,
-					min: ba.h,
-					max: xa,
-					onChange: (e) => this.doc.setSize({ h: Math.min(xa, Math.max(ba.h, Number(e) || 360)) })
+					min: xa.h,
+					max: Sa,
+					onChange: (e) => this.doc.setSize({ h: Math.min(Sa, Math.max(xa.h, Number(e) || 360)) })
 				})),
 				f("p", { class: "ls-hint" }, E("window.resizeHint")),
 				f("div", { class: "ls-field" }, u({
@@ -9066,13 +9071,13 @@ var ya = 30, ba = {
 		let s = [f("div", { class: "ls-insp-h cat-ui" }, m(a.icon ?? "window"), f("b", {}, e.label(a)), f("span", {
 			class: "ls-hint mono",
 			style: "margin-left:auto"
-		}, i.id), qi(e, a.type))];
+		}, i.id), Ji(e, a.type))];
 		(a.props ?? []).length && s.push(t(E("inspector.settings")));
 		let c = (e) => i.props?.[e] ?? a.props.find((t) => t.key === e)?.default;
 		for (let e of a.props ?? []) {
-			if (!pa(e.when, c)) continue;
+			if (!ma(e.when, c)) continue;
 			let t = this.#O(i, e);
-			s.push(pa(e.enabledWhen, c) ? t : ma(t));
+			s.push(ma(e.enabledWhen, c) ? t : ha(t));
 		}
 		if (!a.container) {
 			let r = j(i, a, {
@@ -9087,12 +9092,12 @@ var ya = 30, ba = {
 			});
 			s.push(t(E("inspector.ports")));
 			let c = (t, n) => {
-				let r = `${i.id}/${t}/${n.name}`, o = n.added && ga(a, t), s = o && this.#d.has(r), c = f("tr", {}, f("td", { class: "nm" }, f("i", { class: `ls-dotc t-${n.type}` }), n.added ? ua(e, this.doc, i, a, t, n) : n.label), f("td", { class: "ty" }, `${t === "inputs" ? "←" : "→"} ${E(`type.${n.type}`)}`), f("td", { class: "acts" }, o ? va(s, () => {
+				let r = `${i.id}/${t}/${n.name}`, o = n.added && _a(a, t), s = o && this.#d.has(r), c = f("tr", {}, f("td", { class: "nm" }, f("i", { class: `ls-dotc t-${n.type}` }), n.added ? da(e, this.doc, i, a, t, n) : n.label), f("td", { class: "ty" }, `${t === "inputs" ? "←" : "→"} ${E(`type.${n.type}`)}`), f("td", { class: "acts" }, o ? ya(s, () => {
 					s ? this.#d.delete(r) : this.#d.add(r), e.inspector.render();
-				}) : null, n.added ? da(e, this.doc, this.name, i, t, n) : null));
-				return s ? [c, f("tr", { class: "ls-port-settings" }, f("td", { colspan: "3" }, f("div", { class: "ls-port-panel" }, ..._a(e, this.doc, i, a, t, n.name))))] : [c];
+				}) : null, n.added ? fa(e, this.doc, this.name, i, t, n) : null));
+				return s ? [c, f("tr", { class: "ls-port-settings" }, f("td", { colspan: "3" }, f("div", { class: "ls-port-panel" }, ...va(e, this.doc, i, a, t, n.name))))] : [c];
 			};
-			s.push(f("table", { class: "ls-ports" }, ...r.inputs.flatMap((e) => c("inputs", e)), ...r.outputs.filter((e) => !e.error).flatMap((e) => c("outputs", e)))), s.push(...la(e, this.doc, i, a)), s.push(f("p", { class: "ls-hint" }, E("window.portsHint"))), s.push(t(E("window.object")));
+			s.push(f("table", { class: "ls-ports" }, ...r.inputs.flatMap((e) => c("inputs", e)), ...r.outputs.filter((e) => !e.error).flatMap((e) => c("outputs", e)))), s.push(...ua(e, this.doc, i, a)), s.push(f("p", { class: "ls-hint" }, E("window.portsHint"))), s.push(t(E("window.object")));
 			let l = this.objectsOf(i.id), u = e.ws;
 			for (let e of l) s.push(f("div", { class: "ls-port-line" }, m("blocks"), f("span", {}, `${e.schema} › ${e.block}`), f("button", {
 				type: "button",
@@ -9160,21 +9165,21 @@ var ya = 30, ba = {
 					label: n.label(e)
 				} : {
 					value: e,
-					label: Ta(t.key, e)
+					label: Ea(t.key, e)
 				}),
 				onChange: i
 			}));
-			case "textarea": return o(ia({
+			case "textarea": return o(aa({
 				value: r ?? "",
 				onChange: i
 			}));
-			case "color": return o(aa({
+			case "color": return o(oa({
 				value: r ?? "",
 				onChange: i
 			}));
 			case "icon": return o(x({
 				value: r ?? "",
-				options: Ca.map((e) => ({
+				options: wa.map((e) => ({
 					value: e,
 					label: e || "—"
 				})),
@@ -9247,12 +9252,12 @@ var ya = 30, ba = {
 		return t && r(t), n;
 	}
 };
-function Ta(e, t) {
+function Ea(e, t) {
 	let n = `opt.${e}.${t}`, r = E(n);
 	return r === n ? String(t) : r;
 }
 // app/projectMap.js
-var Ea = class extends N {
+var Da = class extends N {
 	constructor(e) {
 		super({
 			format: D.schema,
@@ -9302,7 +9307,7 @@ var Ea = class extends N {
 	addBlock() {
 		return null;
 	}
-}, Da = class {
+}, Oa = class {
 	el;
 	canvas;
 	view = null;
@@ -9311,7 +9316,7 @@ var Ea = class extends N {
 	#n = [];
 	#r = /* @__PURE__ */ new Map();
 	constructor(e) {
-		this.#e = e, this.#t = new Ea(this), this.canvas = new ot({
+		this.#e = e, this.#t = new Da(this), this.canvas = new st({
 			schema: this.#t,
 			catalog: { packages: [] },
 			lang: T.lang,
@@ -9471,7 +9476,7 @@ var Ea = class extends N {
 				onClick: () => this.#e.openElement(i, e[i][r])
 			}))), n;
 		}
-		n.push(f("h5", { class: "ls-sec" }, E("map.project"))), n.push(f("div", { class: "ls-field ro" }, f("span", {}, E("inspector.name")), f("b", {}, e.name))), n.push(f("div", { class: "ls-field ro" }, f("span", {}, E("ptype.label")), f("b", {}, E(`ptype.${ht(e)}`)))), n.push(f("div", { class: "ls-field ro" }, f("span", {}, E("map.main")), f("b", {}, e.main ?? "—"))), n.push(f("h5", { class: "ls-sec" }, E("map.links"))), e.links.length || n.push(f("p", { class: "ls-hint" }, E("map.noLinks")));
+		n.push(f("h5", { class: "ls-sec" }, E("map.project"))), n.push(f("div", { class: "ls-field ro" }, f("span", {}, E("inspector.name")), f("b", {}, e.name))), n.push(f("div", { class: "ls-field ro" }, f("span", {}, E("ptype.label")), f("b", {}, E(`ptype.${gt(e)}`)))), n.push(f("div", { class: "ls-field ro" }, f("span", {}, E("map.main")), f("b", {}, e.main ?? "—"))), n.push(f("h5", { class: "ls-sec" }, E("map.links"))), e.links.length || n.push(f("p", { class: "ls-hint" }, E("map.noLinks")));
 		for (let t of e.links) n.push(f("div", { class: "ls-port-line" }, f("span", {}, `${t.from.replace(":", " › ")}  →  ${t.to.replace(":", " › ")}`), f("button", {
 			type: "button",
 			class: "ls-link-btn danger",
@@ -9479,7 +9484,7 @@ var Ea = class extends N {
 		}, E("inspector.unlink"))));
 		return n.push(f("p", { class: "ls-hint" }, E("map.hint"))), n;
 	}
-}, Oa = class {
+}, ka = class {
 	el;
 	#e;
 	constructor(e) {
@@ -9548,7 +9553,7 @@ var Ea = class extends N {
 	#n(e, t) {
 		if (!t) return [];
 		let n = this.#e, r = e.doc, i = e.canvas.readOnly, a = [];
-		a.push(f("div", { class: "ls-insp-h cat-group" }, m("group"), f("b", {}, t.name), qi(n, "ide/groups"))), a.push(this.#x(E("inspector.name"), C({
+		a.push(f("div", { class: "ls-insp-h cat-group" }, m("group"), f("b", {}, t.name), Ji(n, "ide/groups"))), a.push(this.#x(E("inspector.name"), C({
 			value: t.name,
 			maxLength: 80,
 			disabled: i,
@@ -9660,7 +9665,7 @@ var Ea = class extends N {
 			icon: m("trash"),
 			onClick: () => e.canvas.removeSelection()
 		}))];
-		a.push(f("div", { class: `ls-insp-h cat-${i.category}` }, m(i.icon ?? "blocks"), f("b", {}, n.label(i)), qi(n, Ki(n, t, (t) => e.componentOf(t))))), i.description && a.push(f("p", { class: "ls-hint" }, n.label({ label: i.description }))), i.obsolete && a.push(f("p", { class: "ls-insp-note warn" }, [E("block.obsolete"), n.label({ label: i.obsolete })].filter(Boolean).join(" "))), i.role || a.push(this.#x(E("inspector.label"), C({
+		a.push(f("div", { class: `ls-insp-h cat-${i.category}` }, m(i.icon ?? "blocks"), f("b", {}, n.label(i)), Ji(n, qi(n, t, (t) => e.componentOf(t))))), i.description && a.push(f("p", { class: "ls-hint" }, n.label({ label: i.description }))), i.obsolete && a.push(f("p", { class: "ls-insp-note warn" }, [E("block.obsolete"), n.label({ label: i.obsolete })].filter(Boolean).join(" "))), i.role || a.push(this.#x(E("inspector.label"), C({
 			value: t.label ?? "",
 			placeholder: n.label(i),
 			maxLength: 80,
@@ -9697,8 +9702,8 @@ var Ea = class extends N {
 			errorLabel: E("port.error")
 		});
 		a.push(this.#b(E("inspector.ports"))), a.push(this.#o(e, t, i, d, l));
-		let p = l?.def?.grow ? sa(n, t.config.window) : null;
-		if (p && a.push(...la(n, p, p.find(t.config.component).node, l.def, { disabled: e.canvas?.readOnly })), i.grow && !l) {
+		let p = l?.def?.grow ? ca(n, t.config.window) : null;
+		if (p && a.push(...ua(n, p, p.find(t.config.component).node, l.def, { disabled: e.canvas?.readOnly })), i.grow && !l) {
 			let e = [];
 			for (let a of ["inputs", "outputs"]) {
 				let s = i.grow[a];
@@ -9733,14 +9738,14 @@ var Ea = class extends N {
 		return a.push(f("p", { class: "ls-hint mono" }, `${i.type} v${i.version}${h ? ` · ${h.name} ${h.version}` : ""}`)), a;
 	}
 	#o(e, t, n, r, i) {
-		let a = e.doc, o = [], s = i ? sa(this.#e, t.config.window) : null, c = s?.find(t.config.component)?.node, l = !!e.canvas?.readOnly;
+		let a = e.doc, o = [], s = i ? ca(this.#e, t.config.window) : null, c = s?.find(t.config.component)?.node, l = !!e.canvas?.readOnly;
 		for (let u of ["inputs", "outputs"]) {
 			let d = r[u];
 			if (!d.length) continue;
 			o.push(f("tr", { class: "side" }, f("th", { colspan: 4 }, E(u === "inputs" ? "inspector.inputs" : "inspector.outputs"))));
 			let p = d.filter((e) => e.added);
 			for (let r of d) {
-				let d = r.added && i && c ? ua(this.#e, s, c, i.def, u, r, { disabled: l }) : r.added && n.grow?.[u]?.name === "user" && !i ? C({
+				let d = r.added && i && c ? da(this.#e, s, c, i.def, u, r, { disabled: l }) : r.added && n.grow?.[u]?.name === "user" && !i ? C({
 					value: r.label,
 					maxLength: 60,
 					className: "ls-port-name",
@@ -9758,7 +9763,7 @@ var Ea = class extends N {
 					class: "ls-lock",
 					title: E("inspector.basePort")
 				}, m("lock"));
-				else if (i && c) h = da(this.#e, s, t.config.window, c, u, r, { disabled: l });
+				else if (i && c) h = fa(this.#e, s, t.config.window, c, u, r, { disabled: l });
 				else if (i) h = f("span", { class: "ls-hint" }, E("inspector.ofComponent"));
 				else {
 					let n = p.indexOf(r);
@@ -9893,7 +9898,7 @@ var Ea = class extends N {
 					label: a.label(e)
 				} : {
 					value: e,
-					label: ka(r.key, e)
+					label: Aa(r.key, e)
 				}),
 				onChange: s
 			});
@@ -9914,7 +9919,7 @@ var Ea = class extends N {
 				onChange: s
 			});
 			case "secret": return this.#h(o, s);
-			case "code": return ia({
+			case "code": return aa({
 				value: o ?? "",
 				onChange: s,
 				rows: 6,
@@ -9934,11 +9939,11 @@ var Ea = class extends N {
 					}
 				}
 			});
-			case "textarea": return ia({
+			case "textarea": return aa({
 				value: o ?? "",
 				onChange: s
 			});
-			case "color": return aa({
+			case "color": return oa({
 				value: o ?? "",
 				onChange: s
 			});
@@ -10036,12 +10041,12 @@ var Ea = class extends N {
 		return f("label", { class: "ls-field" }, f("span", {}, e), t);
 	}
 };
-function ka(e, t) {
+function Aa(e, t) {
 	let n = `opt.${e}.${t}`, r = E(n);
 	return r === n ? String(t) : r;
 }
 // app/bottom.js
-var Aa = class {
+var ja = class {
 	el;
 	#e;
 	#t;
@@ -10173,7 +10178,7 @@ var Aa = class {
 			return;
 		}
 		let o = this.#i.get(this.#r);
-		o || (o = new ra(a, {
+		o || (o = new ia(a, {
 			console: this.#r,
 			labels: {
 				hint: E("console.hint"),
@@ -10282,36 +10287,36 @@ var Aa = class {
 			icon: "terminal",
 			width: 560,
 			height: 340
-		}), i = new ra(t, {
+		}), i = new ia(t, {
 			console: e,
 			labels: { hint: E("console.hint") }
 		});
 		r.body.append(i.el), r.on("destroy", () => i.destroy()), this.#n.openWindow(r, `console-${e}`);
 	}
-}, ja = [
+}, Ma = [
 	1,
 	10,
 	100,
 	0
-], Ma = [
+], Na = [
 	"none",
 	"stuck",
 	"dropout",
 	"spike",
 	"noise",
 	"offline"
-], Na = [
+], Pa = [
 	"test.sensor",
 	"test.command",
 	"test.capture",
 	"test.stub"
-], Pa = 250, Fa = (e) => {
+], Fa = 250, Ia = (e) => {
 	let t = Math.max(0, Math.floor((Number(e) || 0) / 1e3)), n = Math.floor(t / 3600), r = Math.floor(t % 3600 / 60), i = t % 60;
 	return `${String(n).padStart(2, "0")}:${String(r).padStart(2, "0")}:${String(i).padStart(2, "0")}`;
-}, Ia = (e) => {
+}, La = (e) => {
 	let t = String(e ?? "").trim().replace(",", "."), n = t === "" ? NaN : Number(t);
 	return Number.isFinite(n) ? n : null;
-}, La = class {
+}, Ra = class {
 	win = null;
 	#e;
 	#t = /* @__PURE__ */ new Map();
@@ -10359,7 +10364,7 @@ var Aa = class {
 	update() {
 		!this.win || this.#r || (this.#r = setTimeout(() => {
 			this.#r = 0, this.#l();
-		}, Pa));
+		}, Fa));
 	}
 	#o(e) {
 		let t = this.#a.testRun?.schemas ?? {}, n = Object.keys(t).length > 1, r = [];
@@ -10393,7 +10398,7 @@ var Aa = class {
 			class: "ls-tpan-btn",
 			title: E("tpan.stepHint"),
 			onclick: () => this.#u({ op: "step" })
-		}, m("arrowRight"), E("tpan.step")), e.speeds = ja.map((e) => f("button", {
+		}, m("arrowRight"), E("tpan.step")), e.speeds = Ma.map((e) => f("button", {
 			type: "button",
 			class: "ls-tpan-sp",
 			"data-speed": String(e),
@@ -10430,12 +10435,12 @@ var Aa = class {
 			port: t,
 			value: n
 		});
-		for (let r of this.#o(Na)) if (r.type === "test.sensor") {
-			let i = Ia(r.config.base) ?? 0, a = Ia(r.config.min) ?? Math.min(0, i - 50), o = Ia(r.config.max) ?? Math.max(100, i + 50), s = Ia(r.config.step) || (o - a > 20 ? 1 : .1), c = C({
+		for (let r of this.#o(Pa)) if (r.type === "test.sensor") {
+			let i = La(r.config.base) ?? 0, a = La(r.config.min) ?? Math.min(0, i - 50), o = La(r.config.max) ?? Math.max(100, i + 50), s = La(r.config.step) || (o - a > 20 ? 1 : .1), c = C({
 				value: String(i),
 				label: E("tpan.trueValue"),
 				onChange: (e) => {
-					let t = Ia(e);
+					let t = La(e);
 					t !== null && n(r, "base", t);
 				}
 			});
@@ -10451,7 +10456,7 @@ var Aa = class {
 			}), c), f("label", { class: "ls-tpan-f" }, f("span", {}, E("tpan.fault")), x({
 				value: String(r.config.fault ?? "none"),
 				label: E("tpan.fault"),
-				options: Ma.map((e) => ({
+				options: Na.map((e) => ({
 					value: e,
 					label: E(`test.fault.${e}`)
 				})),
@@ -10466,27 +10471,27 @@ var Aa = class {
 			value: r.config.initial === void 0 ? "" : String(r.config.initial),
 			label: E("tpan.value"),
 			placeholder: E("tpan.valueHint"),
-			onChange: (e) => n(r, "value", Yt(e))
+			onChange: (e) => n(r, "value", Xt(e))
 		})))) : r.type === "test.capture" ? e.push(t(r, f("label", { class: "ls-tpan-f" }, f("span", {}, E("tpan.reply")), C({
 			value: "",
 			mono: !0,
 			label: E("tpan.reply"),
 			placeholder: E("tpan.replyHint"),
 			onChange: (e) => {
-				e.trim() && n(r, "reply", Yt(e));
+				e.trim() && n(r, "reply", Xt(e));
 			}
 		})), u({
 			value: !1,
 			label: E("tpan.noNet"),
 			onChange: (e) => n(r, "testFail", e ? E("tpan.noNetError") : "")
 		}), f("label", { class: "ls-tpan-f" }, f("span", {}, E("tpan.delay")), C({
-			value: String(Ia(r.config.delay) ?? 0),
+			value: String(La(r.config.delay) ?? 0),
 			type: "number",
 			min: 0,
 			max: 3600,
 			label: E("tpan.delay"),
 			onChange: (e) => {
-				let t = Ia(e);
+				let t = La(e);
 				t !== null && n(r, "testDelay", t);
 			}
 		})))) : r.type === "test.stub" && e.push(t(r, f("label", { class: "ls-tpan-f" }, f("span", {}, E("tpan.stubSet")), C({
@@ -10495,7 +10500,7 @@ var Aa = class {
 			label: E("tpan.stubSet"),
 			placeholder: "{ \"valore\": 1 }",
 			onChange: (e) => {
-				e.trim() && n(r, "set", Yt(e));
+				e.trim() && n(r, "set", Xt(e));
 			}
 		}))));
 		return e;
@@ -10508,7 +10513,7 @@ var Aa = class {
 			f("span", {
 				class: "ls-tpan-time",
 				title: E("tpan.timeHint")
-			}, Fa(n.timeMs)),
+			}, Ia(n.timeMs)),
 			f("span", { class: "ls-tpan-sc" }, i ? i.name : E(r ? "tpan.between" : `test.verdict.${n.verdict}`)),
 			a ? f("span", { class: "ls-tpan-next" }, E(a.phase === "steps" ? "tpan.stepOf" : "tpan.stepOfPhase", {
 				n: a.index,
@@ -10525,9 +10530,9 @@ var Aa = class {
 			message: o.message ?? ""
 		})));
 		let s = this.#o(["test.probe", "test.capture"]).map((e) => {
-			let t = `${e.schema}/${e.id}`, n = e.type === "test.probe" ? this.#t.has(`${t}.value`) ? Jt(this.#t.get(`${t}.value`), 60) : "—" : E("tpan.calls", {
+			let t = `${e.schema}/${e.id}`, n = e.type === "test.probe" ? this.#t.has(`${t}.value`) ? Yt(this.#t.get(`${t}.value`), 60) : "—" : E("tpan.calls", {
 				n: this.#t.get(`${t}.count`) ?? 0,
-				last: this.#t.has(`${t}.last`) ? Jt(this.#t.get(`${t}.last`), 40) : "—"
+				last: this.#t.has(`${t}.last`) ? Yt(this.#t.get(`${t}.last`), 40) : "—"
 			}), i = e.type === "test.probe" && String(e.config.name ?? "").trim() || e.label;
 			return f("div", { class: "ls-tpan-probe" }, f("span", {}, i), f("output", {}, n), e.type === "test.probe" ? f("button", {
 				type: "button",
@@ -10538,7 +10543,7 @@ var Aa = class {
 			}, E("tpan.force")) : null);
 		});
 		e.probes.replaceChildren(...s.length ? s : [f("p", { class: "ls-hint" }, E("tpan.noProbes"))]);
-		let c = [...n.forced?.values() ?? []].map((e) => f("div", { class: "ls-tpan-probe" }, f("span", {}, `${e.schema} › ${e.link.from.join(".")} → ${e.link.to.join(".")}`), f("output", {}, Jt(e.value, 40)), f("button", {
+		let c = [...n.forced?.values() ?? []].map((e) => f("div", { class: "ls-tpan-probe" }, f("span", {}, `${e.schema} › ${e.link.from.join(".")} → ${e.link.to.join(".")}`), f("output", {}, Yt(e.value, 40)), f("button", {
 			type: "button",
 			class: "ls-tpan-mini",
 			disabled: !r,
@@ -10547,7 +10552,7 @@ var Aa = class {
 				schema: e.schema,
 				link: e.link
 			}).then((t) => {
-				t && (n.forced.delete(Va(e.schema, e.link)), this.update());
+				t && (n.forced.delete(Ha(e.schema, e.link)), this.update());
 			})
 		}, E("tpan.release"))));
 		e.forced.replaceChildren(...c.length ? c : [f("p", { class: "ls-hint" }, E("tpan.noForced"))]);
@@ -10569,7 +10574,7 @@ var Aa = class {
 	async forcePrompt(e = null, t = null) {
 		let n = this.#a;
 		if (!n.program || !n.testPath) return;
-		typeof t == "string" && (t = za(t));
+		typeof t == "string" && (t = Ba(t));
 		let r = n.testRun?.schemas ?? {}, i = [];
 		for (let [e, t] of Object.entries(r)) {
 			let n = (e) => t.blocks?.find((t) => t.id === e)?.label || e;
@@ -10583,7 +10588,7 @@ var Aa = class {
 				label: `${e} › ${n(r.from[0])}.${r.from[1]} → ${n(r.to[0])}.${r.to[1]}`
 			});
 		}
-		let a = t ? i.findIndex((n) => n.schema === e && Ba(n.link, t)) : 0;
+		let a = t ? i.findIndex((n) => n.schema === e && Va(n.link, t)) : 0;
 		if (t && a < 0) {
 			y(this.#e.win, {
 				icon: "warning",
@@ -10623,13 +10628,13 @@ var Aa = class {
 		if (o?.button !== "ok") return;
 		let s = i[Number(o.values.link)];
 		if (!s) return;
-		let c = Yt(o.values.value);
+		let c = Xt(o.values.value);
 		await this.#u({
 			op: "force",
 			schema: s.schema,
 			link: s.link,
 			value: c
-		}) && (n.testLog.forced ??= /* @__PURE__ */ new Map(), n.testLog.forced.set(Va(s.schema, s.link), {
+		}) && (n.testLog.forced ??= /* @__PURE__ */ new Map(), n.testLog.forced.set(Ha(s.schema, s.link), {
 			schema: s.schema,
 			link: s.link,
 			value: c
@@ -10642,17 +10647,17 @@ var Aa = class {
 			to: n.to
 		} : null);
 	}
-}, Ra = (e) => {
+}, za = (e) => {
 	let t = e.lastIndexOf(".");
 	return [e.slice(0, t), e.slice(t + 1)];
-}, za = (e) => {
+}, Ba = (e) => {
 	let [t, n] = String(e).split(">");
 	return t && n ? {
-		from: Ra(t),
-		to: Ra(n)
+		from: za(t),
+		to: za(n)
 	} : null;
-}, Ba = (e, t) => e.from[0] === t.from[0] && e.from[1] === t.from[1] && e.to[0] === t.to[0] && e.to[1] === t.to[1], Va = (e, t) => `${e}:${t.from.join(".")}>${t.to.join(".")}`;
-function Ha(e, t) {
+}, Va = (e, t) => e.from[0] === t.from[0] && e.from[1] === t.from[1] && e.to[0] === t.to[0] && e.to[1] === t.to[1], Ha = (e, t) => `${e}:${t.from.join(".")}>${t.to.join(".")}`;
+function Ua(e, t) {
 	let n = e.runner, r = [], i = e.ws?.project?.data.texts?.[T.lang] ?? {};
 	for (let [o, s] of Object.entries(t ?? {})) {
 		let t = s.size ?? {
@@ -10670,9 +10675,9 @@ function Ha(e, t) {
 			onTop: s.onTop === !0
 		}), l = {
 			chartPoints: e.limits?.chartPoints,
-			consoleView: (e) => n.consoles ? new ra(n.consoles, { console: e }).el : null,
+			consoleView: (e) => n.consoles ? new ia(n.consoles, { console: e }).el : null,
 			resourceUrl: async () => null
-		}, u = new Qi({
+		}, u = new $i({
 			window: s,
 			components: e.components ?? /* @__PURE__ */ new Map(),
 			lang: T.lang,
@@ -10687,8 +10692,8 @@ function Ha(e, t) {
 	};
 }
 // app/run.js
-var Ua = "logicstudio.args";
-function Wa(e) {
+var Wa = "logicstudio.args";
+function Ga(e) {
 	let t = [], n = "", r = !1, i = null, a = String(e ?? "");
 	for (let e = 0; e < a.length; e++) {
 		let o = a[e];
@@ -10696,7 +10701,7 @@ function Wa(e) {
 	}
 	return r && t.push(n), t;
 }
-var Ga = class {
+var Ka = class {
 	program = null;
 	live = null;
 	result = "";
@@ -10711,7 +10716,7 @@ var Ga = class {
 	#r = 5;
 	#i = /* @__PURE__ */ new Set();
 	constructor(e) {
-		this.#t = e, this.panel = new La(e);
+		this.#t = e, this.panel = new Ra(e);
 	}
 	statusText() {
 		if (!this.program) return "";
@@ -10739,7 +10744,7 @@ var Ga = class {
 			try {
 				let n = await w.status().catch(() => null);
 				this.#r = n?.limits?.testMinutes ?? 5;
-				let r = Wa(this.argsText());
+				let r = Ga(this.argsText());
 				this.program = await w.start({
 					kind: "test",
 					name: e.ws.name,
@@ -10826,9 +10831,9 @@ var Ga = class {
 			return;
 		}
 		u.length && r.bottom.setProblems(u), this.testPath = e;
-		let f = a.toJSON(), p = n ? Mt(f, n) : null;
+		let f = a.toJSON(), p = n ? Nt(f, n) : null;
 		this.testRun = {
-			schemas: Ht(o, f, { config: n }).documents.schemas,
+			schemas: Ut(o, f, { config: n }).documents.schemas,
 			config: p
 		}, this.testLog = {
 			name: d,
@@ -10849,7 +10854,7 @@ var Ga = class {
 			forced: /* @__PURE__ */ new Map()
 		}, this.#l(), this.live.on("test", (e) => this.#s(e));
 		let m = this.program.id;
-		this.live.on("report", () => this.#c(m, d)), r.bottom.showTest(), this.#e = Ha(r, c), this.panel.open();
+		this.live.on("report", () => this.#c(m, d)), r.bottom.showTest(), this.#e = Ua(r, c), this.panel.open();
 	}
 	async #a(e, t) {
 		let n = e.configs ?? [];
@@ -11004,7 +11009,7 @@ var Ga = class {
 		let e = this.#t;
 		this.live = w.live(this.program.id);
 		let { display: t } = e.linkDisplay;
-		!t.portValues && !t.linkValues && this.live.values(!1), this.consoles = new ta(this.live);
+		!t.portValues && !t.linkValues && this.live.values(!1), this.consoles = new na(this.live);
 		let n = (e) => {
 			let t = JSON.stringify(e) ?? "null";
 			this.result = E("run.closed", { value: t.length > 60 ? `${t.slice(0, 59)}…` : t });
@@ -11016,7 +11021,7 @@ var Ga = class {
 		}), this.live.on("gone", () => this.#d()), this.live.on("error", ({ message: t }) => e.bottom.setProblems([{ message: t }])), e.bottom.attach(this.consoles), this.attachAll(), this.#n = setInterval(() => e.renderStatus(), 1e3), e.refreshBar(), e.renderStatus();
 	}
 	argsText() {
-		let e = this.#u(), t = S.get(Ua, {}) ?? {};
+		let e = this.#u(), t = S.get(Wa, {}) ?? {};
 		return e && typeof t[e] == "string" ? t[e] : "";
 	}
 	#u() {
@@ -11049,12 +11054,12 @@ var Ga = class {
 			width: 520
 		});
 		if (n?.button !== "ok") return;
-		let r = { ...S.get(Ua, {}) ?? {} }, i = String(n.values.args ?? "").trim();
+		let r = { ...S.get(Wa, {}) ?? {} }, i = String(n.values.args ?? "").trim();
 		i ? r[t] = i : delete r[t];
 		let a = Object.keys(r);
 		for (let e of a.slice(0, Math.max(0, a.length - 50))) delete r[e];
 		try {
-			S.set(Ua, r);
+			S.set(Wa, r);
 		} catch {}
 		e.refreshBar();
 	}
@@ -11190,27 +11195,27 @@ var Ga = class {
 			message: E("problems.noMain")
 		}), r;
 	}
-}, Ka = 1e3, qa = /* @__PURE__ */ new Set([
+}, qa = 1e3, Ja = /* @__PURE__ */ new Set([
 	"number",
 	"text",
 	"select",
 	"checkbox"
 ]);
-function Ja(e) {
+function Ya(e) {
 	let t = new Set((e ?? []).map((e) => e.id)), n = (e ?? []).length + 1;
 	for (; t.has(`c${n}`);) n++;
 	return `c${n}`;
 }
-function Ya(e, t = (e) => e) {
+function Xa(e, t = (e) => e) {
 	return Object.entries(e?.real ?? {}).map(([e, n]) => {
 		let r = Object.values(n ?? {}).filter((e) => e !== "" && e != null).map((e) => typeof e == "string" ? e : JSON.stringify(e));
 		return r.length ? r.join(" ") : t(e);
 	});
 }
-function Xa(e) {
+function Za(e) {
 	return (e?.safety?.alarms ?? []).length > 0 && (e?.safety?.safe ?? []).length > 0 ? [] : (e?.configs ?? []).filter((e) => Object.keys(e.real ?? {}).length > 0);
 }
-function Za(e, t) {
+function Qa(e, t) {
 	let n = String(t ?? "").trim();
 	if (n !== "") {
 		if (e?.type === "number") {
@@ -11220,7 +11225,7 @@ function Za(e, t) {
 		return e?.type === "checkbox" ? n === "true" || n !== "false" && void 0 : n;
 	}
 }
-function Qa(e) {
+function $a(e) {
 	let t = [];
 	return e?.breakpoint && t.push({ kind: "breakpoint" }), [
 		"skip",
@@ -11228,13 +11233,13 @@ function Qa(e) {
 		"fail"
 	].includes(e?.mode) && t.push({ kind: e.mode }), e?.repeat?.untilPass ? t.push({
 		kind: "until",
-		n: $a(e.repeat.max ?? 10)
+		n: eo(e.repeat.max ?? 10)
 	}) : e?.repeat?.times > 1 && t.push({
 		kind: "times",
-		n: $a(e.repeat.times)
+		n: eo(e.repeat.times)
 	}), t;
 }
-var $a = (e) => Math.max(1, Math.min(Ka, Math.round(Number(e) || 1))), eo = [
+var eo = (e) => Math.max(1, Math.min(qa, Math.round(Number(e) || 1))), to = [
 	"set",
 	"ramp",
 	"wave",
@@ -11245,37 +11250,37 @@ var $a = (e) => Math.max(1, Math.min(Ka, Math.round(Number(e) || 1))), eo = [
 	"fault",
 	"note",
 	"repeat"
-], to = [
+], no = [
 	1,
 	10,
 	100,
 	0
-], no = [
+], ro = [
 	"sine",
 	"square",
 	"triangle",
 	"saw"
-], ro = [
+], io = [
 	"none",
 	"stuck",
 	"dropout",
 	"spike",
 	"noise",
 	"offline"
-], io = [
+], ao = [
 	"port",
 	"probe",
 	"capture",
 	"console",
 	"ui"
-], ao = [
+], oo = [
 	"setup",
 	"steps",
 	"cleanup"
-], oo = 200, so = 20, co = 500, lo = (e, t, n = null) => f("label", { class: "ls-field" }, f("span", {}, e), t, n ? f("small", { class: "ls-hint" }, n) : null), uo = (e, ...t) => f("div", { class: "ls-ts-sec" }, f("h3", {}, e), ...t), fo = (e) => {
+], so = 200, co = 20, lo = 500, uo = (e, t, n = null) => f("label", { class: "ls-field" }, f("span", {}, e), t, n ? f("small", { class: "ls-hint" }, n) : null), fo = (e, ...t) => f("div", { class: "ls-ts-sec" }, f("h3", {}, e), ...t), po = (e) => {
 	let t = Number(String(e ?? "").replace(",", "."));
 	return Number.isFinite(t) ? t : void 0;
-}, K = (e, t) => f("label", { class: "ls-ts-f" }, f("span", {}, e), t), po = class {
+}, K = (e, t) => f("label", { class: "ls-ts-f" }, f("span", {}, e), t), mo = class {
 	el;
 	doc;
 	path;
@@ -11314,7 +11319,7 @@ var $a = (e) => Math.max(1, Math.min(Ka, Math.round(Number(e) || 1))), eo = [
 		this.#o(e, t, { redraw: !0 }), e === "scenario" && (this.#n = this.doc.data.scenarios.length - 1), this.render();
 	}
 	insertTemplate(e) {
-		return Hr(this.#e, this, e.id);
+		return Ur(this.#e, this, e.id);
 	}
 	#s(e) {
 		return H(this.#e, {
@@ -11332,8 +11337,8 @@ var $a = (e) => Math.max(1, Math.min(Ka, Math.round(Number(e) || 1))), eo = [
 			if (!n) continue;
 			let a = await e.doc(n).catch(() => null);
 			if (!a) continue;
-			let { schema: o } = Rt(a.toJSON(), t.schemas?.[i]);
-			t.scope?.kind === "part" && (o = Ut(o, t.scope.blocks ?? []).schema);
+			let { schema: o } = zt(a.toJSON(), t.schemas?.[i]);
+			t.scope?.kind === "part" && (o = Wt(o, t.scope.blocks ?? []).schema);
 			for (let e of o.blocks) r.push({
 				schema: i,
 				id: e.id,
@@ -11398,7 +11403,7 @@ var $a = (e) => Math.max(1, Math.min(Ka, Math.round(Number(e) || 1))), eo = [
 				let i = new Set(r.scope.schemas ?? []);
 				t ? i.add(e) : i.delete(e), r.scope.schemas = n.filter((e) => i.has(e));
 			}, { redraw: !0 })
-		})))) : r.kind === "part" && (i.push(lo(E("test.partSchema"), x({
+		})))) : r.kind === "part" && (i.push(uo(E("test.partSchema"), x({
 			value: r.schema,
 			options: n,
 			onChange: (e) => this.#o("scope", (t) => {
@@ -11408,13 +11413,13 @@ var $a = (e) => Math.max(1, Math.min(Ka, Math.round(Number(e) || 1))), eo = [
 			label: E("test.partFromSelection"),
 			icon: m("lasso"),
 			onClick: () => this.#p()
-		}))), uo(E("test.general"), lo(E("options.description"), C({
+		}))), fo(E("test.general"), uo(E("options.description"), C({
 			value: e.description ?? "",
 			maxLength: 2e3,
 			onChange: (e) => this.#o("description", (t) => {
 				t.description = e;
 			})
-		})), lo(E("test.scope.label"), x({
+		})), uo(E("test.scope.label"), x({
 			value: r.kind,
 			options: [
 				"project",
@@ -11440,9 +11445,9 @@ var $a = (e) => Math.max(1, Math.min(Ka, Math.round(Number(e) || 1))), eo = [
 			onChange: (e) => this.#o("isolated", (t) => {
 				t.isolated = e;
 			})
-		}), f("p", { class: "ls-hint ind" }, E("test.isolatedHint")), f("div", { class: "ls-ts-row" }, lo(E("test.speed"), x({
+		}), f("p", { class: "ls-hint ind" }, E("test.isolatedHint")), f("div", { class: "ls-ts-row" }, uo(E("test.speed"), x({
 			value: String(e.time?.speed ?? 1),
-			options: to.map((e) => ({
+			options: no.map((e) => ({
 				value: String(e),
 				label: E(`test.speed.${e}`)
 			})),
@@ -11452,30 +11457,30 @@ var $a = (e) => Math.max(1, Math.min(Ka, Math.round(Number(e) || 1))), eo = [
 					speed: Number(e)
 				};
 			})
-		}), E("test.speedHint")), lo(E("test.seed"), C({
+		}), E("test.speedHint")), uo(E("test.seed"), C({
 			type: "number",
 			value: e.seed ?? 1,
 			min: 1,
 			step: 1,
 			onChange: (e) => this.#o("seed", (t) => {
-				t.seed = Math.max(1, Math.round(fo(e) ?? 1));
+				t.seed = Math.max(1, Math.round(po(e) ?? 1));
 			})
-		}), E("test.seedHint")), lo(E("test.maxSeconds"), C({
+		}), E("test.seedHint")), uo(E("test.maxSeconds"), C({
 			type: "number",
 			value: e.maxSeconds ?? 3600,
 			min: 1,
 			step: 1,
 			onChange: (e) => this.#o("maxSeconds", (t) => {
-				t.maxSeconds = Math.max(1, Math.round(fo(e) ?? 3600));
+				t.maxSeconds = Math.max(1, Math.round(po(e) ?? 3600));
 			})
-		}), E("test.maxSecondsHint")), lo(E("tsx.cycle"), C({
+		}), E("test.maxSecondsHint")), uo(E("tsx.cycle"), C({
 			type: "number",
 			value: e.cycleMs ?? 0,
 			min: 0,
 			max: 6e4,
 			step: 1,
 			onChange: (e) => this.#o("cycleMs", (t) => {
-				t.cycleMs = Math.min(6e4, Math.max(0, Math.round(fo(e) ?? 0)));
+				t.cycleMs = Math.min(6e4, Math.max(0, Math.round(po(e) ?? 0)));
 			})
 		}), E("tsx.cycleHint"))));
 	}
@@ -11510,7 +11515,7 @@ var $a = (e) => Math.max(1, Math.min(Ka, Math.round(Number(e) || 1))), eo = [
 			class: "ls-link-btn danger",
 			onclick: () => this.#g(n)
 		}, E("options.remove"))))), i = e.scope?.kind === "part";
-		return uo(E("test.schemas"), f("p", { class: "ls-hint" }, E(i ? "test.schemasPartHint" : "test.schemasHint")), f("table", { class: "ls-opt-table" }, ...n, ...i ? [] : r), i ? null : f("div", { class: "ls-insp-acts" }, o({
+		return fo(E("test.schemas"), f("p", { class: "ls-hint" }, E(i ? "test.schemasPartHint" : "test.schemasHint")), f("table", { class: "ls-opt-table" }, ...n, ...i ? [] : r), i ? null : f("div", { class: "ls-insp-acts" }, o({
 			label: E("test.newModel"),
 			icon: m("plus"),
 			onClick: () => this.#h()
@@ -11616,9 +11621,9 @@ var $a = (e) => Math.max(1, Math.min(Ka, Math.round(Number(e) || 1))), eo = [
 			type: "button",
 			class: "ls-ts-chip add",
 			title: E("test.addScenario"),
-			disabled: t.length >= so,
+			disabled: t.length >= co,
 			onclick: () => this.#y()
-		}, "+"), i = t[this.#n], a = i ? [f("div", { class: "ls-ts-row" }, lo(E("explorer.name"), C({
+		}, "+"), i = t[this.#n], a = i ? [f("div", { class: "ls-ts-row" }, uo(E("explorer.name"), C({
 			value: i.name,
 			maxLength: 80,
 			onChange: (e) => e.trim() && this.#o("scenario", (t) => {
@@ -11632,7 +11637,7 @@ var $a = (e) => Math.max(1, Math.min(Ka, Math.round(Number(e) || 1))), eo = [
 		}), o({
 			label: E("menu.duplicate"),
 			icon: m("copy"),
-			disabled: t.length >= so,
+			disabled: t.length >= co,
 			onClick: () => this.#y(i)
 		}), o({
 			label: E("tpl.saveAs"),
@@ -11643,8 +11648,8 @@ var $a = (e) => Math.max(1, Math.min(Ka, Math.round(Number(e) || 1))), eo = [
 			icon: m("trash"),
 			danger: !0,
 			onClick: () => this.#b()
-		})), ...ao.map((e) => this.#x(i, e))] : [f("p", { class: "ls-empty" }, E("test.noScenarios"))], s = Wr(this.#e, this, "testScenario", !0);
-		return t.length >= so && (s.disabled = !0), uo(E("test.scenarios"), f("p", { class: "ls-hint" }, E("test.scenariosHint")), f("div", { class: "ls-ts-chips" }, ...n, r, s), ...a);
+		})), ...oo.map((e) => this.#x(i, e))] : [f("p", { class: "ls-empty" }, E("test.noScenarios"))], s = Gr(this.#e, this, "testScenario", !0);
+		return t.length >= co && (s.disabled = !0), fo(E("test.scenarios"), f("p", { class: "ls-hint" }, E("test.scenariosHint")), f("div", { class: "ls-ts-chips" }, ...n, r, s), ...a);
 	}
 	#y(e = null) {
 		this.#o("scenario", (t) => {
@@ -11682,8 +11687,8 @@ var $a = (e) => Math.max(1, Math.min(Ka, Math.round(Number(e) || 1))), eo = [
 		return f("div", { class: "ls-ts-phase" }, f("h4", { class: "ls-opt-h" }, E(`test.phase.${t}`), f("span", { class: "ls-hint" }, ` — ${E(`test.phase.${t}.hint`)}`)), r.length ? f("div", { class: "ls-ts-steps" }, ...r) : f("p", { class: "ls-empty" }, E("test.noSteps")), f("button", {
 			type: "button",
 			class: "ls-link-btn",
-			disabled: n.length >= oo,
-			onclick: (e) => b(e.clientX, e.clientY, eo.map((e) => ({
+			disabled: n.length >= so,
+			onclick: (e) => b(e.clientX, e.clientY, to.map((e) => ({
 				label: E(`test.do.${e}`),
 				action: () => this.#S(t, e)
 			})))
@@ -11795,7 +11800,7 @@ var $a = (e) => Math.max(1, Math.min(Ka, Math.round(Number(e) || 1))), eo = [
 			title: E("tsx.stepMenu"),
 			"aria-haspopup": "menu",
 			onclick: (t) => this.#T(t, e, i)
-		}, m("more"))), s = e.do === "repeat" ? [] : Qa(e), c = [
+		}, m("more"))), s = e.do === "repeat" ? [] : $a(e), c = [
 			"skip",
 			"pass",
 			"fail"
@@ -11813,7 +11818,7 @@ var $a = (e) => Math.max(1, Math.min(Ka, Math.round(Number(e) || 1))), eo = [
 			step: .1,
 			className: "num",
 			onChange: (e) => i((t) => {
-				t.after = Math.max(0, fo(e) ?? 0);
+				t.after = Math.max(0, po(e) ?? 0);
 			})
 		})), ...a, o);
 	}
@@ -11896,7 +11901,7 @@ var $a = (e) => Math.max(1, Math.min(Ka, Math.round(Number(e) || 1))), eo = [
 			}]
 		});
 		if (i?.button !== "ok") return;
-		let a = $a(i.values.n);
+		let a = eo(i.values.n);
 		t((e) => {
 			e.repeat = n ? {
 				untilPass: !0,
@@ -11967,7 +11972,7 @@ var $a = (e) => Math.max(1, Math.min(Ka, Math.round(Number(e) || 1))), eo = [
 		return C({
 			value: e === void 0 ? "" : typeof e == "string" ? e : JSON.stringify(e),
 			placeholder: n,
-			onChange: (e) => t(Yt(e))
+			onChange: (e) => t(Xt(e))
 		});
 	}
 	#j(e, t) {
@@ -11976,7 +11981,7 @@ var $a = (e) => Math.max(1, Math.min(Ka, Math.round(Number(e) || 1))), eo = [
 			value: e ?? "",
 			step: "any",
 			className: "num",
-			onChange: (e) => t(fo(e))
+			onChange: (e) => t(po(e))
 		});
 	}
 	#M(e, t) {
@@ -12011,7 +12016,7 @@ var $a = (e) => Math.max(1, Math.min(Ka, Math.round(Number(e) || 1))), eo = [
 				r(),
 				K(E("test.shape"), x({
 					value: e.shape ?? "sine",
-					options: no.map((e) => ({
+					options: ro.map((e) => ({
 						value: e,
 						label: E(`test.shape.${e}`)
 					})),
@@ -12096,7 +12101,7 @@ var $a = (e) => Math.max(1, Math.min(Ka, Math.round(Number(e) || 1))), eo = [
 				}), (e) => e.type === "test.sensor")),
 				K(E("test.fault"), x({
 					value: e.fault ?? "stuck",
-					options: ro.map((e) => ({
+					options: io.map((e) => ({
 						value: e,
 						label: E(`test.fault.${e}`)
 					})),
@@ -12113,7 +12118,7 @@ var $a = (e) => Math.max(1, Math.min(Ka, Math.round(Number(e) || 1))), eo = [
 	#N(e, t, { alarm: n = !1 } = {}) {
 		let r = e.source ?? { kind: "port" }, i = [K(E("test.source"), x({
 			value: r.kind,
-			options: io.map((e) => ({
+			options: ao.map((e) => ({
 				value: e,
 				label: E(`test.source.${e}`)
 			})),
@@ -12200,7 +12205,7 @@ var $a = (e) => Math.max(1, Math.min(Ka, Math.round(Number(e) || 1))), eo = [
 		let a = e.op ?? "eq";
 		if (i.push(K(E("test.op"), x({
 			value: a,
-			options: Wt.map((e) => ({
+			options: Gt.map((e) => ({
 				value: e,
 				label: E(`test.op.${e}`)
 			})),
@@ -12219,7 +12224,7 @@ var $a = (e) => Math.max(1, Math.min(Ka, Math.round(Number(e) || 1))), eo = [
 			t.tolerance = e;
 		})))), n) return i.push(K(E("tsx.during"), this.#j(e.during ?? 0, (e) => t((t) => {
 			t.during = Math.max(0, e ?? 0);
-		})))), i.push(f("span", { class: "ls-hint ls-ts-desc" }, qt({
+		})))), i.push(f("span", { class: "ls-hint ls-ts-desc" }, Jt({
 			op: a,
 			value: e.value,
 			value2: e.value2,
@@ -12241,7 +12246,7 @@ var $a = (e) => Math.max(1, Math.min(Ka, Math.round(Number(e) || 1))), eo = [
 			}, !0)
 		}))), o !== "now" && i.push(K(E("test.seconds"), this.#j(e[o], (e) => t((t) => {
 			t[o] = Math.max(0, e ?? 0);
-		})))), i.push(f("span", { class: "ls-hint ls-ts-desc" }, qt({
+		})))), i.push(f("span", { class: "ls-hint ls-ts-desc" }, Jt({
 			op: a,
 			value: e.value,
 			value2: e.value2,
@@ -12285,7 +12290,7 @@ var $a = (e) => Math.max(1, Math.min(Ka, Math.round(Number(e) || 1))), eo = [
 				placeholder: n.side === "out" ? E("test.casePlaceholder") : "",
 				onChange: (e) => this.#o("cases", (i) => {
 					let a = i.cases.rows[t];
-					a[r] ??= {}, e.trim() === "" ? delete a[r][n.key] : a[r][n.key] = n.side === "in" ? Yt(e) : e.trim();
+					a[r] ??= {}, e.trim() === "" ? delete a[r][n.key] : a[r][n.key] = n.side === "in" ? Xt(e) : e.trim();
 				})
 			}));
 		}), f("td", {}, f("button", {
@@ -12296,14 +12301,14 @@ var $a = (e) => Math.max(1, Math.min(Ka, Math.round(Number(e) || 1))), eo = [
 				e.cases.rows.splice(t, 1);
 			}, { redraw: !0 })
 		}, m("trash")))));
-		return uo(E("test.cases"), f("p", { class: "ls-hint" }, E("test.casesHint")), n.length ? f("div", { class: "ls-ts-cases" }, f("table", { class: "ls-opt-table" }, r, ...i)) : null, f("div", { class: "ls-insp-acts" }, o({
+		return fo(E("test.cases"), f("p", { class: "ls-hint" }, E("test.casesHint")), n.length ? f("div", { class: "ls-ts-cases" }, f("table", { class: "ls-opt-table" }, r, ...i)) : null, f("div", { class: "ls-insp-acts" }, o({
 			label: E("test.addColumn"),
 			icon: m("cols"),
 			onClick: () => this.#I()
 		}), o({
 			label: E("test.addCase"),
 			icon: m("plus"),
-			disabled: !n.length || t.rows.length >= co,
+			disabled: !n.length || t.rows.length >= lo,
 			onClick: () => this.#o("cases", (e) => {
 				e.cases.rows.push({
 					name: `${E("test.case")} ${e.cases.rows.length + 1}`,
@@ -12311,7 +12316,7 @@ var $a = (e) => Math.max(1, Math.min(Ka, Math.round(Number(e) || 1))), eo = [
 					out: {}
 				});
 			}, { redraw: !0 })
-		}), Wr(this.#e, this, "testCases"), n.length ? o({
+		}), Gr(this.#e, this, "testCases"), n.length ? o({
 			label: E("tpl.saveAs"),
 			icon: m("template"),
 			onClick: () => this.#s("testCases")
@@ -12322,7 +12327,7 @@ var $a = (e) => Math.max(1, Math.min(Ka, Math.round(Number(e) || 1))), eo = [
 		if (e.scope?.kind === "part") {
 			let n = this.#e.ws, r = await n.doc(n.project.data.schemas[e.scope.schema]).catch(() => null);
 			if (r) {
-				let n = Ut(Rt(r.toJSON(), e.schemas?.[e.scope.schema]).schema, e.scope.blocks ?? []);
+				let n = Wt(zt(r.toJSON(), e.schemas?.[e.scope.schema]).schema, e.scope.blocks ?? []);
 				t.push(...n.inputs.map((e) => ({
 					side: "in",
 					key: `${e.block}.${e.port}`
@@ -12404,7 +12409,7 @@ var $a = (e) => Math.max(1, Math.min(Ka, Math.round(Number(e) || 1))), eo = [
 			let s = (e, t = !1) => this.#o("config", (t) => {
 				e(t.configs[a]);
 			}, { redraw: t }), c = f("span", { class: "ls-tsx-use" }), l = () => {
-				let e = Ya(this.doc.data.configs[a], i);
+				let e = Xa(this.doc.data.configs[a], i);
 				c.textContent = e.length ? E("tsx.uses", { list: e.join(", ") }) : E("tsx.allSimulated"), c.classList.toggle("real", e.length > 0);
 			};
 			l();
@@ -12427,7 +12432,7 @@ var $a = (e) => Math.max(1, Math.min(Ka, Math.round(Number(e) || 1))), eo = [
 					n === void 0 ? delete i[e] : i[e] = n;
 				}), l)) : null);
 			});
-			return f("div", { class: "ls-tsx-card" }, f("div", { class: "ls-ts-row" }, lo(E("explorer.name"), C({
+			return f("div", { class: "ls-tsx-card" }, f("div", { class: "ls-ts-row" }, uo(E("explorer.name"), C({
 				value: e.name,
 				maxLength: 80,
 				onChange: (e) => e.trim() && s((t) => {
@@ -12447,7 +12452,7 @@ var $a = (e) => Math.max(1, Math.min(Ka, Math.round(Number(e) || 1))), eo = [
 				}, { redraw: !0 })
 			})), c, u.length ? f("div", { class: "ls-tsx-rows" }, ...u) : f("p", { class: "ls-hint" }, E("tsx.noReplaced")));
 		});
-		return uo(E("tsx.configs"), f("p", { class: "ls-hint" }, E("tsx.configsHint")), ...a, f("div", { class: "ls-insp-acts" }, o({
+		return fo(E("tsx.configs"), f("p", { class: "ls-hint" }, E("tsx.configsHint")), ...a, f("div", { class: "ls-insp-acts" }, o({
 			label: E("tsx.addConfig"),
 			icon: m("plus"),
 			disabled: t.length >= 20,
@@ -12455,12 +12460,12 @@ var $a = (e) => Math.max(1, Math.min(Ka, Math.round(Number(e) || 1))), eo = [
 		})));
 	}
 	#z(e, t, n, r) {
-		let i = this.#e, a = (i.blockDef(e.real)?.config ?? []).filter((e) => qa.has(e.type));
+		let i = this.#e, a = (i.blockDef(e.real)?.config ?? []).filter((e) => Ja.has(e.type));
 		if (!a.length) return [f("span", { class: "ls-hint" }, E("tsx.noSettings"))];
 		let o = (e) => e == null ? "" : String(e);
 		return a.map((a) => {
 			let s = e.realConfig?.[a.key] ?? a.default, c = (e) => {
-				n(a.key, Za(a, e)), r();
+				n(a.key, Qa(a, e)), r();
 			}, l;
 			if (a.type === "select" || a.type === "checkbox") {
 				let e = a.type === "checkbox" ? [{
@@ -12498,7 +12503,7 @@ var $a = (e) => Math.max(1, Math.min(Ka, Math.round(Number(e) || 1))), eo = [
 	#B(e = null) {
 		this.#o("config", (t) => {
 			t.configs ??= [];
-			let n = Ja(t.configs);
+			let n = Ya(t.configs);
 			t.configs.push(e ? {
 				...JSON.parse(JSON.stringify(e)),
 				id: n,
@@ -12514,7 +12519,7 @@ var $a = (e) => Math.max(1, Math.min(Ka, Math.round(Number(e) || 1))), eo = [
 		let t = e.safety ?? {
 			alarms: [],
 			safe: []
-		}, n = Xa(e), r = t.alarms.map((e, t) => {
+		}, n = Za(e), r = t.alarms.map((e, t) => {
 			let n = (e, n = !1) => this.#o("safety", (n) => {
 				e(n.safety.alarms[t]);
 			}, { redraw: n });
@@ -12592,7 +12597,7 @@ var $a = (e) => Math.max(1, Math.min(Ka, Math.round(Number(e) || 1))), eo = [
 				value: 0
 			});
 		}, { redraw: !0 });
-		return uo(E("tsx.safety"), f("p", { class: "ls-hint" }, E("tsx.safetyHint")), n.length ? f("p", {
+		return fo(E("tsx.safety"), f("p", { class: "ls-hint" }, E("tsx.safetyHint")), n.length ? f("p", {
 			class: "ls-tsx-warn",
 			role: "status"
 		}, m("warning"), E("tsx.unsafe", { list: n.map((e) => e.name).join(", ") })) : null, f("h4", { class: "ls-opt-h" }, E("tsx.alarms")), r.length ? f("div", { class: "ls-ts-steps" }, ...r) : f("p", { class: "ls-empty" }, E("tsx.noAlarms")), f("button", {
@@ -12613,13 +12618,13 @@ var $a = (e) => Math.max(1, Math.min(Ka, Math.round(Number(e) || 1))), eo = [
 			class: "ls-link-btn",
 			onclick: () => this.#e.openReport(e.id)
 		}, e.name.replace(/\.lsrep$/i, "")))));
-		return uo(E("test.reports"), f("p", { class: "ls-hint" }, E("test.reportsHint")), t.length ? f("table", { class: "ls-opt-table" }, ...n) : f("p", { class: "ls-empty" }, E("test.noReports")));
+		return fo(E("test.reports"), f("p", { class: "ls-hint" }, E("test.reportsHint")), t.length ? f("table", { class: "ls-opt-table" }, ...n) : f("p", { class: "ls-empty" }, E("test.noReports")));
 	}
-}, mo = (e) => Number.isFinite(e) ? `${(e / 1e3).toFixed(+(e < 1e4))} s` : "", ho = (e) => typeof e == "number" ? e : typeof e == "boolean" ? Number(e) : NaN, go = (e) => e == null ? "" : typeof e == "string" ? e : JSON.stringify(e), _o = (e) => {
-	let t = go(e);
+}, ho = (e) => Number.isFinite(e) ? `${(e / 1e3).toFixed(+(e < 1e4))} s` : "", go = (e) => typeof e == "number" ? e : typeof e == "boolean" ? Number(e) : NaN, _o = (e) => e == null ? "" : typeof e == "string" ? e : JSON.stringify(e), vo = (e) => {
+	let t = _o(e);
 	return /[",\r\n]/.test(t) ? `"${t.replace(/"/g, "\"\"")}"` : t;
 };
-function vo(e, t) {
+function yo(e, t) {
 	let n = (e) => e ? t(`test.verdict.${e}`) : "", r = [[
 		"type",
 		"scenario",
@@ -12636,7 +12641,7 @@ function vo(e, t) {
 			i.name,
 			e,
 			(a / 1e3).toFixed(3),
-			go(o),
+			_o(o),
 			"",
 			"",
 			""
@@ -12672,16 +12677,16 @@ function vo(e, t) {
 		Object.entries(i.got ?? {}).map(([e, t]) => `${e}=${t}`).join("; "),
 		n(i.verdict)
 	]);
-	return `${r.map((e) => e.map(_o).join(",")).join("\r\n")}\r\n`;
+	return `${r.map((e) => e.map(vo).join(",")).join("\r\n")}\r\n`;
 }
-var yo = /* @__PURE__ */ new Set(["failed", "error"]), bo = (e) => e?.forced ?? e?.verdict ?? null;
-function xo(e, t) {
+var bo = /* @__PURE__ */ new Set(["failed", "error"]), xo = (e) => e?.forced ?? e?.verdict ?? null;
+function So(e, t) {
 	if (!e) return "added";
 	if (!t) return "removed";
-	let n = bo(e), r = bo(t);
-	return n === r ? (e.got ?? null) !== (t.got ?? null) || (e.expected ?? null) !== (t.expected ?? null) ? "changed" : "same" : yo.has(r) && !yo.has(n) ? "newFail" : !yo.has(r) && yo.has(n) && (r === "passed" || r === "ok") ? "newPass" : "changed";
+	let n = xo(e), r = xo(t);
+	return n === r ? (e.got ?? null) !== (t.got ?? null) || (e.expected ?? null) !== (t.expected ?? null) ? "changed" : "same" : bo.has(r) && !bo.has(n) ? "newFail" : !bo.has(r) && bo.has(n) && (r === "passed" || r === "ok") ? "newPass" : "changed";
 }
-function So(e, t) {
+function Co(e, t) {
 	let n = /* @__PURE__ */ new Map();
 	for (let r of e?.steps ?? []) (r.do === "check" || ["failed", "error"].includes(r.verdict) || r.forced) && n.set(`step:${r.phase}:${r.index}`, {
 		name: `${r.index}. ${r.label || r.expected || (t ? t(`test.do.${r.do}`) : r.do)}`,
@@ -12698,7 +12703,7 @@ function So(e, t) {
 	});
 	return n;
 }
-function Co(e, t, n = null) {
+function wo(e, t, n = null) {
 	let r = {
 		scenarios: [],
 		checks: [],
@@ -12717,14 +12722,14 @@ function Co(e, t, n = null) {
 		return t >= 0 ? i.splice(t, 1)[0] : null;
 	}, o = (t?.scenarios ?? []).map((e) => [a(e), e]).concat(i.map((e) => [e, null]));
 	for (let [e, t] of o) {
-		let i = (t ?? e).name, a = xo(e, t);
+		let i = (t ?? e).name, a = So(e, t);
 		r.scenarios.push({
 			name: i,
 			before: e ? { verdict: e.verdict } : null,
 			now: t ? { verdict: t.verdict } : null,
-			change: a === "changed" && bo(e) === bo(t) ? "same" : a
+			change: a === "changed" && xo(e) === xo(t) ? "same" : a
 		});
-		let o = So(e, n), s = So(t, n);
+		let o = Co(e, n), s = Co(t, n);
 		for (let e of /* @__PURE__ */ new Set([...s.keys(), ...o.keys()])) {
 			let t = o.get(e) ?? null, n = s.get(e) ?? null;
 			r.checks.push({
@@ -12732,7 +12737,7 @@ function Co(e, t, n = null) {
 				name: (n ?? t).name,
 				before: t,
 				now: n,
-				change: xo(t, n)
+				change: So(t, n)
 			});
 		}
 	}
@@ -12751,7 +12756,7 @@ function Co(e, t, n = null) {
 				verdict: e.verdict,
 				got: n(e)
 			},
-			change: xo(t && {
+			change: So(t && {
 				verdict: t.verdict,
 				got: n(t)
 			}, {
@@ -12770,9 +12775,9 @@ function Co(e, t, n = null) {
 		...r.scenarios,
 		...r.checks,
 		...r.cases
-	].filter((e) => e.change === "newFail" || e.change === "newPass" || e.change === "changed" && bo(e.before) !== bo(e.now)).length, r;
+	].filter((e) => e.change === "newFail" || e.change === "newPass" || e.change === "changed" && xo(e.before) !== xo(e.now)).length, r;
 }
-var q = (e) => go(e).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"), wo = [
+var q = (e) => _o(e).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"), To = [
 	"#3b82f6",
 	"#f97316",
 	"#10b981",
@@ -12781,8 +12786,8 @@ var q = (e) => go(e).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, 
 	"#14b8a6",
 	"#eab308",
 	"#ec4899"
-], To = 8;
-function Eo(e, t) {
+], Eo = 8;
+function Do(e, t) {
 	let n = e.flatMap((e) => e.data), r = Math.min(...n.map((e) => e.x)), i = Math.max(...n.map((e) => e.x)), a = Math.min(...n.map((e) => e.y)), o = Math.max(...n.map((e) => e.y));
 	i - r < 1e-9 && (r -= .5, i += .5), o - a < 1e-9 && (--a, o += 1);
 	let s = (o - a) * .05;
@@ -12793,29 +12798,29 @@ function Eo(e, t) {
 		d.push(`<line x1="52" x2="748" y1="${l(t).toFixed(1)}" y2="${l(t).toFixed(1)}" stroke="#e5e7eb"/><text x="46" y="${(l(t) + 4).toFixed(1)}" text-anchor="end">${u(t)}</text>`), d.push(`<text x="${c(n).toFixed(1)}" y="202" text-anchor="middle">${u(n)}</text>`);
 	}
 	let f = e.map((e, t) => {
-		let n = e.data.map((e) => `${c(e.x).toFixed(1)},${l(e.y).toFixed(1)}`).join(" "), r = wo[t % wo.length];
+		let n = e.data.map((e) => `${c(e.x).toFixed(1)},${l(e.y).toFixed(1)}`).join(" "), r = To[t % To.length];
 		return e.data.length === 1 ? `<circle cx="${c(e.data[0].x).toFixed(1)}" cy="${l(e.data[0].y).toFixed(1)}" r="3" fill="${r}"/>` : `<polyline fill="none" stroke="${r}" stroke-width="1.5" points="${n}"/>`;
 	}).join("");
-	return `<div class="legend">${e.map((e, t) => `<span class="lg"><i style="background:${wo[t % wo.length]}"></i>${q(e.name)}</span>`).join("")}</div><svg viewBox="0 0 760 220" width="100%" role="img" font-size="10" fill="#555">${d.join("")}<line x1="52" x2="52" y1="10" y2="186" stroke="#9ca3af"/><line x1="52" x2="748" y1="186" y2="186" stroke="#9ca3af"/>${f}<text x="400" y="216" text-anchor="middle">${q(t)}</text></svg>`;
+	return `<div class="legend">${e.map((e, t) => `<span class="lg"><i style="background:${To[t % To.length]}"></i>${q(e.name)}</span>`).join("")}</div><svg viewBox="0 0 760 220" width="100%" role="img" font-size="10" fill="#555">${d.join("")}<line x1="52" x2="52" y1="10" y2="186" stroke="#9ca3af"/><line x1="52" x2="748" y1="186" y2="186" stroke="#9ca3af"/>${f}<text x="400" y="216" text-anchor="middle">${q(t)}</text></svg>`;
 }
-var Do = "body{font:14px/1.45 system-ui,-apple-system,Segoe UI,sans-serif;color:#1f2937;margin:24px auto;max-width:980px;padding:0 16px}\nh1{font-size:22px;margin:0 0 4px}h2{font-size:17px;margin:22px 0 6px}h3{font-size:14px;margin:14px 0 4px}\n.v{display:inline-block;font-size:11px;font-weight:600;border-radius:9px;padding:1px 8px;background:#e5e7eb;color:#374151;white-space:nowrap}\n.v.passed,.v.ok{background:#dcfce7;color:#166534}.v.failed{background:#fee2e2;color:#991b1b}.v.error{background:#fde68a;color:#92400e}.v.skipped,.v.stopped{background:#e0e7ff;color:#3730a3}\n.v.forced{outline:2px dashed #b45309;outline-offset:1px}\n.hint{color:#6b7280;font-size:12px}.err{color:#991b1b}.warn{color:#92400e}\ntable{border-collapse:collapse;width:100%;margin:4px 0 10px;font-size:12.5px}th,td{border-bottom:1px solid #e5e7eb;text-align:left;padding:3px 6px;vertical-align:top}th{color:#6b7280;font-weight:600}\ntr.failed td,tr.error td{background:#fef2f2}\npre{background:#f9fafb;border:1px solid #e5e7eb;padding:8px;font-size:11.5px;white-space:pre-wrap;max-height:none}\n.bar{height:8px;background:#e5e7eb;border-radius:4px;overflow:hidden;max-width:420px}.bar i{display:block;height:100%;background:#16a34a}\n.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12px;margin:4px 0}.lg i{display:inline-block;width:10px;height:10px;margin-right:4px;vertical-align:-1px}\n.scn{border-top:2px solid #e5e7eb;margin-top:18px;padding-top:6px}\n@media print{body{margin:0;max-width:none}.scn{break-inside:auto}tr,svg{break-inside:avoid}}";
-function Oo(e, { t, lang: n = "it" } = {}) {
+var Oo = "body{font:14px/1.45 system-ui,-apple-system,Segoe UI,sans-serif;color:#1f2937;margin:24px auto;max-width:980px;padding:0 16px}\nh1{font-size:22px;margin:0 0 4px}h2{font-size:17px;margin:22px 0 6px}h3{font-size:14px;margin:14px 0 4px}\n.v{display:inline-block;font-size:11px;font-weight:600;border-radius:9px;padding:1px 8px;background:#e5e7eb;color:#374151;white-space:nowrap}\n.v.passed,.v.ok{background:#dcfce7;color:#166534}.v.failed{background:#fee2e2;color:#991b1b}.v.error{background:#fde68a;color:#92400e}.v.skipped,.v.stopped{background:#e0e7ff;color:#3730a3}\n.v.forced{outline:2px dashed #b45309;outline-offset:1px}\n.hint{color:#6b7280;font-size:12px}.err{color:#991b1b}.warn{color:#92400e}\ntable{border-collapse:collapse;width:100%;margin:4px 0 10px;font-size:12.5px}th,td{border-bottom:1px solid #e5e7eb;text-align:left;padding:3px 6px;vertical-align:top}th{color:#6b7280;font-weight:600}\ntr.failed td,tr.error td{background:#fef2f2}\npre{background:#f9fafb;border:1px solid #e5e7eb;padding:8px;font-size:11.5px;white-space:pre-wrap;max-height:none}\n.bar{height:8px;background:#e5e7eb;border-radius:4px;overflow:hidden;max-width:420px}.bar i{display:block;height:100%;background:#16a34a}\n.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12px;margin:4px 0}.lg i{display:inline-block;width:10px;height:10px;margin-right:4px;vertical-align:-1px}\n.scn{border-top:2px solid #e5e7eb;margin-top:18px;padding-top:6px}\n@media print{body{margin:0;max-width:none}.scn{break-inside:auto}tr,svg{break-inside:avoid}}";
+function ko(e, { t, lang: n = "it" } = {}) {
 	let r = e ?? {}, i = (e, n = null, r = null) => `<span class="v ${q(n ?? e)}${n ? " forced" : ""}"${n ? ` title="${q(t("rep.forcedActual", { verdict: t(`test.verdict.${r ?? e}`) }))}"` : ""}>${q(t(`test.verdict.${n ?? e}`))}${n ? ` · ${q(t("rep.forcedShort"))}` : ""}</span>`, a = (e) => Number.isFinite(e) ? new Date(e).toLocaleString(n) : "", o = [];
 	o.push(`<h1>${q(r.test)} ${i(r.verdict)}</h1>`), o.push(`<p class="hint">${q(t("test.reportWhen", {
 		start: a(r.started),
-		seconds: mo((r.ended ?? 0) - (r.started ?? 0))
+		seconds: ho((r.ended ?? 0) - (r.started ?? 0))
 	}))} · ${q(t("test.reportRun", {
 		speed: t(`test.speed.${r.speed ?? 1}`),
 		seed: r.seed ?? 1
-	}))}</p>`), o.push(...Ao(r, t).map(([e, t]) => `<p class="${e}">${q(t)}</p>`)), r.error && o.push(`<p class="err">${q(r.error)}</p>`);
+	}))}</p>`), o.push(...jo(r, t).map(([e, t]) => `<p class="${e}">${q(t)}</p>`)), r.error && o.push(`<p class="err">${q(r.error)}</p>`);
 	let s = [...(r.problems ?? []).map((e) => t(`test.problem.${e.code}`, e)), ...r.unknownEffects?.length ? [t("test.unknownEffects", { list: r.unknownEffects.slice(0, 10).map((e) => `${e.schema} › ${e.block} (${e.type})`).join(", ") })] : []];
 	s.length && o.push(`<ul class="warn">${s.map((e) => `<li>${q(e)}</li>`).join("")}</ul>`);
 	for (let e of r.scenarios ?? []) {
 		o.push(`<div class="scn"><h2>${i(e.verdict)} ${q(e.name)}</h2><p class="hint">${q(t("test.scenarioTime", {
-			simulated: mo(e.simulatedMs),
-			real: mo(e.realMs)
+			simulated: ho(e.simulatedMs),
+			real: ho(e.realMs)
 		}))}</p>`);
-		for (let [n, r] of jo(e, t)) o.push(`<p class="${n}">${q(r)}</p>`);
+		for (let [n, r] of Mo(e, t)) o.push(`<p class="${n}">${q(r)}</p>`);
 		if (e.error && e.error !== e.safety?.message && o.push(`<p class="err">${q(e.error)}</p>`), e.message && e.message !== e.safety?.message && o.push(`<p class="hint">${q(e.message)}</p>`), e.steps?.length) {
 			o.push(`<table><tr>${[
 				"time",
@@ -12830,7 +12835,7 @@ function Oo(e, { t, lang: n = "it" } = {}) {
 					expected: n.expected,
 					got: n.got ?? "—"
 				});
-				o.push(`<tr class="${q(n.forced ?? n.verdict)}"><td>${q(mo(n.at))}</td><td>${q(ko(n, t))}</td><td>${q(`${n.index}. ${t(`test.do.${n.do}`)}`)}${n.tries > 1 ? ` <span class="hint">${q(t("rep.tries", { n: n.tries }))}</span>` : ""}</td><td>${i(n.verdict, n.forced, n.actual)}</td><td>${q(n.message ?? "")}</td><td class="hint">${q(e)}</td></tr>`);
+				o.push(`<tr class="${q(n.forced ?? n.verdict)}"><td>${q(ho(n.at))}</td><td>${q(Ao(n, t))}</td><td>${q(`${n.index}. ${t(`test.do.${n.do}`)}`)}${n.tries > 1 ? ` <span class="hint">${q(t("rep.tries", { n: n.tries }))}</span>` : ""}</td><td>${i(n.verdict, n.forced, n.actual)}</td><td>${q(n.message ?? "")}</td><td class="hint">${q(e)}</td></tr>`);
 			}
 			o.push("</table>");
 		}
@@ -12850,11 +12855,11 @@ function Oo(e, { t, lang: n = "it" } = {}) {
 			name: e,
 			data: t.map(([e, t]) => ({
 				x: e / 1e3,
-				y: ho(t)
+				y: go(t)
 			})).filter((e) => Number.isFinite(e.y))
 		})).filter((e) => e.data.length);
-		n.length && o.push(`<h3>${q(t("test.values"))}</h3>${Eo(n.slice(0, To), t("test.col.time"))}`);
-		for (let [n, r] of Object.entries(e.consoles ?? {}).filter(([, e]) => e.length)) o.push(`<h3>${q(t("test.consoleNamed", { name: n }))}</h3><pre>${q(r.slice(-200).map((e) => `${mo(e.t).padStart(7)}  ${e.text}`).join("\n"))}</pre>`);
+		n.length && o.push(`<h3>${q(t("test.values"))}</h3>${Do(n.slice(0, Eo), t("test.col.time"))}`);
+		for (let [n, r] of Object.entries(e.consoles ?? {}).filter(([, e]) => e.length)) o.push(`<h3>${q(t("test.consoleNamed", { name: n }))}</h3><pre>${q(r.slice(-200).map((e) => `${ho(e.t).padStart(7)}  ${e.text}`).join("\n"))}</pre>`);
 		o.push("</div>");
 	}
 	if (r.cases?.rows?.length) {
@@ -12871,12 +12876,12 @@ function Oo(e, { t, lang: n = "it" } = {}) {
 			pct: n
 		}))}</p>`), e.missing?.length && o.push(`<p class="hint">${q(t("test.coverageMissing", { list: e.missing.join(", ") }))}</p>`);
 	}
-	return `<!DOCTYPE html>\n<html lang="${q(n)}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${q(`${r.test ?? ""} · ${a(r.started)}`)}</title><style>${Do}</style></head><body>\n${o.join("\n")}\n<p class="hint">${q(t("rep.htmlFooter"))}</p>\n</body></html>\n`;
-}
-function ko(e, t) {
-	return e.manual || e.phase === "manual" ? t("rep.manual") : e.phase && e.phase !== "steps" ? t(`test.phase.${e.phase}`) : "";
+	return `<!DOCTYPE html>\n<html lang="${q(n)}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${q(`${r.test ?? ""} · ${a(r.started)}`)}</title><style>${Oo}</style></head><body>\n${o.join("\n")}\n<p class="hint">${q(t("rep.htmlFooter"))}</p>\n</body></html>\n`;
 }
 function Ao(e, t) {
+	return e.manual || e.phase === "manual" ? t("rep.manual") : e.phase && e.phase !== "steps" ? t(`test.phase.${e.phase}`) : "";
+}
+function jo(e, t) {
 	let n = [];
 	if (e.config && (n.push(["hint", t("rep.config", { name: e.config.name ?? e.config.id })]), e.config.real?.length && n.push(["warn", t("rep.configReal", { list: e.config.real.join(", ") })])), e.timing) {
 		let r = (e) => Number.isFinite(e) ? String(Math.round(e * 10) / 10) : "—";
@@ -12888,16 +12893,16 @@ function Ao(e, t) {
 	}
 	return n;
 }
-function jo(e, t) {
+function Mo(e, t) {
 	let n = [];
 	return e.safety && n.push(["err", t("rep.safety", {
 		alarm: e.safety.alarm ?? "",
-		at: mo(e.safety.at),
+		at: ho(e.safety.at),
 		message: e.safety.message ?? ""
 	})]), e.safeState && n.push(["warn", t("rep.safeState")]), n;
 }
 // app/testReport.js
-var Mo = 8, No = (e) => typeof e == "number" ? e : typeof e == "boolean" ? Number(e) : NaN, Po = (e) => Number.isFinite(e) ? `${(e / 1e3).toFixed(+(e < 1e4))} s` : "", Fo = class {
+var No = 8, Po = (e) => typeof e == "number" ? e : typeof e == "boolean" ? Number(e) : NaN, Fo = (e) => Number.isFinite(e) ? `${(e / 1e3).toFixed(+(e < 1e4))} s` : "", Io = class {
 	el;
 	title = "";
 	report = null;
@@ -12972,7 +12977,7 @@ var Mo = 8, No = (e) => typeof e == "number" ? e : typeof e == "boolean" ? Numbe
 		}
 		n?.format === D.report ? (this.#r = {
 			name: d.get(t.values.id)?.name.replace(/\.[^.]+$/, "") ?? "",
-			diff: Co(n, this.report, E)
+			diff: wo(n, this.report, E)
 		}, this.render(), this.#e.refreshBar?.()) : await y(this.#e.win, {
 			icon: "error",
 			title: E("rep.compare"),
@@ -12985,10 +12990,10 @@ var Mo = 8, No = (e) => typeof e == "number" ? e : typeof e == "boolean" ? Numbe
 	async export(e) {
 		let t = d.get(this.#t);
 		if (t && this.report) try {
-			let n = e === "html" ? Oo(this.report, {
+			let n = e === "html" ? ko(this.report, {
 				t: E,
 				lang: T.lang
-			}) : vo(this.report, E), r = d.uniqueName(t.parent, `${t.name.replace(/\.[^.]+$/, "")}.${e}`), i = d.create(t.parent, {
+			}) : yo(this.report, E), r = d.uniqueName(t.parent, `${t.name.replace(/\.[^.]+$/, "")}.${e}`), i = d.create(t.parent, {
 				type: "file",
 				name: r
 			});
@@ -13042,7 +13047,7 @@ var Mo = 8, No = (e) => typeof e == "number" ? e : typeof e == "boolean" ? Numbe
 		for (let t of e.cases?.rows ?? []) r[t.verdict] = (r[t.verdict] ?? 0) + 1;
 		let i = [f("div", { class: "ls-ts-head" }, m("chart"), f("h2", {}, e.test), t(e.verdict), f("span", { class: "sp" }), f("span", { class: "ls-hint" }, E("test.reportWhen", {
 			start: n(e.started),
-			seconds: Po((e.ended ?? 0) - (e.started ?? 0))
+			seconds: Fo((e.ended ?? 0) - (e.started ?? 0))
 		}))), f("div", { class: "ls-ts-summary" }, ...[
 			"passed",
 			"failed",
@@ -13053,7 +13058,7 @@ var Mo = 8, No = (e) => typeof e == "number" ? e : typeof e == "boolean" ? Numbe
 			speed: E(`test.speed.${e.speed ?? 1}`),
 			seed: e.seed ?? 1
 		})))];
-		for (let [t, n] of Ao(e, E)) i.push(f("p", { class: t === "warn" ? "ls-rep-warn" : "ls-hint" }, t === "warn" ? m("warning") : null, n));
+		for (let [t, n] of jo(e, E)) i.push(f("p", { class: t === "warn" ? "ls-rep-warn" : "ls-hint" }, t === "warn" ? m("warning") : null, n));
 		this.#r && i.push(this.#c(this.#r, t)), e.error && i.push(f("p", { class: "ls-ts-err" }, e.error));
 		let a = [...(e.problems ?? []).map((e) => E(`test.problem.${e.code}`, e)), ...e.unknownEffects?.length ? [E("test.unknownEffects", { list: e.unknownEffects.slice(0, 10).map((e) => `${e.schema} › ${e.block} (${e.type})`).join(", ") })] : []];
 		a.length && i.push(f("ul", { class: "ls-ts-warn" }, ...a.map((e) => f("li", {}, m("warning"), e))));
@@ -13061,15 +13066,15 @@ var Mo = 8, No = (e) => typeof e == "number" ? e : typeof e == "boolean" ? Numbe
 		e.cases?.rows?.length && i.push(this.#o(e.cases, t)), e.coverage && i.push(this.#s(e.coverage)), this.el.replaceChildren(f("div", { class: "ls-ts-body" }, ...i));
 	}
 	#a(e, t) {
-		let n = (e.steps ?? []).map((e) => f("tr", { class: `${e.forced ?? e.verdict}${e.manual ? " ls-rep-manual" : ""}` }, f("td", {}, Po(e.at)), f("td", {}, ko(e, E)), f("td", {}, `${e.index}. ${E(`test.do.${e.do}`)}`, e.tries > 1 ? f("span", { class: "ls-hint" }, ` ${E("rep.tries", { n: e.tries })}`) : null), f("td", {}, t(e.verdict, e.forced, e.actual)), f("td", {}, e.message ?? ""), f("td", { class: "ls-hint" }, e.expected == null ? e.got ?? "" : E("test.expectedGot", {
+		let n = (e.steps ?? []).map((e) => f("tr", { class: `${e.forced ?? e.verdict}${e.manual ? " ls-rep-manual" : ""}` }, f("td", {}, Fo(e.at)), f("td", {}, Ao(e, E)), f("td", {}, `${e.index}. ${E(`test.do.${e.do}`)}`, e.tries > 1 ? f("span", { class: "ls-hint" }, ` ${E("rep.tries", { n: e.tries })}`) : null), f("td", {}, t(e.verdict, e.forced, e.actual)), f("td", {}, e.message ?? ""), f("td", { class: "ls-hint" }, e.expected == null ? e.got ?? "" : E("test.expectedGot", {
 			expected: e.expected,
 			got: e.got ?? "—"
 		})))), r = (e.checks ?? []).map((e) => f("tr", { class: e.verdict }, f("td", {}, e.name), f("td", {}, E(`test.mode.${e.mode}`)), f("td", {}, e.expected ?? ""), f("td", {}, `${e.passes ?? 0}/${e.values ?? 0}`), f("td", {}, t(e.verdict)), f("td", {}, e.message ?? ""))), i = f("details", {
 			class: `ls-ts-sec ls-ts-sc ${e.verdict}`,
 			open: e.verdict !== "passed" || (this.report.scenarios ?? []).length === 1
 		}, f("summary", {}, t(e.verdict), f("b", {}, e.name), f("span", { class: "ls-hint" }, E("test.scenarioTime", {
-			simulated: Po(e.simulatedMs),
-			real: Po(e.realMs)
+			simulated: Fo(e.simulatedMs),
+			real: Fo(e.realMs)
 		})), f("span", { class: "sp" }), e.id && this.testPath() ? f("button", {
 			type: "button",
 			class: "ls-rep-redo",
@@ -13077,7 +13082,7 @@ var Mo = 8, No = (e) => typeof e == "number" ? e : typeof e == "boolean" ? Numbe
 			onclick: (t) => {
 				t.preventDefault(), t.stopPropagation(), this.redo(e.id);
 			}
-		}, m("play"), E("rep.redo")) : null), ...jo(e, E).map(([e, t]) => f("p", { class: e === "err" ? "ls-ts-err" : "ls-rep-warn" }, m(e === "err" ? "shield" : "warning"), t)), e.error && e.error !== e.safety?.message ? f("p", { class: "ls-ts-err" }, e.error) : null, e.message && e.message !== e.safety?.message ? f("p", { class: "ls-hint" }, e.message) : null, n.length ? f("table", { class: "ls-opt-table ls-ts-rtable" }, f("tr", {}, ...[
+		}, m("play"), E("rep.redo")) : null), ...Mo(e, E).map(([e, t]) => f("p", { class: e === "err" ? "ls-ts-err" : "ls-rep-warn" }, m(e === "err" ? "shield" : "warning"), t)), e.error && e.error !== e.safety?.message ? f("p", { class: "ls-ts-err" }, e.error) : null, e.message && e.message !== e.safety?.message ? f("p", { class: "ls-hint" }, e.message) : null, n.length ? f("table", { class: "ls-opt-table ls-ts-rtable" }, f("tr", {}, ...[
 			"time",
 			"phase",
 			"step",
@@ -13095,14 +13100,14 @@ var Mo = 8, No = (e) => typeof e == "number" ? e : typeof e == "boolean" ? Numbe
 			name: e,
 			data: t.map(([e, t]) => ({
 				x: e / 1e3,
-				y: No(t)
+				y: Po(t)
 			})).filter((e) => Number.isFinite(e.y))
 		})).filter((e) => e.data.length);
 		if (a.length) {
 			let e = f("div", { class: "ls-ts-chart" });
 			i.append(f("h4", { class: "ls-opt-h" }, E("test.values")), e), queueMicrotask(() => this.#n.push(l(e, {
 				kind: "line",
-				series: a.slice(0, Mo),
+				series: a.slice(0, No),
 				options: {
 					xLabel: E("test.col.time"),
 					height: 220,
@@ -13111,7 +13116,7 @@ var Mo = 8, No = (e) => typeof e == "number" ? e : typeof e == "boolean" ? Numbe
 			})));
 		}
 		let o = Object.entries(e.consoles ?? {}).filter(([, e]) => e.length);
-		for (let [e, t] of o) i.append(f("h4", { class: "ls-opt-h" }, E("test.consoleNamed", { name: e })), f("pre", { class: "ls-ts-console" }, t.slice(-200).map((e) => `${Po(e.t).padStart(7)}  ${e.text}`).join("\n")));
+		for (let [e, t] of o) i.append(f("h4", { class: "ls-opt-h" }, E("test.consoleNamed", { name: e })), f("pre", { class: "ls-ts-console" }, t.slice(-200).map((e) => `${Fo(e.t).padStart(7)}  ${e.text}`).join("\n")));
 		return i;
 	}
 	#o(e, t) {
@@ -13154,12 +13159,12 @@ var Mo = 8, No = (e) => typeof e == "number" ? e : typeof e == "boolean" ? Numbe
 			before: a(n.coverage.before),
 			now: a(n.coverage.now)
 		}), " · ", E("rep.compareDuration", {
-			before: Po(n.duration.before),
-			now: Po(n.duration.now)
-		})), i.length ? f("table", { class: "ls-opt-table ls-ts-rtable" }, f("tr", {}, f("th", {}, E("rep.col.what")), f("th", {}, E("rep.col.before")), f("th", {}, E("rep.col.now")), f("th", {}, E("rep.col.change")), f("th", {}, E("test.col.values"))), ...i.map((e) => f("tr", { class: `ls-rep-${e.change}` }, f("td", {}, e.what), f("td", {}, r(e.before)), f("td", {}, r(e.now)), f("td", {}, f("span", { class: `ls-rep-chg ${e.change}` }, E(`rep.change.${e.change}`))), f("td", { class: "ls-hint" }, Io(e))))) : null);
+			before: Fo(n.duration.before),
+			now: Fo(n.duration.now)
+		})), i.length ? f("table", { class: "ls-opt-table ls-ts-rtable" }, f("tr", {}, f("th", {}, E("rep.col.what")), f("th", {}, E("rep.col.before")), f("th", {}, E("rep.col.now")), f("th", {}, E("rep.col.change")), f("th", {}, E("test.col.values"))), ...i.map((e) => f("tr", { class: `ls-rep-${e.change}` }, f("td", {}, e.what), f("td", {}, r(e.before)), f("td", {}, r(e.now)), f("td", {}, f("span", { class: `ls-rep-chg ${e.change}` }, E(`rep.change.${e.change}`))), f("td", { class: "ls-hint" }, Lo(e))))) : null);
 	}
 };
-function Io(e) {
+function Lo(e) {
 	let t = (e) => e ? [e.expected == null ? e.got ?? "" : E("test.expectedGot", {
 		expected: e.expected,
 		got: e.got ?? "—"
@@ -13167,7 +13172,7 @@ function Io(e) {
 	return n === r ? r : `${n} → ${r}`;
 }
 // app/market.js
-var Lo = [
+var Ro = [
 	"base",
 	"math",
 	"signals",
@@ -13178,7 +13183,7 @@ var Lo = [
 	"lilos",
 	"hardware",
 	"other"
-], Ro = () => h.user?.role === "admin", J = (e) => e && typeof e == "object" ? e[T.lang] ?? e[String(T.lang).split("-")[0]] ?? e.en ?? "" : String(e ?? ""), zo = class {
+], zo = () => h.user?.role === "admin", J = (e) => e && typeof e == "object" ? e[T.lang] ?? e[String(T.lang).split("-")[0]] ?? e.en ?? "" : String(e ?? ""), Bo = class {
 	win;
 	#e;
 	#t = null;
@@ -13217,7 +13222,7 @@ var Lo = [
 			options: [{
 				value: "",
 				label: E("mk.allCategories")
-			}, ...Lo.map((e) => ({
+			}, ...Ro.map((e) => ({
 				value: e,
 				label: E(`mk.cat.${e}`)
 			}))],
@@ -13253,7 +13258,7 @@ var Lo = [
 			label: E("mk.updateAll"),
 			primary: !0,
 			onClick: () => this.#_()
-		}), Ro() ? o({
+		}), zo() ? o({
 			label: E("mk.sources"),
 			icon: m("gear"),
 			onClick: () => this.#v()
@@ -13500,12 +13505,12 @@ var Lo = [
 		await this.load({ fresh: !0 }), t.refresh();
 	}
 };
-function Bo(e) {
-	return e.market ? e.market.load({ fresh: !0 }) : (e.market = new zo(e), e.market.win.on("destroy", () => {
+function Vo(e) {
+	return e.market ? e.market.load({ fresh: !0 }) : (e.market = new Bo(e), e.market.win.on("destroy", () => {
 		e.market = null;
 	})), e.openWindow(e.market.win, "market"), e.market;
 }
-function Vo(e) {
+function Ho(e) {
 	let t = /* @__PURE__ */ new Set();
 	for (let n of Object.values(e?.schemas ?? {})) for (let e of n?.blocks ?? []) e?.type && t.add(e.type);
 	let n = (e) => {
@@ -13514,12 +13519,12 @@ function Vo(e) {
 	for (let t of Object.values(e?.windows ?? {})) n(t?.root);
 	return t;
 }
-async function Ho(e, t) {
+async function Uo(e, t) {
 	let n;
 	try {
 		let e = await w.catalog(), r = /* @__PURE__ */ new Set();
 		for (let t of e?.packages ?? []) for (let e of [...t.blocks ?? [], ...t.components ?? []]) r.add(e.type);
-		n = [...Vo(t)].filter((e) => e.includes(".") && !r.has(e));
+		n = [...Ho(t)].filter((e) => e.includes(".") && !r.has(e));
 	} catch {
 		return !1;
 	}
@@ -13570,14 +13575,14 @@ async function Ho(e, t) {
 		text: u.join("\n")
 	}), u.length < s.length;
 }
-function Uo() {
+function Wo() {
 	w.market.updates({ lang: T.lang }).catch(() => {});
 }
 // app/lib/host.js
-var Wo = (e, t = "warning") => ee.send({
+var Go = (e, t = "warning") => ee.send({
 	text: e,
 	level: t
-}).catch(() => {}), Go = new class {
+}).catch(() => {}), Ko = new class {
 	#e = null;
 	#t = /* @__PURE__ */ new Map();
 	#n = null;
@@ -13599,7 +13604,7 @@ var Wo = (e, t = "warning") => ee.send({
 		t = {
 			info: n,
 			live: r,
-			consoles: new ta(r),
+			consoles: new na(r),
 			windows: /* @__PURE__ */ new Map(),
 			consoleWins: /* @__PURE__ */ new Map(),
 			ui: await w.ui(e).catch(() => ({}))
@@ -13636,12 +13641,12 @@ var Wo = (e, t = "warning") => ee.send({
 		try {
 			let t = await this.#a(e);
 			if (!t.info.main) {
-				Wo(E("host.noWindows", { name: t.info.name }));
+				Go(E("host.noWindows", { name: t.info.name }));
 				return;
 			}
 			await this.openWindow(e, t.info.main);
 		} catch (e) {
-			Wo(e.message || E("host.gone"));
+			Go(e.message || E("host.gone"));
 		}
 	}
 	async openWindow(e, t) {
@@ -13666,7 +13671,7 @@ var Wo = (e, t = "warning") => ee.send({
 			resizable: c.resizable !== !1,
 			modal: r.modal === !0,
 			onTop: r.onTop === !0
-		}), u = n.info.texts?.[_.code] ?? n.info.texts?.[_.code?.split("-")[0]] ?? {}, d = new Qi({
+		}), u = n.info.texts?.[_.code] ?? n.info.texts?.[_.code?.split("-")[0]] ?? {}, d = new $i({
 			window: r,
 			components: await w.allComponents(),
 			lang: _.code,
@@ -13691,7 +13696,7 @@ var Wo = (e, t = "warning") => ee.send({
 		try {
 			n = await this.#a(e);
 		} catch (e) {
-			Wo(e.message || E("host.gone"));
+			Go(e.message || E("host.gone"));
 			return;
 		}
 		let r = t ?? "*", i = `logic:${e}:console:${r}`, o = n.consoleWins.get(r);
@@ -13705,7 +13710,7 @@ var Wo = (e, t = "warning") => ee.send({
 			icon: "terminal",
 			width: 560,
 			height: 320
-		}), l = new ra(n.consoles, { console: t });
+		}), l = new ia(n.consoles, { console: t });
 		c.body.append(l.el), c.on("destroy", () => {
 			l.destroy(), n.consoleWins.delete(r), this.#s(e);
 		}), n.consoleWins.set(r, c), this.#i(c, i), setTimeout(() => l.focus(), 50);
@@ -13726,7 +13731,7 @@ var Wo = (e, t = "warning") => ee.send({
 				schemas: await s(o.schemas),
 				windows: await s(o.windows)
 			};
-			if (await Ho(null, c).catch(() => !1), !await this.#c(t, c, d.path(e))) return null;
+			if (await Uo(null, c).catch(() => !1), !await this.#c(t, c, d.path(e))) return null;
 			let l = await w.start({
 				kind: "app",
 				name: t.name ?? o.name,
@@ -13736,7 +13741,7 @@ var Wo = (e, t = "warning") => ee.send({
 			});
 			return this.#r.add(l.id), await this.openMain(l.id), l;
 		} catch (n) {
-			return Wo(E("host.appFailed", {
+			return Go(E("host.appFailed", {
 				name: t?.name ?? d.get(e)?.name ?? "",
 				error: n.message
 			}), "error"), null;
@@ -13779,7 +13784,7 @@ var Wo = (e, t = "warning") => ee.send({
 			chartPoints: this.#n?.chartPoints,
 			openWindow: (t) => this.openWindow(e, t),
 			closeWindow: () => t.emit("close"),
-			consoleView: (e) => new ra(n.consoles, { console: e }).el,
+			consoleView: (e) => new ia(n.consoles, { console: e }).el,
 			resourceUrl: async (e) => {
 				let n = r();
 				for (let t of String(e).split("/").filter(Boolean)) n = n ? d.children(n).find((e) => e.name === t)?.id : null;
@@ -13802,8 +13807,8 @@ var Wo = (e, t = "warning") => ee.send({
 	catalog: null,
 	error: "",
 	loading: !1
-}, Ko = () => h.user?.role === "admin", qo = () => w;
-function Jo() {
+}, qo = () => h.user?.role === "admin", Jo = () => w;
+function Yo() {
 	Object.assign(Y, {
 		status: null,
 		programs: null,
@@ -13811,11 +13816,11 @@ function Jo() {
 		error: ""
 	});
 }
-function Yo(e) {
+function Xo(e) {
 	Y.loading || (Y.loading = !0, Promise.all([
-		qo().status(),
-		qo().programs(),
-		qo().catalog({ fresh: !0 })
+		Jo().status(),
+		Jo().programs(),
+		Jo().catalog({ fresh: !0 })
 	]).then(([e, t, n]) => {
 		Object.assign(Y, {
 			status: e,
@@ -13829,14 +13834,14 @@ function Yo(e) {
 		Y.loading = !1, e();
 	}));
 }
-var Xo = (e) => (!Y.status && !Y.error && Yo(e), !!Y.status), Zo = () => [{ rows: [{
+var Zo = (e) => (!Y.status && !Y.error && Xo(e), !!Y.status), Qo = () => [{ rows: [{
 	label: Y.error ? E("settings.noEngine") : E("settings.loading"),
 	description: Y.error || void 0
 }] }];
-function Qo(e, t, n = `${e} / ${t}`) {
+function $o(e, t, n = `${e} / ${t}`) {
 	return f("span", { class: "ls-set-bar" }, f("b", {}, n), f("i", {}, f("i", { style: `width:${t ? Math.min(100, e / t * 100) : 0}%` })));
 }
-function $o(e, t) {
+function es(e, t) {
 	return e.length ? f("table", { class: "ls-set-table" }, f("tr", {}, f("th", {}, E("settings.program")), f("th", {}, E("settings.kind")), f("th", {}, E("settings.state")), f("th", {}, E("settings.since")), f("th", {})), ...e.map((e) => f("tr", {}, f("td", {}, f("b", {}, e.name), e.source?.path ? f("small", {}, e.source.path) : null, e.error ? f("small", { class: "err" }, e.error) : null), f("td", {}, E(`settings.kind.${e.kind}`)), f("td", {}, E(`settings.state.${e.status}`)), f("td", {}, e.started ? T.date(e.started, {
 		dateStyle: "short",
 		timeStyle: "short"
@@ -13844,18 +13849,18 @@ function $o(e, t) {
 		label: E("settings.stop"),
 		danger: !0,
 		confirm: E("settings.stopConfirm"),
-		onClick: () => qo().stop(e.id).then(() => {
-			Jo(), t();
+		onClick: () => Jo().stop(e.id).then(() => {
+			Yo(), t();
 		})
 	}) : o({
 		label: E("settings.forget"),
-		onClick: () => qo().forget(e.id).then(() => {
-			Jo(), t();
+		onClick: () => Jo().forget(e.id).then(() => {
+			Yo(), t();
 		})
 	}))))) : f("p", { class: "ls-set-empty" }, E("settings.noPrograms"));
 }
-function es(e) {
-	if (!Xo(e)) return Zo();
+function ts(e) {
+	if (!Zo(e)) return Qo();
 	let t = Y.status, n = t.quota;
 	return [
 		{
@@ -13864,20 +13869,20 @@ function es(e) {
 				{
 					label: E("settings.active"),
 					description: E("settings.activeHint"),
-					control: Qo(t.active, n.maxActive)
+					control: $o(t.active, n.maxActive)
 				},
 				{
 					label: E("settings.tests"),
 					description: E("settings.testsHint", { min: t.limits.testMinutes }),
-					control: Qo(t.tests, n.maxTests)
+					control: $o(t.tests, n.maxTests)
 				},
 				{
 					label: E("settings.net"),
-					control: Qo(t.net, n.netPerMinute)
+					control: $o(t.net, n.netPerMinute)
 				},
 				{
 					label: E("settings.log"),
-					control: Qo(t.log, n.logMb * 1024 * 1024, `${Math.round(t.log / 1024)} KB / ${n.logMb} MB`)
+					control: $o(t.log, n.logMb * 1024 * 1024, `${Math.round(t.log / 1024)} KB / ${n.logMb} MB`)
 				},
 				{
 					label: E("settings.cpuMem"),
@@ -13890,9 +13895,9 @@ function es(e) {
 		},
 		{
 			title: E("settings.mine.programs"),
-			content: () => $o(Y.programs ?? [], e)
+			content: () => es(Y.programs ?? [], e)
 		},
-		...Ko() ? [{
+		...qo() ? [{
 			title: E("settings.admin.title"),
 			rows: [{
 				label: E("settings.admin.where"),
@@ -13905,8 +13910,8 @@ function es(e) {
 		}] : []
 	];
 }
-function ts(e, t) {
-	if (!Xo(t)) return Zo();
+function ns(e, t) {
+	if (!Zo(t)) return Qo();
 	let n = T.lang, r = (e) => e && typeof e == "object" ? e[n] ?? e.en : String(e ?? "");
 	return [{
 		title: E("settings.packages.title"),
@@ -13926,7 +13931,7 @@ function ts(e, t) {
 		})
 	}] }];
 }
-function ns(t, n) {
+function rs(t, n) {
 	let r = W.get(), i = (e) => {
 		W.set(e), t.applyPrefs(), n();
 	}, a = r.palette === "window", s = !a;
@@ -14008,7 +14013,7 @@ function ns(t, n) {
 		]
 	}];
 }
-function rs(t) {
+function is(t) {
 	let n = W.get();
 	return [{
 		title: E("settings.panels.title"),
@@ -14025,7 +14030,7 @@ function rs(t) {
 		}]
 	}];
 }
-function is(t, n) {
+function as(t, n) {
 	let r = W.get(), i = (e) => {
 		t.setLinkPrefs(e), n();
 	}, a = (t, n, a) => ({
@@ -14054,7 +14059,7 @@ function is(t, n) {
 		},
 		{
 			title: E("settings.schemas.links"),
-			rows: [a("linkArrows", "settings.schemas.arrows", "settings.schemas.arrowsHint")]
+			rows: [a("linkArrows", "settings.schemas.arrows", "settings.schemas.arrowsHint"), a("linkFlow", "settings.schemas.flow", "settings.schemas.flowHint")]
 		},
 		{
 			title: E("settings.schemas.colors"),
@@ -14081,10 +14086,10 @@ function is(t, n) {
 		}
 	];
 }
-function as(t, n) {
+function os(t, n) {
 	let i = t.settingsWindow;
 	if (!i) {
-		Jo();
+		Yo();
 		let n = () => i.view.render();
 		i = new r({
 			title: E("settings.title"),
@@ -14101,7 +14106,7 @@ function as(t, n) {
 					get description() {
 						return E("settings.mine.description");
 					},
-					sections: () => es(n)
+					sections: () => ts(n)
 				},
 				{
 					id: "packages",
@@ -14112,7 +14117,7 @@ function as(t, n) {
 					get description() {
 						return E("settings.packages.description");
 					},
-					sections: () => ts(t, n)
+					sections: () => ns(t, n)
 				},
 				{
 					id: "palette",
@@ -14123,7 +14128,7 @@ function as(t, n) {
 					get description() {
 						return E("settings.palette.description");
 					},
-					sections: () => ns(t, n)
+					sections: () => rs(t, n)
 				},
 				{
 					id: "panels",
@@ -14134,7 +14139,7 @@ function as(t, n) {
 					get description() {
 						return E("settings.panels.description");
 					},
-					sections: () => rs(n)
+					sections: () => is(n)
 				},
 				{
 					id: "schemas",
@@ -14145,11 +14150,11 @@ function as(t, n) {
 					get description() {
 						return E("settings.schemas.description");
 					},
-					sections: () => is(t, n)
+					sections: () => as(t, n)
 				}
 			]
 		}), i.view.on("select", () => {
-			Jo(), i.view.render();
+			Yo(), i.view.render();
 		});
 		let a = e.locale?.on("change", () => {
 			i.view.render(), i.setTitle(E("settings.title"), i.view.tab?.label ?? "");
@@ -14161,7 +14166,7 @@ function as(t, n) {
 	return n && i.view.tab?.id !== n && i.view.select(n), t.openWindow(i, "settings"), i;
 }
 // app/home.js
-var os = class {
+var ss = class {
 	el;
 	#e;
 	#t = f("div", { class: "ls-home-progs" });
@@ -14173,7 +14178,7 @@ var os = class {
 		this.render(), this.refresh();
 	}
 	render() {
-		let e = this.#e, t = qc.list().map((e) => d.get(e)).filter(Boolean);
+		let e = this.#e, t = Jc.list().map((e) => d.get(e)).filter(Boolean);
 		this.el.replaceChildren(f("div", { class: "ls-home-main" }, f("h2", {}, m("blocks"), E("app.name")), f("p", { class: "ls-hint" }, E("home.intro")), f("div", { class: "ls-home-acts" }, o({
 			label: E("home.new"),
 			icon: m("plus"),
@@ -14205,7 +14210,7 @@ var os = class {
 		}) : "—"), f("td", { class: "acts" }, e.status === "running" && e.windows?.length ? f("button", {
 			type: "button",
 			class: "ls-link-btn",
-			onclick: () => Go.openMain(e.id)
+			onclick: () => Ko.openMain(e.id)
 		}, E("home.openWindow")) : null, e.source?.path && d.resolve(e.source.path) ? f("button", {
 			type: "button",
 			class: "ls-link-btn",
@@ -14235,7 +14240,7 @@ var os = class {
 		})), o({
 			label: E("home.settings"),
 			icon: m("slider"),
-			onClick: () => as(this.#e, "mine")
+			onClick: () => os(this.#e, "mine")
 		}));
 	}
 	async #r(e) {
@@ -14250,29 +14255,29 @@ var os = class {
 			}]
 		}) === "ok") && (await w.stop(e.id).catch(() => {}), this.refresh());
 	}
-}, ss = {
+}, cs = {
 	save: "logicstudio.save",
 	test: "logicstudio.test",
 	docs: "logicstudio.docs",
 	palette: "logicstudio.palette",
 	runTest: "logicstudio.runTest"
-}, cs = /* @__PURE__ */ new Set(), ls = null, us = () => [...cs].find((e) => e.win.active) ?? null;
-function ds(e) {
-	return cs.add(e), ls ??= fs(), () => {
-		cs.delete(e), cs.size || (ls?.(), ls = null);
+}, ls = /* @__PURE__ */ new Set(), us = null, ds = () => [...ls].find((e) => e.win.active) ?? null;
+function fs(e) {
+	return ls.add(e), us ??= ps(), () => {
+		ls.delete(e), ls.size || (us?.(), us = null);
 	};
 }
-function fs() {
+function ps() {
 	let e = () => E("app.name"), t = (t, n, r, i = () => !0, a = {}) => ae.register({
-		id: ss[t],
+		id: cs[t],
 		label: () => E(`cmd.${t}`),
 		group: e,
 		keys: n,
 		when: () => {
-			let e = us();
+			let e = ds();
 			return !!e && i(e);
 		},
-		run: (e) => r(us(), e),
+		run: (e) => r(ds(), e),
 		...a
 	}), n = [
 		t("save", ["Ctrl+S"], (e) => e.saveAll(), (e) => !!e.ws, { whenEditing: !0 }),
@@ -14284,13 +14289,13 @@ function fs() {
 	return () => n.forEach((e) => e());
 }
 // app/options.js
-var ps = [
+var ms = [
 	"none",
 	"file",
 	"action",
 	"call",
 	"login"
-], ms = [
+], hs = [
 	"#6b7280",
 	"#0f9d9a",
 	"#d9822b",
@@ -14300,7 +14305,7 @@ var ps = [
 	"#2da44e",
 	"#d9a514"
 ];
-function hs(e, t = "general") {
+function gs(e, t = "general") {
 	let n = e.ws?.project;
 	if (!n) return;
 	let r = e.optionsWindow;
@@ -14336,10 +14341,10 @@ function hs(e, t = "general") {
 				c = e, l();
 			}
 		}, E(`options.${e}`)))), s.replaceChildren(...{
-			general: vs,
-			windows: ys,
-			consoles: bs,
-			app: Ss
+			general: ys,
+			windows: bs,
+			consoles: xs,
+			app: Cs
 		}[c](e, n, l));
 	}, u = () => l();
 	return n.on("change", u), i.on("destroy", () => {
@@ -14348,40 +14353,40 @@ function hs(e, t = "general") {
 		c = e, l();
 	}, e.optionsWindow = i, l(), e.openWindow(i, "options"), i;
 }
-var gs = (e, t, n = null) => f("label", { class: "ls-field" }, f("span", {}, e), t, n ? f("small", { class: "ls-hint" }, n) : null), _s = (e) => f("h4", { class: "ls-opt-h" }, e);
-function vs(e, t) {
+var _s = (e, t, n = null) => f("label", { class: "ls-field" }, f("span", {}, e), t, n ? f("small", { class: "ls-hint" }, n) : null), vs = (e) => f("h4", { class: "ls-opt-h" }, e);
+function ys(e, t) {
 	let n = t.data;
 	return [
-		_s(E("options.general")),
-		gs(E("options.name"), C({
+		vs(E("options.general")),
+		_s(E("options.name"), C({
 			value: n.name,
 			maxLength: 80,
 			onChange: (e) => e.trim() && t.setInfo({ name: e.trim() })
 		})),
-		gs(E("options.version"), C({
+		_s(E("options.version"), C({
 			value: n.version,
 			maxLength: 20,
 			onChange: (e) => /^\d+\.\d+\.\d+$/.test(e.trim()) && t.setInfo({ version: e.trim() })
 		}), E("options.versionHint")),
-		gs(E("options.description"), C({
+		_s(E("options.description"), C({
 			value: n.description ?? "",
 			maxLength: 300,
 			onChange: (e) => t.setInfo({ description: e })
 		})),
-		gs(E("ptype.label"), x({
-			value: ht(n),
-			options: pt.map((e) => ({
+		_s(E("ptype.label"), x({
+			value: gt(n),
+			options: mt.map((e) => ({
 				value: e,
 				label: E(`ptype.${e}`)
 			})),
 			onChange: (e) => t.setApp({ runs: e })
-		}), E(`ptype.${ht(n)}.hint`))
+		}), E(`ptype.${gt(n)}.hint`))
 	];
 }
-function ys(e, t) {
-	let n = t.data, r = Object.keys(n.windows), i = [_s(E("options.windows")), f("p", { class: "ls-hint" }, E("options.windowsHint"))];
+function bs(e, t) {
+	let n = t.data, r = Object.keys(n.windows), i = [vs(E("options.windows")), f("p", { class: "ls-hint" }, E("options.windowsHint"))];
 	if (!r.length) return [...i, f("p", { class: "ls-empty" }, E("options.noWindows"))];
-	i.push(gs(E("options.main"), x({
+	i.push(_s(E("options.main"), x({
 		value: n.main,
 		options: r,
 		onChange: (e) => t.setMain(e)
@@ -14389,7 +14394,7 @@ function ys(e, t) {
 	let a = r.map((e) => {
 		let r = n.entrypoints[e] ?? null, i = e === n.main ? "main" : r?.kind ?? "none", a = e === n.main ? f("span", { class: "ls-hint" }, E("entry.main")) : f("span", { class: "ls-entry" }, x({
 			value: i,
-			options: ps.map((e) => ({
+			options: ms.map((e) => ({
 				value: e,
 				label: E(`entry.${e}`)
 			})),
@@ -14418,12 +14423,12 @@ function ys(e, t) {
 	});
 	return i.push(f("table", { class: "ls-opt-table" }, f("tr", {}, f("th", {}, E("options.window")), f("th", {}, E("options.opensFrom"))), ...a)), i.push(f("p", { class: "ls-hint" }, E("options.unlinkedHint"))), i;
 }
-function bs(e, t) {
-	let n = t.data.consoles, r = [_s(E("options.consoleList"))], i = n.list.map((n) => f("tr", {}, f("td", {}, n.id === "main" ? f("b", {}, n.name || E("console.main"), " ★") : C({
+function xs(e, t) {
+	let n = t.data.consoles, r = [vs(E("options.consoleList"))], i = n.list.map((n) => f("tr", {}, f("td", {}, n.id === "main" ? f("b", {}, n.name || E("console.main"), " ★") : C({
 		value: n.name,
 		maxLength: 60,
 		onChange: (e) => e.trim() && t.updateConsole(n.id, { name: e.trim() })
-	})), f("td", {}, f("span", { class: "ls-swatches" }, ...ms.map((e) => f("button", {
+	})), f("td", {}, f("span", { class: "ls-swatches" }, ...hs.map((e) => f("button", {
 		type: "button",
 		class: `sw${(n.color ?? "#6b7280") === e ? " on" : ""}`,
 		style: `background:${e}`,
@@ -14440,7 +14445,7 @@ function bs(e, t) {
 	})), f("td", {}, n.id === "main" ? f("span", { class: "ls-hint" }, E("options.mainConsole")) : f("button", {
 		type: "button",
 		class: "ls-link-btn danger",
-		onclick: () => xs(e, t, n)
+		onclick: () => Ss(e, t, n)
 	}, E("options.remove")))));
 	r.push(f("table", { class: "ls-opt-table" }, f("tr", {}, f("th", {}, E("options.consoleName")), f("th", {}, E("options.color")), f("th", {}, E("options.keep")), f("th", {})), ...i));
 	let a = o({
@@ -14448,7 +14453,7 @@ function bs(e, t) {
 		icon: m("plus"),
 		onClick: () => t.addConsole(E("options.newConsole", { n: n.list.length }))
 	});
-	return a.disabled = n.list.length >= (e.limits?.maxConsoles ?? 10), r.push(f("div", { class: "ls-insp-acts" }, a, f("span", { class: "ls-hint" }, E("options.removeHint")))), r.push(_s(E("options.outside"))), r.push(te({
+	return a.disabled = n.list.length >= (e.limits?.maxConsoles ?? 10), r.push(f("div", { class: "ls-insp-acts" }, a, f("span", { class: "ls-hint" }, E("options.removeHint")))), r.push(vs(E("options.outside"))), r.push(te({
 		value: n.outside,
 		onChange: (e) => t.setConsoles({ outside: e }),
 		options: [
@@ -14460,7 +14465,7 @@ function bs(e, t) {
 			value: e,
 			label: `${E(`outside.${e}`)} — ${E(`outside.${e}.hint`)}`
 		}))
-	})), r.push(_s(E("options.details"))), r.push(u({
+	})), r.push(vs(E("options.details"))), r.push(u({
 		value: n.closeAfterAnswer !== !1,
 		label: E("options.closeAfter"),
 		disabled: n.outside !== "onInput",
@@ -14470,7 +14475,7 @@ function bs(e, t) {
 		label: E("options.notify"),
 		disabled: n.outside === "hidden",
 		onChange: (e) => t.setConsoles({ notify: e })
-	})), r.push(gs(E("options.copyToLog"), x({
+	})), r.push(_s(E("options.copyToLog"), x({
 		value: n.copyToLog ?? "warnings",
 		options: [
 			"none",
@@ -14481,7 +14486,7 @@ function bs(e, t) {
 			label: E(`log.${e}`)
 		})),
 		onChange: (e) => t.setConsoles({ copyToLog: e })
-	}))), r.push(gs(E("options.mainOpens"), x({
+	}))), r.push(_s(E("options.mainOpens"), x({
 		value: n.mainOpens ?? "start",
 		disabled: n.outside !== "main",
 		options: ["start", "onInput"].map((e) => ({
@@ -14491,7 +14496,7 @@ function bs(e, t) {
 		onChange: (e) => t.setConsoles({ mainOpens: e })
 	}))), r.push(f("p", { class: "ls-hint" }, E("options.consoleQuota"))), r;
 }
-async function xs(e, t, n) {
+async function Ss(e, t, n) {
 	await y(e.win, {
 		icon: "warning",
 		title: E("options.removeConsoleQ", { name: n.name }),
@@ -14503,10 +14508,10 @@ async function xs(e, t, n) {
 		}]
 	}) === "ok" && t.removeConsole(n.id);
 }
-function Ss(e, t) {
+function Cs(e, t) {
 	let n = t.data.options;
 	return [
-		_s(E("options.app")),
+		vs(E("options.app")),
 		f("p", { class: "ls-hint" }, E("options.appHint")),
 		u({
 			value: n.keepValues !== !1,
@@ -14524,7 +14529,7 @@ function Ss(e, t) {
 	];
 }
 // app/createApp.js
-var Cs = [
+var ws = [
 	"blocks",
 	"window",
 	"chart",
@@ -14537,19 +14542,19 @@ var Cs = [
 	"home",
 	"globe",
 	"terminal"
-], ws = [
+], Ts = [
 	["#2da44e", "green"],
 	["#3b6ef5", "blue"],
 	["#6e56cf", "violet"],
 	["#0f7d74", "teal"],
 	["#d9822b", "orange"],
 	["#e5484d", "red"]
-], Ts = /^[a-z][a-z0-9-]{1,40}$/;
-async function Es(e) {
+], Es = /^[a-z][a-z0-9-]{1,40}$/;
+async function Ds(e) {
 	let t = e.ws;
 	if (!t?.project) return;
 	t.dirty && await e.saveAll();
-	let n = t.project.data, r = ht(n);
+	let n = t.project.data, r = gt(n);
 	if (r !== "open") {
 		let i = await y(e.win, {
 			icon: "info",
@@ -14577,7 +14582,7 @@ async function Es(e) {
 		if (i !== "app") return;
 	}
 	let i = {
-		id: n.app?.id || Ds(n.name),
+		id: n.app?.id || Os(n.name),
 		glyph: n.app?.glyph || "blocks",
 		color: n.app?.color || "#2da44e"
 	}, a = f("span", { class: "ls-app-preview" });
@@ -14604,7 +14609,7 @@ async function Es(e) {
 				label: E("app.id"),
 				value: i.id,
 				required: !0,
-				pattern: Ts,
+				pattern: Es,
 				invalid: E("app.badId")
 			},
 			{
@@ -14626,14 +14631,14 @@ async function Es(e) {
 				type: "select",
 				label: E("app.icon"),
 				value: i.glyph,
-				options: Cs
+				options: ws
 			},
 			{
 				name: "color",
 				type: "select",
 				label: E("app.color"),
 				value: i.color,
-				options: ws.map(([e, t]) => ({
+				options: Ts.map(([e, t]) => ({
 					value: e,
 					label: E(`app.color.${t}`)
 				}))
@@ -14663,8 +14668,8 @@ async function Es(e) {
 		description: c.description
 	}), await t.save(t.project);
 	try {
-		let t = await Ms(e, c);
-		o.button === "run" ? await Go.runApp(t) : await y(e.win, {
+		let t = await Ns(e, c);
+		o.button === "run" ? await Ko.runApp(t) : await y(e.win, {
 			icon: "blocks",
 			title: E("app.done", { name: c.name }),
 			text: E("app.doneText", { path: d.path(d.get(t).parent) })
@@ -14677,22 +14682,22 @@ async function Es(e) {
 		});
 	}
 }
-var Ds = (e) => String(e).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").replace(/^(\d)/, "app-$1").slice(0, 40) || "app";
-function Os(e, t) {
+var Os = (e) => String(e).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").replace(/^(\d)/, "app-$1").slice(0, 40) || "app";
+function ks(e, t) {
 	return d.children(e).find((e) => e.type === "folder" && e.name === t)?.id ?? d.create(e, {
 		type: "folder",
 		name: t
 	}).id;
 }
-async function ks(e, t, n) {
+async function As(e, t, n) {
 	let r = d.create(t, {
 		type: "folder",
 		name: n
 	});
-	for (let t of d.children(e)) t.type === "folder" ? await ks(t.id, r.id, t.name) : t.type === "file" && await d.copy(t.id, r.id);
+	for (let t of d.children(e)) t.type === "folder" ? await As(t.id, r.id, t.name) : t.type === "file" && await d.copy(t.id, r.id);
 	return r.id;
 }
-function As() {
+function js() {
 	return [{
 		app: "logicstudio",
 		version: ">=2.0.0",
@@ -14703,15 +14708,15 @@ function As() {
 		reason: "Runs the project of the app"
 	}];
 }
-function js(e, t) {
-	let n = Vo(t);
+function Ms(e, t) {
+	let n = Ho(t);
 	return (e.catalog?.packages ?? []).filter((e) => e.blocks.some((e) => n.has(e.type)) || e.components.some((e) => n.has(e.type))).map((e) => ({
 		name: e.name,
 		version: `>=${e.version}`
 	}));
 }
-async function Ms(e, t) {
-	let n = e.ws, r = await n.documents(), i = n.project.data, a = Os(d.root, E("app.folder")), o = d.children(a).find((e) => e.type === "folder" && e.name === t.id);
+async function Ns(e, t) {
+	let n = e.ws, r = await n.documents(), i = n.project.data, a = ks(d.root, E("app.folder")), o = d.children(a).find((e) => e.type === "folder" && e.name === t.id);
 	o && d.trash([o.id]);
 	let s = d.create(a, {
 		type: "folder",
@@ -14720,7 +14725,7 @@ async function Ms(e, t) {
 		type: "folder",
 		name: "project"
 	}).id, l = d.get(n.projectFile).name;
-	for (let e of n.groups) e.folder && e.key !== "tests" && await ks(e.folder, c, d.get(e.folder).name);
+	for (let e of n.groups) e.folder && e.key !== "tests" && await As(e.folder, c, d.get(e.folder).name);
 	await d.copy(n.projectFile, c, { name: l });
 	let u = { main: { kind: "window" } }, f = [];
 	for (let [e, t] of Object.entries(i.entrypoints ?? {})) e !== i.main && t?.kind && t.kind !== "none" && (u[`w${Object.keys(u).length}`] = {
@@ -14747,13 +14752,13 @@ async function Ms(e, t) {
 		sdk: "2",
 		lilos: ">=1.69.0",
 		entrypoints: u,
-		dependencies: As(),
+		dependencies: js(),
 		permissions: [],
 		...f.length && { contributes: { fileTypes: [...new Set(f)] } },
 		logicstudio: {
 			project: `project/${l}`,
 			runs: "open",
-			modules: js(e, r)
+			modules: Ms(e, r)
 		}
 	}, m = async (e, t) => {
 		let n = d.create(s, {
@@ -14762,13 +14767,13 @@ async function Ms(e, t) {
 		});
 		return await d.write(n.id, t), n.id;
 	};
-	return await m("lilos.json", `${JSON.stringify(p, null, 2)}\n`), await m("index.js", Ps), await m("locales.json", `${JSON.stringify(Ns(i, t), null, 2)}\n`), m(`${t.id}.lsapp`, `${JSON.stringify({
+	return await m("lilos.json", `${JSON.stringify(p, null, 2)}\n`), await m("index.js", Fs), await m("locales.json", `${JSON.stringify(Ps(i, t), null, 2)}\n`), m(`${t.id}.lsapp`, `${JSON.stringify({
 		format: "lilos-lsapp/1",
 		manifest: "lilos.json",
 		project: `project/${l}`
 	}, null, 2)}\n`);
 }
-function Ns(e, t) {
+function Ps(e, t) {
 	let n = { en: { strings: {
 		"@name": t.name,
 		"@description": t.description || t.name
@@ -14776,9 +14781,9 @@ function Ns(e, t) {
 	for (let [t, r] of Object.entries(e.texts ?? {})) n[t] ??= { strings: {} }, Object.assign(n[t].strings, r);
 	return n;
 }
-var Ps = "/**\n * An app made with Logic Studio IDE from a project (folder project/). Logic Studio runs it: open\n * its .lsapp file (next to this one), and Logic Studio runs the project in its engine and opens its\n * windows. Made by «Crea app»: change the project in Logic Studio and make the app again.\n */\nexport default function main() {\n  throw new Error('Open the .lsapp file of this app with Logic Studio');\n}\n";
+var Fs = "/**\n * An app made with Logic Studio IDE from a project (folder project/). Logic Studio runs it: open\n * its .lsapp file (next to this one), and Logic Studio runs the project in its engine and opens its\n * windows. Made by «Crea app»: change the project in Logic Studio and make the app again.\n */\nexport default function main() {\n  throw new Error('Open the .lsapp file of this app with Logic Studio');\n}\n";
 // app/ribbon.js
-function Fs(e, t) {
+function Is(e, t) {
 	let r = new n({
 		id: `logicstudio.${t.kind}`,
 		quick: [
@@ -14788,35 +14793,35 @@ function Fs(e, t) {
 			"run"
 		],
 		scope: e.win.el,
-		tabs: zs(e, t)
+		tabs: Bs(e, t)
 	});
 	return r.select("home"), r.running = !!e.runner.program, r;
 }
-function Is(e, t) {
-	t.bar.running = !!e.runner.program, t.bar.setTabs(zs(e, t));
-}
 function Ls(e, t) {
+	t.bar.running = !!e.runner.program, t.bar.setTabs(Bs(e, t));
+}
+function Rs(e, t) {
 	let n = t?.bar;
 	if (!n) return;
 	let r = !!e.runner.program;
-	n.running !== r && (n.running = r, n.setTabs(zs(e, t)));
-	for (let [e, r] of Object.entries(Zs(t))) n.context(e, r);
+	n.running !== r && (n.running = r, n.setTabs(Bs(e, t)));
+	for (let [e, r] of Object.entries(Qs(t))) n.context(e, r);
 	n.refresh();
 }
-var Rs = (e) => String(e ?? "").replaceAll("&", "&&");
-function zs(e, t) {
+var zs = (e) => String(e ?? "").replaceAll("&", "&&");
+function Bs(e, t) {
 	let n = () => e.currentDoc, r = {
-		schema: Gs,
-		window: Ks,
-		map: qs,
-		test: Js,
-		report: Ys
+		schema: Ks,
+		window: qs,
+		map: Js,
+		test: Ys,
+		report: Xs
 	}[t.kind](e, t);
 	return [
 		{
 			id: "file",
 			label: E("bar.file"),
-			groups: Bs(e)
+			groups: Vs(e)
 		},
 		{
 			id: "home",
@@ -14846,24 +14851,24 @@ function zs(e, t) {
 		{
 			id: "run",
 			label: E("bar.run"),
-			groups: Hs(e)
+			groups: Us(e)
 		},
 		{
 			id: "view",
 			label: E("bar.view"),
-			groups: Us(e, t)
+			groups: Ws(e, t)
 		},
 		{
 			id: "help",
 			label: E("bar.help"),
-			groups: Ws(e, t)
+			groups: Gs(e, t)
 		},
-		...Xs(e, t)
+		...Zs(e, t)
 	];
 }
-function Bs(e) {
+function Vs(e) {
 	let t = () => !!e.ws?.project, n = () => e.recentFiles().map((t) => ({
-		label: Rs(d.get(t)?.name ?? t),
+		label: zs(d.get(t)?.name ?? t),
 		action: () => e.open(t)
 	}));
 	return [
@@ -14897,7 +14902,7 @@ function Bs(e) {
 					icon: "check",
 					tone: "green",
 					enabled: t,
-					action: () => Zr(e)
+					action: () => Qr(e)
 				}
 			]
 		},
@@ -14928,7 +14933,7 @@ function Bs(e) {
 				icon: "save",
 				tone: "blue",
 				size: "large",
-				command: ss.save,
+				command: cs.save,
 				enabled: () => !!e.ws?.dirty
 			}]
 		},
@@ -14943,7 +14948,7 @@ function Bs(e) {
 					size: "large",
 					tip: E("tpl.saveAsHint"),
 					enabled: () => ["schema", "window"].includes(e.current?.kind) || e.current?.kind === "map" && t(),
-					action: () => Vs(e)
+					action: () => Hs(e)
 				},
 				{
 					label: E("tpl.saveProject"),
@@ -14954,7 +14959,7 @@ function Bs(e) {
 				{
 					label: E("tpl.manager"),
 					icon: "folderOpen",
-					action: () => oi(e)
+					action: () => si(e)
 				}
 			]
 		},
@@ -14965,14 +14970,14 @@ function Bs(e) {
 				label: E("tb.options"),
 				icon: "gear",
 				enabled: t,
-				action: () => hs(e)
+				action: () => gs(e)
 			}, {
 				label: E("tb.createApp"),
 				icon: "archive",
 				tone: "purple",
 				enabled: t,
 				tip: E("tb.createAppHint"),
-				action: () => Es(e)
+				action: () => Ds(e)
 			}]
 		},
 		{
@@ -14983,7 +14988,7 @@ function Bs(e) {
 				icon: "slider",
 				size: "large",
 				tip: E("tb.settings"),
-				action: () => as(e)
+				action: () => os(e)
 			}, {
 				label: E("mk.title"),
 				icon: "download",
@@ -15006,18 +15011,18 @@ function Bs(e) {
 		}
 	];
 }
-function Vs(e) {
+function Hs(e) {
 	let t = e.current;
 	t?.kind === "schema" || t?.kind === "window" ? t.view.saveAsTemplate() : t?.kind === "map" && H(e, { kind: "project" });
 }
-function Hs(e) {
+function Us(e) {
 	let t = e.runner, n = t.program ? {
 		id: "run",
 		label: E("tb.stop"),
 		icon: "stop",
 		size: "large",
 		danger: !0,
-		shortcut: ae.label(ss.test),
+		shortcut: ae.label(cs.test),
 		action: () => t.stop()
 	} : {
 		id: "run",
@@ -15025,7 +15030,7 @@ function Hs(e) {
 		icon: "play",
 		tone: "green",
 		size: "large",
-		command: ss.test
+		command: cs.test
 	};
 	return [
 		{
@@ -15049,14 +15054,14 @@ function Hs(e) {
 					icon: "check",
 					tone: "green",
 					size: "large",
-					command: ss.runTest,
+					command: cs.runTest,
 					enabled: () => !t.program && !!e.ws?.project
 				},
 				{
 					label: E("test.new"),
 					icon: "plus",
 					enabled: () => !!e.ws?.project,
-					action: () => Zr(e)
+					action: () => Qr(e)
 				},
 				{
 					label: E("test.lastRun"),
@@ -15080,7 +15085,7 @@ function Hs(e) {
 		}
 	];
 }
-function Us(e, t) {
+function Ws(e, t) {
 	let n = [], r = t.view.canvas;
 	if (t.kind === "schema" ? n.push({
 		label: E("bar.zoom"),
@@ -15151,6 +15156,14 @@ function Us(e, t) {
 					tip: E("bar.linkArrowsHint"),
 					checked: () => t().linkArrows,
 					action: () => e.setLinkPrefs({ linkArrows: !t().linkArrows })
+				},
+				{
+					label: E("bar.linkFlow"),
+					icon: "wave",
+					tone: "blue",
+					tip: E("bar.linkFlowHint"),
+					checked: () => t().linkFlow,
+					action: () => e.setLinkPrefs({ linkFlow: !t().linkFlow })
 				}
 			]
 		});
@@ -15178,7 +15191,7 @@ function Us(e, t) {
 	e.paletteInWindow && i.push({
 		label: E(t.kind === "window" ? "bar.componentsWindow" : "bar.blocksWindow"),
 		icon: "blocks",
-		command: ss.palette,
+		command: cs.palette,
 		checked: () => !!e.paletteWindow && !e.paletteWindow.closed
 	}), n.push({
 		label: E("bar.panels"),
@@ -15205,7 +15218,7 @@ function Us(e, t) {
 		items: a
 	}), n;
 }
-function Ws(e, t) {
+function Gs(e, t) {
 	let n = t.view?.test ? "ide/tests" : {
 		schema: "ide/schemas",
 		window: "ide/windows",
@@ -15222,7 +15235,7 @@ function Ws(e, t) {
 				icon: "help",
 				tone: "blue",
 				size: "large",
-				command: ss.docs
+				command: cs.docs
 			},
 			{
 				label: E(`bar.guide.${t.kind}`),
@@ -15242,7 +15255,7 @@ function Ws(e, t) {
 		]
 	}];
 }
-function Gs(e, t) {
+function Ks(e, t) {
 	let n = t.view, r = n.canvas, i = () => r.selection, a = () => r.readOnly, o = () => i().blocks.length + i().links.length + i().groups.length > 0;
 	return [
 		{
@@ -15371,7 +15384,7 @@ function Gs(e, t) {
 		}
 	];
 }
-function Ks(e, t) {
+function qs(e, t) {
 	let n = t.view, r = () => n.mode === "design";
 	return [
 		{
@@ -15436,7 +15449,7 @@ function Ks(e, t) {
 		}
 	];
 }
-function qs(e) {
+function Js(e) {
 	return [{
 		label: E("bar.project"),
 		icon: "grid",
@@ -15455,7 +15468,7 @@ function qs(e) {
 		}]
 	}];
 }
-function Js(e, t) {
+function Ys(e, t) {
 	let n = t.view, r = e.runner;
 	return [{
 		label: E("test.group"),
@@ -15466,7 +15479,7 @@ function Js(e, t) {
 				icon: "play",
 				tone: "green",
 				size: "large",
-				command: ss.runTest,
+				command: cs.runTest,
 				enabled: () => !r.program
 			},
 			{
@@ -15497,7 +15510,7 @@ function Js(e, t) {
 		}]
 	}];
 }
-function Ys(e, t) {
+function Xs(e, t) {
 	let n = t.view, r = e.runner;
 	return [{
 		label: E("test.group"),
@@ -15547,7 +15560,7 @@ function Ys(e, t) {
 		]
 	}];
 }
-function Xs(e, t) {
+function Zs(e, t) {
 	if (t.kind === "test" || t.kind === "report") return [];
 	if (t.kind === "schema") {
 		let n = t.view, r = n.canvas, i = () => r.selection, a = () => r.readOnly, o = () => i().blocks.length === 1 ? n.doc.block(i().blocks[0]) : null, s = () => e.blockDef(o()?.type), c = () => i().groups.length === 1 ? n.doc.group(i().groups[0]) : null;
@@ -15600,7 +15613,7 @@ function Xs(e, t) {
 								icon: "help",
 								tone: "blue",
 								enabled: () => !!o(),
-								action: () => e.showDoc(Ki(e, o(), (e) => n.componentOf(e)))
+								action: () => e.showDoc(qi(e, o(), (e) => n.componentOf(e)))
 							}
 						]
 					},
@@ -15621,7 +15634,7 @@ function Xs(e, t) {
 								icon: "group",
 								enabled: () => !a() && n.freeSelected().length > 0 && n.doc.groups.length > 0,
 								items: () => n.doc.groups.map((e) => ({
-									label: Rs(e.name),
+									label: zs(e.name),
 									action: () => n.doc.addToGroup(e.id, n.freeSelected())
 								}))
 							},
@@ -15750,7 +15763,7 @@ function Xs(e, t) {
 						size: "large",
 						enabled: () => n.objectsOf(n.selected).length > 0,
 						items: () => n.objectsOf(n.selected).map((e) => ({
-							label: Rs(e.schema),
+							label: zs(e.schema),
 							action: () => n.openObject(n.selected, e.schema)
 						})),
 						action: () => n.openObject(n.selected)
@@ -15847,7 +15860,7 @@ function Xs(e, t) {
 		}]
 	}];
 }
-function Zs(e) {
+function Qs(e) {
 	if (e.kind === "schema") {
 		let t = e.view.canvas.selection;
 		return {
@@ -15859,7 +15872,7 @@ function Zs(e) {
 	return e.kind === "window" ? { component: !!e.view.selected && e.view.mode === "design" } : e.kind === "test" || e.kind === "report" ? {} : { element: !!e.view.selectedElement() };
 }
 // app/newProject.js
-async function Qs(e, t = null) {
+async function $s(e, t = null) {
 	await V.refresh();
 	let n = V.list(["project"]), r = n.find((e) => e.id === t) ?? null, i = r ? `tpl:${r.id}` : "type:open", a = !1, o = [], s = (e, t, n, r, i = null, a = null) => {
 		let s = f("button", {
@@ -15881,7 +15894,7 @@ async function Qs(e, t = null) {
 			alt: ""
 		}) : f("span", { class: "ls-np-ico" }, m(t)), f("span", { class: "ls-np-txt" }, f("b", {}, n, i ? f("span", { class: "ls-np-tag" }, i) : null), r ? f("small", {}, r) : null));
 		return o.push(s), s;
-	}, c = pt.map((e) => s(`type:${e}`, mt[e], E(`ptype.${e}`), E(`ptype.${e}.hint`))), l = n.map((e) => s(`tpl:${e.id}`, "template", e.category ? `${e.category} › ${e.name}` : e.name, e.description, E(`ptype.${e.runs ?? "open"}`), e.preview)), u = f("div", {
+	}, c = mt.map((e) => s(`type:${e}`, ht[e], E(`ptype.${e}`), E(`ptype.${e}.hint`))), l = n.map((e) => s(`tpl:${e.id}`, "template", e.category ? `${e.category} › ${e.name}` : e.name, e.description, E(`ptype.${e.runs ?? "open"}`), e.preview)), u = f("div", {
 		class: "ls-np",
 		role: "radiogroup",
 		"aria-label": E("ptype.choose")
@@ -15930,29 +15943,29 @@ async function Qs(e, t = null) {
 	};
 }
 // shared/fieldsForm.js
-var { h: $s, uid: ec, toggle: tc, textField: nc, actionButton: rc, fs: ic } = e, ac = (e, t) => !e.when || Object.entries(e.when).every(([e, n]) => Array.isArray(n) ? n.includes(t[e]) : t[e] === n), oc = (t) => e.net?.text?.(t) ?? (typeof t == "string" ? t : ""), sc = (e) => e.secret || e.type === "password";
-function cc(e, t) {
-	for (let n of e) !sc(n) && n.type !== "signin" && t[n.key] === void 0 && n.default !== void 0 && (t[n.key] = n.default);
+var { h: ec, uid: tc, toggle: nc, textField: rc, actionButton: ic, fs: ac } = e, oc = (e, t) => !e.when || Object.entries(e.when).every(([e, n]) => Array.isArray(n) ? n.includes(t[e]) : t[e] === n), sc = (t) => e.net?.text?.(t) ?? (typeof t == "string" ? t : ""), cc = (e) => e.secret || e.type === "password";
+function lc(e, t) {
+	for (let n of e) !cc(n) && n.type !== "signin" && t[n.key] === void 0 && n.default !== void 0 && (t[n.key] = n.default);
 	return t;
 }
-var lc = (e, t) => (e.options ?? []).find((e) => String(e.value) === t)?.value;
-function uc(e, t, n, r = {}) {
-	return $s("select", {
+var uc = (e, t) => (e.options ?? []).find((e) => String(e.value) === t)?.value;
+function dc(e, t, n, r = {}) {
+	return ec("select", {
 		class: "ctl-select",
 		...r
-	}, ...(e.options ?? []).map((e) => $s("option", {
+	}, ...(e.options ?? []).map((e) => ec("option", {
 		value: String(e.value),
 		selected: e.value === t,
 		disabled: !!e.disabled
 	}, n(e.label))));
 }
-function dc(e, t, { t: n, save: r, secrets: i = [], text: a = oc, keywords: o } = {}) {
-	let s = cc(e, { ...t });
-	return e.filter((e) => e.type !== "signin" && e.type !== "file" && ac(e, s)).map((e) => ({
+function fc(e, t, { t: n, save: r, secrets: i = [], text: a = sc, keywords: o } = {}) {
+	let s = lc(e, { ...t });
+	return e.filter((e) => e.type !== "signin" && e.type !== "file" && oc(e, s)).map((e) => ({
 		label: a(e.label),
 		description: e.hint ? a(e.hint) : void 0,
 		keywords: o,
-		control: () => fc(e, s[e.key], {
+		control: () => pc(e, s[e.key], {
 			t: n,
 			save: r,
 			set: i.includes(e.key),
@@ -15960,19 +15973,19 @@ function dc(e, t, { t: n, save: r, secrets: i = [], text: a = oc, keywords: o } 
 		})
 	}));
 }
-function fc(e, t, { t: n, save: r, set: i, text: a }) {
+function pc(e, t, { t: n, save: r, set: i, text: a }) {
 	let o = a(e.label);
-	if (e.type === "checkbox") return tc({
+	if (e.type === "checkbox") return nc({
 		value: t === !0,
 		label: o,
 		onChange: (t) => r(e, t)
 	});
 	if (e.type === "select") {
-		let n = uc(e, t, a, { "aria-label": o });
-		return n.addEventListener("change", () => r(e, lc(e, n.value))), n;
+		let n = dc(e, t, a, { "aria-label": o });
+		return n.addEventListener("change", () => r(e, uc(e, n.value))), n;
 	}
-	if (sc(e)) {
-		let t = $s("input", {
+	if (cc(e)) {
+		let t = ec("input", {
 			class: "ctl-text sh-setting-text",
 			type: "password",
 			autocomplete: "new-password",
@@ -15981,14 +15994,14 @@ function fc(e, t, { t: n, save: r, set: i, text: a }) {
 		});
 		return t.addEventListener("change", () => {
 			t.value.trim() && r(e, t.value.trim());
-		}), $s("div", { class: "sh-setting-secret" }, t, i ? rc({
+		}), ec("div", { class: "sh-setting-secret" }, t, i ? ic({
 			label: n("shared.fields.secretRemove"),
 			danger: !0,
 			onClick: () => r(e, null)
 		}) : null);
 	}
 	if (e.type === "textarea") {
-		let n = $s("textarea", {
+		let n = ec("textarea", {
 			class: "ctl-text sh-setting-area",
 			rows: "5",
 			spellcheck: "false",
@@ -15998,7 +16011,7 @@ function fc(e, t, { t: n, save: r, set: i, text: a }) {
 		return n.value = t ?? "", n.addEventListener("change", () => r(e, n.value)), n;
 	}
 	if (e.type === "number") {
-		let n = $s("input", {
+		let n = ec("input", {
 			class: "ctl-text sh-setting-number",
 			type: "number",
 			placeholder: e.placeholder ?? "",
@@ -16008,7 +16021,7 @@ function fc(e, t, { t: n, save: r, set: i, text: a }) {
 		});
 		return n.value = t ?? "", n.addEventListener("change", () => r(e, n.value === "" ? "" : Number(n.value))), n;
 	}
-	let s = nc({
+	let s = rc({
 		value: t ?? "",
 		placeholder: e.placeholder ?? "",
 		label: o,
@@ -16017,7 +16030,7 @@ function fc(e, t, { t: n, save: r, set: i, text: a }) {
 	return s.classList.add("sh-setting-text"), s;
 }
 // app/panel.js
-var pc = "logicstudio-engine", mc = [
+var mc = "logicstudio-engine", hc = [
 	"maxActive",
 	"maxTests",
 	"cpuPercent",
@@ -16032,8 +16045,8 @@ var pc = "logicstudio-engine", mc = [
 	settings: null,
 	error: "",
 	loading: !1
-}, hc = () => h.user?.role === "admin", Z = () => w;
-function gc() {
+}, gc = () => h.user?.role === "admin", Z = () => w;
+function _c() {
 	Object.assign(X, {
 		status: null,
 		all: null,
@@ -16055,12 +16068,12 @@ function gc() {
 		busy: ""
 	});
 }
-function _c(t) {
+function vc(t) {
 	X.loading || (X.loading = !0, Promise.all([
 		Z().status(),
 		Z().programs({ all: !0 }),
 		Z().admin.users(),
-		g.settings(pc),
+		g.settings(mc),
 		e.kernelSettings?.users ? e.kernelSettings.users().catch(() => null) : null
 	]).then(([e, t, n, r, i]) => {
 		Object.assign(X, {
@@ -16077,11 +16090,11 @@ function _c(t) {
 		X.loading = !1, t();
 	}));
 }
-var vc = (e) => (!X.status && !X.error && _c(e), !!X.status), yc = () => [{ rows: [{
+var yc = (e) => (!X.status && !X.error && vc(e), !!X.status), bc = () => [{ rows: [{
 	label: X.error ? E("cp.noEngine") : E("cp.loading"),
 	description: X.error || void 0
 }] }];
-function bc(e, t) {
+function xc(e, t) {
 	return e.length ? f("table", { class: "ls-cp-table" }, f("tr", {}, f("th", {}, E("cp.program")), f("th", {}, E("cp.user")), f("th", {}, E("cp.kind")), f("th", {}, E("cp.state")), f("th", {}, E("cp.since")), f("th", {})), ...e.map((e) => f("tr", {}, f("td", {}, f("b", {}, e.name), e.source?.path ? f("small", {}, e.source.path) : null, e.error ? f("small", { class: "err" }, e.error) : null), f("td", {}, e.user?.name ?? e.owner), f("td", {}, E(`cp.kind.${e.kind}`)), f("td", {}, E(`cp.state.${e.status}`)), f("td", {}, e.started ? T.date(e.started, {
 		dateStyle: "short",
 		timeStyle: "short"
@@ -16090,18 +16103,18 @@ function bc(e, t) {
 		danger: !0,
 		confirm: E("cp.stopConfirm"),
 		onClick: () => Z().stop(e.id).then(() => {
-			gc(), t();
+			_c(), t();
 		})
 	}) : o({
 		label: E("cp.forget"),
 		onClick: () => Z().forget(e.id).then(() => {
-			gc(), t();
+			_c(), t();
 		})
 	}))))) : f("p", { class: "ls-cp-empty" }, E("cp.noPrograms"));
 }
-async function xc(e, t, n) {
+async function Sc(e, t, n) {
 	try {
-		X.settings = await g.saveSettings(pc, {
+		X.settings = await g.saveSettings(mc, {
 			...X.settings.values,
 			[e.key]: t
 		});
@@ -16110,14 +16123,14 @@ async function xc(e, t, n) {
 	}
 	X.status = null, n();
 }
-function Sc(e) {
-	if (!vc(e)) return yc();
+function Cc(e) {
+	if (!yc(e)) return bc();
 	if (!X.settings) return [{ rows: [{ label: E("cp.noSettings") }] }];
-	let t = X.settings.fields.filter((e) => !e.key.startsWith("quota")), n = (e) => t.filter((t) => e.includes(t.key)), r = (t, n) => xc(t, n, e);
+	let t = X.settings.fields.filter((e) => !e.key.startsWith("quota")), n = (e) => t.filter((t) => e.includes(t.key)), r = (t, n) => Sc(t, n, e);
 	return [
 		{
 			title: E("cp.limits.all"),
-			rows: dc(n([
+			rows: fc(n([
 				"totalActive",
 				"totalMemoryMb",
 				"runsPer10s",
@@ -16131,7 +16144,7 @@ function Sc(e) {
 		},
 		{
 			title: E("cp.limits.schemas"),
-			rows: dc(n([
+			rows: fc(n([
 				"maxBlocks",
 				"maxLinks",
 				"maxAddedPorts"
@@ -16142,7 +16155,7 @@ function Sc(e) {
 		},
 		{
 			title: E("cp.limits.projects"),
-			rows: dc(n([
+			rows: fc(n([
 				"maxSchemas",
 				"maxWindows",
 				"maxComponents",
@@ -16162,15 +16175,15 @@ function Sc(e) {
 		}] }
 	];
 }
-function Cc(e) {
-	if (!vc(e)) return yc();
+function wc(e) {
+	if (!yc(e)) return bc();
 	if (!X.settings) return [{ rows: [{ label: E("cp.noSettings") }] }];
-	let t = X.settings.fields.filter((e) => e.key.startsWith("quota")), n = (t, n) => xc(t, n, e), r = new Map((X.overrides ?? []).map((e) => [e.id, e])), i = (X.users ?? []).length ? X.users : (X.overrides ?? []).map((e) => ({
+	let t = X.settings.fields.filter((e) => e.key.startsWith("quota")), n = (t, n) => Sc(t, n, e), r = new Map((X.overrides ?? []).map((e) => [e.id, e])), i = (X.users ?? []).length ? X.users : (X.overrides ?? []).map((e) => ({
 		id: e.id,
 		username: e.id,
 		name: e.id
-	})), a = () => f("table", { class: "ls-cp-table quotas" }, f("tr", {}, f("th", {}, E("cp.user")), ...mc.map((e) => f("th", {}, E(`cp.quota.${e}`))), f("th", {})), ...i.map((t) => {
-		let n = r.get(t.id)?.overrides ?? null, i = { ...r.get(t.id)?.quota ?? {} }, a = mc.map((r) => {
+	})), a = () => f("table", { class: "ls-cp-table quotas" }, f("tr", {}, f("th", {}, E("cp.user")), ...hc.map((e) => f("th", {}, E(`cp.quota.${e}`))), f("th", {})), ...i.map((t) => {
+		let n = r.get(t.id)?.overrides ?? null, i = { ...r.get(t.id)?.quota ?? {} }, a = hc.map((r) => {
 			let a = f("input", {
 				class: `ctl-text ls-cp-num${n?.[r] === void 0 ? "" : " own"}`,
 				type: "number",
@@ -16183,19 +16196,19 @@ function Cc(e) {
 				let i = { ...n ?? {} };
 				a.value === "" ? delete i[r] : i[r] = Number(a.value), await Z().admin.setQuota(t.id, Object.keys(i).length ? i : null).catch((e) => {
 					X.error = e.message;
-				}), gc(), e();
+				}), _c(), e();
 			}), f("td", {}, a);
 		});
 		return f("tr", {}, f("td", {}, f("b", {}, t.name ?? t.username), f("small", {}, t.username)), ...a, f("td", {}, n ? o({
 			label: E("cp.reset"),
 			onClick: () => Z().admin.setQuota(t.id, null).then(() => {
-				gc(), e();
+				_c(), e();
 			})
 		}) : null));
 	}));
 	return [{
 		title: E("cp.quota.defaults"),
-		rows: dc(t, X.settings.values, {
+		rows: fc(t, X.settings.values, {
 			t: E,
 			save: n
 		})
@@ -16204,13 +16217,13 @@ function Cc(e) {
 		content: () => f("div", {}, f("p", { class: "ls-cp-hint" }, E("cp.quota.usersHint")), a())
 	}];
 }
-function wc(e) {
-	return vc(e) ? [{
+function Tc(e) {
+	return yc(e) ? [{
 		title: E("cp.running.title"),
-		content: () => bc(X.all ?? [], e)
-	}] : yc();
+		content: () => xc(X.all ?? [], e)
+	}] : bc();
 }
-var Tc = "hardware", Ec = [
+var Ec = "hardware", Dc = [
 	"serial",
 	"usb",
 	"hid",
@@ -16226,8 +16239,8 @@ var Tc = "hardware", Ec = [
 	loading: !1,
 	missing: !1
 };
-function Dc(e) {
-	Q.loading || (Q.loading = !0, Promise.all([Z().module(Tc, "GET", "/admin/policy"), Z().module(Tc, "GET", "/status")]).then(([e, t]) => Object.assign(Q, {
+function Oc(e) {
+	Q.loading || (Q.loading = !0, Promise.all([Z().module(Ec, "GET", "/admin/policy"), Z().module(Ec, "GET", "/status")]).then(([e, t]) => Object.assign(Q, {
 		policy: e,
 		status: t,
 		error: "",
@@ -16239,16 +16252,16 @@ function Dc(e) {
 		Q.loading = !1, e();
 	}));
 }
-async function Oc(e, t) {
+async function kc(e, t) {
 	try {
-		Q.policy = await Z().module(Tc, "PUT", "/admin/policy", e), Q.error = "";
+		Q.policy = await Z().module(Ec, "PUT", "/admin/policy", e), Q.error = "";
 	} catch (e) {
 		Q.error = e.message;
 	}
 	t();
 }
-function kc(t) {
-	if (!X.status && !X.error && _c(t), !Q.policy && !Q.error) return Dc(t), [{ rows: [{ label: E("cp.loading") }] }];
+function Ac(t) {
+	if (!X.status && !X.error && vc(t), !Q.policy && !Q.error) return Oc(t), [{ rows: [{ label: E("cp.loading") }] }];
 	if (!Q.policy) return [{ rows: [{
 		label: Q.missing ? E("cp.hw.missing") : E("cp.hw.error"),
 		description: Q.missing ? E("cp.hw.missingHint") : Q.error
@@ -16256,13 +16269,13 @@ function kc(t) {
 	let n = {
 		defaultAllow: { ...Q.policy.defaultAllow ?? {} },
 		users: { ...Q.policy.users ?? {} }
-	}, r = Ec.map((r) => ({
+	}, r = Dc.map((r) => ({
 		label: E(`cp.hw.class.${r}`),
 		description: E(`cp.hw.classHint.${r}`),
 		control: () => e.toggle({
 			value: n.defaultAllow[r] === !0,
 			label: E(`cp.hw.class.${r}`),
-			onChange: (e) => Oc({
+			onChange: (e) => kc({
 				...n,
 				defaultAllow: {
 					...n.defaultAllow,
@@ -16286,12 +16299,12 @@ function kc(t) {
 			let i = { ...n.users[e.id] ?? {} };
 			a.value === "" ? delete i[r] : i[r] = a.value === "yes";
 			let o = { ...n.users };
-			Object.keys(i).length ? o[e.id] = i : delete o[e.id], Oc({
+			Object.keys(i).length ? o[e.id] = i : delete o[e.id], kc({
 				...n,
 				users: o
 			}, t);
 		}), f("td", {}, a);
-	}, s = () => i.length ? f("table", { class: "ls-cp-table quotas" }, f("tr", {}, f("th", {}, E("cp.user")), ...Ec.map((e) => f("th", {}, E(`cp.hw.class.${e}`)))), ...i.map((e) => f("tr", {}, f("td", {}, f("b", {}, e.name ?? e.username), f("small", {}, e.username)), ...Ec.map((t) => a(e, t))))) : f("p", { class: "ls-cp-empty" }, E("cp.hw.noUsers")), c = Object.entries(Q.status?.tools ?? {}), l = Object.entries(Q.status?.libraries ?? {}), u = () => h.request("GET", `/modules/${pc}/m/${Tc}/status?refresh=1`).then((e) => {
+	}, s = () => i.length ? f("table", { class: "ls-cp-table quotas" }, f("tr", {}, f("th", {}, E("cp.user")), ...Dc.map((e) => f("th", {}, E(`cp.hw.class.${e}`)))), ...i.map((e) => f("tr", {}, f("td", {}, f("b", {}, e.name ?? e.username), f("small", {}, e.username)), ...Dc.map((t) => a(e, t))))) : f("p", { class: "ls-cp-empty" }, E("cp.hw.noUsers")), c = Object.entries(Q.status?.tools ?? {}), l = Object.entries(Q.status?.libraries ?? {}), u = () => h.request("GET", `/modules/${mc}/m/${Ec}/status?refresh=1`).then((e) => {
 		Q.status = e;
 	}, (e) => {
 		Q.error = e.message;
@@ -16345,8 +16358,8 @@ var $ = {
 	error: "",
 	busy: "",
 	loading: !1
-}, Ac = (e) => e && typeof e == "object" ? e[T.lang] ?? e[String(T.lang).split("-")[0]] ?? e.en ?? "" : String(e ?? "");
-function jc(e) {
+}, jc = (e) => e && typeof e == "object" ? e[T.lang] ?? e[String(T.lang).split("-")[0]] ?? e.en ?? "" : String(e ?? "");
+function Mc(e) {
 	$.loading || ($.loading = !0, Promise.all([
 		Z().admin.modules(),
 		Z().admin.moduleSettings(),
@@ -16361,7 +16374,7 @@ function jc(e) {
 		$.loading = !1, e();
 	}));
 }
-async function Mc(e, t, n) {
+async function Nc(e, t, n) {
 	$.busy = e, n();
 	try {
 		$.error = ((await t())?.done ?? []).filter((e) => e.error).map((e) => `${e.name}: ${e.error}`).join(" · ");
@@ -16375,27 +16388,27 @@ async function Mc(e, t, n) {
 		market: null
 	}), n();
 }
-var Nc = (e) => (X.users ?? []).find((t) => t.id === e)?.name ?? (X.users ?? []).find((t) => t.id === e)?.username ?? e;
-function Pc(e) {
-	if (!X.status && !X.error && _c(e), !$.list && !$.error) return jc(e), [{ rows: [{ label: E("cp.loading") }] }];
+var Pc = (e) => (X.users ?? []).find((t) => t.id === e)?.name ?? (X.users ?? []).find((t) => t.id === e)?.username ?? e;
+function Fc(e) {
+	if (!X.status && !X.error && vc(e), !$.list && !$.error) return Mc(e), [{ rows: [{ label: E("cp.loading") }] }];
 	if (!$.list) return [{ rows: [{
 		label: E("cp.mods.error"),
 		description: $.error
 	}] }];
-	let t = new Map(($.market?.modules ?? []).map((e) => [e.name, e])), n = $.list.filter((e) => e.scope === "all").sort((e, t) => Ac(e.label).localeCompare(Ac(t.label))), r = $.list.filter((e) => e.scope === "user"), i = !!$.busy, a = (e) => e.state === "running" ? E("cp.mods.running") : e.state === "failed" ? E("cp.mods.failed") : E("cp.mods.stopped"), s = () => n.length ? f("table", { class: "ls-cp-table" }, f("tr", {}, f("th", {}, E("cp.mods.module")), f("th", {}, E("cp.mods.version")), f("th", {}, E("cp.mods.state")), f("th", {})), ...n.map((n) => {
+	let t = new Map(($.market?.modules ?? []).map((e) => [e.name, e])), n = $.list.filter((e) => e.scope === "all").sort((e, t) => jc(e.label).localeCompare(jc(t.label))), r = $.list.filter((e) => e.scope === "user"), i = !!$.busy, a = (e) => e.state === "running" ? E("cp.mods.running") : e.state === "failed" ? E("cp.mods.failed") : E("cp.mods.stopped"), s = () => n.length ? f("table", { class: "ls-cp-table" }, f("tr", {}, f("th", {}, E("cp.mods.module")), f("th", {}, E("cp.mods.version")), f("th", {}, E("cp.mods.state")), f("th", {})), ...n.map((n) => {
 		let r = t.get(n.name), i = r?.updates?.all ? r.latest : null;
-		return f("tr", {}, f("td", {}, f("b", {}, Ac(n.label) || n.name), f("small", {}, n.name), n.error ? f("small", { class: "err" }, n.error) : null), f("td", {}, n.version, i ? f("small", {}, E("cp.mods.newer", { version: i })) : null), f("td", {}, a(n)), f("td", {}, i ? o({
+		return f("tr", {}, f("td", {}, f("b", {}, jc(n.label) || n.name), f("small", {}, n.name), n.error ? f("small", { class: "err" }, n.error) : null), f("td", {}, n.version, i ? f("small", {}, E("cp.mods.newer", { version: i })) : null), f("td", {}, a(n)), f("td", {}, i ? o({
 			label: E("cp.mods.update"),
-			onClick: () => Mc(n.name, () => Z().market.update(n.name, "all"), e)
+			onClick: () => Nc(n.name, () => Z().market.update(n.name, "all"), e)
 		}) : null, n.name === "core" ? null : o({
 			label: E("cp.mods.remove"),
 			danger: !0,
 			confirm: E("cp.mods.removeConfirm"),
-			onClick: () => Mc(n.name, () => Z().market.remove(n.name, "all"), e)
+			onClick: () => Nc(n.name, () => Z().market.remove(n.name, "all"), e)
 		})));
-	})) : f("p", { class: "ls-cp-empty" }, E("cp.mods.none")), c = () => r.length ? f("table", { class: "ls-cp-table" }, f("tr", {}, f("th", {}, E("cp.user")), f("th", {}, E("cp.mods.module")), f("th", {}, E("cp.mods.version")), f("th", {}, E("cp.mods.state"))), ...r.map((e) => f("tr", {}, f("td", {}, Nc(e.user)), f("td", {}, f("b", {}, Ac(e.label) || e.name), e.error ? f("small", { class: "err" }, e.error) : null), f("td", {}, e.version), f("td", {}, a(e))))) : f("p", { class: "ls-cp-empty" }, E("cp.mods.noneUsers")), l = (e) => $.legacy.find((t) => t.name === e)?.replacedBy ?? ($.market?.modules ?? []).find((t) => (t.replaces ?? []).includes(e))?.name ?? null, u = async (t, n) => {
+	})) : f("p", { class: "ls-cp-empty" }, E("cp.mods.none")), c = () => r.length ? f("table", { class: "ls-cp-table" }, f("tr", {}, f("th", {}, E("cp.user")), f("th", {}, E("cp.mods.module")), f("th", {}, E("cp.mods.version")), f("th", {}, E("cp.mods.state"))), ...r.map((e) => f("tr", {}, f("td", {}, Pc(e.user)), f("td", {}, f("b", {}, jc(e.label) || e.name), e.error ? f("small", { class: "err" }, e.error) : null), f("td", {}, e.version), f("td", {}, a(e))))) : f("p", { class: "ls-cp-empty" }, E("cp.mods.noneUsers")), l = (e) => $.legacy.find((t) => t.name === e)?.replacedBy ?? ($.market?.modules ?? []).find((t) => (t.replaces ?? []).includes(e))?.name ?? null, u = async (t, n) => {
 		let r = await g.settings(t).then((e) => e?.values ?? null, () => null);
-		await Mc(n, () => Z().market.install(n, "all", { config: r }), e);
+		await Nc(n, () => Z().market.install(n, "all", { config: r }), e);
 	}, d = $.legacy.map((t) => {
 		let r = l(t.name), i = r && n.some((e) => e.name === r);
 		return {
@@ -16405,7 +16418,7 @@ function Pc(e) {
 				label: E("cp.mods.legacyRemove"),
 				danger: !0,
 				confirm: E("cp.mods.legacyRemoveConfirm"),
-				onClick: () => Mc(t.name, () => g.remove(t.name), e)
+				onClick: () => Nc(t.name, () => g.remove(t.name), e)
 			} : {
 				label: E("cp.mods.legacyReplace"),
 				primary: !0,
@@ -16436,11 +16449,11 @@ function Pc(e) {
 			content: () => f("div", {}, f("p", { class: "ls-cp-hint" }, E("cp.mods.usersHint")), c())
 		},
 		...$.settings.map((e) => ({
-			title: E("cp.mods.settingsOf", { module: Ac(e.label) || e.name }),
-			rows: dc(e.settings.map((e) => ({
+			title: E("cp.mods.settingsOf", { module: jc(e.label) || e.name }),
+			rows: fc(e.settings.map((e) => ({
 				...e,
-				label: Ac(e.label),
-				...e.hint && { hint: Ac(e.hint) }
+				label: jc(e.label),
+				...e.hint && { hint: jc(e.hint) }
 			})), e.values, {
 				t: E,
 				save: p(e.name)
@@ -16457,15 +16470,15 @@ function Pc(e) {
 		}] }] : []
 	];
 }
-function Fc(e) {
-	if (!$.list && !$.error) return jc(e), [{ rows: [{ label: E("cp.loading") }] }];
+function Ic(e) {
+	if (!$.list && !$.error) return Mc(e), [{ rows: [{ label: E("cp.loading") }] }];
 	let t = /* @__PURE__ */ new Map();
 	for (let e of $.list ?? []) for (let n of e.credits ?? []) {
 		let r = `${n.name}@${n.version}`, i = t.get(r) ?? {
 			...n,
 			modules: /* @__PURE__ */ new Set()
 		};
-		i.modules.add(Ac(e.label) || e.name), t.set(r, i);
+		i.modules.add(jc(e.label) || e.name), t.set(r, i);
 	}
 	let n = [...t.values()].sort((e, t) => e.name.localeCompare(t.name));
 	return n.length ? [{
@@ -16477,72 +16490,72 @@ function Fc(e) {
 		}, e.name) : f("b", {}, e.name), f("small", {}, [e.version, e.copyright].filter(Boolean).join(" · "))), f("td", {}, e.license), f("td", {}, [...e.modules].join(", "))))))
 	}] : [{ rows: [{ label: E("cp.credits.none") }] }];
 }
-function Ic({ rerender: e } = {}) {
-	return !hc() || !h.connected ? null : {
+function Lc({ rerender: e } = {}) {
+	return !gc() || !h.connected ? null : {
 		get label() {
 			return E("cp.label");
 		},
 		get description() {
 			return E("cp.description");
 		},
-		reload: gc,
+		reload: _c,
 		subtabs: [
 			{
 				id: "limits",
 				get label() {
 					return E("cp.limits.label");
 				},
-				sections: () => Sc(e)
+				sections: () => Cc(e)
 			},
 			{
 				id: "quotas",
 				get label() {
 					return E("cp.quota.label");
 				},
-				sections: () => Cc(e)
+				sections: () => wc(e)
 			},
 			{
 				id: "running",
 				get label() {
 					return E("cp.running.label");
 				},
-				sections: () => wc(e)
+				sections: () => Tc(e)
 			},
 			{
 				id: "hardware",
 				get label() {
 					return E("cp.hw.label");
 				},
-				sections: () => kc(e)
+				sections: () => Ac(e)
 			},
 			{
 				id: "modules",
 				get label() {
 					return E("cp.mods.label");
 				},
-				sections: () => Pc(e)
+				sections: () => Fc(e)
 			},
 			{
 				id: "credits",
 				get label() {
 					return E("cp.credits.label");
 				},
-				sections: () => Fc(e)
+				sections: () => Ic(e)
 			}
 		]
 	};
 }
 // app/LogicStudioApp.js
-function Lc({ args: e, openWindow: t } = {}) {
-	if (Go.use(t), Rc(e)) return zc(e);
-	let n = new Wc(t);
+function Rc({ args: e, openWindow: t } = {}) {
+	if (Ko.use(t), zc(e)) return Bc(e);
+	let n = new Gc(t);
 	return e?.file && d.exists(e.file) && n.open(e.file), e?.open === "market" && n.openMarket?.(), n.win.on("launch", (e) => {
-		Rc(e) ? zc(e, { keep: !0 }) : e?.open === "market" ? n.openMarket?.() : e?.file && d.exists(e.file) && n.open(e.file);
+		zc(e) ? Bc(e, { keep: !0 }) : e?.open === "market" ? n.openMarket?.() : e?.file && d.exists(e.file) && n.open(e.file);
 	}), n.win;
 }
-var Rc = (e) => !!(e && (e.file && Hc(e.file) || e.open === "console" || e.open === "program"));
-function zc(e, { keep: t = !1 } = {}) {
-	if (e.file && Hc(e.file) ? Go.runApp(e.file) : e.open === "console" && typeof e.id == "string" ? Go.openConsole(e.id, typeof e.console == "string" ? e.console : null) : e.open === "program" && typeof e.id == "string" && Go.openMain(e.id), t) return null;
+var zc = (e) => !!(e && (e.file && Uc(e.file) || e.open === "console" || e.open === "program"));
+function Bc(e, { keep: t = !1 } = {}) {
+	if (e.file && Uc(e.file) ? Ko.runApp(e.file) : e.open === "console" && typeof e.id == "string" ? Ko.openConsole(e.id, typeof e.console == "string" ? e.console : null) : e.open === "program" && typeof e.id == "string" && Ko.openMain(e.id), t) return null;
 	let n = new a({
 		title: E("app.name"),
 		icon: "blocks",
@@ -16551,7 +16564,7 @@ function zc(e, { keep: t = !1 } = {}) {
 	});
 	return setTimeout(() => n.emit("close"), 0), n;
 }
-var Bc = 0, Vc = !1, Hc = (e) => d.get(e)?.name.toLowerCase().endsWith(".lsapp"), Uc = (e) => d.get(e)?.name.toLowerCase().endsWith(".lstpl"), Wc = class {
+var Vc = 0, Hc = !1, Uc = (e) => d.get(e)?.name.toLowerCase().endsWith(".lsapp"), Wc = (e) => d.get(e)?.name.toLowerCase().endsWith(".lstpl"), Gc = class {
 	win;
 	openWindow;
 	ws = null;
@@ -16561,7 +16574,7 @@ var Bc = 0, Vc = !1, Hc = (e) => d.get(e)?.name.toLowerCase().endsWith(".lsapp")
 	paletteWindow = null;
 	#e = W.get().palette;
 	#t = new AbortController();
-	#n = ++Bc;
+	#n = ++Vc;
 	constructor(e) {
 		this.openWindow = e, this.win = new a({
 			title: E("app.name"),
@@ -16571,14 +16584,14 @@ var Bc = 0, Vc = !1, Hc = (e) => d.get(e)?.name.toLowerCase().endsWith(".lsapp")
 			minWidth: 760,
 			minHeight: 480
 		}), this.win.el.dataset.pan = "native", this.win.getState = () => ({ file: this.ws ? this.ws.projectFile ?? this.ws.single : null }), this.win.canClose = () => this.canClose();
-		let t = ds(this), n = () => {
+		let t = fs(this), n = () => {
 			this.palette?.render(), this.paletteWindow?.render();
 		}, r = () => this.refreshBar();
 		V.on("change", n), G.on("change", r), this.win.on("destroy", () => {
 			this.#t.abort(), t(), this.runner?.stop(), this.closePalette(), this.market?.win.emit("close");
 			for (let e of this.tabs) e.bar?.destroy();
 			V.off("change", n), G.off("change", r);
-		}), this.tabBar = new ft({
+		}), this.tabBar = new pt({
 			t: E,
 			signal: this.#t.signal,
 			label: E("tabs.label"),
@@ -16587,7 +16600,7 @@ var Bc = 0, Vc = !1, Hc = (e) => d.get(e)?.name.toLowerCase().endsWith(".lsapp")
 		}), this.tabBar.on("select", (e) => this.show(e)), this.tabBar.on("close", (e) => this.closeTab(e)), this.tabBar.on("move", ({ key: e, index: t }) => {
 			let n = this.tabs.findIndex((t) => t.key === e), [r] = this.tabs.splice(n, 1);
 			this.tabs.splice(t, 0, r), this.renderTabs();
-		}), this.barHost = f("div", { class: "ls-barhost" }), this.center = f("div", { class: "ls-center" }), this.explorer = new ci(this), this.palette = new Si(this), this.inspector = new Oa(this), this.bottom = new Aa(this), this.runner = new Ga(this), this.status = f("div", { class: "ls-sbar" }), this.leftTabs = f("div", {
+		}), this.barHost = f("div", { class: "ls-barhost" }), this.center = f("div", { class: "ls-center" }), this.explorer = new li(this), this.palette = new Ci(this), this.inspector = new ka(this), this.bottom = new ja(this), this.runner = new Ka(this), this.status = f("div", { class: "ls-sbar" }), this.leftTabs = f("div", {
 			class: "ls-ltabs",
 			role: "tablist"
 		}), this.leftBody = f("div", { class: "ls-lbody" }), this.left = f("div", { class: "ls-left" }, this.leftTabs, this.leftBody), this.right = f("div", { class: "ls-right" }, this.inspector.el);
@@ -16618,15 +16631,15 @@ var Bc = 0, Vc = !1, Hc = (e) => d.get(e)?.name.toLowerCase().endsWith(".lsapp")
 		}, this.collapsed = {
 			left: s.leftCollapsed === !0,
 			right: s.rightCollapsed !== !1
-		}, this.#i(), this.main = f("div", { class: "ls-main" }, this.tabBar.el, this.barHost, this.center, this.bottom.el), this.root = f("div", { class: "ls lgc-scope" }, f("div", { class: "ls-work" }, this.left, l, this.main, u, this.right), this.status), this.win.body.append(this.root), et(this.root, W.get().typeColors), this.leftTab = "project", this.home = new os(this), this.explorer.render(), this.bottom.render(), this.tabs.push({
+		}, this.#i(), this.main = f("div", { class: "ls-main" }, this.tabBar.el, this.barHost, this.center, this.bottom.el), this.root = f("div", { class: "ls lgc-scope" }, f("div", { class: "ls-work" }, this.left, l, this.main, u, this.right), this.status), this.win.body.append(this.root), et(this.root, W.get().typeColors), this.leftTab = "project", this.home = new ss(this), this.explorer.render(), this.bottom.render(), this.tabs.push({
 			key: "home",
 			kind: "home",
 			label: E("tabs.home"),
 			view: this.home
-		}), this.show("home"), this.#a(), this.loadCatalog(), V.refresh(), Vc || (Vc = !0, Uo());
+		}), this.show("home"), this.#a(), this.loadCatalog(), V.refresh(), Hc || (Hc = !0, Wo());
 	}
 	openMarket() {
-		return Bo(this);
+		return Vo(this);
 	}
 	async loadCatalog() {
 		try {
@@ -16657,18 +16670,18 @@ var Bc = 0, Vc = !1, Hc = (e) => d.get(e)?.name.toLowerCase().endsWith(".lsapp")
 	itemDef(e, t) {
 		if (String(e).startsWith("tpl:")) {
 			let t = V.get(e.slice(4));
-			return t && !t.broken ? $r(t) : null;
+			return t && !t.broken ? ei(t) : null;
 		}
 		return t === "components" ? this.componentDef(e) : this.blockDef(e);
 	}
 	showDoc(e) {
-		return Gi(this, e);
+		return Ki(this, e);
 	}
 	docOfSelection() {
 		let e = this.current;
 		if (e?.kind === "schema") {
 			let t = e.view.selection;
-			return t.blocks.length === 1 ? Ki(this, e.view.doc.block(t.blocks[0]), (t) => e.view.componentOf(t)) : t.groups?.length ? "ide/groups" : e.view.test ? "ide/tests" : t.links.length ? "ide/links" : "ide/schemas";
+			return t.blocks.length === 1 ? qi(this, e.view.doc.block(t.blocks[0]), (t) => e.view.componentOf(t)) : t.groups?.length ? "ide/groups" : e.view.test ? "ide/tests" : t.links.length ? "ide/links" : "ide/schemas";
 		}
 		return e?.kind === "test" || e?.kind === "report" ? "ide/tests" : e?.kind === "window" ? (e.view.selected && e.view.doc.find(e.view.selected)?.node)?.type ?? "ide/windows" : e?.kind === "map" ? "ide/projects" : "ide/index";
 	}
@@ -16677,14 +16690,14 @@ var Bc = 0, Vc = !1, Hc = (e) => d.get(e)?.name.toLowerCase().endsWith(".lsapp")
 		this.engineError ? t.push(f("span", { class: "ls-eng off" }, E("status.noEngine"))) : t.push(f("span", { class: "ls-eng" }, E("status.engine", { n: (this.catalog?.packages ?? []).length }))), e?.view?.statusText && t.push(f("span", {}, e.view.statusText())), this.runner.program ? t.push(f("span", { class: "ls-run-st" }, this.runner.statusText())) : this.runner.result && t.push(f("span", { class: "ls-run-st" }, this.runner.result)), t.push(f("span", { class: "sp" })), this.ws && t.push(f("span", {}, this.ws.project ? E("status.project", { name: this.ws.name }) : E("status.single"))), this.status.replaceChildren(...t);
 	}
 	async open(e) {
-		if (Uc(e)) {
-			await ai(this, e);
+		if (Wc(e)) {
+			await oi(this, e);
 			return;
 		}
 		if (!await this.canClose()) return;
 		let t = e, n = d.get(e);
 		if (/\.(lsui|lstest|lsrep)$/.test(n?.name.toLowerCase() ?? "")) {
-			let e = Gc(n.parent), r = n.name.toLowerCase().endsWith(".lsui");
+			let e = Kc(n.parent), r = n.name.toLowerCase().endsWith(".lsui");
 			if (!e) {
 				await y(this.win, {
 					icon: "warning",
@@ -16696,10 +16709,10 @@ var Bc = 0, Vc = !1, Hc = (e) => d.get(e)?.name.toLowerCase().endsWith(".lsapp")
 			t = e;
 		}
 		try {
-			let r = await Ct.open(t);
+			let r = await wt.open(t);
 			this.setWorkspace(r);
 			let i = n?.name.toLowerCase() ?? "";
-			i.endsWith(".lsui") ? this.openElement("windows", r.relative(e)) : i.endsWith(".lstest") ? this.openElement("tests", r.relative(e)) : i.endsWith(".lsrep") ? this.openReport(e) : r.single ? this.openElement("schemas", d.get(r.single).name) : this.openMap(), qc.add(t);
+			i.endsWith(".lsui") ? this.openElement("windows", r.relative(e)) : i.endsWith(".lstest") ? this.openElement("tests", r.relative(e)) : i.endsWith(".lsrep") ? this.openReport(e) : r.single ? this.openElement("schemas", d.get(r.single).name) : this.openMap(), Jc.add(t);
 		} catch (e) {
 			await y(this.win, {
 				icon: "error",
@@ -16709,7 +16722,7 @@ var Bc = 0, Vc = !1, Hc = (e) => d.get(e)?.name.toLowerCase().endsWith(".lsapp")
 			return;
 		}
 		try {
-			await Ho(this.win, await this.ws.documents()) && await this.loadCatalog();
+			await Uo(this.win, await this.ws.documents()) && await this.loadCatalog();
 		} catch (e) {
 			console.warn("[logicstudio] missing modules:", e);
 		}
@@ -16724,11 +16737,11 @@ var Bc = 0, Vc = !1, Hc = (e) => d.get(e)?.name.toLowerCase().endsWith(".lsapp")
 		}), e.project?.on("change", () => this.bottom.render()), this.win.setTitle(E("app.name"), e.name), this.explorer.render(), this.bottom.render(), this.renderTabs();
 	}
 	async newProject(e = null) {
-		let t = await Qs(this, e);
+		let t = await $s(this, e);
 		if (!t) return;
-		let n = Kc(d.root, E("new.folder"));
+		let n = qc(d.root, E("new.folder"));
 		try {
-			let e = t.template ? await vr(n, t.name, await V.read(t.template)) : await Ct.create(n, t.name, t.type);
+			let e = t.template ? await yr(n, t.name, await V.read(t.template)) : await wt.create(n, t.name, t.type);
 			await this.open(e);
 		} catch (e) {
 			await y(this.win, {
@@ -16760,7 +16773,7 @@ var Bc = 0, Vc = !1, Hc = (e) => d.get(e)?.name.toLowerCase().endsWith(".lsapp")
 					kind: "test",
 					label: r.data.name,
 					path: t,
-					view: new po(this, r, t),
+					view: new mo(this, r, t),
 					doc: r
 				}), r.on("change", () => {
 					let e = this.tabs.find((e) => e.key === n);
@@ -16768,7 +16781,7 @@ var Bc = 0, Vc = !1, Hc = (e) => d.get(e)?.name.toLowerCase().endsWith(".lsapp")
 				}), this.show(n);
 				return;
 			}
-			let i = this.ws.single ? r.data.name : this.ws.nameOf(e, t) ?? (e === "windows" ? this.ws.testWindows().find((e) => e.path === t)?.name : null) ?? t, a = e === "schemas" ? new Xi(this, r, i) : new wa(this, r, i);
+			let i = this.ws.single ? r.data.name : this.ws.nameOf(e, t) ?? (e === "windows" ? this.ws.testWindows().find((e) => e.path === t)?.name : null) ?? t, a = e === "schemas" ? new Zi(this, r, i) : new Ta(this, r, i);
 			this.tabs.push({
 				key: n,
 				kind: e === "schemas" ? "schema" : "window",
@@ -16791,13 +16804,13 @@ var Bc = 0, Vc = !1, Hc = (e) => d.get(e)?.name.toLowerCase().endsWith(".lsapp")
 		return this.tabs.find((n) => n.key === `${e}:${t}`)?.view ?? null;
 	}
 	newTest() {
-		return Zr(this);
+		return Qr(this);
 	}
 	async openTestSchema(e, t, { model: n = !1 } = {}) {
 		let r = `testschema:${e}:${n ? "model:" : ""}${t}`;
 		if (this.tabs.some((e) => e.key === r)) this.show(r);
 		else try {
-			let i = await this.ws.doc(e), a = await new Jr(this, i, e, t, { model: n }).init(), o = new Xi(this, a.doc, t, { test: a });
+			let i = await this.ws.doc(e), a = await new Yr(this, i, e, t, { model: n }).init(), o = new Zi(this, a.doc, t, { test: a });
 			this.tabs.push({
 				key: r,
 				kind: "schema",
@@ -16825,7 +16838,7 @@ var Bc = 0, Vc = !1, Hc = (e) => d.get(e)?.name.toLowerCase().endsWith(".lsapp")
 		let t = `report:${e}`;
 		if (this.tabs.some((e) => e.key === t)) this.show(t);
 		else try {
-			let n = await new Fo(this, e).load();
+			let n = await new Io(this, e).load();
 			this.tabs.push({
 				key: t,
 				kind: "report",
@@ -16845,7 +16858,7 @@ var Bc = 0, Vc = !1, Hc = (e) => d.get(e)?.name.toLowerCase().endsWith(".lsapp")
 			key: "map",
 			kind: "map",
 			label: E("tabs.map", { name: this.ws.name }),
-			view: new Da(this)
+			view: new Oa(this)
 		}), this.show("map"));
 	}
 	openHome() {
@@ -16861,7 +16874,7 @@ var Bc = 0, Vc = !1, Hc = (e) => d.get(e)?.name.toLowerCase().endsWith(".lsapp")
 	}
 	show(e) {
 		let t = this.tabs.find((t) => t.key === e);
-		t && (this.current?.view?.hide?.(), this.active = e, this.center.replaceChildren(t.view.el), t.kind !== "home" && (t.bar ??= Fs(this, t)), this.barHost.replaceChildren(...t.bar ? [t.bar.el] : []), t.view.show?.(), this.renderTabs(), this.refreshBar(), this.renderLeft(), this.paletteWindow?.render(), this.inspector.render(), this.renderStatus());
+		t && (this.current?.view?.hide?.(), this.active = e, this.center.replaceChildren(t.view.el), t.kind !== "home" && (t.bar ??= Is(this, t)), this.barHost.replaceChildren(...t.bar ? [t.bar.el] : []), t.view.show?.(), this.renderTabs(), this.refreshBar(), this.renderLeft(), this.paletteWindow?.render(), this.inspector.render(), this.renderStatus());
 	}
 	async closeTab(e) {
 		let t = this.tabs.find((t) => t.key === e);
@@ -16922,10 +16935,10 @@ var Bc = 0, Vc = !1, Hc = (e) => d.get(e)?.name.toLowerCase().endsWith(".lsapp")
 		let e = this.current;
 		e?.view?.setLimits?.(this.limits ?? {});
 		let t = this.currentDoc;
-		t?.history && !t._lsHistory && (t._lsHistory = !0, t.history.on("change", () => this.refreshBar())), Ls(this, e);
+		t?.history && !t._lsHistory && (t._lsHistory = !0, t.history.on("change", () => this.refreshBar())), Rs(this, e);
 	}
 	recentFiles() {
-		return qc.list();
+		return Jc.list();
 	}
 	renderLeft() {
 		let e = this.current, t = this.paletteInWindow, n = e?.kind === "window" ? "components" : "blocks";
@@ -16977,7 +16990,7 @@ var Bc = 0, Vc = !1, Hc = (e) => d.get(e)?.name.toLowerCase().endsWith(".lsapp")
 		if (!this.paletteInWindow) return null;
 		let t = this.paletteWindow;
 		if (!t || t.closed) {
-			t = this.paletteWindow = new Ai(this), t.win.on("destroy", () => {
+			t = this.paletteWindow = new ji(this), t.win.on("destroy", () => {
 				this.paletteWindow === t && (this.paletteWindow = null, this.refreshBar());
 			});
 			let e = t.at;
@@ -17004,7 +17017,8 @@ var Bc = 0, Vc = !1, Hc = (e) => d.get(e)?.name.toLowerCase().endsWith(".lsapp")
 			display: {
 				portValues: e.portValues,
 				linkValues: e.linkValues,
-				arrows: e.linkArrows
+				arrows: e.linkArrows,
+				flow: e.linkFlow
 			},
 			typeColors: e.typeColors
 		};
@@ -17024,7 +17038,7 @@ var Bc = 0, Vc = !1, Hc = (e) => d.get(e)?.name.toLowerCase().endsWith(".lsapp")
 	applyPrefs() {
 		let e = W.get(), t = this.#e;
 		this.#e = e.palette, this.paletteInWindow ? this.paletteWindow ? this.paletteWindow.applyPrefs() : t !== "window" && e.autoOpen && ["schema", "window"].includes(this.current?.kind) && this.openPalette({ focus: !1 }) : this.closePalette(), this.renderLeft();
-		for (let e of this.tabs) e.bar && Is(this, e);
+		for (let e of this.tabs) e.bar && Ls(this, e);
 		this.applyLinkPrefs(), this.refreshBar();
 	}
 	setCollapsed(e, t, { remember: n = !0 } = {}) {
@@ -17084,7 +17098,7 @@ var Bc = 0, Vc = !1, Hc = (e) => d.get(e)?.name.toLowerCase().endsWith(".lsapp")
 		}, { signal: this.#t.signal });
 	}
 };
-function Gc(e) {
+function Kc(e) {
 	for (let t = e; t; t = d.get(t)?.parent) {
 		let e = d.children(t).find((e) => e.type === "file" && e.name.toLowerCase().endsWith(".lsproj"));
 		if (e) return e.id;
@@ -17092,16 +17106,16 @@ function Gc(e) {
 	}
 	return null;
 }
-function Kc(e, t) {
+function qc(e, t) {
 	return d.children(e).find((e) => e.type === "folder" && e.name.toLowerCase() === t.toLowerCase())?.id ?? d.create(e, {
 		type: "folder",
 		name: t
 	}).id;
 }
-var qc = {
+var Jc = {
 	list: () => (S.get("logicstudio.recent", []) ?? []).filter((e) => typeof e == "string" && d.exists(e)),
 	add(e) {
 		S.set("logicstudio.recent", [e, ...this.list().filter((t) => t !== e)].slice(0, 10));
 	}
 };
-export { Lc as default, Ic as panel, qc as recent };
+export { Rc as default, Lc as panel, Jc as recent };
