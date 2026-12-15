@@ -5,6 +5,7 @@ import { launch as de, openFile as fe, pickFile as pe } from "/host/system.js";
 var me = "logicstudio-engine", he = class extends t {
 	#e;
 	#t = !1;
+	#n = {};
 	constructor(e) {
 		super(), this.#e = e, e.onmessage = (e) => {
 			let t;
@@ -26,23 +27,29 @@ var me = "logicstudio-engine", he = class extends t {
 				return;
 			}
 			let { t: n, ...r } = t;
-			this.emit(n, r);
+			n === "hello" && r.ui && typeof r.ui == "object" && (this.#n = {
+				...r.ui,
+				...this.#n
+			}), n === "ui" && (this.#n[`${r.window}:${r.component}.${r.port}`] = r.value), this.emit(n, r);
 		};
 	}
 	get closed() {
 		return this.#t;
 	}
-	#n(e) {
+	get ui() {
+		return this.#n;
+	}
+	#r(e) {
 		this.#t || this.#e.postMessage(JSON.stringify(e));
 	}
 	values(e) {
-		this.#n({
+		this.#r({
 			t: "values",
 			on: !!e
 		});
 	}
 	input(e, t, n, r) {
-		this.#n({
+		this.#r({
 			t: "input",
 			schema: e,
 			block: t,
@@ -51,7 +58,7 @@ var me = "logicstudio-engine", he = class extends t {
 		});
 	}
 	component(e, t, n, r) {
-		this.#n({
+		this.#r({
 			t: "component",
 			window: e,
 			component: t,
@@ -60,7 +67,7 @@ var me = "logicstudio-engine", he = class extends t {
 		});
 	}
 	answer(e, t, n) {
-		this.#n({
+		this.#r({
 			t: "answer",
 			console: e,
 			ask: t,
@@ -68,7 +75,7 @@ var me = "logicstudio-engine", he = class extends t {
 		});
 	}
 	cancel(e, t) {
-		this.#n({
+		this.#r({
 			t: "cancel",
 			console: e,
 			ask: t
@@ -9418,7 +9425,7 @@ var Ao = "logicstudio.prefs", jo = {
 	"./docs/en/shortcuts.md": () => import("./shortcuts-HmUN-q8q.js").then((e) => e.default),
 	"./docs/en/templates.md": () => import("./templates-Deb2Xkye.js").then((e) => e.default),
 	"./docs/en/tests.md": () => import("./tests-DloNxyBz.js").then((e) => e.default),
-	"./docs/en/windows.md": () => import("./windows-BxVVHhRz.js").then((e) => e.default),
+	"./docs/en/windows.md": () => import("./windows-CRLewT3e.js").then((e) => e.default),
 	"./docs/it/blocks.md": () => import("./blocks-BnMpWdtE.js").then((e) => e.default),
 	"./docs/it/components.md": () => import("./components-CSPHp-k_.js").then((e) => e.default),
 	"./docs/it/consoles.md": () => import("./consoles-hJbPipaE.js").then((e) => e.default),
@@ -9437,7 +9444,7 @@ var Ao = "logicstudio.prefs", jo = {
 	"./docs/it/shortcuts.md": () => import("./shortcuts-sL0LOvP3.js").then((e) => e.default),
 	"./docs/it/templates.md": () => import("./templates-DCeMmInt.js").then((e) => e.default),
 	"./docs/it/tests.md": () => import("./tests-Dq1kgS8N.js").then((e) => e.default),
-	"./docs/it/windows.md": () => import("./windows-oSMAfeEN.js").then((e) => e.default)
+	"./docs/it/windows.md": () => import("./windows-D7QXIXd4.js").then((e) => e.default)
 }), Bo = /* @__PURE__ */ new Map(), Vo = null;
 function Ho() {
 	return Vo ??= Promise.all(No.map(async (e) => {
@@ -11542,7 +11549,7 @@ var Rs = 30, zs = {
 			tabIndex: 0
 		}, this.#n), this.el = f("div", { class: "ls-editor ls-window" }, this.#t), t.on("change", () => {
 			this.render(), e.inspector.render(), e.renderStatus();
-		}), this.#v(), this.render(), this.#C();
+		}), this.#y(), this.render(), this.#w();
 	}
 	get selected() {
 		return this.#a;
@@ -11581,7 +11588,10 @@ var Rs = 30, zs = {
 	detach() {
 		this.#o = null, this.#s && (this.#i = "design", this.#s = !1, this.#e.refreshBar()), this.render();
 	}
-	#p() {
+	#p(e, t) {
+		e.attach(this.#o, t), this.#e.ws?.project?.data.options?.keepValues !== !1 && e.restore(this.#o.ui);
+	}
+	#m() {
 		return (this.#e.ws?.project?.data.texts ?? {})[T.lang] ?? {};
 	}
 	render() {
@@ -11590,10 +11600,10 @@ var Rs = 30, zs = {
 			window: t,
 			components: e.components ?? /* @__PURE__ */ new Map(),
 			lang: T.lang,
-			texts: this.#p(),
-			host: this.#m(),
+			texts: this.#m(),
+			host: this.#h(),
 			mode: n
-		}), n === "live" && this.#r.attach(this.#o, this.name), this.#r.on("action", ({ action: e }) => this.#h(e)), this.#n.style.width = `${t.size.w}px`, this.#n.style.height = `${t.size.h + Rs}px`;
+		}), n === "live" && this.#p(this.#r, this.name), this.#r.on("action", ({ action: e }) => this.#g(e)), this.#n.style.width = `${t.size.w}px`, this.#n.style.height = `${t.size.h + Rs}px`;
 		let r = [
 			t.state === "maximized" && f("span", {
 				class: "ls-wflag",
@@ -11614,7 +11624,7 @@ var Rs = 30, zs = {
 			title: E("window.resize")
 		}))), this.#a && this.#r.elementOf(this.#a)?.classList.add("lui-sel");
 	}
-	#m() {
+	#h() {
 		let e = this.#e;
 		return {
 			chartPoints: e.limits?.chartPoints,
@@ -11632,13 +11642,13 @@ var Rs = 30, zs = {
 				});
 				return r ? d.path(r.id ?? r) : null;
 			},
-			openWindow: (e) => this.#h({
+			openWindow: (e) => this.#g({
 				kind: "open",
 				window: e
 			})
 		};
 	}
-	async #h(e) {
+	async #g(e) {
 		let t = this.#e;
 		if (e.kind !== "open" || !e.window) return;
 		let n = t.ws?.project?.data.windows[e.window];
@@ -11658,25 +11668,25 @@ var Rs = 30, zs = {
 			window: r.data,
 			components: t.components,
 			lang: T.lang,
-			texts: this.#p(),
-			host: this.#m(),
+			texts: this.#m(),
+			host: this.#h(),
 			mode: this.#o ? "live" : "preview"
 		});
-		this.#o && s.attach(this.#o, e.window), o.body.append(f("div", { class: "ls-wbody" }, s.el)), o.on("destroy", () => s.destroy()), t.openWindow(o, `preview-${e.window}`), i.state === "maximized" && !o.el.classList.contains("max") && o.emit("maximize");
+		this.#o && this.#p(s, e.window), o.body.append(f("div", { class: "ls-wbody" }, s.el)), o.on("destroy", () => s.destroy()), t.openWindow(o, `preview-${e.window}`), i.state === "maximized" && !o.el.classList.contains("max") && o.emit("maximize");
 	}
 	select(e) {
 		this.#a = e;
 		for (let e of this.#n.querySelectorAll(".lui-sel")) e.classList.remove("lui-sel");
 		e && this.#r?.elementOf(e)?.classList.add("lui-sel"), e && this.#e.reveal("right"), this.#e.inspector.render(), this.#e.refreshBar();
 	}
-	#g(e) {
+	#_(e) {
 		return !!this.#e.componentDef(e)?.container;
 	}
-	#_() {
+	#v() {
 		let e = "root", t = Infinity;
 		if (this.#a) {
 			let n = this.doc.find(this.#a);
-			n && this.#g(n.node.type) && n.node.children ? e = n.node.id : n?.parent && (e = n.parent.id, t = n.index + 1);
+			n && this.#_(n.node.type) && n.node.children ? e = n.node.id : n?.parent && (e = n.parent.id, t = n.index + 1);
 		}
 		return {
 			parent: e,
@@ -11691,10 +11701,10 @@ var Rs = 30, zs = {
 			icon: "warning",
 			title: E("limit.components", { n })
 		}), null;
-		let { parent: r, index: i } = t ?? this.#_(), a = (e.type, {});
+		let { parent: r, index: i } = t ?? this.#v(), a = (e.type, {});
 		try {
 			let n = this.doc.add(e, r, i, a);
-			return t?.layout && this.doc.setLayout(n, t.layout), this.select(n), e.container || this.#T(n, e), n;
+			return t?.layout && this.doc.setLayout(n, t.layout), this.select(n), e.container || this.#E(n, e), n;
 		} catch (e) {
 			return y(this.#e.win, {
 				icon: "warning",
@@ -11702,11 +11712,11 @@ var Rs = 30, zs = {
 			}), null;
 		}
 	}
-	#v() {
+	#y() {
 		let e = this.#t;
 		e.addEventListener("pointerdown", (e) => {
 			let t = e.button === 0 && e.target.closest?.(".ls-wresize")?.dataset.edge;
-			t && this.#y(e, t);
+			t && this.#b(e, t);
 		}, !0), e.addEventListener("click", (e) => {
 			if (this.#i !== "design" || e.target.closest(".ls-wresize")) return;
 			let t = e.target.closest(".lui-c");
@@ -11792,27 +11802,27 @@ var Rs = 30, zs = {
 			}));
 			t && n === "v" ? (e.preventDefault(), r(this.paste())) : this.#a && (t && n === "c" ? (e.preventDefault(), r(this.copy())) : t && n === "x" ? (e.preventDefault(), r(this.cut())) : e.key === "Delete" || e.key === "Backspace" ? (e.preventDefault(), this.remove(this.#a)) : e.key === "Escape" && this.select(null));
 		}), e.addEventListener("dragover", (e) => {
-			e.dataTransfer.types.includes("application/x-logicstudio-item") && this.#i === "design" && (e.preventDefault(), e.dataTransfer.dropEffect = "copy", this.#b(e.clientX, e.clientY, null));
+			e.dataTransfer.types.includes("application/x-logicstudio-item") && this.#i === "design" && (e.preventDefault(), e.dataTransfer.dropEffect = "copy", this.#x(e.clientX, e.clientY, null));
 		}), e.addEventListener("dragleave", (t) => {
-			e.contains(t.relatedTarget) || this.#x();
+			e.contains(t.relatedTarget) || this.#S();
 		}), e.addEventListener("drop", (e) => {
 			let t = e.dataTransfer.getData(_o), n = t && this.#e.itemDef(t, "components"), r = this.#c;
-			this.#x(), n && r && (e.preventDefault(), this.place(n, r));
+			this.#S(), n && r && (e.preventDefault(), this.place(n, r));
 		}), e.addEventListener("pointerdown", (e) => {
 			if (this.#i !== "design" || e.button !== 0) return;
 			let t = e.target.closest(".lui-c");
 			if (!t || t.dataset.id === "root") return;
 			let n = t.dataset.id, r = e.clientX, i = e.clientY, a = !1, o = (e) => {
-				!a && Math.hypot(e.clientX - r, e.clientY - i) < 5 || (a = !0, t.classList.add("lui-moving"), this.#b(e.clientX, e.clientY, n));
+				!a && Math.hypot(e.clientX - r, e.clientY - i) < 5 || (a = !0, t.classList.add("lui-moving"), this.#x(e.clientX, e.clientY, n));
 			}, s = () => {
 				removeEventListener("pointermove", o), removeEventListener("pointerup", s), t.classList.remove("lui-moving");
 				let e = this.#c;
-				this.#x(), a && e && (e.layout ? (e.parent === this.doc.find(n)?.parent?.id || this.doc.move(n, e.parent, e.index), this.doc.setLayout(n, e.layout)) : this.doc.move(n, e.parent, e.index), this.select(n));
+				this.#S(), a && e && (e.layout ? (e.parent === this.doc.find(n)?.parent?.id || this.doc.move(n, e.parent, e.index), this.doc.setLayout(n, e.layout)) : this.doc.move(n, e.parent, e.index), this.select(n));
 			};
 			addEventListener("pointermove", o), addEventListener("pointerup", s);
 		});
 	}
-	#y(e, t) {
+	#b(e, t) {
 		e.preventDefault(), e.stopPropagation();
 		let n = this.#n, r = n.getBoundingClientRect().width / n.offsetWidth || 1, { w: i, h: a } = this.doc.data.size, o = e.clientX, s = e.clientY, c = i, l = a, u = e.target.closest(".ls-wresize"), d = f("div", { class: "ls-wsize" }, `${i} × ${a}`);
 		n.append(d), n.classList.add("resizing"), u.classList.add("on");
@@ -11826,12 +11836,12 @@ var Rs = 30, zs = {
 		};
 		addEventListener("pointermove", m), addEventListener("pointerup", h), addEventListener("pointercancel", h);
 	}
-	#b(e, t, n) {
-		this.#x(!1);
+	#x(e, t, n) {
+		this.#S(!1);
 		let r = document.elementFromPoint(e, t)?.closest(".lui-c");
 		for (; r && n && (r.dataset.id === n || r.closest(`[data-id="${n}"]`));) r = r.parentElement?.closest(".lui-c");
 		let i = r;
-		for (; i && !this.#g(i.dataset.type);) i = i.parentElement?.closest(".lui-c");
+		for (; i && !this.#_(i.dataset.type);) i = i.parentElement?.closest(".lui-c");
 		if (!i) return;
 		let a = i.dataset.id, o = this.doc.find(a)?.node;
 		if (!o) return;
@@ -11886,7 +11896,7 @@ var Rs = 30, zs = {
 		});
 		this.#n.append(h), i.classList.add("lui-drop-in");
 	}
-	#x(e = !0) {
+	#S(e = !0) {
 		for (let e of this.#n.querySelectorAll(".lui-drop-line")) e.remove();
 		for (let e of this.#n.querySelectorAll(".lui-drop-in")) e.classList.remove("lui-drop-in");
 		e && (this.#c = null);
@@ -11894,7 +11904,7 @@ var Rs = 30, zs = {
 	async remove(e) {
 		let t = this.doc.find(e);
 		if (!t) return;
-		await this.#C();
+		await this.#w();
 		let n = [], r = (e) => {
 			n.push(e.id), (e.children ?? []).forEach(r);
 		};
@@ -11935,14 +11945,14 @@ var Rs = 30, zs = {
 		return this.#i === "design" && ds.kind === "windowPart";
 	}
 	async paste(e = null) {
-		this.canPaste && await this.#S(ds.get(), e ?? this.#_());
+		this.canPaste && await this.#C(ds.get(), e ?? this.#v());
 	}
 	async insertTemplate(e, t = null) {
 		this.#i !== "design" && this.setMode("design");
 		try {
 			let n = await P.read(e.id);
 			if (n.kind !== "window" && n.kind !== "windowPart") return;
-			await this.#S(n, t ?? this.#_());
+			await this.#C(n, t ?? this.#v());
 		} catch (e) {
 			y(this.#e.win, {
 				icon: "error",
@@ -11951,7 +11961,7 @@ var Rs = 30, zs = {
 			});
 		}
 	}
-	async #S(e, t) {
+	async #C(e, t) {
 		let n = this.#e, r = e.kind === "window" ? e.content?.root : e.content;
 		if (!r || typeof r != "object") return;
 		let i = 0, a = (e) => {
@@ -12018,7 +12028,7 @@ var Rs = 30, zs = {
 			id: e
 		});
 	}
-	async #C() {
+	async #w() {
 		let e = this.#e.ws;
 		if (!e?.project) return;
 		let t = Object.values(e.project.data.schemas).filter((t) => !e.loaded(t));
@@ -12050,7 +12060,7 @@ var Rs = 30, zs = {
 		let i = this.#e.current?.view;
 		i?.canvas.select([r.block]), i?.canvas.fit([r.block]);
 	}
-	async #w(e, t, { show: n = !0 } = {}) {
+	async #T(e, t, { show: n = !0 } = {}) {
 		let r = this.#e.ws, i = r.project.data.schemas[t], a = (this.#e.catalog?.packages ?? []).flatMap((e) => e.blocks).find((e) => e.role === "component");
 		if (!i || !a) return;
 		let o = await r.doc(i);
@@ -12072,7 +12082,7 @@ var Rs = 30, zs = {
 		});
 		(s?.props?.label || s?.props?.text) && o.setLabel(u, String(s.props.label || s.props.text).slice(0, 80)), n ? await this.openObject(e, t) : (this.#e.inspector.render(), this.#e.refreshBar());
 	}
-	async #T(e, t) {
+	async #E(e, t) {
 		let n = this.#e, r = n.ws, i = (n.catalog?.packages ?? []).some((e) => e.blocks.some((e) => e.role === "component"));
 		if (!r?.project || !i || this.#f) return;
 		let a = Object.keys(r.project.data.schemas), o = "/new", s = await y(n.win, {
@@ -12100,10 +12110,10 @@ var Rs = 30, zs = {
 		});
 		if (s?.button !== "ok" || !this.doc.find(e)) return;
 		let c = s.values.schema;
-		if (!(c === o && (c = await this.#E(), !c))) {
+		if (!(c === o && (c = await this.#D(), !c))) {
 			this.#u = c;
 			try {
-				await this.#w(e, c, { show: !1 });
+				await this.#T(e, c, { show: !1 });
 			} catch (e) {
 				y(n.win, {
 					icon: "error",
@@ -12113,7 +12123,7 @@ var Rs = 30, zs = {
 			}
 		}
 	}
-	async #E() {
+	async #D() {
 		let e = this.#e, t = e.ws, n = t.groups.find((e) => e.key === "schemas")?.folder, r = await y(e.win, {
 			icon: "blocks",
 			title: E("explorer.new.schemas"),
@@ -12197,7 +12207,7 @@ var Rs = 30, zs = {
 					onChange: (e) => this.doc.setOptions({ onTop: e })
 				})),
 				t(E("window.opens")),
-				f("p", { class: "ls-hint" }, this.#D()),
+				f("p", { class: "ls-hint" }, this.#O()),
 				f("p", { class: "ls-hint" }, E("window.hint"))
 			];
 		}
@@ -12213,7 +12223,7 @@ var Rs = 30, zs = {
 		let c = (e) => i.props?.[e] ?? a.props.find((t) => t.key === e)?.default;
 		for (let e of a.props ?? []) {
 			if (!Ms(e.when, c)) continue;
-			let t = this.#O(i, e);
+			let t = this.#k(i, e);
 			s.push(Ms(e.enabledWhen, c) ? t : Ns(t));
 		}
 		if (!a.container) {
@@ -12259,7 +12269,7 @@ var Rs = 30, zs = {
 						icon: m("plus"),
 						primary: !l.length,
 						onClick: () => {
-							this.#u = t, this.#w(i.id, t);
+							this.#u = t, this.#T(i.id, t);
 						}
 					})));
 				}
@@ -12272,14 +12282,14 @@ var Rs = 30, zs = {
 			onClick: () => this.remove(i.id)
 		}))), s;
 	}
-	#D() {
+	#O() {
 		let e = this.#e.ws?.project?.data;
 		if (!e) return "";
 		if (e.main === this.name) return E("entry.main");
 		let t = e.entrypoints?.[this.name];
 		return E(t ? `entry.${t.kind}` : "entry.none");
 	}
-	#O(e, t) {
+	#k(e, t) {
 		let n = this.#e, r = e.props?.[t.key] ?? t.default, i = (n) => this.doc.setProp(e.id, t.key, n), a = n.label(t), o = (e) => f("label", { class: "ls-field" }, f("span", {}, a), e);
 		switch (t.type) {
 			case "checkbox": return f("div", { class: "ls-field" }, u({
@@ -12337,7 +12347,7 @@ var Rs = 30, zs = {
 				}));
 			}
 			case "resource": {
-				let e = this.#k();
+				let e = this.#A();
 				return o(x({
 					value: r ?? "",
 					options: [{
@@ -12382,7 +12392,7 @@ var Rs = 30, zs = {
 			}));
 		}
 	}
-	#k() {
+	#A() {
 		let e = this.#e.ws, t = e?.groups.find((e) => e.key === "resources")?.folder, n = [], r = (t) => {
 			for (let i of d.children(t)) i.type === "folder" ? r(i.id) : n.push(e.relative(i.id));
 		};
