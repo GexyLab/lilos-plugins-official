@@ -2,7 +2,7 @@
 
 `test` · needs the Logic Studio engine 2.1.0 or later ([logicstudio-engine](logicstudio-engine))
 
-The blocks for **testing** a project: take the place of real blocks (stand-ins, fake sensors, signals, captures), put the **world** around the program (a plant model, commands) and **check** what happens (probes, checks, end of the test). For how to make and run a test, see the IDE guide [Tests](ide/tests).
+The blocks for **testing** a project: take the place of real blocks (stand-ins, fake sensors, signals, captures), put the **world** around the program (a plant model, commands) and **check** what happens (probes, checks, end of the test). For how to make and run a test, see the IDE guide [Tests](test/tests).
 
 ## How to install it
 
@@ -70,6 +70,6 @@ Errors (non-numeric input, invalid equation, unknown fault…) come out of the b
 
 ## See also
 
-- [How to write and run a test](ide/tests), the IDE guide
+- [How to write and run a test](test/tests), the IDE guide
 - [Automatic control](control), for controllers and linear models
 - [How a block works](ide/blocks)

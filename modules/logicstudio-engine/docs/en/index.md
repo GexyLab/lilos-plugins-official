@@ -94,7 +94,7 @@ The blocks and components you see in the IDE are those of the modules installed 
 | [Standard UI components](ui) | Labels, buttons, fields, containers… for the windows |
 | [Charts](charts) | The charts as UI components |
 
-Every user installs modules **for themselves**, and an administrator **for everybody**, from the **Marketplace** of the IDE (see [Marketplace and modules](ide/marketplace)); updates are made by hand. The engine and the base blocks arrive by themselves when Logic Studio IDE is installed. The old kernel modules (`logicstudio-core`…) installed from the AppStore keep working until an administrator replaces them in **Control Panel → Logic Studio → Modules**. Anyone can write a new module: see [Writing a module](logicstudio-engine/modules).
+Every user installs modules **for themselves**, and an administrator **for everybody**, from the **Marketplace** of the IDE (see [Marketplace and modules](ide/marketplace)); updates are made by hand. The engine and the base blocks arrive by themselves when Logic Studio IDE is installed. The old kernel modules (`logicstudio-core`…) installed from the AppStore keep working until an administrator replaces them in **Control Panel → Logic Studio → Modules**. Anyone can write a new module: see [Writing a module](logicstudio-engine/packages).
 
 ## Where it keeps data
 
@@ -128,5 +128,6 @@ You have two active programs: «Promemoria» (running) and «Backup» (which you
 - [Programs](logicstudio-engine/programs): start, states, consoles, questions, log, stopping.
 - [Limits and quotas](logicstudio-engine/limits): all the values, the messages, how to change them.
 - [Permissions](logicstudio-engine/permissions): who sees what, the administrators, the apps.
-- [Writing a module](logicstudio-engine/modules): new blocks and components.
+- [Writing a module](logicstudio-engine/packages): new blocks and components.
+- [Plugins in the engine](logicstudio-engine/plugins): plugins in the kernel, in the programs and on the command line; hooks, filters and kinds of program (since engine 3.0.0).
 - [Test and activate](ide/run) and [The consoles](ide/consoles) in the IDE guide.

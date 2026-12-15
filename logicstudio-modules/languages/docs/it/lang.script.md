@@ -227,5 +227,5 @@ on in.x {
 - [Script (Lua)](lang.lua), lo stesso blocco in Lua
 - [Linguaggi](languages), il modulo
 - [Script e blocchi personalizzati](ide/scripts), l'editor e i blocchi da riusare
-- [Test](ide/tests), uno Script al posto di un blocco reale
+- [Test](test/tests), uno Script al posto di un blocco reale
 - [Come funziona un blocco](ide/blocks)

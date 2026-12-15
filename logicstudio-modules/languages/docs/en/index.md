@@ -27,7 +27,7 @@ The Script blocks have no fixed ports: the **script declares them**. In Logic Sc
 
 ## In tests
 
-In the test version of a schema a Script block can **take the place of a real block** (right click → **Replace in the test** → **Script**): it takes the real block's ports and starts with a skeleton already written. So a device is simulated with a real behaviour (it answers commands, sends data every second) instead of with fixed values. The time is the **test's** and the random numbers come from the test's **seed**: the same test gives the same values. See the IDE guide [Tests](ide/tests).
+In the test version of a schema a Script block can **take the place of a real block** (right click → **Replace in the test** → **Script**): it takes the real block's ports and starts with a skeleton already written. So a device is simulated with a real behaviour (it answers commands, sends data every second) instead of with fixed values. The time is the **test's** and the random numbers come from the test's **seed**: the same test gives the same values. See the IDE guide [Tests](test/tests).
 
 ## Credits
 

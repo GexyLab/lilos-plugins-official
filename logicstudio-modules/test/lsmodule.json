@@ -1,19 +1,20 @@
 {
   "name": "test",
-  "version": "2.2.3",
+  "version": "3.0.1",
   "label": {
-    "en": "Test blocks",
-    "it": "Blocchi dei test"
+    "en": "Tests",
+    "it": "Test"
   },
   "description": {
-    "en": "The blocks of the tests (stub, simulated sensor, test signal, capture, plant model, test command, probe, check, end of the test): they go only in tests, never in real schemas",
-    "it": "I blocchi dei test (sostituto, sensore simulato, segnale di test, cattura, impianto, comando di test, sonda, verifica, fine del test): vanno solo nei test, mai negli schemi veri"
+    "en": "The test system of Logic Studio as a plugin: tests (.lstest) with scenarios and cases, the test version of the schemas, the test panel, reports (.lsrep), lilos logic test, and the test blocks (stub, simulated sensor, test signal, capture, plant, probe, check…), which go only in tests",
+    "it": "Il sistema di test di Logic Studio come plugin: test (.lstest) con scenari e casi, la versione di test degli schemi, il pannello del test, i report (.lsrep), lilos logic test e i blocchi dei test (sostituto, sensore simulato, segnale, cattura, impianto, sonda, verifica…), solo nei test"
   },
   "icon": {
     "glyph": "check",
     "color": "#2fa36b"
   },
   "category": "other",
+  "kind": "plugin",
   "publisher": {
     "id": "gexylab",
     "name": "GexyLab"
@@ -25,21 +26,68 @@
     {
       "file": "screenshots/1.webp",
       "caption": {
-        "en": "A schema with blocks of Test blocks, in the IDE",
-        "it": "Uno schema con blocchi di Blocchi dei test, nell'IDE"
+        "en": "A schema with test blocks, in the IDE",
+        "it": "Uno schema con blocchi dei test, nell'IDE"
       }
     }
   ],
-  "engine": ">=2.1.0",
+  "engine": ">=3.0.0",
   "dependencies": [],
   "replaces": [
     "logicstudio-test"
   ],
+  "blocks": "blocks.js",
+  "docs": "docs",
+  "ide": "ide.js",
+  "server": "server.js",
+  "worker": "worker.js",
+  "cli": "cli.js",
+  "contributes": {
+    "fileTypes": [
+      {
+        "ext": "lstest",
+        "label": {
+          "en": "Test",
+          "it": "Test"
+        }
+      },
+      {
+        "ext": "lsrep",
+        "label": {
+          "en": "Test report",
+          "it": "Report di un test"
+        }
+      }
+    ],
+    "events": [
+      "test:run.start",
+      "test:step",
+      "test:report"
+    ],
+    "filters": [
+      "test:step.kinds",
+      "test:report.sections"
+    ]
+  },
+  "settings": [
+    {
+      "key": "suiteMinutes",
+      "type": "number",
+      "min": 1,
+      "max": 240,
+      "default": 30,
+      "label": {
+        "en": "Length of a test run (minutes)",
+        "it": "Durata massima di un test (minuti)"
+      }
+    }
+  ],
+  "defaultConfig": {
+    "suiteMinutes": 30
+  },
   "types": [
     "test"
   ],
-  "blocks": "blocks.js",
-  "docs": "docs",
   "capabilities": [],
   "blockCount": 9,
   "componentCount": 0,

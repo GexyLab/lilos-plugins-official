@@ -14,7 +14,7 @@ See your numbers in **Logic Studio → Settings → My use** and in the Home of 
 | Quota | Default | Allowed range | What it counts |
 |---|---|---|---|
 | Active programs | 10 | 0–1000 | Your active programs and your running apps (even those waiting for a module) |
-| Tests running together | 2 | 0–100 | Your tests running at the same moment; a [test run](ide/tests) counts as one |
+| Tests running together | 2 | 0–100 | Your tests running at the same moment; a [test run](test/tests) counts as one |
 | CPU | 25 % | 1–100 | The part of each second that the blocks of a program may spend working. It holds for each program, not for all your programs together, and it also counts the time a block spends waiting (for a file, the network) |
 | Memory | 128 MB | 16–8192 | The memory of your worker, that is of all your programs together |
 | Network requests per minute | 120 | 0–100000 | The requests of the network blocks (each redirect counts as a request) |
@@ -47,7 +47,7 @@ With the quota of active programs at 0, a user cannot activate programs or open 
 | Block runs per program in 10 seconds | 10000 | 100–1000000 | Beyond it, the program stops: usually it is a loop of links |
 | Time a block may take | 30 s | 1–600 | Beyond it, the engine stops waiting for the block and sends an error on its Exception |
 | Length of a test | 5 minutes | 1–240 | Then the test stops by itself |
-| Length of a test run | 30 minutes | 1–240 | Then the [test](ide/tests) stops by itself and the report says **Stopped** (`suiteMinutes`, from engine 2.1.0) |
+| Length of a test run | 30 minutes | 1–240 | Then the [test](test/tests) stops by itself and the report says **Stopped** (`suiteMinutes`, from engine 2.1.0; since engine 3.0.0 a setting of the module Test, see [Plugins in the engine](logicstudio-engine/plugins#settings)) |
 | Groups in a thread of their own per user | 4 | 0–64 | How many [groups](ide/groups) with **Run in a thread of its own** can run together for each user (all their programs). Beyond that, the group runs in the thread of the program, with a warning in the main console. Every thread has half of the memory quota of the user (at least 16 MB), besides that of its worker |
 
 ### The schemas

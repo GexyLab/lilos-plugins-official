@@ -81,7 +81,7 @@ In the same tab, **Found on this computer** says which libraries of the module a
 
 An active program works as you **even when you have not signed in**: with lilOS closed, after you signed out, after a restart. The engine remembers who you were when you activated it. If you no longer want it to work in your name, stop it.
 
-> The code of the blocks is not locked in a cage: modules are installed by an administrator (or by a user, for themselves, from the Marketplace), and a badly written module could do more than it says. Install only modules you trust. See [Writing a module](logicstudio-engine/modules).
+> The code of the blocks is not locked in a cage: modules are installed by an administrator (or by a user, for themselves, from the Marketplace), and a badly written module could do more than it says. Install only modules you trust. See [Writing a module](logicstudio-engine/packages).
 
 ## The apps
 

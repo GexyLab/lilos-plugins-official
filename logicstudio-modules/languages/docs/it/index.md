@@ -27,7 +27,7 @@ I blocchi Script non hanno porte fisse: le **dichiara lo script**. In Logic Scri
 
 ## Nei test
 
-Nella versione di test di uno schema un blocco Script può **prendere il posto di un blocco reale** (tasto destro → **Sostituisci nel test** → **Script**): prende le porte del blocco reale e parte con uno scheletro già scritto. Così si simula un dispositivo con un comportamento vero (risponde ai comandi, manda dati ogni secondo) invece che con valori fissi. Il tempo è quello **del test** e i numeri a caso vengono dal **seme** del test: lo stesso test dà gli stessi valori. Vedi la guida dell'IDE [Test](ide/tests).
+Nella versione di test di uno schema un blocco Script può **prendere il posto di un blocco reale** (tasto destro → **Sostituisci nel test** → **Script**): prende le porte del blocco reale e parte con uno scheletro già scritto. Così si simula un dispositivo con un comportamento vero (risponde ai comandi, manda dati ogni secondo) invece che con valori fissi. Il tempo è quello **del test** e i numeri a caso vengono dal **seme** del test: lo stesso test dà gli stessi valori. Vedi la guida dell'IDE [Test](test/tests).
 
 ## Riconoscimenti
 

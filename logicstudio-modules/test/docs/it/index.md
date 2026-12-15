@@ -2,7 +2,7 @@
 
 `test` · richiede il motore di Logic Studio 2.1.0 o successivo ([logicstudio-engine](logicstudio-engine))
 
-I blocchi per i **test** di un progetto: prendere il posto di blocchi reali (sostituti, sensori finti, segnali, catture), mettere intorno al programma il **mondo** che lo circonda (un modello dell'impianto, comandi) e **verificare** quello che succede (sonde, verifiche, fine del test). Per come si fa e si esegue un test, vedi la guida dell'IDE [Test](ide/tests).
+I blocchi per i **test** di un progetto: prendere il posto di blocchi reali (sostituti, sensori finti, segnali, catture), mettere intorno al programma il **mondo** che lo circonda (un modello dell'impianto, comandi) e **verificare** quello che succede (sonde, verifiche, fine del test). Per come si fa e si esegue un test, vedi la guida dell'IDE [Test](test/tests).
 
 ## Come si installa
 
@@ -70,6 +70,6 @@ Gli errori (ingresso non numerico, equazione non valida, guasto sconosciuto…) 
 
 ## Vedi anche
 
-- [Come si scrive e si esegue un test](ide/tests), la guida dell'IDE
+- [Come si scrive e si esegue un test](test/tests), la guida dell'IDE
 - [Controlli automatici](control), per i regolatori e i modelli lineari
 - [Come funziona un blocco](ide/blocks)

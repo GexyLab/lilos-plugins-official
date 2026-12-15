@@ -12,7 +12,7 @@ Like every block in the module it is **for tests only**: it goes only in the tes
 |---|---|---|
 | **the real block's ports** | as the real block | A value on one of these inputs is a **call**: it is counted, recorded and the block answers. |
 | **answer** (`reply`) | any | Changes what it answers. An object `{ "output": value }` changes several outputs; other values go to the real block's first output. Hidden by default. |
-| **fails with** (`testFail`) | text | From now on the block fails with this message, as with **Fails with**; an empty text makes it answer again. The [test panel](ide/tests) uses it with **No network**. Hidden by default (from module 2.2.0). |
+| **fails with** (`testFail`) | text | From now on the block fails with this message, as with **Fails with**; an empty text makes it answer again. The [test panel](test/tests) uses it with **No network**. Hidden by default (from module 2.2.0). |
 | **answers after (s)** (`testDelay`) | number | From now on the block answers after these seconds (0 to 3600), instead of **Answers after**. Hidden by default (from module 2.2.0). |
 
 ## Outputs

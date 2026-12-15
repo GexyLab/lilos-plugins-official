@@ -143,4 +143,4 @@ The messages of the Lua runner are in Italian, like the engine's.
 - [Script (Logic Script)](lang.script), the same block in Logic Script (with the state that goes back after an error)
 - [Languages](languages), the module
 - [Scripts and custom blocks](ide/scripts), the editor and the blocks to reuse
-- [Tests](ide/tests), a Script in the place of a real block
+- [Tests](test/tests), a Script in the place of a real block

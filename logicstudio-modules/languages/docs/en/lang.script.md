@@ -227,5 +227,5 @@ on in.x {
 - [Script (Lua)](lang.lua), the same block in Lua
 - [Languages](languages), the module
 - [Scripts and custom blocks](ide/scripts), the editor and the blocks to reuse
-- [Tests](ide/tests), a Script in the place of a real block
+- [Tests](test/tests), a Script in the place of a real block
 - [How a block works](ide/blocks)

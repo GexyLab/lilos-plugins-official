@@ -12,7 +12,7 @@ Come tutti i blocchi del modulo è **solo per i test**: va solo nella versione d
 |---|---|---|
 | **le porte del blocco reale** | come il blocco reale | Un valore su uno di questi ingressi è una **chiamata**: viene contata, registrata e il blocco risponde. |
 | **risposta** (`reply`) | qualsiasi | Cambia quello che risponde. Un oggetto `{ "uscita": valore }` cambia più uscite; altri valori vanno sulla prima uscita del blocco reale. Nascosta di serie. |
-| **fallisce con** (`testFail`) | testo | Da adesso il blocco fallisce con questo messaggio, come con **Fallisce con**; un testo vuoto lo fa tornare a rispondere. Lo usa il [pannello del test](ide/tests) con **Niente rete**. Nascosta di serie (dal modulo 2.2.0). |
+| **fallisce con** (`testFail`) | testo | Da adesso il blocco fallisce con questo messaggio, come con **Fallisce con**; un testo vuoto lo fa tornare a rispondere. Lo usa il [pannello del test](test/tests) con **Niente rete**. Nascosta di serie (dal modulo 2.2.0). |
 | **risponde dopo (s)** (`testDelay`) | numero | Da adesso il blocco risponde dopo questi secondi (da 0 a 3600), al posto di **Risponde dopo**. Nascosta di serie (dal modulo 2.2.0). |
 
 ## Uscite

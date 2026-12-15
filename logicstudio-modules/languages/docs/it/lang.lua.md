@@ -141,4 +141,4 @@ end
 - [Script (Logic Script)](lang.script), lo stesso blocco in Logic Script (con lo stato che torna indietro dopo un errore)
 - [Linguaggi](languages), il modulo
 - [Script e blocchi personalizzati](ide/scripts), l'editor e i blocchi da riusare
-- [Test](ide/tests), uno Script al posto di un blocco reale
+- [Test](test/tests), uno Script al posto di un blocco reale

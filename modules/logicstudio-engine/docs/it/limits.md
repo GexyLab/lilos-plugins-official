@@ -14,7 +14,7 @@ Vedi i tuoi numeri in **Logic Studio → Impostazioni → Il mio uso** e nella H
 | Quota | Di serie | Si può mettere | Cosa conta |
 |---|---|---|---|
 | Programmi attivi | 10 | 0–1000 | I tuoi programmi attivi e le tue app in esecuzione (anche quelli che aspettano un modulo) |
-| Prove insieme | 2 | 0–100 | Le tue prove in corso nello stesso momento; un [test](ide/tests) in corso conta come una prova |
+| Prove insieme | 2 | 0–100 | Le tue prove in corso nello stesso momento; un [test](test/tests) in corso conta come una prova |
 | CPU | 25 % | 1–100 | La parte di ogni secondo che i blocchi di un programma possono passare a lavorare. Vale per ogni programma, non per tutti i tuoi programmi insieme, e conta anche il tempo che un blocco passa ad aspettare (un file, la rete) |
 | Memoria | 128 MB | 16–8192 | La memoria del tuo worker, cioè di tutti i tuoi programmi insieme |
 | Richieste di rete al minuto | 120 | 0–100000 | Le richieste dei blocchi di rete (ogni reindirizzamento conta come una richiesta) |
@@ -47,7 +47,7 @@ Con una quota di programmi attivi a 0, un utente non può attivare programmi né
 | Esecuzioni di blocchi per programma in 10 secondi | 10000 | 100–1000000 | Oltre, il programma si ferma: di solito è un ciclo di collegamenti |
 | Tempo massimo di un blocco | 30 s | 1–600 | Oltre, il motore smette di aspettare il blocco e manda un errore sulla sua Exception |
 | Durata massima di una prova | 5 minuti | 1–240 | Poi la prova si ferma da sola |
-| Durata massima di un test | 30 minuti | 1–240 | Poi il [test](ide/tests) si ferma da solo e il report dice **Fermato** (`suiteMinutes`, dal motore 2.1.0) |
+| Durata massima di un test | 30 minuti | 1–240 | Poi il [test](test/tests) si ferma da solo e il report dice **Fermato** (`suiteMinutes`, dal motore 2.1.0; dal motore 3.0.0 è un'impostazione del modulo Test, vedi [Plugin nel motore](logicstudio-engine/plugins#impostazioni)) |
 | Gruppi in un thread a parte per utente | 4 | 0–64 | Quanti [gruppi](ide/groups) con **Esegui in un thread a parte** possono girare insieme per ogni utente (tutti i suoi programmi). Oltre, il gruppo gira nel thread del programma, con un avviso nella console principale. Ogni thread ha metà della quota di memoria dell'utente (almeno 16 MB), oltre a quella del suo worker |
 
 ### Gli schemi

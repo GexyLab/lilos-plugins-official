@@ -129,4 +129,5 @@ Hai due programmi attivi: «Promemoria» (in esecuzione) e «Backup» (che avevi
 - [Limiti e quote](logicstudio-engine/limits): tutti i valori, i messaggi, come si cambiano.
 - [Permessi](logicstudio-engine/permissions): chi vede cosa, gli amministratori, le app.
 - [Scrivere un modulo](logicstudio-engine/packages): blocchi e componenti nuovi.
+- [Plugin nel motore](logicstudio-engine/plugins): i plugin nel kernel, nei programmi e nella riga di comando; hook, filtri e tipi di programma (dal motore 3.0.0).
 - [Provare e attivare](ide/run) e [Le console](ide/consoles) nella guida dell'IDE.
