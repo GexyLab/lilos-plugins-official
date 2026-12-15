@@ -1,6 +1,6 @@
 {
   "name": "control",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "label": {
     "en": "Automatic control",
     "it": "Controlli automatici"
@@ -18,6 +18,18 @@
     "id": "gexylab",
     "name": "GexyLab"
   },
+  "author": {
+    "name": "Eugenio Liguori"
+  },
+  "screenshots": [
+    {
+      "file": "screenshots/1.webp",
+      "caption": {
+        "en": "A schema with blocks of Automatic control, in the IDE",
+        "it": "Uno schema con blocchi di Controlli automatici, nell'IDE"
+      }
+    }
+  ],
   "engine": ">=2.0.0",
   "dependencies": [],
   "replaces": [

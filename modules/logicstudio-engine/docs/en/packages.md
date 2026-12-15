@@ -15,6 +15,7 @@ modules/esempio/
   components.js        the UI components: they run in the browser
   server.js            optional: runs in the kernel (actions, HTTP routes)
   credits.json         optional: the external libraries it uses
+  screenshots/         optional: the example pictures for the Marketplace
   docs/
     en/
       index.md         the page of the module
@@ -49,6 +50,8 @@ The manifest says who the module is, what it depends on and what it may do. The 
   "icon": { "glyph": "chip", "color": "#2da44e" },
   "category": "other",
   "publisher": { "id": "you", "name": "Your name" },
+  "author": { "name": "Your name", "url": "https://…" },
+  "screenshots": [{ "file": "screenshots/1.webp", "caption": { "en": "A schema with the example blocks", "it": "Uno schema con i blocchi di esempio" } }],
   "engine": ">=2.0.0",
   "dependencies": [
     { "module": "core", "version": ">=2.0.0", "reason": { "en": "The base blocks, needed together with these", "it": "I blocchi di base, che servono insieme a questi" } }
@@ -70,6 +73,8 @@ The manifest says who the module is, what it depends on and what it may do. The 
 | `icon` | No | `{ glyph, color }`: the name of a lilOS icon and a `#rrggbb` color |
 | `category` | No | Where the Marketplace lists it: `base`, `math`, `signals`, `ui`, `charts`, `data`, `net`, `lilos`, `hardware`, `other` (default) |
 | `publisher` | No | `{ id, name }` |
+| `author` | No | Who made the module: `{ name, url }` (`url` only `https://…`) or just a text. The Marketplace shows it on the card and on the module's page; without it, it shows `publisher` (engine 2.4.0) |
+| `screenshots` | No | Up to 4 example pictures for the module's page in the Marketplace: `[{ file, caption }]` (or just the path), `png`, `jpg` or `webp` inside the module, at most 1 MB each; `caption` `{ en, it }`, at most 160 characters (engine 2.4.0; older engines ignore them) |
 | `engine` | No | The engine versions it works with, for example `">=2.0.0"` (default). A module that asks for a newer engine does not start |
 | `dependencies` | No | `[{ module, version, reason }]`: the modules needed together with this one (at most 20). The Marketplace installs them first and says why |
 | `replaces` | No | The names of the old kernel modules this one takes the place of (`["logicstudio-db"]`): see **From a package to a module** |

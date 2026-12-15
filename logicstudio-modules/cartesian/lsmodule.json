@@ -1,6 +1,6 @@
 {
   "name": "cartesian",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "label": {
     "en": "Cartesian charts",
     "it": "Grafici cartesiani"
@@ -18,6 +18,18 @@
     "id": "gexylab",
     "name": "GexyLab"
   },
+  "author": {
+    "name": "Eugenio Liguori"
+  },
+  "screenshots": [
+    {
+      "file": "screenshots/1.webp",
+      "caption": {
+        "en": "A window made with Cartesian charts, in the window editor of the IDE",
+        "it": "Una finestra fatta con Grafici cartesiani, nell'editor delle finestre dell'IDE"
+      }
+    }
+  ],
   "engine": ">=2.0.0",
   "dependencies": [
     {

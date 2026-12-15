@@ -15,6 +15,7 @@ modules/esempio/
   components.js        le Componenti UI: girano nel browser
   server.js            facoltativo: gira nel kernel (azioni, rotte HTTP)
   credits.json         facoltativo: le librerie esterne che usa
+  screenshots/         facoltativo: le immagini di esempio per il Marketplace
   docs/
     it/
       index.md         la pagina del modulo
@@ -49,6 +50,8 @@ Il manifesto dice chi è il modulo, da cosa dipende e cosa può fare. Il motore 
   "icon": { "glyph": "chip", "color": "#2da44e" },
   "category": "other",
   "publisher": { "id": "tu", "name": "Il tuo nome" },
+  "author": { "name": "Il tuo nome", "url": "https://…" },
+  "screenshots": [{ "file": "screenshots/1.webp", "caption": { "en": "A schema with the example blocks", "it": "Uno schema con i blocchi di esempio" } }],
   "engine": ">=2.0.0",
   "dependencies": [
     { "module": "core", "version": ">=2.0.0", "reason": { "en": "The base blocks, needed together with these", "it": "I blocchi di base, che servono insieme a questi" } }
@@ -70,6 +73,8 @@ Il manifesto dice chi è il modulo, da cosa dipende e cosa può fare. Il motore 
 | `icon` | No | `{ glyph, color }`: il nome di un'icona di lilOS e un colore `#rrggbb` |
 | `category` | No | Dove lo elenca il Marketplace: `base`, `math`, `signals`, `ui`, `charts`, `data`, `net`, `lilos`, `hardware`, `other` (di serie) |
 | `publisher` | No | `{ id, name }` |
+| `author` | No | Chi ha fatto il modulo: `{ name, url }` (`url` solo `https://…`) o solo un testo. Il Marketplace lo mostra sulla scheda e nella pagina del modulo; senza, mostra `publisher` (motore 2.4.0) |
+| `screenshots` | No | Fino a 4 immagini di esempio per la pagina del modulo nel Marketplace: `[{ file, caption }]` (o solo il percorso), `png`, `jpg` o `webp` dentro il modulo, al massimo 1 MB l'una; `caption` `{ en, it }`, al massimo 160 caratteri (motore 2.4.0; i motori prima le ignorano) |
 | `engine` | No | Le versioni del motore con cui funziona, per esempio `">=2.0.0"` (di serie). Un modulo che chiede un motore più nuovo non parte |
 | `dependencies` | No | `[{ module, version, reason }]`: i moduli che servono insieme a questo (al massimo 20). Il Marketplace li installa prima e dice il perché |
 | `replaces` | No | I nomi dei vecchi moduli del kernel che questo sostituisce (`["logicstudio-db"]`): vedi **Da un pacchetto a un modulo** |

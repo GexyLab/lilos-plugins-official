@@ -1,6 +1,6 @@
 {
   "name": "plot3d",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "label": {
     "en": "3D charts",
     "it": "Grafici 3D"
@@ -18,6 +18,18 @@
     "id": "gexylab",
     "name": "GexyLab"
   },
+  "author": {
+    "name": "Eugenio Liguori"
+  },
+  "screenshots": [
+    {
+      "file": "screenshots/1.webp",
+      "caption": {
+        "en": "A window made with 3D charts, in the window editor of the IDE",
+        "it": "Una finestra fatta con Grafici 3D, nell'editor delle finestre dell'IDE"
+      }
+    }
+  ],
   "engine": ">=2.0.0",
   "dependencies": [
     {

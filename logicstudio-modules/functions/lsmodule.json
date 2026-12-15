@@ -1,6 +1,6 @@
 {
   "name": "functions",
-  "version": "2.0.2",
+  "version": "2.0.3",
   "label": {
     "en": "Functions and derivatives",
     "it": "Funzioni e derivate"
@@ -18,6 +18,18 @@
     "id": "gexylab",
     "name": "GexyLab"
   },
+  "author": {
+    "name": "Eugenio Liguori"
+  },
+  "screenshots": [
+    {
+      "file": "screenshots/1.webp",
+      "caption": {
+        "en": "A schema with blocks of Functions and derivatives, in the IDE",
+        "it": "Uno schema con blocchi di Funzioni e derivate, nell'IDE"
+      }
+    }
+  ],
   "engine": ">=2.0.0",
   "dependencies": [],
   "replaces": [
