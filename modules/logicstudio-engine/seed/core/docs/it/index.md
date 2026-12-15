@@ -109,7 +109,7 @@ I vecchi blocchi unici [Contatore (++ −−)](core.counter), [Funzioni stringa]
 
 | Blocco | Cosa fa |
 |---|---|
-| [Print (console.log)](core.consoleWrite) | Scrive una riga in una console, con un livello (normale, informazione, avviso, errore); può pulirla. |
+| [Print (console.log)](core.consoleWrite) | Scrive una riga in una console, con un livello (normale, informazione, avviso, errore), un testo prima e a capo o un testo alla fine; può pulirla. |
 | [Input (readline)](core.consoleRead) | Fa una domanda e manda la risposta come testo, numero, booleano o un tasto. |
 
 ### Eccezioni

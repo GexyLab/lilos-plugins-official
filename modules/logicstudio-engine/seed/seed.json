@@ -1,6 +1,7 @@
 {
   "modules": [
     "core",
-    "test"
+    "test",
+    "debugger"
   ]
 }

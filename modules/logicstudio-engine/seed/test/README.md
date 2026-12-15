@@ -14,4 +14,6 @@ Il tempo è quello del test (`b.now`, i timer del motore) e i numeri a caso veng
 
 Nessuna capacità: i blocchi non toccano niente fuori dal programma. Codice comune con il motore e l'IDE in `lib/shared/logic-test.js` (copia di `shared/logic-test.js`, `npm run sync:modules`).
 
-Richiede il motore `logicstudio-engine` 3.0.0 e Logic Studio IDE 3.0.0 o successivi.
+La **pausa** del programma è una sola (D117): quella del Pannello del test è quella del plugin `debugger` (il runner la manda con `pause { reason: 'debugger' }`, `debugged(text)` mette nel report i valori che il debugger manda, come passi `debugger`).
+
+Richiede il motore `logicstudio-engine` 3.1.0 e Logic Studio IDE 3.1.0 o successivi.

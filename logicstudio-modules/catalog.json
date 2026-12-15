@@ -28,6 +28,7 @@
     "influxdb",
     "elasticsearch",
     "hardware",
-    "test"
+    "test",
+    "debugger"
   ]
 }

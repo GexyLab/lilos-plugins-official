@@ -1,6 +1,6 @@
 {
   "name": "test",
-  "version": "3.0.1",
+  "version": "3.1.0",
   "label": {
     "en": "Tests",
     "it": "Test"
@@ -31,7 +31,7 @@
       }
     }
   ],
-  "engine": ">=3.0.0",
+  "engine": ">=3.1.0",
   "dependencies": [],
   "replaces": [
     "logicstudio-test"

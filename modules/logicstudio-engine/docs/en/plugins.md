@@ -11,11 +11,12 @@ The **test system** is a plugin, the module **Test** (`test`): its `server.js` a
 | `ide` | in the IDE, in the browser | see [Plugins](ide/plugins) |
 | `server` | in the kernel, once | `export default { init(ctx), stop() }`, as a library's `server.js`; a plugin's ctx also has `hooks`, `filters`, `programs` |
 | `worker` | in each user's worker | `runners({ Program, Clock, seeded })` → `{ kind: Runner }` |
+| `worker` (also) | in each user's worker | `debuggers({ Program, Clock, seeded })` → `{ create(ctx) → session }`: a debugger, see [The debugger](#the-debugger) |
 | `cli` | in the process of `lilos logic` | `default (given) → { name, usage, summary, help, run(ctx, args) }` |
 
 A plugin installed **for me** sees only the operations of its user, and its kinds of program are that user's only. One installed **for everybody** sees everybody's. When the same plugin is there both ways, a user's operations go only through the copy that user sees in the Marketplace (the newer version; at the same version the one for me), so its hooks, filters and kinds of program count once (engine 3.0.1).
 
-The engine carries the module Test in `seed/` and installs it for everybody at its first start; an administrator can remove it and it is not put back.
+The engine carries the modules Test and Debugger in `seed/` and installs them for everybody at their first start; an administrator can remove them and they are not put back.
 
 ## Hooks and filters
 
@@ -81,6 +82,46 @@ export function runners({ Program, Clock, seeded }) {
 ```
 
 `host.event(e)` sends the IDE a live message `{ t: 'event', ...e }`; `host.report(r)` ends the run with its report (the hook `program.result` gets it).
+
+## The debugger
+
+A plugin can bring a **debugger** too (engine 3.1.0, D117): the module **Debugger** (`debugger`) is made like this. Its `worker.js` exports `debuggers(engine)` → `{ create(ctx) → session }`; the worker uses the first plugin that has one. For each program the IDE watches (a test run, a test: never an active program) it makes a **session**, before the program starts when the field `debug` of `POST /programs` is there, or as soon as the IDE sends the operation `debug`.
+
+```js
+export function debuggers({ Program, Clock, seeded }) {
+  return { create: ctx => new Session(ctx) };
+}
+```
+
+The session has:
+
+| Method | What it does |
+|---|---|
+| `configure(config)` | The IDE's configuration (op `debug`, `config: null` ends it): what it watches, the breakpoints, the rules. The engine does not look at it: it is the plugin's |
+| `wants(key)` | `true` if it wants the events of the block `'schema/block'` |
+| `wantsUi(window, component)` | `true` if it wants the events of that component |
+| `interest()` | `{ keys, ui }`: what it wants, for groups in a thread of their own |
+| `event(e)` | An event of a block it wants (format below). It may call `ctx.pause()` |
+| `inspect()` | What the IDE asks with `debugInspect`: the state of the watched blocks (data, copyable) |
+| `close()` | The program is over |
+
+`ctx` has: `id`, `kind`, `lang`; `send(data)` (a live message `{ t: 'debug', ...data }` to the IDE); `pause(reason)`, `resume()`, `step()`, `paused()`; `input(schema, block, port, value)` and `component(window, component, port, value)` (a value to the program); `console(console, text, level)`; `stop(reason)`; `note(text)` (a line in a test's report, as a `debugger` step); `changed()` (the blocks it wants changed); `inspect(schema, block)` (what a block holds).
+
+**The events.** The program tells the session, only for the blocks it wants, what happens: `e = { kind, schema, block, port?, value?, at }`, with `at` the milliseconds of the program's time since it started (paused time does not count).
+
+| `kind` | When | More fields |
+|---|---|---|
+| `in` | a value reaches an input | `from`: `{ schema, block, port }` (a link), `{ outside: 'ide' }`, `{ start: true }`, `{ window, component }`, or `null` |
+| `out` | a value leaves an output | `to`: `[{ schema, block, port }]`, `[{ exit: true }]` or `[]` (nothing linked) |
+| `error` | an exception leaves the `error` output | `to`, as for `out` |
+| `start` | the block starts a run | `trigger`: the input that started it (`null` for `start()` and loops) |
+| `end` | the run is over | `ms`, `failed` |
+| `ui` | a component | `dir`: `action` (the user acts) or `value` (a value for the component); `window`, `component` |
+| `program` | the whole program | `what`: `pause` (with `reason`), `resume`, `step` |
+
+A session may pause the program while it gets an event: the block waits before it runs (`in`, `start`), or the others wait (`out`, `end`, `error`, `ui`).
+
+**The control operations.** `POST /programs/:id/control` also takes `debug` (with `config`), `debugPause`, `debugResume`, `debugStep` and `debugInspect` (it answers with `data`), for every program the IDE watches: a test run, a test. For a program the IDE does not watch it is `invalid`.
 
 ## Command line
 

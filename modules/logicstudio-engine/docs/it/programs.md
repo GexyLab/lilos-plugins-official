@@ -52,6 +52,14 @@ Un **test** (tipo `suite`, vedi [Test](test/tests)) conta come una prova per le 
 
 Un test si ferma, con la sua Pulizia e il suo **stato sicuro** (vedi [Test → Sicurezza](test/tests)), anche quando: lo fermi (**Ferma**, `lilos logic stop`, la Home), l'IDE si chiude, per 15 secondi nessuno guarda il test avviato con `watch` (la pagina dell'IDE sparita, o mai arrivata), il motore si ferma (fino a 3 secondi per i test in corso prima di chiudere i worker).
 
+## La pausa
+
+Un programma che l'IDE guarda (una prova, un test) può essere messo **in pausa** (motore 3.1.0, D117): il [Debugger](debugger/index) lo comanda con le operazioni `debugPause`, `debugResume` e `debugStep` di `POST /programs/:id/control` (il Pannello di un test con le sue `pause`, `resume`, `step`: la pausa è una sola). In pausa nessun blocco prende un valore né gira, i timer e i cicli aspettano, i gruppi in un thread a parte si fermano e il tempo del programma sta fermo. Il canale live manda `paused` con `{ paused, reason }`, e il programma ha `paused: true`.
+
+- **Il tempo in pausa non conta** nella durata massima: né in `testMinutes` di una prova, né in `maxMinutes` di un tipo di plugin.
+- Un programma in pausa che **nessuno guarda** si ferma da solo dopo **15 secondi**, come un test avviato con `watch` che nessuno guarda: nessuno potrebbe farlo ripartire.
+- Quando una prova finisce, il motore la ferma come sempre. Il **Fermato** (i valori che restano sugli schemi, **Azzera**) è dell'IDE: il motore non tiene niente.
+
 ## Come parte
 
 Quando premi **Prova** o **Attiva**, l'IDE manda al motore i documenti del progetto: il file `.lsproj`, gli schemi `.lsch` e le finestre `.lsui`. Per una prova sono quelli che hai negli editor (anche non salvati); per un programma attivo sono quelli salvati.

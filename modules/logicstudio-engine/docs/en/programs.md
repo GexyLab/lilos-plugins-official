@@ -52,6 +52,14 @@ A **test** (kind `suite`, see [Tests](test/tests)) counts as a test run for the 
 
 A test stops, with its Cleanup and its **safe state** (see [Tests → Safety](test/tests)), also when: you stop it (**Stop**, `lilos logic stop`, the Home), the IDE closes, for 15 seconds nobody watches a test started with `watch` (the IDE's page gone, or never there), the engine stops (up to 3 seconds for the running tests before the workers close).
 
+## Pause
+
+A program the IDE watches (a test run, a test) can be **paused** (engine 3.1.0, D117): the [Debugger](debugger/index) commands it with the operations `debugPause`, `debugResume` and `debugStep` of `POST /programs/:id/control` (a test's Panel with its `pause`, `resume`, `step`: there is one pause only). While paused no block takes a value or runs, timers and loops wait, groups in a thread of their own stop and the program's time stands still. The live channel sends `paused` with `{ paused, reason }`, and the program has `paused: true`.
+
+- **Paused time does not count** in the longest duration: neither in `testMinutes` of a test run, nor in a plugin kind's `maxMinutes`.
+- A paused program that **nobody watches** stops by itself after **15 seconds**, like a test started with `watch` that nobody watches: nobody could make it go on.
+- When a test run ends, the engine stops it as always. **Stopped** (the values that stay on the schemas, **Reset**) belongs to the IDE: the engine keeps nothing.
+
 ## How it starts
 
 When you press **Test** or **Activate**, the IDE sends the engine the documents of the project: the `.lsproj` file, the `.lsch` schemas and the `.lsui` windows. For a test they are the ones you have in the editors (even unsaved); for an active program they are the saved ones.

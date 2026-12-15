@@ -11,11 +11,12 @@ Il **sistema di test** è un plugin, il modulo **Test** (`test`): il suo `server
 | `ide` | nell'IDE, nel browser | vedi [Plugin](ide/plugins) |
 | `server` | nel kernel, una volta | `export default { init(ctx), stop() }`, come il `server.js` di una libreria; il ctx di un plugin ha anche `hooks`, `filters`, `programs` |
 | `worker` | nel worker di ogni utente | `runners({ Program, Clock, seeded })` → `{ kind: Runner }` |
+| `worker` (anche) | nel worker di ogni utente | `debuggers({ Program, Clock, seeded })` → `{ create(ctx) → session }`: un debugger, vedi [Il debugger](#il-debugger) |
 | `cli` | nel processo di `lilos logic` | `default (given) → { name, usage, summary, help, run(ctx, args) }` |
 
 Un plugin installato **per me** vede solo le operazioni del suo utente, e i suoi tipi di programma sono solo di quell'utente. Uno installato **per tutti** vede quelle di tutti. Quando lo stesso plugin c'è in tutti e due i modi, le operazioni di un utente passano solo dalla copia che quell'utente vede nel Marketplace (la versione più nuova; a pari versione quella per me), così i suoi hook, filtri e tipi di programma contano una volta (motore 3.0.1).
 
-Il motore porta il modulo Test in `seed/` e lo installa per tutti al primo avvio; un amministratore può rimuoverlo e non viene rimesso.
+Il motore porta i moduli Test e Debugger in `seed/` e li installa per tutti al primo avvio; un amministratore può rimuoverli e non vengono rimessi.
 
 ## Hook e filtri
 
@@ -81,6 +82,46 @@ export function runners({ Program, Clock, seeded }) {
 ```
 
 `host.event(e)` manda all'IDE un messaggio dal vivo `{ t: 'event', ...e }`; `host.report(r)` chiude l'esecuzione con il suo report (l'hook `program.result` lo riceve).
+
+## Il debugger
+
+Un plugin può portare anche un **debugger** (motore 3.1.0, D117): il modulo **Debugger** (`debugger`) è fatto così. Il `worker.js` esporta `debuggers(engine)` → `{ create(ctx) → session }`; il worker ne usa il primo plugin che ce l'ha. Per ogni programma che l'IDE guarda (una prova, un test: mai un programma attivo) fa una **sessione**, prima che il programma parta quando il campo `debug` di `POST /programs` c'è, o appena l'IDE manda l'operazione `debug`.
+
+```js
+export function debuggers({ Program, Clock, seeded }) {
+  return { create: ctx => new Session(ctx) };
+}
+```
+
+La sessione ha:
+
+| Metodo | Cosa fa |
+|---|---|
+| `configure(config)` | La configurazione dell'IDE (op `debug`, `config: null` la chiude): quello che osserva, i punti di interruzione, le regole. Il motore non la guarda: è del plugin |
+| `wants(key)` | `true` se vuole gli eventi del blocco `'schema/blocco'` |
+| `wantsUi(window, component)` | `true` se vuole gli eventi di quel componente |
+| `interest()` | `{ keys, ui }`: quello che vuole, per i gruppi in un thread a parte |
+| `event(e)` | Un evento di un blocco che vuole (formato sotto). Può chiamare `ctx.pause()` |
+| `inspect()` | Quello che l'IDE chiede con `debugInspect`: lo stato dei blocchi osservati (dati, copiabili) |
+| `close()` | Il programma è finito |
+
+`ctx` ha: `id`, `kind`, `lang`; `send(data)` (un messaggio dal vivo `{ t: 'debug', ...data }` verso l'IDE); `pause(reason)`, `resume()`, `step()`, `paused()`; `input(schema, block, port, value)` e `component(window, component, port, value)` (un valore al programma); `console(console, text, level)`; `stop(reason)`; `note(text)` (una riga nel report di un test, come passo `debugger`); `changed()` (i blocchi che vuole sono cambiati); `inspect(schema, block)` (cosa tiene un blocco).
+
+**Gli eventi.** Il programma dice alla sessione, solo per i blocchi che vuole, quello che succede: `e = { kind, schema, block, port?, value?, at }`, con `at` i millisecondi del tempo del programma dall'avvio (la pausa non conta).
+
+| `kind` | Quando | Campi in più |
+|---|---|---|
+| `in` | un valore arriva a un ingresso | `from`: `{ schema, block, port }` (un collegamento), `{ outside: 'ide' }`, `{ start: true }`, `{ window, component }`, o `null` |
+| `out` | un valore esce da un'uscita | `to`: `[{ schema, block, port }]`, `[{ exit: true }]` o `[]` (niente collegato) |
+| `error` | un'eccezione esce dall'uscita `error` | `to`, come per `out` |
+| `start` | il blocco inizia un'esecuzione | `trigger`: l'ingresso che l'ha avviata (`null` per `start()` e i cicli) |
+| `end` | l'esecuzione è finita | `ms`, `failed` |
+| `ui` | un componente | `dir`: `action` (l'utente agisce) o `value` (un valore per il componente); `window`, `component` |
+| `program` | il programma intero | `what`: `pause` (con `reason`), `resume`, `step` |
+
+Una sessione può mettere il programma in pausa mentre riceve un evento: il blocco aspetta prima di girare (`in`, `start`), o aspettano gli altri (`out`, `end`, `error`, `ui`).
+
+**Le operazioni di controllo.** `POST /programs/:id/control` accetta anche `debug` (con `config`), `debugPause`, `debugResume`, `debugStep` e `debugInspect` (risponde con `data`), per ogni programma guardato dall'IDE: una prova, un test. Per un programma che l'IDE non guarda è `invalid`.
 
 ## Riga di comando
 

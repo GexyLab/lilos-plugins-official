@@ -25,6 +25,10 @@ Scrive una riga in una console del progetto ogni volta che arriva un valore. Pu�
 | **Console** (`console`) | le console del progetto (la principale ha la stella ★) | la principale | Dove scrivere. |
 | **Livello** (`level`) | normale, informazione, avviso, errore | normale | Il tipo di riga: cambia il colore e decide se la riga finisce nel registro (vedi sotto). |
 | **Formato** (`format`) | testo, JSON leggibile | testo | Come scrivere oggetti e liste. |
+| **Testo prima** (`prefix`) | un testo qualsiasi | vuoto | Scritto all'inizio della riga, prima del valore. |
+| **Alla fine** (`end`) | a capo, testo | a capo | Cosa mettere in fondo alla riga: dei ritorni a capo o un testo. |
+| **Quanti a capo** (`newlines`) | da 1 a 10 | 1 | Con **Alla fine** a capo: 1 chiude la riga e basta, ogni a capo in più aggiunge una riga vuota sotto. |
+| **Testo dopo** (`suffix`) | un testo qualsiasi | vuoto | Con **Alla fine** testo: scritto in fondo alla riga, dopo gli ingressi aggiunti. |
 
 ## Porte aggiuntive
 
@@ -42,6 +46,15 @@ Quando arriva un valore su **valore**, il blocco scrive una riga fatta così:
 - poi, per ogni ingresso aggiunto che ha già ricevuto qualcosa, **due spazi** e `nome=valore`, nell'ordine delle porte. Gli ingressi aggiunti senza valore non compaiono.
 
 Per esempio, con **valore** = `"Lettura"` e gli ingressi aggiunti **temp** = 21,5 e **ok** = sì, la riga è `Lettura  temp=21.5  ok=true`.
+
+### Prima e dopo
+
+- **Testo prima** va all'inizio della riga, così com'è (spazi compresi): con `> ` la riga diventa `> Lettura  temp=21.5  ok=true`.
+- **Alla fine** decide la coda della riga:
+  - **a capo** (di serie): con **Quanti a capo** 1 la riga finisce lì, come sempre; con 3 sotto la riga compaiono 2 righe vuote, utili per staccare un gruppo di righe dal successivo;
+  - **testo**: **Testo dopo** va in fondo alla riga, così com'è, per esempio ` °C` o ` ;`.
+- Ogni Print scrive comunque **una riga intera**: il Print successivo comincia sempre su una riga nuova, anche con **Alla fine** testo. Per mettere più valori sulla stessa riga usa gli ingressi aggiunti o [Template (formatta)](core.format).
+- Le righe vuote fanno parte della stessa riga: contano una sola volta nel limite delle righe al secondo e in quelle tenute dalla console.
 
 Come vengono scritti i valori:
 
@@ -103,7 +116,20 @@ Lettura
 
 (La terza comincia con due spazi perché `null` non scrive niente.) Gli arrivi su **temp** e **ok** non scrivono righe.
 
-### 2. JSON leggibile
+### 2. Un'unità in fondo e una riga vuota tra i gruppi
+
+Due blocchi Print sulla stessa console. Il primo: **Testo prima** `Temperatura: `, **Alla fine** testo, **Testo dopo** ` °C`. Il secondo: **Testo prima** `Umidità: `, **Alla fine** a capo, **Quanti a capo** 2. Arrivano 21,5 al primo e 40 al secondo, due volte. La console scrive:
+
+```
+Temperatura: 21.5 °C
+Umidità: 40
+
+Temperatura: 21.5 °C
+Umidità: 40
+
+```
+
+### 3. JSON leggibile
 
 **Formato** JSON leggibile. Arriva l'oggetto `{"a":1,"b":[1,2]}`. La console scrive:
 
@@ -117,7 +143,7 @@ Lettura
 }
 ```
 
-### 3. Pulire e scrivere a ogni giro
+### 4. Pulire e scrivere a ogni giro
 
 ```
 [Intervallo (setInterval): 5 s] impulso ──▶ pulisci [Print (console.log)]
@@ -126,7 +152,7 @@ Lettura
 
 I due collegamenti vanno allo **stesso** blocco Print (console.log): ogni 5 secondi la console viene svuotata e poi mostra solo l'ora dell'ultima lettura.
 
-### 4. Gli errori in una console a parte
+### 5. Gli errori in una console a parte
 
 Aggiungi nel progetto una console **Errori**. Collega le uscite **Exception** dei blocchi che ti interessano a un blocco Print (console.log) con **Console** = Errori e **Livello** errore: gli errori non finiscono più nella principale, e nei programmi attivi restano nel registro.
 

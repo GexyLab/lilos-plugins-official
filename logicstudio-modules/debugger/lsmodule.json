@@ -1,0 +1,46 @@
+{
+  "name": "debugger",
+  "version": "1.0.1",
+  "label": {
+    "en": "Debugger",
+    "it": "Debugger"
+  },
+  "description": {
+    "en": "The debugger of Logic Studio as a plugin: watch blocks in real time (their data, events and actions, from whom and to whom), pause and resume the program step by step, breakpoints on ports, blocks and the UI, and a Trigger with rules that act on any event; in Prova and in the tests",
+    "it": "Il debugger di Logic Studio come plugin: osserva i blocchi in tempo reale (dati, eventi e azioni, da chi e per chi), mette in pausa e riprende il programma passo passo, punti di interruzione su porte, blocchi e UI, e un Trigger con regole che agiscono su qualsiasi evento; in Prova e nei test"
+  },
+  "icon": {
+    "glyph": "eye",
+    "color": "#d9534f"
+  },
+  "category": "other",
+  "kind": "plugin",
+  "publisher": {
+    "id": "gexylab",
+    "name": "GexyLab"
+  },
+  "author": {
+    "name": "Eugenio Liguori"
+  },
+  "engine": ">=3.1.0",
+  "dependencies": [],
+  "docs": "docs",
+  "ide": "ide.js",
+  "worker": "worker.js",
+  "contributes": {
+    "fileTypes": [
+      {
+        "ext": "lsdebug",
+        "label": {
+          "en": "Debugger settings",
+          "it": "Impostazioni del debugger"
+        }
+      }
+    ]
+  },
+  "capabilities": [],
+  "types": [],
+  "blockCount": 0,
+  "componentCount": 0,
+  "credits": []
+}
