@@ -12,7 +12,7 @@ A **program** is a project (or a schema alone) that the engine is running. This 
 | Active program | **Active** | **Activate** in the IDE, or `lilos logic run --active` | Yes: it starts again with the kernel |
 | App | **App (not installed)** | The `.lsapp` file of an app made with **Make app** | No |
 | Command line | **Command line** | `lilos logic run` in a terminal (from engine 1.6.0) | No |
-| Tests | **Tests** | **Run test** or **Ctrl+F5** in the IDE (from engine 2.1.0) | No: the IDE saves the report |
+| Tests | **Tests** | **Run test** or **Ctrl+F5** in the IDE (from engine 2.1.0), or `lilos logic test` (from engine 2.2.0) | No: the IDE saves the report, or the command |
 
 A program from the command line counts as an active program for the quotas and lasts as long as the command waits for it: if the command disappears (the terminal closed, the computer switched off) and for **one minute** nobody asks about the program, the engine stops it.
 
@@ -22,6 +22,7 @@ The `lilos` command (kernel module `terminal-cli`, from 1.2.0: the engine itself
 
 ```
 lilos logic run [-q] [--active] [--name NAME] FILE [ARGUMENTS…]
+lilos logic test [-q] [--test NAME] [--scenario S] [--config C] [--report FILE] [--junit FILE] [--no-report] PROJECT|TEST
 lilos logic list [--all]
 lilos logic stop ID
 ```
@@ -34,6 +35,8 @@ lilos logic stop ID
 - A program without an Exit block runs until you stop it (Ctrl+C).
 - The arguments are at most 256, of at most 4096 characters each and 64 KB in all; the returned value at most 64 KB in JSON (beyond that, it is cut and returned as text).
 
+`logic test` (from engine 2.2.0) runs the [tests](ide/tests) of a project (`.lsproj`: every one in its `test/` folder, or the one of `--test`) or one test (`.lstest`), with the data of `test/dati/` and the windows of `test/ui/`. It writes each scenario's verdict, saves the report in `test/report/` like the IDE (not with `--no-report`), with `--report FILE` also in FILE and with `--junit FILE` as JUnit XML for continuous integration; `--scenario` and `--config` choose a scenario and a configuration (id or name). Exit code: 0 when every test passed, 1 otherwise, 2 for a wrong use. See [Tests → From the command line](ide/tests).
+
 For example, with a schema that reads `--name` and closes with the value of `--code`:
 
 ```
@@ -45,7 +48,9 @@ $ echo $?
 
 For those who use the API: `POST /programs` accepts `args` (a list of texts) and `kind: 'cli'`; every program has `args` and `result` (`{ value, at }` when a block closed it, otherwise `null`); `GET /programs/:id` keeps a `cli` program alive.
 
-A **test** (kind `suite`, see [Tests](ide/tests)) counts as a test run for the quotas and lasts at most 30 minutes (`suiteMinutes`, see [Limits](logicstudio-engine/limits)). It runs the test version of the schemas (with the `testOnly` blocks) one scenario after the other, each in a program from zero with the test's time and seed, then the rows of the table of cases; an isolated test with a real block that touches the world does not start, and the error lists the blocks. For the API: `POST /programs` with `kind: 'suite'` also accepts `test` (the `.lstest`), `data` (`{ 'dati/x.csv': text }`) and `scenario` (one scenario only); with `watch` the program sends the test's events (`start`, `scenario`, `step`, `check`, `case`); `GET /programs/:id/report` gives the report (`lilos-lsrep/1`) once the test is over, 404 before.
+A **test** (kind `suite`, see [Tests](ide/tests)) counts as a test run for the quotas and lasts at most 30 minutes (`suiteMinutes`, see [Limits](logicstudio-engine/limits)). It runs the test version of the schemas (with the `testOnly` blocks) one scenario after the other, each in a program from zero with the test's time and seed, then the rows of the table of cases; an isolated test with a real block that touches the world does not start, and the error lists the blocks. For the API: `POST /programs` with `kind: 'suite'` also accepts `test` (the `.lstest`), `data` (`{ 'dati/x.csv': text }`), `scenario` (one scenario only) and, from engine 2.2.0, `config` (the id of one of the test's configurations: its real blocks really run; without safety alarms and a safe state it is `invalid`); with `watch` the program sends the test's events (`start`, `scenario`, `step`, `check`, `case`, `time` and, from engine 2.2.0, `next`, `paused`, `speed`, `alarm`); `GET /programs/:id/report` gives the report (`lilos-lsrep/1`) once the test is over, 404 before. From engine 2.2.0 `POST /programs/:id/test` drives the test by hand (the test panel): `{ op: 'pause' | 'resume' | 'step' | 'speed' | 'set' | 'fault' | 'force' | 'unforce', … }` → `{ ok, message }`.
+
+A test stops, with its Cleanup and its **safe state** (see [Tests → Safety](ide/tests)), also when: you stop it (**Stop**, `lilos logic stop`, the Home), the IDE closes, the IDE's page disappears and for 15 seconds nobody watches the test any more, the engine stops (up to 3 seconds for the running tests before the workers close).
 
 ## How it starts
 

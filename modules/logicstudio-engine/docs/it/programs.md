@@ -12,7 +12,7 @@ Un **programma** è un progetto (o uno schema da solo) che il motore sta facendo
 | Programma attivo | **Attivo** | **Attiva** nell'IDE, o `lilos logic run --active` | Sì: riparte con il kernel |
 | App | **App (non installata)** | Il file `.lsapp` di un'app fatta con **Crea app** | No |
 | Riga di comando | **Riga di comando** | `lilos logic run` in un terminale (dal motore 1.6.0) | No |
-| Test | **Test** | **Esegui test** o **Ctrl+F5** nell'IDE (dal motore 2.1.0) | No: il report lo salva l'IDE |
+| Test | **Test** | **Esegui test** o **Ctrl+F5** nell'IDE (dal motore 2.1.0), o `lilos logic test` (dal motore 2.2.0) | No: il report lo salva l'IDE, o il comando |
 
 Un programma dalla riga di comando conta come un programma attivo per le quote e dura finché il comando lo aspetta: se il comando sparisce (il terminale chiuso, il computer spento) e per **un minuto** nessuno chiede del programma, il motore lo ferma.
 
@@ -22,6 +22,7 @@ Il comando `lilos` (modulo del kernel `terminal-cli`, dalla 1.2.0: il comando `l
 
 ```
 lilos logic run [-q] [--active] [--name NOME] FILE [ARGOMENTI…]
+lilos logic test [-q] [--test NOME] [--scenario S] [--config C] [--report FILE] [--junit FILE] [--no-report] PROGETTO|TEST
 lilos logic list [--all]
 lilos logic stop ID
 ```
@@ -34,6 +35,8 @@ lilos logic stop ID
 - Un programma senza un blocco Exit gira finché non lo fermi (Ctrl+C).
 - Gli argomenti sono al massimo 256, di al massimo 4096 caratteri ciascuno e 64 KB in tutto; il valore restituito al massimo 64 KB in JSON (oltre, viene tagliato e restituito come testo).
 
+`logic test` (dal motore 2.2.0) fa girare i [test](ide/tests) di un progetto (`.lsproj`: tutti quelli della sua cartella `test/`, o quello di `--test`) o un test solo (`.lstest`), con i dati di `test/dati/` e le finestre di `test/ui/`. Scrive l'esito di ogni scenario, salva il report in `test/report/` come l'IDE (non con `--no-report`), con `--report FILE` anche in FILE e con `--junit FILE` in JUnit XML per l'integrazione continua; `--scenario` e `--config` scelgono uno scenario e una configurazione (id o nome). Codice di uscita: 0 se ogni test è passato, 1 altrimenti, 2 per un uso sbagliato. Vedi [Test → Dalla riga di comando](ide/tests).
+
 Per esempio, con uno schema che legge `--name` e chiude con il valore di `--code`:
 
 ```
@@ -45,7 +48,9 @@ $ echo $?
 
 Per chi usa l'API: `POST /programs` accetta `args` (una lista di testi) e `kind: 'cli'`; ogni programma ha `args` e `result` (`{ value, at }` quando un blocco l'ha chiuso, altrimenti `null`); `GET /programs/:id` tiene vivo un programma `cli`.
 
-Un **test** (tipo `suite`, vedi [Test](ide/tests)) conta come una prova per le quote e dura al massimo 30 minuti (`suiteMinutes`, vedi [Limiti](logicstudio-engine/limits)). Fa girare la versione di test degli schemi (con i blocchi `testOnly`) uno scenario dopo l'altro, ognuno in un programma da zero con il tempo e il seme del test, poi le righe della tabella dei casi; un test isolato con un blocco reale che tocca il mondo non parte, e l'errore elenca i blocchi. Per l'API: `POST /programs` con `kind: 'suite'` accetta anche `test` (il `.lstest`), `data` (`{ 'dati/x.csv': testo }`) e `scenario` (un solo scenario); con `watch` il programma manda gli eventi del test (`start`, `scenario`, `step`, `check`, `case`); `GET /programs/:id/report` dà il report (`lilos-lsrep/1`) quando il test è finito, prima 404.
+Un **test** (tipo `suite`, vedi [Test](ide/tests)) conta come una prova per le quote e dura al massimo 30 minuti (`suiteMinutes`, vedi [Limiti](logicstudio-engine/limits)). Fa girare la versione di test degli schemi (con i blocchi `testOnly`) uno scenario dopo l'altro, ognuno in un programma da zero con il tempo e il seme del test, poi le righe della tabella dei casi; un test isolato con un blocco reale che tocca il mondo non parte, e l'errore elenca i blocchi. Per l'API: `POST /programs` con `kind: 'suite'` accetta anche `test` (il `.lstest`), `data` (`{ 'dati/x.csv': testo }`), `scenario` (un solo scenario) e, dal motore 2.2.0, `config` (l'id di una configurazione del test: i suoi blocchi veri girano davvero; senza allarmi di sicurezza e stato sicuro è `invalid`); con `watch` il programma manda gli eventi del test (`start`, `scenario`, `step`, `check`, `case`, `time` e, dal motore 2.2.0, `next`, `paused`, `speed`, `alarm`); `GET /programs/:id/report` dà il report (`lilos-lsrep/1`) quando il test è finito, prima 404. Dal motore 2.2.0 `POST /programs/:id/test` guida il test a mano (il pannello del test): `{ op: 'pause' | 'resume' | 'step' | 'speed' | 'set' | 'fault' | 'force' | 'unforce', … }` → `{ ok, message }`.
+
+Un test si ferma, con la sua Pulizia e il suo **stato sicuro** (vedi [Test → Sicurezza](ide/tests)), anche quando: lo fermi (**Ferma**, `lilos logic stop`, la Home), l'IDE si chiude, la pagina dell'IDE sparisce e per 15 secondi nessuno guarda più il test, il motore si ferma (fino a 3 secondi per i test in corso prima di chiudere i worker).
 
 ## Come parte
 
