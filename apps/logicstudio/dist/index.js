@@ -7739,7 +7739,7 @@ var Wi = "logicstudio.prefs", Gi = {
 	"./docs/en/docs.md": () => import("./docs-DQFSLZRL.js").then((e) => e.default),
 	"./docs/en/formats.md": () => import("./formats-CzBN-h_N.js").then((e) => e.default),
 	"./docs/en/groups.md": () => import("./groups-EFmCVWAg.js").then((e) => e.default),
-	"./docs/en/index.md": () => import("./en-CnH3eRZJ.js").then((e) => e.default),
+	"./docs/en/index.md": () => import("./en-DNURz9_V.js").then((e) => e.default),
 	"./docs/en/linked-settings.md": () => import("./linked-settings-BHkgqrz1.js").then((e) => e.default),
 	"./docs/en/links.md": () => import("./links-CsVAXahd.js").then((e) => e.default),
 	"./docs/en/marketplace.md": () => import("./marketplace-DCpEjS8f.js").then((e) => e.default),
@@ -7758,7 +7758,7 @@ var Wi = "logicstudio.prefs", Gi = {
 	"./docs/it/docs.md": () => import("./docs-CY8JaZ8f.js").then((e) => e.default),
 	"./docs/it/formats.md": () => import("./formats-CYCfY0ym.js").then((e) => e.default),
 	"./docs/it/groups.md": () => import("./groups-BtnQlXww.js").then((e) => e.default),
-	"./docs/it/index.md": () => import("./it-CFYFZYo7.js").then((e) => e.default),
+	"./docs/it/index.md": () => import("./it-CnwpldFG.js").then((e) => e.default),
 	"./docs/it/linked-settings.md": () => import("./linked-settings-j_4D72HS.js").then((e) => e.default),
 	"./docs/it/links.md": () => import("./links-BYjR9i6Z.js").then((e) => e.default),
 	"./docs/it/marketplace.md": () => import("./marketplace-BaEQpP3M.js").then((e) => e.default),
@@ -12126,10 +12126,10 @@ var wo = class {
 	setCollapsed(e, t, { remember: n = !0 } = {}) {
 		this.#r.sides[e].collapsed !== t && (this.#r.sides[e].collapsed = t, n && this.#H(), this.render(), this.#e.refreshBar());
 	}
-	reveal(e, { force: t = !1, unhide: n = !1 } = {}) {
-		let r = this.placeOf(e);
-		if (!r) return;
-		if (r === "hidden") {
+	reveal(e, { force: t = !1, unhide: n = !1, front: r = !1 } = {}) {
+		let i = this.placeOf(e);
+		if (!i) return;
+		if (i === "hidden") {
 			if (!n) {
 				this.#s.add(e), this.#e.refreshBar();
 				return;
@@ -12140,8 +12140,8 @@ var wo = class {
 			this.#a.has(e) || this.#o.add(e), this.render(), t && this.#D(e);
 			return;
 		}
-		let i = this.#j(G(e)), a = this.#r.sides[i];
-		a.collapsed && (t || U.get().autoPanels) ? (a.collapsed = !1, this.#r.active[i] = e) : t && (this.#r.active[i] = e), this.render(), this.#e.refreshBar();
+		let a = this.#j(G(e)), o = this.#r.sides[a];
+		o.collapsed && (t || U.get().autoPanels) ? (o.collapsed = !1, this.#r.active[a] = e) : (t || r && U.get().autoPanels) && (this.#r.active[a] = e), this.render(), this.#e.refreshBar();
 	}
 	open(e) {
 		this.reveal(e, {
@@ -18090,7 +18090,10 @@ var hl = 0, gl = !1, _l = (e) => d.get(e)?.name.toLowerCase().endsWith(".lsapp")
 		this.dock.isDetached("palette") && U.get().autoOpen && this.dock.reveal("palette", { unhide: !0 });
 	}
 	reveal(e, t) {
-		this.dock.reveal(e === "right" ? "inspector" : e, t);
+		e === "right" ? this.dock.reveal("inspector", {
+			front: !0,
+			...t
+		}) : this.dock.reveal(e, t);
 	}
 	showPalette() {
 		this.dock.open("palette");
