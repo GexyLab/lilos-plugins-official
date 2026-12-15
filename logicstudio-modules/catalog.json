@@ -3,6 +3,7 @@
   "format": 1,
   "modules": [
     "core",
+    "languages",
     "collections",
     "constants",
     "units",

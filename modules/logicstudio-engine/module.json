@@ -1,6 +1,6 @@
 {
   "name": "logicstudio-engine",
-  "version": "2.2.2",
+  "version": "2.3.0",
   "description": "Logic Studio Engine: fa girare gli schemi e i progetti di Logic Studio per ogni utente, con quote e limiti, e installa da sé i moduli di Logic Studio (Marketplace), per tutti o per un utente",
   "icon": {
     "glyph": "chip",

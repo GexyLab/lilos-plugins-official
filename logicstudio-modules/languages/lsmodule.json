@@ -1,0 +1,48 @@
+{
+  "name": "languages",
+  "version": "1.0.0",
+  "label": {
+    "en": "Languages",
+    "it": "Linguaggi"
+  },
+  "description": {
+    "en": "Script blocks in Logic Script and in Lua, shut in: they work on data and talk only to their ports (no files, network, programs or other blocks); in a test a Script can take the place of a real block",
+    "it": "I blocchi Script in Logic Script e in Lua, chiusi: lavorano sui dati e parlano solo con le loro porte (niente file, rete, programmi o altri blocchi); in un test uno Script può prendere il posto di un blocco reale"
+  },
+  "icon": {
+    "glyph": "code",
+    "color": "#7c4dcc"
+  },
+  "category": "base",
+  "publisher": {
+    "id": "gexylab",
+    "name": "GexyLab"
+  },
+  "engine": ">=2.3.0",
+  "dependencies": [],
+  "replaces": [],
+  "types": [
+    "lang"
+  ],
+  "blocks": "blocks.js",
+  "docs": "docs",
+  "capabilities": [],
+  "blockCount": 2,
+  "componentCount": 0,
+  "credits": [
+    {
+      "name": "wasmoon",
+      "version": "1.16.0",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2023 Gabriel Francisco",
+      "url": "https://github.com/ceifa/wasmoon"
+    },
+    {
+      "name": "Lua",
+      "version": "5.4",
+      "license": "MIT",
+      "copyright": "Copyright (c) Lua.org, PUC-Rio",
+      "url": "https://www.lua.org"
+    }
+  ]
+}
