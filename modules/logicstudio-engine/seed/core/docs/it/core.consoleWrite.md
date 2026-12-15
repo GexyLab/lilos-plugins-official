@@ -75,7 +75,7 @@ Le righe vanno nel **registro** solo per i programmi attivi e le app, mai in una
 
 ### Limiti
 
-- Una riga lunga viene **tagliata a 1000 caratteri**.
+- Una riga lunga viene **tagliata a 1000 caratteri** e finisce con `[...]`, così si vede che manca il resto (per esempio un segnale di 1000 campioni scritto per intero). Per vederlo tutto scrivi una parte alla volta, o usa un grafico.
 - Una console accetta al massimo **50 righe al secondo** (di serie: l'amministratore lo cambia con **Righe al secondo per console**). Le righe in più non vengono scritte; alla prima riga scritta in un secondo successivo compare l'avviso «… *N* righe non mostrate (troppe al secondo)». Il blocco manda **scritto** anche per le righe non mostrate.
 - Una console tiene le ultime righe (1000 di serie, da 100 a 2000 in **Opzioni del progetto → Console**) e al massimo circa 400.000 caratteri: le più vecchie se ne vanno.
 

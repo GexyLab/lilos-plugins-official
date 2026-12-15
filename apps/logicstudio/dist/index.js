@@ -9420,7 +9420,7 @@ var Ao = "logicstudio.prefs", jo = {
 ], Po = /* @__PURE__ */ "core.collections.constants.units.signals.control.solid.plane.trig.functions.integrals.numeric.lilos.net.hardware.db.mongodb.redis.influxdb.elasticsearch.ui.charts.cartesian.controlcharts.plot3d.logicstudio-engine".split("."), Fo = (e) => e.startsWith("logicstudio-") && e !== "logicstudio-engine" ? e.slice(12) : e, Io = /^[a-z][a-z0-9]*\.[a-zA-Z][a-zA-Z0-9]{0,40}$/, Lo = /^[a-z][a-z0-9-]{0,40}$/, Ro = /^[a-z][a-z0-9-]{0,40}$/, zo = /* #__PURE__ */ Object.assign({
 	"./docs/en/blocks.md": () => import("./blocks-4G770Te-.js").then((e) => e.default),
 	"./docs/en/components.md": () => import("./components-CxBl6JDR.js").then((e) => e.default),
-	"./docs/en/consoles.md": () => import("./consoles-PMdUk-zV.js").then((e) => e.default),
+	"./docs/en/consoles.md": () => import("./consoles-B-i3tQpB.js").then((e) => e.default),
 	"./docs/en/create-app.md": () => import("./create-app-4z6CnfHu.js").then((e) => e.default),
 	"./docs/en/docs.md": () => import("./docs-Bh_D-zye.js").then((e) => e.default),
 	"./docs/en/formats.md": () => import("./formats-Cqeds2n5.js").then((e) => e.default),
@@ -9439,7 +9439,7 @@ var Ao = "logicstudio.prefs", jo = {
 	"./docs/en/windows.md": () => import("./windows-CRLewT3e.js").then((e) => e.default),
 	"./docs/it/blocks.md": () => import("./blocks-BnMpWdtE.js").then((e) => e.default),
 	"./docs/it/components.md": () => import("./components-CSPHp-k_.js").then((e) => e.default),
-	"./docs/it/consoles.md": () => import("./consoles-hJbPipaE.js").then((e) => e.default),
+	"./docs/it/consoles.md": () => import("./consoles-Cz1Wj_cU.js").then((e) => e.default),
 	"./docs/it/create-app.md": () => import("./create-app-5a7VFaBX.js").then((e) => e.default),
 	"./docs/it/docs.md": () => import("./docs-DZgg044k.js").then((e) => e.default),
 	"./docs/it/formats.md": () => import("./formats-DyVwKj_4.js").then((e) => e.default),

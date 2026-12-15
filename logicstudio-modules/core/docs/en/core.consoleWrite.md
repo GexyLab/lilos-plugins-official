@@ -75,7 +75,7 @@ Lines go to the **log** only for active programs and apps, never in a Test; what
 
 ### Limits
 
-- A long line is **cut at 1000 characters**.
+- A long line is **cut at 1000 characters** and ends with `[...]`, so you can see that the rest is missing (for example a signal of 1000 samples written whole). To see all of it, write one part at a time, or use a chart.
 - A console accepts at most **50 lines a second** (by default: the administrator changes it with **Console lines per second, at most**). The extra lines are not written; at the first line written in a later second the warning «… *N* righe non mostrate (troppe al secondo)» ("… *N* lines not shown (too many per second)") appears. The block sends **written** also for lines that are not shown.
 - A console keeps the last lines (1000 by default, from 100 to 2000 in **Project options → Consoles**) and at most about 400,000 characters: the oldest go away.
 
