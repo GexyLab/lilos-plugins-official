@@ -95,7 +95,15 @@ Una lista o un oggetto che esce da una porta è una copia: cambiarli dopo non ca
 | Console | `log "valore {x}"` |
 | Eccezione | `fail "messaggio"`: esce dalla porta **Exception** |
 
-Le istruzioni sono una per riga; `;` ne separa più di una sulla stessa riga. `#` comincia un commento fino a fine riga.
+Le istruzioni sono una per riga; `;` ne separa più di una sulla stessa riga. `#` o `//` cominciano un commento fino a fine riga; `/* … */` è un commento che può stare in mezzo a una riga o andare su più righe (su più righe conta come un a capo). Il commento in fondo a una riga `input`, `output` o `param` è la nota della porta o dell'impostazione.
+
+```
+// la soglia di accensione
+param  band number = 0.5   /* isteresi in °C */
+/* questo gestore
+   accende e spegne */
+on in.temp { out.heater = in.temp < 20 - band }   # fine riga
+```
 
 ### Operatori
 

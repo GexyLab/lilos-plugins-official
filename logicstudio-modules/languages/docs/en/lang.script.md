@@ -95,7 +95,15 @@ A list or an object that goes out of a port is a copy: changing it afterwards do
 | Console | `log "value {x}"` |
 | Exception | `fail "message"`: goes out of the **Exception** port |
 
-Statements are one per line; `;` separates several on the same line. `#` starts a comment up to the end of the line.
+Statements are one per line; `;` separates several on the same line. `#` or `//` starts a comment up to the end of the line; `/* … */` is a comment that can sit in the middle of a line or span several lines (over several lines it counts as a line break). The comment at the end of an `input`, `output` or `param` line is the note of the port or setting.
+
+```
+// the switch-on threshold
+param  band number = 0.5   /* hysteresis in °C */
+/* this handler
+   switches on and off */
+on in.temp { out.heater = in.temp < 20 - band }   # end of line
+```
 
 ### Operators
 

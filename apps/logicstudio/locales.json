@@ -1687,6 +1687,10 @@
       "script.addParam": "Add setting",
       "script.back": "Schema",
       "script.backTo": "Back to the schema",
+      "script.lang": "Language",
+      "script.langDocs": "Guide of the script language",
+      "script.langLs": "Logic Script guide",
+      "script.langLua": "Lua guide",
       "chg.more": {
         "one": "1 more",
         "other": "{n} more"
@@ -1847,6 +1851,7 @@
       "tip.scriptAddOutput": "Add an output to the block of this script",
       "tip.scriptAddParam": "Add a parameter to the block of this script: a value set in its properties",
       "tip.customSaveAs": "The script becomes a block of your own, in the palette of every project (My blocks)",
+      "tip.scriptLangDocs": "Open the documentation of the language of this script (Logic Script or Lua): syntax, statements, built-in functions, examples",
       "tip.scriptBack": "Go back to the schema of this Script block",
       "tip.run": "Run the project as a test, with the values live; in a test's tab, run that test",
       "tip.stop": "Stop the test that is running",
@@ -3588,6 +3593,10 @@
       "script.addParam": "Aggiungi impostazione",
       "script.back": "Schema",
       "script.backTo": "Torna allo schema",
+      "script.lang": "Linguaggio",
+      "script.langDocs": "Guida del linguaggio dello script",
+      "script.langLs": "Guida di Logic Script",
+      "script.langLua": "Guida di Lua",
       "chg.more": {
         "one": "altra 1",
         "other": "altre {n}"
@@ -3748,6 +3757,7 @@
       "tip.scriptAddOutput": "Aggiunge un'uscita al blocco di questo script",
       "tip.scriptAddParam": "Aggiunge un parametro al blocco di questo script: un valore da impostare nelle sue proprietà",
       "tip.customSaveAs": "Lo script diventa un blocco tuo, nella palette di ogni progetto (I miei blocchi)",
+      "tip.scriptLangDocs": "Apre la documentazione del linguaggio di questo script (Logic Script o Lua): sintassi, istruzioni, funzioni di serie, esempi",
       "tip.scriptBack": "Torna allo schema di questo blocco Script",
       "tip.run": "Avvia il progetto in prova, con i valori dal vivo; nella scheda di un test esegue quel test",
       "tip.stop": "Ferma la prova in corso",
