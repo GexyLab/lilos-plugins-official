@@ -5,6 +5,7 @@ Il **piano cartesiano** di Logic Studio, come Componente UI per le finestre (`.l
 - punti (x, y) su **uno, due o quattro quadranti** (I, I e II, I e IV, tutti, oppure scelti dai punti), con l'origine 0 e un **massimo per asse** (da −massimo a +massimo);
 - **scala bloccata** (i punti oltre escono dal grafico, con un segno sul bordo se lo vuoi) o **automatica** (gli assi seguono i punti a passi tondi 1, 2, 5 × 10ⁿ); stessa scala sui due assi (1:1) a scelta;
 - **assi lineari o logaritmici** (da 1.1.0: Scala dell'asse x e y, Minimo x e y per l'inizio con la scala bloccata, etichette con prefissi 1k, 10k o potenze 10³): un asse logaritmico mostra solo i valori maggiori di 0 e una nota dice quanti sono stati lasciati fuori; richiede **lilOS 1.66.0** (SDK 0.50.0), su un lilOS più vecchio gli assi sono lineari;
+- su uno stream anche un **segnale** dei Segnali (`{ fs, t0, samples }`, x = il tempo) o i **dati del grafico** di Per grafico (da 2.1.0); su **dati** una serie senza una porta con il suo nome prende lo stile dello stream nello stesso posto;
 - **zoom con il mouse** (rotella, trascinamento, Maiusc + trascina, doppio clic, due dita, + − 0), che si può spegnere;
 - fino a **8 stream**, uno per porta aggiunta, ognuno con le sue impostazioni (⚙ accanto alla porta): punti, linea dritta o interpolata, ordine, colore uniforme, **gradiente sul valore** (distanza dall'origine, |x|, |y|, z, età) o **gradiente sulla posizione** (cerchio dallo 0, orizzontale o verticale dagli assi o da bordo a bordo, anche sullo sfondo).
 

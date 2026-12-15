@@ -54,7 +54,7 @@ Le Proprietà mostrano solo le impostazioni che servono: per esempio **Forma** c
 
 | Porta | Tipo | Descrizione |
 |---|---|---|
-| **dati (tutti gli stream)** (`data`) | qualsiasi | Sostituisce tutti i punti di tutti gli stream (stesse forme di [Dispersione](charts.scatter)). Uno stream chiamato come una porta prende il suo stile. |
+| **dati (tutti gli stream)** (`data`) | qualsiasi | Sostituisce tutti i punti di tutti gli stream (stesse forme di [Dispersione](charts.scatter)). Uno stream chiamato come una porta prende il suo stile; uno con un nome che nessuna porta ha prende lo stile della porta nello stesso posto (la prima serie quello del primo stream), se quella porta non ha già una serie con il suo nome. |
 | **pulisci** (`clear`) | impulso | Toglie tutti i punti (gli stream restano, vuoti). |
 | **scala bloccata** (`locked`) | booleano | Blocca o sblocca la scala mentre il progetto gira. |
 | **massimo x** (`maxX`), **massimo y** (`maxY`) | numero | Cambia il massimo dell'asse (deve essere più di 0). |
@@ -95,9 +95,11 @@ Le Proprietà mostrano solo le impostazioni che servono: per esempio **Forma** c
 | `{"x": 3, "y": 4, "z": 21.5}` o `[3, 4, 21.5]` | aggiunge un punto con un terzo valore (per il gradiente su z) |
 | un numero, `5` | aggiunge un punto con quel y e la x dopo l'ultima |
 | una lista di punti, `[[0, 0], [1, 2], [2, 3]]` | **sostituisce** i punti dello stream |
+| un segnale dei [Segnali](signals), `{ "fs": 1000, "t0": 0, "samples": [...] }` | **sostituisce** i punti dello stream con i campioni: x = `t0 + i/fs` (il tempo), y = il campione (dalla 2.1.0) |
+| i **dati del grafico** di [Per grafico](sig.toChart), `[{ "name": …, "data": [...] }]`, o una serie `{ "name": …, "data": [...] }` | **sostituisce** i punti dello stream con quelli della (prima) serie; il nome della serie non conta, vale quello della porta (dalla 2.1.0) |
 | `[]` o `null` | svuota lo stream |
 
-I numeri scritti come testo valgono (`["2,5", "1"]`).
+I numeri scritti come testo valgono (`["2,5", "1"]`). Uno stream tiene al massimo **Punti tenuti per stream** punti (1000 di serie): un segnale più lungo mostra solo i suoi ultimi campioni; alza il limite, o passa da [Per grafico](sig.toChart), che riduce i punti senza perdere i picchi.
 
 **Gradiente sul valore.** Ogni punto prende un colore tra **Colore a 0** e **Colore al massimo**, secondo il suo valore: la **distanza dall'origine** (√(x² + y²)), **|x|**, **|y|**, il suo **z**, o la sua **età** (i punti più vecchi hanno il colore a 0, l'ultimo quello al massimo: una scia). Il massimo è quello che scrivi o, vuoto, il più grande tra i punti dello stream.
 
@@ -143,6 +145,17 @@ Stream **colpi** con **Linea** Nessuna, **Gradiente sulla posizione**, **Forma**
 ```
 
 [Campiona f](num.sample) manda la lista dei punti; lo stream **curva** ha **Linea** Interpolata, **Ordine** Per x e **Punti** no. Ogni lista arrivata sostituisce la curva di prima; dove la funzione non ha un valore (y `null`) la linea si interrompe.
+
+### 4. Un segnale
+
+```
+[Generatore (oscillatore): Seno 10 Hz, fs 1000, 200 campioni] segnale ──▶ Seno [Piano cartesiano: Segnale]
+```
+
+Il segnale va dritto allo stream **Seno** (Quadranti **I e IV**, **Linea** Interpolata, **Ordine** Per x, **Punti** no): 2 periodi, con il tempo in secondi sull'asse x. Va bene anche passando da [Per grafico](sig.toChart).
+
+- Un segnale arriva **tutto insieme**, una finestra alla volta: la curva compare intera, non si disegna un punto dopo l'altro. Per un grafico che si disegna mentre i dati arrivano usa [Riproduci campioni](sig.play) e il grafico [Tempo reale](charts.live).
+- Con un [Intervallo (setInterval)](core.every) su **genera**, ogni finestra **sostituisce** la precedente. Se nel Generatore **Il tempo continua** è acceso, ogni finestra comincia dove è finita l'altra: la curva si sposta a destra e, con la scala automatica, l'asse x si allunga. Per ridisegnare sempre lo stesso tratto spegni **Il tempo continua**; per seguire il tempo che scorre usa [Linee](charts.line), che mostra solo l'intervallo dei punti, o [Tempo reale](charts.live).
 
 ## Accessibilità e tastiera
 

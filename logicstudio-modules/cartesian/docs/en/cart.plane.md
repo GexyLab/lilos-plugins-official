@@ -54,7 +54,7 @@ Properties shows only the settings that matter: for example **Shape** appears on
 
 | Port | Type | Description |
 |---|---|---|
-| **data (all the streams)** (`data`) | any | Replaces all the points of all the streams (the same shapes as [Scatter](charts.scatter)). A stream named like a port takes its style. |
+| **data (all the streams)** (`data`) | any | Replaces all the points of all the streams (the same shapes as [Scatter](charts.scatter)). A stream named like a port takes its style; one with a name no port has takes the style of the port in the same place (the first series that of the first stream), when that port has no series of its own name. |
 | **clear** (`clear`) | pulse | Removes all the points (the streams stay, empty). |
 | **locked scale** (`locked`) | Boolean | Locks or unlocks the scale while the project runs. |
 | **maximum x** (`maxX`), **maximum y** (`maxY`) | number | Changes the maximum of the axis (it must be above 0). |
@@ -95,9 +95,11 @@ Properties shows only the settings that matter: for example **Shape** appears on
 | `{"x": 3, "y": 4, "z": 21.5}` or `[3, 4, 21.5]` | adds a point with a third value (for the gradient on z) |
 | a number, `5` | adds a point with that y and the x after the last one |
 | a list of points, `[[0, 0], [1, 2], [2, 3]]` | **replaces** the points of the stream |
+| a signal of the [Signals](signals), `{ "fs": 1000, "t0": 0, "samples": [...] }` | **replaces** the points of the stream with the samples: x = `t0 + i/fs` (the time), y = the sample (since 2.1.0) |
+| the **chart data** of [To chart](sig.toChart), `[{ "name": …, "data": [...] }]`, or a series `{ "name": …, "data": [...] }` | **replaces** the points of the stream with those of the (first) series; the name of the series does not count, the port's does (since 2.1.0) |
 | `[]` or `null` | empties the stream |
 
-Numbers written as text count (`["2,5", "1"]`).
+Numbers written as text count (`["2,5", "1"]`). A stream keeps at most **Points kept per stream** points (1000 by default): a longer signal shows only its last samples; raise the limit, or go through [To chart](sig.toChart), which reduces the points without losing the peaks.
 
 **Gradient on the value.** Each point takes a colour between **Colour at 0** and **Colour at the maximum**, by its value: the **distance from the origin** (√(x² + y²)), **|x|**, **|y|**, its **z**, or its **age** (the oldest points have the colour at 0, the last one the colour at the maximum: a trail). The maximum is the one you write or, empty, the largest among the stream's points.
 
@@ -143,6 +145,17 @@ Stream **shots** with **Line** None, **Gradient on the position**, **Shape** Cir
 ```
 
 [Sample f](num.sample) sends the list of points; the stream **curve** has **Line** Interpolated, **Order** By x and **Points** no. Each list that arrives replaces the curve before; where the function has no value (y `null`) the line breaks.
+
+### 4. A signal
+
+```
+[Oscillator (waveform generator): Sine 10 Hz, fs 1000, 200 samples] signal ──▶ Sine [Cartesian plane: Signal]
+```
+
+The signal goes straight to the stream **Sine** (Quadrants **I and IV**, **Line** Interpolated, **Order** By x, **Points** no): 2 periods, with the time in seconds on the x axis. Going through [To chart](sig.toChart) works too.
+
+- A signal arrives **all at once**, one window at a time: the curve appears whole, it is not drawn one point after the other. For a chart that draws itself while the data arrive use [Play samples](sig.play) and the [Real time](charts.live) chart.
+- With an [Interval (setInterval)](core.every) on **generate**, each window **replaces** the one before. If **Time goes on** is on in the Oscillator, each window starts where the other ended: the curve moves to the right and, with the automatic scale, the x axis gets longer. To draw the same stretch again every time turn **Time goes on** off; to follow the time going by use [Lines](charts.line), which shows only the range of the points, or [Real time](charts.live).
 
 ## Accessibility and keyboard
 
