@@ -6959,11 +6959,11 @@ var Ai = (e) => {
 	"./docs/en/links.md": () => import("./links-D0jrCifL.js").then((e) => e.default),
 	"./docs/en/marketplace.md": () => import("./marketplace-D5lYwSrR.js").then((e) => e.default),
 	"./docs/en/projects.md": () => import("./projects-BayER7Oe.js").then((e) => e.default),
-	"./docs/en/run.md": () => import("./run-CLKz2zRJ.js").then((e) => e.default),
+	"./docs/en/run.md": () => import("./run-yiIMBSHg.js").then((e) => e.default),
 	"./docs/en/schemas.md": () => import("./schemas-78n_jlIx.js").then((e) => e.default),
 	"./docs/en/shortcuts.md": () => import("./shortcuts-FUV3tYwC.js").then((e) => e.default),
 	"./docs/en/templates.md": () => import("./templates-D-4bAsfV.js").then((e) => e.default),
-	"./docs/en/tests.md": () => import("./tests-CRwxPoz1.js").then((e) => e.default),
+	"./docs/en/tests.md": () => import("./tests-cYYW6bF5.js").then((e) => e.default),
 	"./docs/en/windows.md": () => import("./windows-DhboDxtL.js").then((e) => e.default),
 	"./docs/it/blocks.md": () => import("./blocks-CbOI5fpr.js").then((e) => e.default),
 	"./docs/it/components.md": () => import("./components-VvwsBHde.js").then((e) => e.default),
@@ -6977,11 +6977,11 @@ var Ai = (e) => {
 	"./docs/it/links.md": () => import("./links-BS0gBe0m.js").then((e) => e.default),
 	"./docs/it/marketplace.md": () => import("./marketplace-Bf6uFQdp.js").then((e) => e.default),
 	"./docs/it/projects.md": () => import("./projects-DIIMNPIB.js").then((e) => e.default),
-	"./docs/it/run.md": () => import("./run-BMNrrpA6.js").then((e) => e.default),
+	"./docs/it/run.md": () => import("./run-Be1P3nMc.js").then((e) => e.default),
 	"./docs/it/schemas.md": () => import("./schemas-BCrTTZn1.js").then((e) => e.default),
 	"./docs/it/shortcuts.md": () => import("./shortcuts-_Tp7Z9pn.js").then((e) => e.default),
 	"./docs/it/templates.md": () => import("./templates-PlthIocj.js").then((e) => e.default),
-	"./docs/it/tests.md": () => import("./tests-DqwWmwX6.js").then((e) => e.default),
+	"./docs/it/tests.md": () => import("./tests-BUofQK7b.js").then((e) => e.default),
 	"./docs/it/windows.md": () => import("./windows-DjntwfCf.js").then((e) => e.default)
 }), zi = /* @__PURE__ */ new Map(), Bi = null;
 function Vi() {
@@ -10726,41 +10726,47 @@ var Ka = class {
 			time: t
 		}) : E("run.testing", { time: t });
 	}
+	testOfTab() {
+		let e = this.#t.current;
+		return this.#t.ws?.project ? e?.kind === "test" ? e.path : e?.view?.test?.path ?? null : null;
+	}
 	async test() {
 		let e = this.#t;
 		if (!e.ws || this.program) return;
+		let t = this.testOfTab();
+		if (t) return this.runTest(t);
 		e.bottom.setProblems([]);
-		let t;
+		let n;
 		try {
-			t = await e.ws.documents();
+			n = await e.ws.documents();
 		} catch (t) {
 			e.bottom.setProblems([{ message: t.message }]);
 			return;
 		}
-		let n = this.#f(t, { prova: !0 });
-		if (n.some((e) => e.level !== "warning")) e.bottom.setProblems(n);
+		let r = this.#f(n, { prova: !0 });
+		if (r.some((e) => e.level !== "warning")) e.bottom.setProblems(r);
 		else {
 			this.result = "";
 			try {
-				let n = await w.status().catch(() => null);
-				this.#r = n?.limits?.testMinutes ?? 5;
+				let t = await w.status().catch(() => null);
+				this.#r = t?.limits?.testMinutes ?? 5;
 				let r = Ga(this.argsText());
 				this.program = await w.start({
 					kind: "test",
 					name: e.ws.name,
-					documents: t,
+					documents: n,
 					lang: T.lang,
 					watch: !0,
 					...r.length && { args: r }
 				});
 			} catch (t) {
-				e.bottom.setProblems([...n, {
+				e.bottom.setProblems([...r, {
 					message: t.message,
 					where: t.details?.where ?? null
 				}]);
 				return;
 			}
-			n.length && e.bottom.setProblems(n), this.#l();
+			r.length && e.bottom.setProblems(r), this.#l();
 		}
 	}
 	async runTest(e = null, { scenario: t = null, config: n } = {}) {
@@ -14851,7 +14857,7 @@ function Bs(e, t) {
 		{
 			id: "run",
 			label: E("bar.run"),
-			groups: Us(e)
+			groups: Us(e, t)
 		},
 		{
 			id: "view",
@@ -15015,18 +15021,18 @@ function Hs(e) {
 	let t = e.current;
 	t?.kind === "schema" || t?.kind === "window" ? t.view.saveAsTemplate() : t?.kind === "map" && H(e, { kind: "project" });
 }
-function Us(e) {
-	let t = e.runner, n = t.program ? {
+function Us(e, t) {
+	let n = e.runner, r = n.program ? {
 		id: "run",
 		label: E("tb.stop"),
 		icon: "stop",
 		size: "large",
 		danger: !0,
 		shortcut: ae.label(cs.test),
-		action: () => t.stop()
+		action: () => n.stop()
 	} : {
 		id: "run",
-		label: E("tb.test"),
+		label: E(t.kind === "test" || t.view?.test ? "test.run" : "tb.test"),
 		icon: "play",
 		tone: "green",
 		size: "large",
@@ -15036,13 +15042,13 @@ function Us(e) {
 		{
 			label: E("bar.test"),
 			icon: "play",
-			items: [n, {
+			items: [r, {
 				label: E("tb.args"),
 				icon: "terminal",
-				checked: () => !!t.argsText(),
-				enabled: () => !t.program,
-				tip: () => t.argsText() ? `${E("tb.argsHint")}: ${t.argsText()}` : E("tb.argsHint"),
-				action: () => t.editArgs()
+				checked: () => !!n.argsText(),
+				enabled: () => !n.program,
+				tip: () => n.argsText() ? `${E("tb.argsHint")}: ${n.argsText()}` : E("tb.argsHint"),
+				action: () => n.editArgs()
 			}]
 		},
 		{
@@ -15055,7 +15061,7 @@ function Us(e) {
 					tone: "green",
 					size: "large",
 					command: cs.runTest,
-					enabled: () => !t.program && !!e.ws?.project
+					enabled: () => !n.program && !!e.ws?.project
 				},
 				{
 					label: E("test.new"),
@@ -15066,7 +15072,7 @@ function Us(e) {
 				{
 					label: E("test.lastRun"),
 					icon: "list",
-					enabled: () => !!t.testLog,
+					enabled: () => !!n.testLog,
 					action: () => e.bottom.showTest()
 				}
 			]
@@ -15080,7 +15086,7 @@ function Us(e) {
 				tone: "orange",
 				size: "large",
 				tip: E("tb.activateHint"),
-				action: () => t.activate()
+				action: () => n.activate()
 			}]
 		}
 	];
