@@ -1,5 +1,10 @@
 # Changelog di lilOS
 
+## 1.69.3 — 2026-12-15
+
+- **Correzione bug — domanda «Lasciare il sito?» dopo un riavvio.** Dopo il riavvio del kernel il browser chiedeva se lasciare la pagina, perché un salvataggio era fallito mentre il kernel era spento. Rispondendo Annulla, la pagina restava per sempre su «Riavvio del sistema…». Ora i salvataggi in sospeso si completano prima di ricaricare la pagina.
+- Il kernel non cambia: dopo l'aggiornamento basta ricaricare la pagina.
+
 ## 1.69.2 — 2026-12-15
 
 - **Correzione bug — «Riavvia» restava bloccato.** Con Logic Studio, il Terminale o NetTest aperti, il riavvio del sistema restava per sempre su «Riavvio del sistema…». Ora il kernel chiude anche quei collegamenti e si riavvia. Se un modulo non si ferma, il kernel riparte lo stesso dopo al massimo 15 secondi.
