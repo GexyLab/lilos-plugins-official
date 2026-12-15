@@ -7734,7 +7734,7 @@ var Wi = "logicstudio.prefs", Gi = {
 ], Ji = /* @__PURE__ */ "core.collections.constants.units.signals.control.solid.plane.trig.functions.integrals.numeric.lilos.net.hardware.db.mongodb.redis.influxdb.elasticsearch.ui.charts.cartesian.controlcharts.plot3d.logicstudio-engine".split("."), Yi = (e) => e.startsWith("logicstudio-") && e !== "logicstudio-engine" ? e.slice(12) : e, Xi = /^[a-z][a-z0-9]*\.[a-zA-Z][a-zA-Z0-9]{0,40}$/, Zi = /^[a-z][a-z0-9-]{0,40}$/, Qi = /^[a-z][a-z0-9-]{0,40}$/, $i = /* #__PURE__ */ Object.assign({
 	"./docs/en/blocks.md": () => import("./blocks-4G770Te-.js").then((e) => e.default),
 	"./docs/en/components.md": () => import("./components-CxBl6JDR.js").then((e) => e.default),
-	"./docs/en/consoles.md": () => import("./consoles-B-i3tQpB.js").then((e) => e.default),
+	"./docs/en/consoles.md": () => import("./consoles-BvtLfZmn.js").then((e) => e.default),
 	"./docs/en/create-app.md": () => import("./create-app-CRwI6YBu.js").then((e) => e.default),
 	"./docs/en/docs.md": () => import("./docs-DQFSLZRL.js").then((e) => e.default),
 	"./docs/en/formats.md": () => import("./formats-CzBN-h_N.js").then((e) => e.default),
@@ -7753,7 +7753,7 @@ var Wi = "logicstudio.prefs", Gi = {
 	"./docs/en/windows.md": () => import("./windows-CRLewT3e.js").then((e) => e.default),
 	"./docs/it/blocks.md": () => import("./blocks-BnMpWdtE.js").then((e) => e.default),
 	"./docs/it/components.md": () => import("./components-CSPHp-k_.js").then((e) => e.default),
-	"./docs/it/consoles.md": () => import("./consoles-Cz1Wj_cU.js").then((e) => e.default),
+	"./docs/it/consoles.md": () => import("./consoles-D2f8mee8.js").then((e) => e.default),
 	"./docs/it/create-app.md": () => import("./create-app-Bh-lHwbk.js").then((e) => e.default),
 	"./docs/it/docs.md": () => import("./docs-CY8JaZ8f.js").then((e) => e.default),
 	"./docs/it/formats.md": () => import("./formats-CYCfY0ym.js").then((e) => e.default),
@@ -9594,7 +9594,7 @@ var Pa = class extends t {
 		this.#e.replaceChildren(...n.slice(-1e3).map(({ l: t, c: n }) => f("div", { class: `lgcon-line ${t.level}` }, f("span", { class: "t" }, Fa.format(t.at)), e && !n.main ? f("span", {
 			class: "src",
 			style: `background:${n.color || "#6b7280"}`
-		}, n.name) : null, t.text))), this.#l && this.#d();
+		}, n.name) : null, t.text.endsWith("\n") ? `${t.text}\n` : t.text))), this.#l && this.#d();
 		let r = this.#f();
 		this.#t.hidden = !r, r && (this.#r.textContent = `${e && !r.main ? `[${r.name}] ` : ""}${r.ask.prompt || ""} ›`, this.#n.type = r.ask.secret ? "password" : "text", this.#n.placeholder = r.ask.fallback !== null && r.ask.fallback !== void 0 ? String(r.ask.fallback) : "", this.#i.textContent = `${this.#s.hint} · ${this.#s.kinds[r.ask.kind] ?? r.ask.kind}`);
 	}

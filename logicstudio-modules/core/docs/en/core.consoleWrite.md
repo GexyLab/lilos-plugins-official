@@ -25,6 +25,10 @@ Writes a line to a console of the project every time a value arrives. It can als
 | **Console** (`console`) | the consoles of the project (the main one has the star ★) | the main one | Where to write. |
 | **Level** (`level`) | normal, information, warning, error | normal | The kind of line: it changes the color and decides whether the line ends up in the log (see below). |
 | **Format** (`format`) | text, readable JSON | text | How to write objects and lists. |
+| **Text before** (`prefix`) | any text | empty | Written at the start of the line, before the value. |
+| **At the end** (`end`) | new lines, text | new lines | What goes at the end of the line: new lines or a text. |
+| **How many new lines** (`newlines`) | from 1 to 10 | 1 | With **At the end** new lines: 1 only ends the line, every extra new line adds an empty line below it. |
+| **Text after** (`suffix`) | any text | empty | With **At the end** text: written at the end of the line, after the added inputs. |
 
 ## Added ports
 
@@ -42,6 +46,15 @@ When a value arrives on **value**, the block writes a line made like this:
 - then, for each added input that has already received something, **two spaces** and `name=value`, in the order of the ports. Added inputs with no value do not appear.
 
 For example, with **value** = `"Reading"` and the added inputs **temp** = 21.5 and **ok** = yes, the line is `Reading  temp=21.5  ok=true`.
+
+### Before and after
+
+- **Text before** goes at the start of the line, as it is (spaces included): with `> ` the line becomes `> Reading  temp=21.5  ok=true`.
+- **At the end** decides the tail of the line:
+  - **new lines** (the default): with **How many new lines** 1 the line ends there, as always; with 3 two empty lines appear below the line, useful to separate a group of lines from the next one;
+  - **text**: **Text after** goes at the end of the line, as it is, for example ` °C` or ` ;`.
+- Every Print still writes **a whole line**: the next Print always starts on a new line, also with **At the end** text. To put several values on the same line use the added inputs or [Template string](core.format).
+- The empty lines are part of the same line: they count once in the limit of lines a second and in the lines the console keeps.
 
 How values are written:
 
@@ -103,7 +116,20 @@ Reading
 
 (The third starts with two spaces because `null` writes nothing.) What arrives on **temp** and **ok** writes no lines.
 
-### 2. Readable JSON
+### 2. A unit at the end and an empty line between groups
+
+Two Print blocks on the same console. The first: **Text before** `Temperature: `, **At the end** text, **Text after** ` °C`. The second: **Text before** `Humidity: `, **At the end** new lines, **How many new lines** 2. 21.5 arrives at the first and 40 at the second, twice. The console writes:
+
+```
+Temperature: 21.5 °C
+Humidity: 40
+
+Temperature: 21.5 °C
+Humidity: 40
+
+```
+
+### 3. Readable JSON
 
 **Format** readable JSON. The object `{"a":1,"b":[1,2]}` arrives. The console writes:
 
@@ -117,7 +143,7 @@ Reading
 }
 ```
 
-### 3. Clear and write at every round
+### 4. Clear and write at every round
 
 ```
 [Interval (setInterval): 5 s] pulse ──▶ clear [Print (console.log)]
@@ -126,7 +152,7 @@ Reading
 
 The two links go to the **same** Print (console.log) block: every 5 seconds the console is emptied and then shows only the time of the last reading.
 
-### 4. Errors in a separate console
+### 5. Errors in a separate console
 
 Add a console **Errors** to the project. Link the **Exceptions** of the blocks you care about to a Print (console.log) block with **Console** = Errors and **Level** error: errors no longer end up in the main one, and in active programs they stay in the log.
 

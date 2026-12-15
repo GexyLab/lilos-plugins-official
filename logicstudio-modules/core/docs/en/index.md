@@ -109,7 +109,7 @@ The old single blocks [Counter (++ −−)](core.counter), [String functions](co
 
 | Block | What it does |
 |---|---|
-| [Print (console.log)](core.consoleWrite) | Writes a line to a console, with a level (normal, information, warning, error); it can clear it. |
+| [Print (console.log)](core.consoleWrite) | Writes a line to a console, with a level (normal, information, warning, error), a text before and new lines or a text at the end; it can clear it. |
 | [Input (readline)](core.consoleRead) | Asks a question and sends the answer as text, number, Boolean or a key. |
 
 ### Exceptions
