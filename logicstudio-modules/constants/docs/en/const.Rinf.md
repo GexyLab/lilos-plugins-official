@@ -56,5 +56,5 @@ Show with the **eye** the input **send** and the outputs **symbol** and **unit**
 ## See also
 
 - The other constants of the group "Atomic and nuclear": [Fine-structure constant · α](const.alpha), [Inverse fine-structure constant · 1/α](const.alphaInv), [Bohr radius · a₀](const.a0), [Hartree energy · Eh](const.Eh), [Electron mass · mₑ](const.me), [Proton mass · mₚ](const.mp), [Neutron mass · mₙ](const.mn), [Muon mass · mμ](const.mmu), [Proton-electron mass ratio · mₚ/mₑ](const.mpme), [Atomic mass constant (dalton) · u](const.u), [Classical electron radius · rₑ](const.re), [Compton wavelength · λC](const.lambdaC), [Electronvolt · eV](const.eV)
-- [Constants](constants): the list of all the constants, [Constant · Variable](core.value) for any number
+- [Constants](constants): the list of all the constants, [Constant · Variable (number)](core.valueNumber) for any number
 - [How a block works](ide/blocks)

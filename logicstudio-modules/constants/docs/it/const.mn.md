@@ -56,5 +56,5 @@ Mostra con l'**occhio** l'ingresso **invia** e le uscite **simbolo** e **unità*
 ## Vedi anche
 
 - Le altre costanti del gruppo «Atomiche e nucleari»: [Costante di struttura fine · α](const.alpha), [Inverso della costante di struttura fine · 1/α](const.alphaInv), [Costante di Rydberg · R∞](const.Rinf), [Raggio di Bohr · a₀](const.a0), [Energia di Hartree · Eh](const.Eh), [Massa dell'elettrone · mₑ](const.me), [Massa del protone · mₚ](const.mp), [Massa del muone · mμ](const.mmu), [Rapporto tra massa del protone e dell'elettrone · mₚ/mₑ](const.mpme), [Unità di massa atomica (dalton) · u](const.u), [Raggio classico dell'elettrone · rₑ](const.re), [Lunghezza d'onda Compton · λC](const.lambdaC), [Elettronvolt · eV](const.eV)
-- [Costanti](constants): l'elenco di tutte le costanti, [Costante · Variabile](core.value) per un numero qualsiasi
+- [Costanti](constants): l'elenco di tutte le costanti, [Costante · Variabile (numero)](core.valueNumber) per un numero qualsiasi
 - [Come funziona un blocco](ide/blocks)

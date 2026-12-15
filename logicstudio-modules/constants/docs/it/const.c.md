@@ -58,5 +58,5 @@ Mostra con l'**occhio** l'ingresso **invia** e le uscite **simbolo** e **unità*
 ## Vedi anche
 
 - Le altre costanti del gruppo «Le 7 costanti che definiscono il SI, e ħ»: [Costante di Planck · h](const.h), [Costante di Planck ridotta (h/2π) · ħ](const.hbar), [Carica elementare · e](const.qe), [Costante di Boltzmann · k](const.kB), [Costante di Avogadro · Nᴀ](const.NA), [Frequenza iperfine del cesio · ΔνCs](const.dnuCs), [Efficacia luminosa (540 THz) · Kcd](const.Kcd)
-- [Costanti](constants): l'elenco di tutte le costanti, [Costante · Variabile](core.value) per un numero qualsiasi
+- [Costanti](constants): l'elenco di tutte le costanti, [Costante · Variabile (numero)](core.valueNumber) per un numero qualsiasi
 - [Come funziona un blocco](ide/blocks)

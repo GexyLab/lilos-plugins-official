@@ -58,7 +58,7 @@ Se ti serve un risultato su tutta la lista (somma, filtro, valori estratti…), 
 
 ### Lista e impulso all'avvio
 
-Se **lista** e **avvia** arrivano tutti e due quando parte il programma (per esempio da un blocco [Costante · Variabile](core.value) e da un blocco [All'avvio (main)](core.onStart)), **l'ordine non è garantito**: dipende dall'ordine in cui i blocchi sono stati messi nello schema. Se arriva prima l'impulso, esce «Manca la lista». Per essere sicuro:
+Se **lista** e **avvia** arrivano tutti e due quando parte il programma (per esempio da un blocco [Costante · Variabile (JSON)](core.valueJson) e da un blocco [All'avvio (main)](core.onStart)), **l'ordine non è garantito**: dipende dall'ordine in cui i blocchi sono stati messi nello schema. Se arriva prima l'impulso, esce «Manca la lista». Per essere sicuro:
 
 - collega lo **stesso** blocco Costante · Variabile sia a **lista** sia ad **avvia**, facendo prima il collegamento verso **lista**: il blocco manda la lista ai due ingressi nell'ordine in cui hai fatto i collegamenti;
 - oppure fai partire il giro da un'azione successiva (un [Pulsante](ui.button)), o passa l'impulso da un blocco [Ritardo (setTimeout)](core.delay).

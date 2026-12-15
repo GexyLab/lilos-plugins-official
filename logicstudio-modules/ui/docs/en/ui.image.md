@@ -84,7 +84,7 @@ Window «Queue»
 [Constant · Variable: 10] value ──▶ b                    if false ──▶ send [Constant · Variable: risorse/verde.png] value ──▶ source
 ```
 
-With more than 10 people the image becomes red, otherwise green. The two [Constant · Variable](core.value) blocks are of type text and have the **send** input linked, so they send the path only after the comparison.
+With more than 10 people the image becomes red, otherwise green. The two [Constant · Variable (text)](core.valueText) blocks have the **send** input linked, so they send the path only after the comparison.
 
 ### 3. The webcam in a window
 

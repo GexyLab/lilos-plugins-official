@@ -46,7 +46,7 @@ A bar with a knob to drag: the user chooses a number between a minimum and a max
 - **min** and **max**: change the range and redraw the slider, which keeps the last value. If the minimum exceeds the maximum, the slider stays locked at the minimum.
 - The **Step** cannot be changed from the schema.
 
-**When opened** the slider shows **At the start**, but the program does not receive it: if a schema needs to know it, give it the same number with a [Constant · Variable](core.value) block.
+**When opened** the slider shows **At the start**, but the program does not receive it: if a schema needs to know it, give it the same number with a [Constant · Variable (number)](core.valueNumber) block.
 
 ## Examples
 
@@ -65,7 +65,7 @@ Window «Alarm»
 [Interval (setInterval): 10 s] pulse ──▶ read [readFile: ~/temperature.txt] content ──▶ value [Type cast: number] result ──▶ a [Compare (== != < >)]
 ```
 
-The [Constant · Variable](core.value) 25 gives the comparison the initial threshold, the same as the one shown. When the user moves the slider to 30.5 and releases it, the threshold becomes 30.5.
+The [Constant · Variable (number)](core.valueNumber) 25 gives the comparison the initial threshold, the same as the one shown. When the user moves the slider to 30.5 and releases it, the threshold becomes 30.5.
 
 ### 2. A volume with a changing maximum
 

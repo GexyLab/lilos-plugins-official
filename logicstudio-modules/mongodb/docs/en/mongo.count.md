@@ -54,7 +54,7 @@ The number does not have the limit of the maximum documents of a result: it is a
 
 ### 1. How many new orders
 
-**Collection** `ordini`. Add an input called `stato`, linked to a [Constant · Variable](core.value) with the text `nuovo`.
+**Collection** `ordini`. Add an input called `stato`, linked to a [Constant · Variable (text)](core.valueText) with the text `nuovo`.
 
 ```
 [Interval (setInterval): 30 s] pulse ──▶ run [MongoDB · Count (countDocuments)] count ──▶ value [Value: new orders]

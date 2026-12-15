@@ -50,10 +50,10 @@ Per le regole generali vedi [Come funziona un blocco](ide/blocks).
 ### 1. Un messaggio alla partenza
 
 ```
-[All'avvio (main)] impulso ──▶ invia [Costante · Variabile: testo "Programma partito"] valore ──▶ valore [Print (console.log): informazione]
+[All'avvio (main)] impulso ──▶ invia [Costante · Variabile (testo): "Programma partito"] valore ──▶ valore [Print (console.log): informazione]
 ```
 
-A ogni partenza la console scrive `Programma partito`. Lo stesso si ottiene con il solo blocco [Costante · Variabile](core.value), senza niente collegato a **invia** (così manda il valore una volta all'avvio dello schema); All'avvio (main) serve quando lo stesso blocco deve partire anche per altri motivi: con un collegamento su **invia**, il blocco manda solo a ogni impulso, e l'impulso di All'avvio (main) gli dà anche la partenza.
+A ogni partenza la console scrive `Programma partito`. Lo stesso si ottiene con il solo blocco [Costante · Variabile (testo)](core.valueText), senza niente collegato a **invia** (così manda il valore una volta all'avvio dello schema); All'avvio (main) serve quando lo stesso blocco deve partire anche per altri motivi: con un collegamento su **invia**, il blocco manda solo a ogni impulso, e l'impulso di All'avvio (main) gli dà anche la partenza.
 
 ### 2. Una domanda all'utente appena parte
 
@@ -76,7 +76,7 @@ Il blocco [Sequenza (then)](core.sequence) ha tre uscite aggiunte, **1**, **2** 
 ## Vedi anche
 
 - [Intervallo (setInterval)](core.every) per impulsi che si ripetono
-- [Costante · Variabile](core.value), che manda da solo all'avvio se **invia** non è collegato
+- I blocchi Costante · Variabile (per esempio [Costante · Variabile (numero)](core.valueNumber)), che mandano da soli all'avvio se **invia** non è collegato
 - [Sequenza (then)](core.sequence)
 - [Prova e programmi attivi](ide/run)
 - [Come funziona un blocco](ide/blocks)

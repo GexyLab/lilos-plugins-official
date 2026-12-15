@@ -91,6 +91,6 @@ Function `3x^2 + 2sin(x) - ln(x)`, nothing linked: at the start it writes `3x^2 
 - [Evaluate f(x)](fn.eval) to evaluate the function at a point
 - [Derivative (symbolic)](fn.derivative) to differentiate the function
 - [Definite integral ∫ₐᵇ f(x) dx](int.definite) to integrate it
-- [Constant · Variable](core.value) to give a value to the parameters
+- [Constant · Variable (number)](core.valueNumber) to give a value to the parameters
 - [Functions and derivatives](functions), the syntax of the expressions and all the blocks
 - [How a block works](ide/blocks)

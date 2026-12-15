@@ -58,5 +58,5 @@ Mostra con l'**occhio** l'ingresso **invia** e le uscite **simbolo** e **unità*
 ## Vedi anche
 
 - Le altre costanti del gruppo «La Terra»: [Parametro gravitazionale della Terra · GM⊕](const.GMearth), [Raggio equatoriale della Terra · Rₑ⊕](const.ReEarth), [Raggio polare della Terra · Rₚ⊕](const.RpEarth), [Raggio medio della Terra · R⊕](const.RmEarth), [Velocità angolare della Terra · ω⊕](const.omegaEarth), [Accelerazione di gravità standard · gₙ](const.gn)
-- [Costanti](constants): l'elenco di tutte le costanti, [Costante · Variabile](core.value) per un numero qualsiasi
+- [Costanti](constants): l'elenco di tutte le costanti, [Costante · Variabile (numero)](core.valueNumber) per un numero qualsiasi
 - [Come funziona un blocco](ide/blocks)

@@ -82,7 +82,7 @@ Aggiungi al blocco [Switch · Case](core.switch) le uscite **ok**, **avviso**, *
        errore ──▶ invia [Costante · Variabile: red]    valore ──▶ colore
 ```
 
-Il file `stato.txt` contiene una parola: `ok`, `avviso` o `errore`. Il primo blocco [Costante · Variabile](core.value) (tipo sì/no, niente su **invia**) accende la spia all'avvio; gli altri tre (tipo testo) hanno l'ingresso **invia** collegato (mostralo con l'occhio accanto alla porta, nelle Proprietà), quindi mandano il colore solo quando serve. Finché il file non è letto, la spia è accesa nel suo colore delle Proprietà.
+Il file `stato.txt` contiene una parola: `ok`, `avviso` o `errore`. Il primo blocco [Costante · Variabile (sì/no)](core.valueBool) (niente su **invia**) accende la spia all'avvio; gli altri tre, blocchi [Costante · Variabile (testo)](core.valueText), hanno l'ingresso **invia** collegato (mostralo con l'occhio accanto alla porta, nelle Proprietà), quindi mandano il colore solo quando serve. Finché il file non è letto, la spia è accesa nel suo colore delle Proprietà.
 
 ## Accessibilità
 

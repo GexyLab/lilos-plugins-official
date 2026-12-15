@@ -80,7 +80,7 @@ and then divide by the sum, so that the gain at 0 Hz is 1. The high-pass is `δ[
 
 ### 3. My own coefficients
 
-**Kind** coefficients of the list, **Coefficients b** `[0.25, 0.5, 0.25]` (a smoothing). On `[1, 0, 0, 0]` it gives `[0.25, 0.5, 0.25, 0]`: exactly the list, because the input is an impulse. The same coefficients can be given to the **coefficients** input, for example from [Constant · Variable](core.value) or from another block.
+**Kind** coefficients of the list, **Coefficients b** `[0.25, 0.5, 0.25]` (a smoothing). On `[1, 0, 0, 0]` it gives `[0.25, 0.5, 0.25, 0]`: exactly the list, because the input is an impulse. The same coefficients can be given to the **coefficients** input, for example from [Constant · Variable (JSON)](core.valueJson) or from another block.
 
 ### 4. Seeing the response
 

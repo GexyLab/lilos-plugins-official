@@ -47,11 +47,11 @@ If you want the condition to serve only to choose the path (and not send the val
 ### 1. Two different messages
 
 ```
-[Compare (== != < >): a ≥ b] result ──▶ condition [If · Else] then ──▶ send [Constant · Variable: "adult"] value ──▶ value [Print (console.log)]
-                                           else ──▶ send [Constant · Variable: "minor"] value ──▶ value [Print (console.log)]
+[Compare (== != < >): a ≥ b] result ──▶ condition [If · Else] then ──▶ send [Constant · Variable (text): "adult"] value ──▶ value [Print (console.log)]
+                                           else ──▶ send [Constant · Variable (text): "minor"] value ──▶ value [Print (console.log)]
 ```
 
-Here the If · Else block has no **value**: at every comparison it sends a pulse on **then** or on **else**, and the pulse starts the right [Constant · Variable](core.value) block: it has its **send** input linked (you show it with the eye next to the port), so it sends its value only at every pulse. With age 20 the console writes `adult`, with 15 `minor`. (You get the same with the **if true** and **if false** outputs of the [Compare (== != < >)](core.compare) block.)
+Here the If · Else block has no **value**: at every comparison it sends a pulse on **then** or on **else**, and the pulse starts the right [Constant · Variable (text)](core.valueText) block: it has its **send** input linked (you show it with the eye next to the port), so it sends its value only at every pulse. With age 20 the console writes `adult`, with 15 `minor`. (You get the same with the **if true** and **if false** outputs of the [Compare (== != < >)](core.compare) block.)
 
 > If you link the pulse straight to [Print (console.log)](core.consoleWrite), the console writes `true`: a pulse is the value yes.
 

@@ -65,7 +65,7 @@ Window «Pump»
 [Button: Stop]  pressed ──▶ send [Constant · Variable: no]   value ──▶ on [Lamp: Running]
 ```
 
-The two [Constant · Variable](core.value) blocks are of type yes/no and have the **send** input linked (show it with the eye next to the port, in the Properties): they send the value only when you press, not at the start. **Start** turns the lamp on, **Stop** turns it off.
+The two [Constant · Variable (yes/no)](core.valueBool) blocks have the **send** input linked (show it with the eye next to the port, in the Properties): they send the value only when you press, not at the start. **Start** turns the lamp on, **Stop** turns it off.
 
 To avoid pressing **Start** twice, link the state to the buttons too:
 
@@ -109,6 +109,6 @@ In the [Template string](core.format) add the input **n**. At every click the bu
 ## See also
 
 - [Switch](ui.toggle), for an on/off state
-- [Increment (++)](core.increment), [Constant · Variable](core.value)
+- [Increment (++)](core.increment), [Constant · Variable (yes/no)](core.valueBool)
 - [Windows](ide/windows)
 - [Standard UI components](ui)

@@ -2,7 +2,7 @@
 
 `core.store` · Values · [Core blocks](core) · version 1
 
-Keeps a value aside and sends it when you ask. It is the "variable" of a schema (the alternative is [Constant · Variable](core.value), which becomes a variable too when **set** is linked): you write it with **set**, read it with **read**, empty it with **clear**.
+Keeps a value aside and sends it when you ask. It is the "variable" of a schema (the alternative is the Constant · Variable blocks, which become variables too when **set** is linked): you write it with **set**, read it with **read**, empty it with **clear**.
 
 ## Inputs
 
@@ -84,7 +84,7 @@ This block has no errors of its own.
 
 ## See also
 
-- [Constant · Variable](core.value) for a fixed value
+- The Constant · Variable blocks, one per kind of data (for example [Constant · Variable (number)](core.valueNumber)) for a fixed value
 - [Increment (++)](core.increment) / [Decrement (−−)](core.decrement) for a number that goes up and down
 - [On change (edge)](core.edge) to know when a yes/no changes
 - [How a block works](ide/blocks)

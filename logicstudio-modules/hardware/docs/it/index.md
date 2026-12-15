@@ -156,7 +156,7 @@ L'Arduino manda una riga al secondo come `T=23.5`.
 [SerialPort (porta seriale COM): COM3, 9600, uno per riga, apri all'avvio] rx ──▶ testo [Sostituisci (replaceAll): "T=" con ""] risultato ──▶ valore [Cast (converti tipo): number] risultato ──▶ valore [Valore: temp1]
 ```
 
-Il [Valore](ui.value) della finestra mostra la temperatura appena arriva. Per mandare un comando all'Arduino, collega un [Pulsante](ui.button) a un [Costante · Variabile](core.value) con il testo del comando e quella all'ingresso **tx**.
+Il [Valore](ui.value) della finestra mostra la temperatura appena arriva. Per mandare un comando all'Arduino, collega un [Pulsante](ui.button) a un [Costante · Variabile (testo)](core.valueText) con il testo del comando e quella all'ingresso **tx**.
 
 ### 2. Una foto quando qualcuno si avvicina
 

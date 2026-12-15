@@ -85,7 +85,7 @@ The schema gives the options at the start, with a code different from the text:
 [Option buttons: Shipping] value ──▶ value [Print (console.log)]
 ```
 
-The [Constant · Variable](core.value), of type JSON, contains `[{"value":"std","label":"Standard (3-5 days)"},{"value":"exp","label":"Express (24 hours)"}]`. The user sees the two long texts; choosing «Express (24 hours)» the console writes `exp`.
+The [Constant · Variable (JSON)](core.valueJson) contains `[{"value":"std","label":"Standard (3-5 days)"},{"value":"exp","label":"Express (24 hours)"}]`. The user sees the two long texts; choosing «Express (24 hours)» the console writes `exp`.
 
 ## Accessibility and keyboard
 

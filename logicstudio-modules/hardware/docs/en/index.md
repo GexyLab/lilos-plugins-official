@@ -156,7 +156,7 @@ The Arduino sends a line a second like `T=23.5`.
 [SerialPort (COM port): COM3, 9600, one per line, open at start] rx ──▶ text [Replace (replaceAll): "T=" with ""] result ──▶ value [Type cast: number] result ──▶ value [Value: temp1]
 ```
 
-The [Value](ui.value) of the window shows the temperature as soon as it arrives. To send a command to the Arduino, link a [Button](ui.button) to a [Constant · Variable](core.value) with the text of the command and that one to the **tx** input.
+The [Value](ui.value) of the window shows the temperature as soon as it arrives. To send a command to the Arduino, link a [Button](ui.button) to a [Constant · Variable (text)](core.valueText) with the text of the command and that one to the **tx** input.
 
 ### 2. A photo when somebody comes near
 

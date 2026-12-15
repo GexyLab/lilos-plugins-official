@@ -58,5 +58,5 @@ Show with the **eye** the input **send** and the outputs **symbol** and **unit**
 ## See also
 
 - The other constants of the group "The Sun": [Solar mass parameter · GM☉](const.GMsun), [Solar mass · M☉](const.Msun), [Solar radius · R☉](const.Rsun), [Solar effective temperature · T☉](const.Tsun), [Solar constant (irradiance at 1 au) · S☉](const.S)
-- [Constants](constants): the list of all the constants, [Constant · Variable](core.value) for any number
+- [Constants](constants): the list of all the constants, [Constant · Variable (number)](core.valueNumber) for any number
 - [How a block works](ide/blocks)

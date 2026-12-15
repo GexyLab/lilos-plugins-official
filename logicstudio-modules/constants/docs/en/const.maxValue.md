@@ -55,5 +55,5 @@ Show with the **eye** the input **send** and the output **symbol**, and add to t
 ## See also
 
 - The other constants of the group "Number limits": [Machine epsilon (Number.EPSILON) · ε](const.epsilon), [Largest safe integer (Number.MAX_SAFE_INTEGER) · 2⁵³ − 1](const.maxSafe), [Smallest positive number (Number.MIN_VALUE) · min](const.minValue)
-- [Constants](constants): the list of all the constants, [Constant · Variable](core.value) for any number
+- [Constants](constants): the list of all the constants, [Constant · Variable (number)](core.valueNumber) for any number
 - [How a block works](ide/blocks)

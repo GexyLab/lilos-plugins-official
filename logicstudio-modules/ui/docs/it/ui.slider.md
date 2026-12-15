@@ -46,7 +46,7 @@ Una barra con una manopola da trascinare: l'utente sceglie un numero tra un mini
 - **min** e **max**: cambiano l'intervallo e ridisegnano il cursore, che tiene l'ultimo valore. Se il minimo supera il massimo, il cursore resta bloccato al minimo.
 - Il **Passo** non si può cambiare dallo schema.
 
-**All'apertura** il cursore mostra **All'inizio**, ma il programma non lo riceve: se lo schema deve conoscerlo, dagli lo stesso numero con un blocco [Costante · Variabile](core.value).
+**All'apertura** il cursore mostra **All'inizio**, ma il programma non lo riceve: se lo schema deve conoscerlo, dagli lo stesso numero con un blocco [Costante · Variabile (numero)](core.valueNumber).
 
 ## Esempi
 
@@ -65,7 +65,7 @@ Finestra «Allarme»
 [Intervallo (setInterval): 10 s] impulso ──▶ leggi [readFile: ~/temperatura.txt] contenuto ──▶ valore [Cast (converti tipo): numero] risultato ──▶ a [Confronto (== ≠ < >)]
 ```
 
-Il blocco [Costante · Variabile](core.value) 25 dà al confronto la soglia iniziale, uguale a quella mostrata. Quando l'utente sposta il cursore su 30,5 e lo lascia, la soglia diventa 30,5.
+Il blocco [Costante · Variabile (numero)](core.valueNumber) 25 dà al confronto la soglia iniziale, uguale a quella mostrata. Quando l'utente sposta il cursore su 30,5 e lo lascia, la soglia diventa 30,5.
 
 ### 2. Un volume con il massimo che cambia
 

@@ -58,5 +58,5 @@ Mostra con l'**occhio** l'ingresso **invia** e le uscite **simbolo** e **unità*
 ## Vedi anche
 
 - Le altre costanti del gruppo «Elettromagnetiche»: [Permeabilità magnetica del vuoto · μ₀](const.mu0), [Permittività elettrica del vuoto · ε₀](const.eps0), [Costante di Coulomb (1/4πε₀) · kₑ](const.ke), [Impedenza caratteristica del vuoto · Z₀](const.Z0), [Quanto di conduttanza (2e²/h) · G₀](const.G0), [Costante di Josephson (2e/h) · Kᴊ](const.KJ), [Costante di von Klitzing (h/e²) · Rᴋ](const.RK), [Magnetone di Bohr · μB](const.muB), [Magnetone nucleare · μN](const.muN)
-- [Costanti](constants): l'elenco di tutte le costanti, [Costante · Variabile](core.value) per un numero qualsiasi
+- [Costanti](constants): l'elenco di tutte le costanti, [Costante · Variabile (numero)](core.valueNumber) per un numero qualsiasi
 - [Come funziona un blocco](ide/blocks)

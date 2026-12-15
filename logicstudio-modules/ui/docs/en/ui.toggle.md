@@ -41,7 +41,7 @@ A toggle switch, on or off. When the user moves it, it sends the new state to th
 
 > Beware: the **text** `"1"` and the text `"sì"` turn it **off**. If the value comes from a file or from a text, first pass it through [Cast to yes/no (Boolean())](core.toBool).
 
-**When opened** the state of **On at the start** is shown, but the program does not receive it: the output sends something only when the user moves it. If a schema needs to know the initial state, give it the same value with a [Constant · Variable](core.value) block. With the option «A window opened again shows the last values at once», when you reopen the window the switch shows the last state (of the user or of the schema).
+**When opened** the state of **On at the start** is shown, but the program does not receive it: the output sends something only when the user moves it. If a schema needs to know the initial state, give it the same value with a [Constant · Variable (yes/no)](core.valueBool) block. With the option «A window opened again shows the last values at once», when you reopen the window the switch shows the last state (of the user or of the schema).
 
 **The label is not shown.** The switch draws only the toggle: the text of the **Label** is only for screen readers. For a visible text, put the switch in a [Row](ui.row) with a [Label](ui.label) next to it, or use a [Checkbox](ui.checkbox), which shows its text.
 

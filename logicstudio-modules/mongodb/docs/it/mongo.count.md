@@ -54,7 +54,7 @@ Il numero non ha il limite dei documenti massimi di un risultato: è un numero s
 
 ### 1. Quanti ordini nuovi
 
-**Raccolta** `ordini`. Aggiungi un ingresso chiamato `stato`, collegato a una [Costante · Variabile](core.value) con il testo `nuovo`.
+**Raccolta** `ordini`. Aggiungi un ingresso chiamato `stato`, collegato a una [Costante · Variabile (testo)](core.valueText) con il testo `nuovo`.
 
 ```
 [Intervallo (setInterval): 30 s] impulso ──▶ esegui [MongoDB · Conta (countDocuments)] quanti ──▶ valore [Valore: ordini nuovi]

@@ -41,7 +41,7 @@ The block sends **value** first, then the other outputs. Hidden outputs send the
 
 The values are double-precision numbers, like all the numbers in Logic Studio and JavaScript: they have 15-17 significant digits. So a calculation can give a result slightly different from the exact one: for example the sine of 30° comes out as `0.49999999999999994`, not `0.5`. To show it rounded use [Round (Math.round)](core.round) after a multiplication, or [Template string](core.format).
 
-For any number that is not in the list use [Constant · Variable](core.value).
+For any number that is not in the list use [Constant · Variable (number)](core.valueNumber).
 
 ### Notes on the constants
 
@@ -156,6 +156,6 @@ Show with the eye the input **send** and the outputs **uncertainty** and **unit*
 ## See also
 
 - [Math constants (Math.PI, Math.E…)](const.math), [Astronomical and Earth constants](const.astro)
-- [Constant · Variable](core.value), [Multiply (×)](core.multiply)
+- [Constant · Variable (number)](core.valueNumber), [Multiply (×)](core.multiply)
 - The CODATA values: https://physics.nist.gov/cuu/Constants/
 - [How a block works](ide/blocks)

@@ -47,7 +47,7 @@ Le due console scrivono `[1,2]` e `3`.
 [Pulsante: Avanti] premuto ──▶ invia [Costante · Variabile: 0] valore ──▶ indice    rimosso ──▶ valore [Print (console.log)]
 ```
 
-Dai all'ingresso **imposta** del blocco Memoria (set · get) il valore iniziale `["Anna","Bruno","Carla"]`, togli «lo avvia» dall'ingresso **lista** e, nelle Proprietà, mostra con l'occhio l'ingresso **invia** del blocco [Costante · Variabile](core.value) e collegaci il Pulsante: così il blocco manda il valore solo all'impulso, non all'avvio. A ogni clic sul [Pulsante](ui.button) il blocco Costante · Variabile manda 0 su **indice**: la console scrive `Anna`, poi `Bruno`, poi `Carla`, e il blocco Memoria tiene chi resta. Al quarto clic la coda è vuota ed esce «Indice fuori dalla lista».
+Dai all'ingresso **imposta** del blocco Memoria (set · get) il valore iniziale `["Anna","Bruno","Carla"]`, togli «lo avvia» dall'ingresso **lista** e, nelle Proprietà, mostra con l'occhio l'ingresso **invia** del blocco [Costante · Variabile (numero)](core.valueNumber) e collegaci il Pulsante: così il blocco manda il valore solo all'impulso, non all'avvio. A ogni clic sul [Pulsante](ui.button) il blocco Costante · Variabile manda 0 su **indice**: la console scrive `Anna`, poi `Bruno`, poi `Carla`, e il blocco Memoria tiene chi resta. Al quarto clic la coda è vuota ed esce «Indice fuori dalla lista».
 
 ### 3. Togliere un valore cercandolo
 

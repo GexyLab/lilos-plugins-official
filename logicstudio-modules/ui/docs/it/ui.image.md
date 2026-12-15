@@ -84,7 +84,7 @@ Finestra «Coda»
 [Costante · Variabile: 10] valore ──▶ b                    se falso ──▶ invia [Costante · Variabile: risorse/verde.png] valore ──▶ sorgente
 ```
 
-Con più di 10 persone l'immagine diventa rossa, altrimenti verde. I due blocchi [Costante · Variabile](core.value) sono di tipo testo e hanno l'ingresso **invia** collegato, quindi mandano il percorso solo dopo il confronto.
+Con più di 10 persone l'immagine diventa rossa, altrimenti verde. I due blocchi [Costante · Variabile (testo)](core.valueText) hanno l'ingresso **invia** collegato, quindi mandano il percorso solo dopo il confronto.
 
 ### 3. La webcam in una finestra
 

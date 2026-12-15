@@ -58,5 +58,5 @@ Show with the **eye** the input **send** and the outputs **symbol** and **unit**
 ## See also
 
 - The other constants of the group "Distances and times": [Astronomical unit · au](const.au), [Parsec · pc](const.pc), [Julian year · a](const.year)
-- [Constants](constants): the list of all the constants, [Constant · Variable](core.value) for any number
+- [Constants](constants): the list of all the constants, [Constant · Variable (number)](core.valueNumber) for any number
 - [How a block works](ide/blocks)

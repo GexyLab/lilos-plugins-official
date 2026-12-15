@@ -93,5 +93,5 @@ Gli errori (un'espressione scritta male, un parametro senza valore, una funzione
 
 - [Funzioni e derivate](functions) per la sintassi completa, le derivate e la tabella dei valori ([Derivata](fn.derivative), [Tabella valori](fn.table))
 - [Geometria solida](solid) per volumi e superfici dei solidi più comuni (per esempio [Sfera](solid.sphere))
-- [Costante · Variabile](core.value) e [Print (console.log)](core.consoleWrite) per dare un valore a un blocco e vederne il risultato
+- [Costante · Variabile (numero)](core.valueNumber) e [Print (console.log)](core.consoleWrite) per dare un valore a un blocco e vederne il risultato
 - [Come funziona un blocco](ide/blocks)

@@ -61,7 +61,7 @@ Redis manda il testo `1204`: dopo il cast arriva il numero 1204.
 
 ## Vedi anche
 
-- [Costante · Variabile](core.value) per un valore fisso di un tipo scelto
+- I blocchi Costante · Variabile, uno per tipo di dato (per esempio [Costante · Variabile (numero)](core.valueNumber)) per un valore fisso
 - [Confronto (== ≠ < >)](core.compare)
 - [Cast in testo (String())](core.toText)
 - [Cast in sì/no (Boolean())](core.toBool)

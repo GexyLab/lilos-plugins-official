@@ -16,7 +16,10 @@ The other blocks come with other modules: [Lists and matrices](collections), the
 
 | Block | What it does |
 |---|---|
-| [Constant · Variable](core.value) | Sends a fixed value (number, text, yes/no or JSON): once when the schema starts, or at every pulse if you link **send**. If you link **set**, the value can change and it becomes a variable. |
+| [Constant · Variable (number)](core.valueNumber) | Sends a fixed number: once when the schema starts, or at every pulse if you link **send**. If you link **set**, the value can change and it becomes a variable. |
+| [Constant · Variable (text)](core.valueText) | The same, with a text. |
+| [Constant · Variable (yes/no)](core.valueBool) | The same, with a yes/no. |
+| [Constant · Variable (JSON)](core.valueJson) | The same, with a JSON value (object, list…). |
 | [Store (set · get)](core.store) | Keeps a value aside: you write it with **set**, read it with **read**, empty it with **clear**. |
 | [Cast to number (Number())](core.toNumber) | Turns a value into a number. |
 | [Cast to text (String())](core.toText) | Turns a value into text. |
@@ -24,7 +27,7 @@ The other blocks come with other modules: [Lists and matrices](collections), the
 | [Cast to JSON text (JSON.stringify)](core.toJson) | Writes a value as JSON text. |
 | [Cast from JSON text (JSON.parse)](core.parseJson) | Reads a JSON text and sends the object, list or value it describes. |
 
-The old single block [Type cast](core.convert) is obsolete: in saved schemas it still works, but it no longer appears in the list.
+The old single block [Type cast](core.convert) is obsolete: in saved schemas it still works, but it no longer appears in the list. Since 2.1.0 so is the old single block [Constant · Variable](core.value), with the setting **Kind**: it has been replaced by the four Constant · Variable blocks, one per kind of data.
 
 The old single blocks [Counter (++ −−)](core.counter), [String functions](core.text) and [Math functions](core.math) (obsolete since 1.10.0) are obsolete in the same way: they have been replaced by [Increment (++)](core.increment) and [Decrement (−−)](core.decrement), by one block for each operation on texts and by one block for each math function.
 
@@ -222,7 +225,7 @@ A single schema that plays in the console.
 Settings:
 
 - [Compare (== != < >)](core.compare): operation **a = b**; on **b** the initial value 7 and **starts it** removed.
-- The three [Constant · Variable](core.value) blocks: kind text, with **send** linked (show it with the eye in the Properties); so they send only when the pulse arrives.
+- The three [Constant · Variable (text)](core.valueText) blocks: with **send** linked (show it with the eye in the Properties); so they send only when the pulse arrives.
 - [Input (readline)](core.consoleRead): **Time limit** 25 seconds.
 
 A game:
@@ -297,7 +300,7 @@ When an object without price arrives at [Get property](core.get), the console **
 
 - [Input (readline)](core.consoleRead) that waits for an answer longer than the **time limit of a block** (30 seconds by default) gives an exception and the answer given afterwards is lost: set a shorter **Time limit**.
 - The **Default value** of Input (readline) works only with hidden consoles; it does not fill an empty answer and does not replace the cancel on time out.
-- [On start (main)](core.onStart) and [Constant · Variable](core.value) send before the initial values of the inputs.
+- [On start (main)](core.onStart) and the Constant · Variable blocks (for example [Constant · Variable (number)](core.valueNumber)) send before the initial values of the inputs.
 - [Now (date and time)](core.now) uses the time of the computer where lilOS runs, not the one of your browser.
 - Two [Parameter (schema input)](core.schemaIn) blocks with the same name in the same schema: only one of the two receives.
 - The **Type** of the schema ports is not checked while the program runs.

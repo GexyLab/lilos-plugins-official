@@ -55,7 +55,7 @@ Vedi anche [Come funziona un blocco](ide/blocks).
                                                                      se non esiste ──▶ invia [Costante · Variabile: {"soglia": 30}] valore ──▶ contenuto [writeFile: ~/serra/impostazioni.json]
 ```
 
-All'avvio: se il file c'è, viene letto; se non c'è, il programma lo crea con i valori di partenza. Il blocco [Costante · Variabile](core.value) è di tipo JSON e ha **invia** collegato (si mostra con l'occhio accanto alla porta, in Proprietà), così manda il suo valore solo quando arriva **se non esiste**. [readFile](lilos.fileRead) e [writeFile](lilos.fileWrite) usano il formato JSON.
+All'avvio: se il file c'è, viene letto; se non c'è, il programma lo crea con i valori di partenza. Il blocco [Costante · Variabile (JSON)](core.valueJson) ha **invia** collegato (si mostra con l'occhio accanto alla porta, in Proprietà), così manda il suo valore solo quando arriva **se non esiste**. [readFile](lilos.fileRead) e [writeFile](lilos.fileWrite) usano il formato JSON.
 
 ### 2. Controllare un nome scritto dall'utente
 

@@ -53,5 +53,5 @@ Mostra con l'**occhio** l'ingresso **invia** e l'uscita **simbolo**, e aggiungi 
 ## Vedi anche
 
 - Le altre costanti del gruppo «Le costanti classiche»: [Pi greco (Math.PI) · π](const.pi), [Tau (2π) · τ](const.tau), [Numero di Nepero (Math.E) · e](const.e), [Sezione aurea · φ](const.phi), [Numero plastico · ρ](const.plastic), [Radice di 2 (Math.SQRT2) · √2](const.sqrt2), [Radice di 1/2 (Math.SQRT1_2) · √½](const.sqrtHalf), [Radice di 3 · √3](const.sqrt3), [Logaritmo naturale di 2 (Math.LN2) · ln 2](const.ln2), [Logaritmo naturale di 10 (Math.LN10) · ln 10](const.ln10), [Logaritmo in base 2 di e (Math.LOG2E) · log₂ e](const.log2e), [Logaritmo in base 10 di e (Math.LOG10E) · log₁₀ e](const.log10e), [Un grado in radianti (π/180) · °](const.deg)
-- [Costanti](constants): l'elenco di tutte le costanti, [Costante · Variabile](core.value) per un numero qualsiasi
+- [Costanti](constants): l'elenco di tutte le costanti, [Costante · Variabile (numero)](core.valueNumber) per un numero qualsiasi
 - [Come funziona un blocco](ide/blocks)

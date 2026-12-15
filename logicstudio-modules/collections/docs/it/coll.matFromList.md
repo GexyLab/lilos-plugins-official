@@ -45,7 +45,7 @@ Scrive `[[1,2,3],[4,5,6]]`. Con **colonne** 2 scrive `[[1,2],[3,4],[5,6]]`; con 
 [Campo di testo] testo ──▶ testo [Split: ;] risultato ──▶ lista [Reshape (colonne 2)] matrice ──▶ matrice [Det]
 ```
 
-Scrivendo `1; 2; 3; 4` si ottiene la matrice `[["1","2"],["3","4"]]`, ma i valori sono **testi** e il blocco [Det](coll.matDet) dà «La matrice deve contenere solo numeri». Per i calcoli i valori devono essere numeri: usa per esempio un blocco [Costante · Variabile](core.value) di tipo JSON con `[1,2,3,4]`.
+Scrivendo `1; 2; 3; 4` si ottiene la matrice `[["1","2"],["3","4"]]`, ma i valori sono **testi** e il blocco [Det](coll.matDet) dà «La matrice deve contenere solo numeri». Per i calcoli i valori devono essere numeri: usa per esempio un blocco [Costante · Variabile (JSON)](core.valueJson) con `[1,2,3,4]`.
 
 ### 3. Righe di 1
 

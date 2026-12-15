@@ -53,5 +53,5 @@ Mostra con l'**occhio** l'ingresso **invia** e l'uscita **simbolo**, e aggiungi 
 ## Vedi anche
 
 - Le altre costanti del gruppo «Costanti dell'analisi e dei sistemi dinamici»: [Costante di Eulero-Mascheroni · γ](const.gamma), [Costante di Catalan · G](const.catalan), [Costante di Apéry · ζ(3)](const.apery), [Costante di Khinchin · K₀](const.khinchin), [Costante di Feigenbaum δ · δ](const.feigenbaumDelta), [Costante di Feigenbaum α · α](const.feigenbaumAlpha)
-- [Costanti](constants): l'elenco di tutte le costanti, [Costante · Variabile](core.value) per un numero qualsiasi
+- [Costanti](constants): l'elenco di tutte le costanti, [Costante · Variabile (numero)](core.valueNumber) per un numero qualsiasi
 - [Come funziona un blocco](ide/blocks)

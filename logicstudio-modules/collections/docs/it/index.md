@@ -64,7 +64,7 @@ Una **lista** è un elenco ordinato di valori, scritto in JSON tra parentesi qua
 
 Una lista si può avere:
 
-- da un blocco [Costante · Variabile](core.value) di tipo **JSON**, scrivendo per esempio `[3, 1, 2]`;
+- da un blocco [Costante · Variabile (JSON)](core.valueJson), scrivendo per esempio `[3, 1, 2]`;
 - come **valore iniziale** di un ingresso (nelle Proprietà): `[3, 1, 2]` viene letto come lista;
 - da [Lista [ ]](core.list), che fa una lista con i valori dei suoi ingressi;
 - dai blocchi di questo modulo ([Range](coll.range), [Split](coll.split), [Accumula (push con limite)](coll.accumulate)…) e da altri blocchi e componenti (righe di una [Tabella](ui.table), file letti…).
@@ -244,6 +244,6 @@ Ogni secondo l'ultima lettura entra in [Accumula (push con limite)](coll.accumul
 
 ## Vedi anche
 
-- [Blocchi di base](core): [Lista [ ]](core.list), [Get proprietà (obj.campo)](core.get), [Costante · Variabile](core.value), [Memoria (set · get)](core.store)
+- [Blocchi di base](core): [Lista [ ]](core.list), [Get proprietà (obj.campo)](core.get), [Costante · Variabile (JSON)](core.valueJson), [Memoria (set · get)](core.store)
 - [Come funziona un blocco](ide/blocks), [Collegamenti](ide/links)
 - [Il motore](logicstudio-engine), [Limiti](logicstudio-engine/limits)

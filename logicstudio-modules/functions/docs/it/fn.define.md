@@ -91,6 +91,6 @@ Funzione `3x^2 + 2sin(x) - ln(x)`, niente collegato: all'avvio scrive `3x^2 + 2s
 - [Calcola f(x)](fn.eval) per valutare la funzione in un punto
 - [Derivata (simbolica)](fn.derivative) per derivare la funzione
 - [Integrale definito ∫ₐᵇ f(x) dx](int.definite) per integrarla
-- [Costante · Variabile](core.value) per dare un valore ai parametri
+- [Costante · Variabile (numero)](core.valueNumber) per dare un valore ai parametri
 - [Funzioni e derivate](functions), la sintassi delle espressioni e tutti i blocchi
 - [Come funziona un blocco](ide/blocks)

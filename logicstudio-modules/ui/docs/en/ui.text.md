@@ -70,7 +70,7 @@ Window «Messages»
 [Text field: text1] enter ──▶ condition [If · Else]
 ```
 
-In the [If · Else](core.if) block remove «starts it» from **value**: the block starts with **enter** (always `true`) and sends to the console the last confirmed text. So the user types, presses Enter and the line appears in the console. To empty the field after sending, also link **then** to an empty-text [Constant · Variable](core.value) block (with the **send** input linked, shown with the eye next to the port) and that one to the **text** input of the field:
+In the [If · Else](core.if) block remove «starts it» from **value**: the block starts with **enter** (always `true`) and sends to the console the last confirmed text. So the user types, presses Enter and the line appears in the console. To empty the field after sending, also link **then** to an empty [Constant · Variable (text)](core.valueText) block (with the **send** input linked, shown with the eye next to the port) and that one to the **text** input of the field:
 
 ```
 [If · Else] then ──▶ send [Constant · Variable: «»] value ──▶ text [Text field: text1]
@@ -93,9 +93,9 @@ Window «Login»
 [Text field: Password]     enter   ──▶ value [If · Else]
 ```
 
-In the [If · Else](core.if) block remove «starts it» from **condition**: the block starts when the user presses **Enter** (the button) or Enter in the field, with the last result of the comparison. Clicking the **Enter** button makes the field lose the focus and confirm the password **before** the click, so the comparison is already up to date. The two [Constant · Variable](core.value) blocks of the messages have the **send** input linked.
+In the [If · Else](core.if) block remove «starts it» from **condition**: the block starts when the user presses **Enter** (the button) or Enter in the field, with the last result of the comparison. Clicking the **Enter** button makes the field lose the focus and confirm the password **before** the click, so the comparison is already up to date. The two [Constant · Variable (text)](core.valueText) blocks of the messages have the **send** input linked.
 
-> This is only an example: a password written in a [Constant · Variable](core.value) block can be read by opening the project.
+> This is only an example: a password written in a [Constant · Variable (text)](core.valueText) block can be read by opening the project.
 
 ## Accessibility and keyboard
 

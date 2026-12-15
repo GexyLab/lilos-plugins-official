@@ -58,7 +58,7 @@ If you need a result on the whole list (sum, filter, extracted values…), it is
 
 ### List and pulse at start
 
-If **list** and **start** both arrive when the program starts (for example from a [Constant · Variable](core.value) and from an [On start (main)](core.onStart)), **the order is not guaranteed**: it depends on the order in which the blocks were put in the schema. If the pulse arrives first, the output is «Manca la lista». To be sure:
+If **list** and **start** both arrive when the program starts (for example from a [Constant · Variable (JSON)](core.valueJson) and from an [On start (main)](core.onStart)), **the order is not guaranteed**: it depends on the order in which the blocks were put in the schema. If the pulse arrives first, the output is «Manca la lista». To be sure:
 
 - link the **same** Constant · Variable block to both **list** and **start**, making the link to **list** first: the block sends the list to the two inputs in the order in which you made the links;
 - or start the round from a later action (a [Button](ui.button)), or pass the pulse through a [Delay (setTimeout)](core.delay).

@@ -80,7 +80,7 @@ e poi si divide per la somma, così il guadagno a 0 Hz vale 1. Il passa-alto è 
 
 ### 3. Coefficienti miei
 
-**Tipo** coefficienti della lista, **Coefficienti b** `[0.25, 0.5, 0.25]` (un lisciamento). Su `[1, 0, 0, 0]` esce `[0.25, 0.5, 0.25, 0]`: è proprio la lista, perché l'ingresso è un impulso. Gli stessi coefficienti si possono dare all'ingresso **coefficienti**, per esempio da [Costante · Variabile](core.value) o da un altro blocco.
+**Tipo** coefficienti della lista, **Coefficienti b** `[0.25, 0.5, 0.25]` (un lisciamento). Su `[1, 0, 0, 0]` esce `[0.25, 0.5, 0.25, 0]`: è proprio la lista, perché l'ingresso è un impulso. Gli stessi coefficienti si possono dare all'ingresso **coefficienti**, per esempio da [Costante · Variabile (JSON)](core.valueJson) o da un altro blocco.
 
 ### 4. Vedere la risposta
 

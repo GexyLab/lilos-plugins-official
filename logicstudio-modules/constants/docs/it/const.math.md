@@ -39,7 +39,7 @@ All'avvio il blocco manda prima di tutto **valore**, poi le altre uscite. Le usc
 
 I valori sono numeri a doppia precisione, come tutti i numeri di Logic Studio e di JavaScript: hanno 15-17 cifre significative. Un calcolo può quindi dare un risultato leggermente diverso da quello esatto: per esempio il seno di 30° esce `0.49999999999999994` e non `0.5`. Per mostrarlo arrotondato usa [Arrotonda (Math.round)](core.round) dopo una moltiplicazione, o [Template (formatta)](core.format).
 
-Per un numero qualsiasi che non è in elenco usa [Costante · Variabile](core.value).
+Per un numero qualsiasi che non è in elenco usa [Costante · Variabile (numero)](core.valueNumber).
 
 ### Note sulle costanti
 
@@ -131,5 +131,5 @@ Mostra prima **simbolo** con l'occhio nelle Proprietà, e aggiungi al [Template 
 ## Vedi anche
 
 - [Costanti fisiche (CODATA)](const.physics), [Costanti astronomiche e della Terra](const.astro)
-- [Costante · Variabile](core.value), [Seno (Math.sin)](core.sin)
+- [Costante · Variabile (numero)](core.valueNumber), [Seno (Math.sin)](core.sin)
 - [Come funziona un blocco](ide/blocks)

@@ -82,7 +82,7 @@ Add to the [Switch · Case](core.switch) block the outputs **ok**, **warning**, 
         error   ──▶ send [Constant · Variable: red]    value ──▶ color
 ```
 
-The file `status.txt` contains one word: `ok`, `warning` or `error`. The first [Constant · Variable](core.value) block (type yes/no, nothing on **send**) turns the lamp on at the start; the other three (type text) have the **send** input linked (show it with the eye next to the port, in the Properties), so they send the color only when needed. Until the file is read, the lamp is on in its color from the Properties.
+The file `status.txt` contains one word: `ok`, `warning` or `error`. The first [Constant · Variable (yes/no)](core.valueBool) block (nothing on **send**) turns the lamp on at the start; the other three, [Constant · Variable (text)](core.valueText) blocks, have the **send** input linked (show it with the eye next to the port, in the Properties), so they send the color only when needed. Until the file is read, the lamp is on in its color from the Properties.
 
 ## Accessibility
 

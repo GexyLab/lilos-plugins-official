@@ -47,7 +47,7 @@ The two consoles write `[1,2]` and `3`.
 [Button: Next] pressed ──▶ send [Constant · Variable: 0] value ──▶ index    removed ──▶ value [Print (console.log)]
 ```
 
-Give the **set** input of the Store (set · get) block the starting value `["Anna","Bruno","Carla"]`, remove "starts it" from the **list** input and, in the Properties, show the **send** input of the [Constant · Variable](core.value) with its eye and link the Button to it: the block then sends only on the pulse, not at the start. At every click on the [Button](ui.button) the Constant · Variable sends 0 on **index**: the console writes `Anna`, then `Bruno`, then `Carla`, and the Store block keeps who is left. At the fourth click the queue is empty and the output is «Indice fuori dalla lista».
+Give the **set** input of the Store (set · get) block the starting value `["Anna","Bruno","Carla"]`, remove "starts it" from the **list** input and, in the Properties, show the **send** input of the [Constant · Variable (number)](core.valueNumber) with its eye and link the Button to it: the block then sends only on the pulse, not at the start. At every click on the [Button](ui.button) the Constant · Variable sends 0 on **index**: the console writes `Anna`, then `Bruno`, then `Carla`, and the Store block keeps who is left. At the fourth click the queue is empty and the output is «Indice fuori dalla lista».
 
 ### 3. Removing a value by searching for it
 

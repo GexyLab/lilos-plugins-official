@@ -87,7 +87,7 @@ At the start the list fills with the names of the files of the folder. A click o
 [List: Departments] chosen ──▶ value [Print (console.log)]
 ```
 
-The [Constant · Variable](core.value), of type JSON, contains `[{"value":"A1","label":"Administration"},{"value":"M2","label":"Warehouse"}]`. The list shows «Administration» and «Warehouse»; a click on «Warehouse» writes `M2` in the console. To highlight an item from the schema, send `"M2"` (the value, not the text) on **chosen**.
+The [Constant · Variable (JSON)](core.valueJson) contains `[{"value":"A1","label":"Administration"},{"value":"M2","label":"Warehouse"}]`. The list shows «Administration» and «Warehouse»; a click on «Warehouse» writes `M2` in the console. To highlight an item from the schema, send `"M2"` (the value, not the text) on **chosen**.
 
 ## Accessibility and keyboard
 

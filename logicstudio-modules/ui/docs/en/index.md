@@ -177,7 +177,7 @@ The program also runs when no window is open: the schemas keep sending values to
 Things to know:
 
 - When a window opens, **no component sends anything** to the program: a button is not «pressed again», a switch does not send its state again. Outputs send only when the user acts.
-- In the same way, the «at start» value of a component (for example **On at the start** of a Switch) is only what is shown: the program does not receive it. If a schema needs to know it, give it the same value with a [Constant · Variable](core.value) block.
+- In the same way, the «at start» value of a component (for example **On at the start** of a Switch) is only what is shown: the program does not receive it. If a schema needs to know it, give it the same value with a [Constant · Variable (yes/no)](core.valueBool) block.
 - The engine remembers the values **per port**: if 10 numbers arrive at a Value while the window is closed, when you reopen it you see only the last one.
 - In lilOS a window of a program opens **only once**: opening it again brings it to the front. Two copies of the same window exist only on two devices or two browsers.
 - If the program stops, its windows close. If you close the last window of an app made with **Make app**, its program stops.
@@ -241,7 +241,7 @@ The Text field sends **text** when the user confirms (Enter or leaving the field
 - **save** also ends up in the object, because it is one of its fields.
 - If the user never touches the box, **newsletter** is missing from the line: the box sends its value only when you change it.
 
-> The [Constant · Variable](core.value) block here has its **send** input linked (shown with the eye next to the port, in the Properties), so «Saved.» appears only after the first save and not at the start.
+> The [Constant · Variable (text)](core.valueText) block here has its **send** input linked (shown with the eye next to the port, in the Properties), so «Saved.» appears only after the first save and not at the start.
 
 ### 3. A probe with an alarm and two tabs
 
@@ -265,7 +265,7 @@ In the schema, a [readFile](lilos.fileRead) block reads every 10 seconds the tem
 [Slider: Threshold] value ──▶ b [Compare (== != < >)]
 ```
 
-The gauge follows the temperature; the lamp turns on when it goes over the threshold. The [Constant · Variable](core.value) 30 gives the comparison the same threshold the slider shows at the start (the slider does not send it until the user moves it). The value of the «Settings» page reaches the comparison even if the user is looking at the «Now» page.
+The gauge follows the temperature; the lamp turns on when it goes over the threshold. The [Constant · Variable (number)](core.valueNumber) 30 gives the comparison the same threshold the slider shows at the start (the slider does not send it until the user moves it). The value of the «Settings» page reaches the comparison even if the user is looking at the «Now» page.
 
 ## Known limits
 

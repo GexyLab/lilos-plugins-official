@@ -45,7 +45,7 @@ Se il file contiene `false`, il testo diventa **no** e la componente si nasconde
 ## Vedi anche
 
 - [NOT](core.not) per rovesciare un sì/no
-- [Costante · Variabile](core.value) per un valore fisso di un tipo scelto
+- I blocchi Costante · Variabile, uno per tipo di dato (per esempio [Costante · Variabile (numero)](core.valueNumber)) per un valore fisso
 - [Cast in numero (Number())](core.toNumber)
 - [Cast in testo (String())](core.toText)
 - [Cast in testo JSON (JSON.stringify)](core.toJson)

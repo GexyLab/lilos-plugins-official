@@ -45,7 +45,7 @@ It writes `[[1,2,3],[4,5,6]]`. With **columns** 2 it writes `[[1,2],[3,4],[5,6]]
 [Text field] text ──▶ text [Split: ;] result ──▶ list [Reshape (columns 2)] matrix ──▶ matrix [Det]
 ```
 
-Typing `1; 2; 3; 4` gives the matrix `[["1","2"],["3","4"]]`, but the values are **texts** and the [Det](coll.matDet) gives «La matrice deve contenere solo numeri» ("The matrix must contain only numbers"). For calculations the values must be numbers: use for example a [Constant · Variable](core.value) of kind JSON with `[1,2,3,4]`.
+Typing `1; 2; 3; 4` gives the matrix `[["1","2"],["3","4"]]`, but the values are **texts** and the [Det](coll.matDet) gives «La matrice deve contenere solo numeri» ("The matrix must contain only numbers"). For calculations the values must be numbers: use for example a [Constant · Variable (JSON)](core.valueJson) with `[1,2,3,4]`.
 
 ### 3. Rows of 1
 

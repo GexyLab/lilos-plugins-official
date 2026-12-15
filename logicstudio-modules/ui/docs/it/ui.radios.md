@@ -85,7 +85,7 @@ Lo schema dà le opzioni all'avvio, con un codice diverso dal testo:
 [Pulsanti di opzione: Spedizione] valore ──▶ valore [Print (console.log)]
 ```
 
-Il blocco [Costante · Variabile](core.value), di tipo JSON, contiene `[{"value":"std","label":"Standard (3-5 giorni)"},{"value":"exp","label":"Espresso (24 ore)"}]`. L'utente vede i due testi lunghi; scegliendo «Espresso (24 ore)» la console scrive `exp`.
+Il blocco [Costante · Variabile (JSON)](core.valueJson) contiene `[{"value":"std","label":"Standard (3-5 giorni)"},{"value":"exp","label":"Espresso (24 ore)"}]`. L'utente vede i due testi lunghi; scegliendo «Espresso (24 ore)» la console scrive `exp`.
 
 ## Accessibilità e tastiera
 

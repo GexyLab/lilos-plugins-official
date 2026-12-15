@@ -63,7 +63,7 @@ The engine takes these steps, in order. If one fails, the program does not start
 3. **Saving.** An active program is saved in the engine, with a copy of the project. At most 2 MB of project: beyond that, «Progetto troppo grande per un programma attivo (al massimo 2 MB)» ("Project too big for an active program (at most 2 MB)").
 4. **The worker.** If you do not have a worker yet (the thread where your programs run), the engine opens it. Here the memory of everybody counts: if it is not enough, the program stops at once with the message «Logic Studio usa già … MB: al massimo … MB per tutti» ("Logic Studio already uses … MB: at most … MB for everybody").
 5. **Starting the blocks.** In the worker the program starts like this:
-   - every block that has something to do at start does it (for example the [Constant · Variable](core.value) block, if nothing is linked to **send**, sends its value);
+   - every block that has something to do at start does it (for example the [Constant · Variable (number)](core.valueNumber) block, if nothing is linked to **send**, sends its value);
    - what the blocks send in this phase arrives only once every block has done its start: a block never works before its own (an [Increment (++)](core.increment) linked to [On start (main)](core.onStart) still starts from **Start from**, since version 1.13.1 of the engine);
    - then every input that has a **start value** receives it;
    - then the blocks that run by themselves in a loop start.
