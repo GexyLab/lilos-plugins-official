@@ -49,12 +49,12 @@ Colours are written `#rrggbb`, `#rrggbbaa`, `rgb()`, `hsl()` or with a name; any
 A Free area with a **Shape** Rounded rectangle 80 × 140 (the tank) and a horizontal Line · arrow (the pipe).
 
 ```
-[Compare (== != < >): a < b] if true  ──▶ send [Constant · Variable: "#e5484d"] value ──▶ fill [Shape: tank]
-[Compare (== != < >): a < b] if false ──▶ send [Constant · Variable: "#2da44e"] value ──▶ fill [Shape: tank]
+[Compare (== != < >): a < b] if true  ──▶ send [Constant · Variable (text): "#e5484d"] value ──▶ fill [Shape: tank]
+[Compare (== != < >): a < b] if false ──▶ send [Constant · Variable (text): "#2da44e"] value ──▶ fill [Shape: tank]
 [Template string: "{level} %"] text ──▶ text [Shape: tank]
 ```
 
-The [Compare](core.compare) receives the level on **a** and the threshold on **b**; the two [Constant · Variable](core.value) blocks are of kind text, with **send** linked. Under the threshold the tank turns red, above it goes back to green; inside you read the level.
+The [Compare](core.compare) receives the level on **a** and the threshold on **b**; the two [Constant · Variable (text)](core.valueText) blocks, with **send** linked. Under the threshold the tank turns red, above it goes back to green; inside you read the level.
 
 ### 2. A separator with an arrow
 

@@ -61,7 +61,7 @@ Redis sends the text `1204`: after the cast the number 1204 arrives.
 
 ## See also
 
-- [Constant · Variable](core.value) for a fixed value of a chosen type
+- The Constant · Variable blocks, one per kind of data (for example [Constant · Variable (number)](core.valueNumber)) for a fixed value
 - [Compare (== != < >)](core.compare)
 - [Cast to text (String())](core.toText)
 - [Cast to yes/no (Boolean())](core.toBool)

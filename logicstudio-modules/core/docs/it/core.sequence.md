@@ -43,7 +43,7 @@ Senza uscite aggiunte, il blocco non fa niente.
                                           3 ──▶ invia [Costante · Variabile: true]     valore ──▶ abilitato [Pulsante: Avvia]
 ```
 
-All'avvio i tre blocchi [Costante · Variabile](core.value), che hanno **invia** collegato alla Sequenza (in Proprietà mostra **invia** con l'occhio), partono in quest'ordine: prima l'[Indicatore](ui.gauge) torna a 0, poi l'[Etichetta](ui.label) mostra `Pronto`, poi il [Pulsante](ui.button) diventa premibile.
+All'avvio i tre blocchi Costante · Variabile (un numero, un testo e un sì/no), che hanno **invia** collegato alla Sequenza (in Proprietà mostra **invia** con l'occhio), partono in quest'ordine: prima l'[Indicatore](ui.gauge) torna a 0, poi l'[Etichetta](ui.label) mostra `Pronto`, poi il [Pulsante](ui.button) diventa premibile.
 
 ### 2. Pulire la console e poi scrivere
 

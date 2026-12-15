@@ -47,11 +47,11 @@ Se vuoi che la condizione serva solo a scegliere la strada (e non rimandi il val
 ### 1. Due messaggi diversi
 
 ```
-[Confronto (== ≠ < >): a ≥ b] risultato ──▶ condizione [If · Else] allora     ──▶ invia [Costante · Variabile: "maggiorenne"] valore ──▶ valore [Print (console.log)]
-                                                 altrimenti ──▶ invia [Costante · Variabile: "minorenne"]   valore ──▶ valore [Print (console.log)]
+[Confronto (== ≠ < >): a ≥ b] risultato ──▶ condizione [If · Else] allora     ──▶ invia [Costante · Variabile (testo): "maggiorenne"] valore ──▶ valore [Print (console.log)]
+                                                 altrimenti ──▶ invia [Costante · Variabile (testo): "minorenne"]   valore ──▶ valore [Print (console.log)]
 ```
 
-Qui il blocco If · Else non ha **valore**: a ogni confronto manda un impulso su **allora** o su **altrimenti**, e l'impulso fa partire il blocco [Costante · Variabile](core.value) giusto: ha l'ingresso **invia** collegato (lo mostri con l'occhio accanto alla porta), quindi manda il suo valore solo a ogni impulso. Con età 20 la console scrive `maggiorenne`, con 15 `minorenne`. (Lo stesso si ottiene con le uscite **se vero** e **se falso** del blocco [Confronto (== ≠ < >)](core.compare).)
+Qui il blocco If · Else non ha **valore**: a ogni confronto manda un impulso su **allora** o su **altrimenti**, e l'impulso fa partire il blocco [Costante · Variabile (testo)](core.valueText) giusto: ha l'ingresso **invia** collegato (lo mostri con l'occhio accanto alla porta), quindi manda il suo valore solo a ogni impulso. Con età 20 la console scrive `maggiorenne`, con 15 `minorenne`. (Lo stesso si ottiene con le uscite **se vero** e **se falso** del blocco [Confronto (== ≠ < >)](core.compare).)
 
 > Se colleghi l'impulso direttamente a [Print (console.log)](core.consoleWrite), la console scrive `true`: un impulso è il valore sì.
 

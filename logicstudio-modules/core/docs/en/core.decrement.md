@@ -46,7 +46,7 @@ Things to know:
 - With a **Step** with decimals, small gaps build up. Round with [Round (Math.round)](core.round) before showing it.
 - With a negative **Step**, **down** makes the count go up.
 - If you leave the **Step** empty, it is 0 (the count does not change). If you leave **Start from** empty, the count starts from 0: the first **down** gives minus the Step.
-- Each block has its own count: [Increment (++)](core.increment) and [Decrement (−−)](core.decrement) do not share it. To bring a count to a value decided by another block (a number field, a [Constant · Variable](core.value)…), show **set** and link it.
+- Each block has its own count: [Increment (++)](core.increment) and [Decrement (−−)](core.decrement) do not share it. To bring a count to a value decided by another block (a number field, a [Constant · Variable (number)](core.valueNumber)…), show **set** and link it.
 - The count starts again from **Start from** at every start of the program: it is not saved.
 - Do not remove "starts it" from the inputs: an input without "starts it" does nothing any more.
 

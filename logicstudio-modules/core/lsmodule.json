@@ -1,6 +1,6 @@
 {
   "name": "core",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "label": {
     "en": "Base blocks",
     "it": "Blocchi di base"
@@ -30,7 +30,7 @@
   "types": [
     "core"
   ],
-  "blockCount": 74,
+  "blockCount": 78,
   "componentCount": 2,
   "credits": []
 }

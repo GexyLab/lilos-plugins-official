@@ -49,12 +49,12 @@ I colori si scrivono `#rrggbb`, `#rrggbbaa`, `rgb()`, `hsl()` o con un nome; que
 Area libera con una **Forma** Rettangolo arrotondato 80 × 140 (il serbatoio) e una Linea · freccia orizzontale (il tubo).
 
 ```
-[Confronto (== ≠ < >): a < b] se vero  ──▶ invia [Costante · Variabile: "#e5484d"] valore ──▶ riempimento [Forma: serbatoio]
-[Confronto (== ≠ < >): a < b] se falso ──▶ invia [Costante · Variabile: "#2da44e"] valore ──▶ riempimento [Forma: serbatoio]
+[Confronto (== ≠ < >): a < b] se vero  ──▶ invia [Costante · Variabile (testo): "#e5484d"] valore ──▶ riempimento [Forma: serbatoio]
+[Confronto (== ≠ < >): a < b] se falso ──▶ invia [Costante · Variabile (testo): "#2da44e"] valore ──▶ riempimento [Forma: serbatoio]
 [Template (formatta): "{livello} %"] testo ──▶ testo [Forma: serbatoio]
 ```
 
-Sul [Confronto](core.compare) arriva il livello su **a** e la soglia su **b**; i due blocchi [Costante · Variabile](core.value) sono di tipo testo, con **invia** collegato. Sotto la soglia il serbatoio diventa rosso, sopra torna verde; dentro si legge il livello.
+Sul [Confronto](core.compare) arriva il livello su **a** e la soglia su **b**; i due blocchi [Costante · Variabile (testo)](core.valueText), con **invia** collegato. Sotto la soglia il serbatoio diventa rosso, sopra torna verde; dentro si legge il livello.
 
 ### 2. Un separatore con una freccia
 

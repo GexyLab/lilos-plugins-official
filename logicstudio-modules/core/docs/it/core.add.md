@@ -50,13 +50,13 @@ Ogni volta che arriva un valore su un ingresso, il blocco Somma ricalcola il tot
 ### 1. Due numeri fissi
 
 ```
-[Costante · Variabile: 2] valore ──▶ a  [Somma (+)] risultato ──▶ valore [Print (console.log)]
-[Costante · Variabile: 3] valore ──▶ b
+[Costante · Variabile (numero): 2] valore ──▶ a  [Somma (+)] risultato ──▶ valore [Print (console.log)]
+[Costante · Variabile (numero): 3] valore ──▶ b
 ```
 
-All'avvio del programma i due [Costante · Variabile](core.value) mandano 2 e 3. Il blocco Somma gira due volte: prima scrive 2 (solo **a**), poi 5.
+All'avvio del programma i due [Costante · Variabile (numero)](core.valueNumber) mandano 2 e 3. Il blocco Somma gira due volte: prima scrive 2 (solo **a**), poi 5.
 
-> Se vuoi solo il totale finale, togli «lo avvia» dall'ingresso **a**: il blocco Somma girerà solo quando arriva **b**. Funziona se **a** arriva prima di **b**; se arrivasse prima **b**, il blocco Somma girerebbe con il solo **b** (3). In alternativa dai ad **a** il valore iniziale `2` invece di usare un blocco [Costante · Variabile](core.value).
+> Se vuoi solo il totale finale, togli «lo avvia» dall'ingresso **a**: il blocco Somma girerà solo quando arriva **b**. Funziona se **a** arriva prima di **b**; se arrivasse prima **b**, il blocco Somma girerebbe con il solo **b** (3). In alternativa dai ad **a** il valore iniziale `2` invece di usare un blocco [Costante · Variabile (numero)](core.valueNumber).
 
 ### 2. Un totale da tre campi di una finestra
 

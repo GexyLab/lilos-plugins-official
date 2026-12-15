@@ -83,11 +83,11 @@ Con il cursore a 25 la [Spia](ui.lamp) è spenta (**no**); a 31 si accende (**s�
 ### 2. Fare una cosa diversa nei due casi
 
 ```
-[Campo numerico: età] valore ──▶ a [Confronto (== ≠ < >): a ≥ b] se vero  ──▶ invia [Costante · Variabile: "Benvenuto"]
-                                                       se falso ──▶ invia [Costante · Variabile: "Accesso negato"]
+[Campo numerico: età] valore ──▶ a [Confronto (== ≠ < >): a ≥ b] se vero  ──▶ invia [Costante · Variabile (testo): "Benvenuto"]
+                                                       se falso ──▶ invia [Costante · Variabile (testo): "Accesso negato"]
 ```
 
-Con **b** iniziale `18`: se l'utente scrive 20, parte **se vero** e il primo [Costante · Variabile](core.value) manda `Benvenuto`; se scrive 15, parte **se falso**.
+Con **b** iniziale `18`: se l'utente scrive 20, parte **se vero** e il primo [Costante · Variabile (testo)](core.valueText) manda `Benvenuto`; se scrive 15, parte **se falso**.
 
 ### 3. Una parola uguale
 

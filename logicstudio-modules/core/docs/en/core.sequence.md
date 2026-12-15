@@ -38,18 +38,18 @@ Without added outputs, the block does nothing.
 ### 1. Prepare a window at start
 
 ```
-[On start (main)] pulse ──▶ start [Sequence (then)] 1 ──▶ send [Constant · Variable: 0]       value ──▶ value [Gauge: level]
-                                      2 ──▶ send [Constant · Variable: "Ready"] value ──▶ text [Label: status]
-                                      3 ──▶ send [Constant · Variable: true]    value ──▶ enabled [Button: Start]
+[On start (main)] pulse ──▶ start [Sequence (then)] 1 ──▶ send [Constant · Variable (number): 0]       value ──▶ value [Gauge: level]
+                                      2 ──▶ send [Constant · Variable (text): "Ready"] value ──▶ text [Label: status]
+                                      3 ──▶ send [Constant · Variable (yes/no): true]    value ──▶ enabled [Button: Start]
 ```
 
-At start the three [Constant · Variable](core.value) blocks that have **send** linked to the Sequence (in the Properties show **send** with the eye) go off in this order: first the [Gauge](ui.gauge) goes back to 0, then the [Label](ui.label) shows `Ready`, then the [Button](ui.button) can be pressed.
+At start the three Constant · Variable blocks (a number, a text and a yes/no) that have **send** linked to the Sequence (in the Properties show **send** with the eye) go off in this order: first the [Gauge](ui.gauge) goes back to 0, then the [Label](ui.label) shows `Ready`, then the [Button](ui.button) can be pressed.
 
 ### 2. Clear the console and then write
 
 ```
 [Button: New round] pressed ──▶ start [Sequence (then)] 1 ──▶ clear [Print (console.log)]
-                                                  2 ──▶ send [Constant · Variable: "--- new round ---"] value ──▶ value [Print (console.log)]
+                                                  2 ──▶ send [Constant · Variable (text): "--- new round ---"] value ──▶ value [Print (console.log)]
 ```
 
 At every click the pulse **1** clears the main console and the pulse **2** writes the starting line there. Clearing is a quick operation, so the line arrives after the clearing; with a slow step 1 (a web request, a wait) the order of the results would not be guaranteed.
