@@ -61,17 +61,17 @@ Finestra «Pompa»
 ```
 
 ```
-[Pulsante: Avvia] premuto ──▶ invia [Costante · Variabile: sì]  valore ──▶ accesa [Spia: In funzione]
-[Pulsante: Ferma] premuto ──▶ invia [Costante · Variabile: no]  valore ──▶ accesa [Spia: In funzione]
+[Pulsante: Avvia] premuto ──▶ invia [Valore Booleano: sì] valore ──▶ accesa [Spia: In funzione]
+[Pulsante: Ferma] premuto ──▶ invia [Valore Booleano: no] valore ──▶ accesa [Spia: In funzione]
 ```
 
-I due blocchi [Costante · Variabile (booleano)](core.valueBool) hanno l'ingresso **invia** collegato (mostralo con l'occhio accanto alla porta, nelle Proprietà): mandano il valore solo quando premi, non all'avvio. **Avvia** accende la spia, **Ferma** la spegne.
+I due blocchi [Valore Booleano](core.valueBool) hanno l'ingresso **invia** collegato (mostralo con l'occhio accanto alla porta, nelle Proprietà): mandano il valore solo quando premi, non all'avvio. **Avvia** accende la spia, **Ferma** la spegne.
 
 Per non poter premere due volte **Avvia**, collega anche lo stato ai pulsanti:
 
 ```
 [Pulsante: Avvia] premuto ──▶ valore [NOT] risultato ──▶ abilitato [Pulsante: Avvia]
-[Pulsante: Ferma] premuto ──▶ invia [Costante · Variabile: sì] valore ──▶ abilitato [Pulsante: Avvia]
+[Pulsante: Ferma] premuto ──▶ invia [Valore Booleano: sì] valore ──▶ abilitato [Pulsante: Avvia]
 ```
 
 Dopo **Avvia** il pulsante si spegne (il blocco [NOT](core.not) di `true` è `false`); **Ferma** lo riabilita.
@@ -109,6 +109,6 @@ Nel [Template (formatta)](core.format) aggiungi l'ingresso **n**. A ogni clic il
 ## Vedi anche
 
 - [Interruttore](ui.toggle), per uno stato acceso/spento
-- [Incrementa (++)](core.increment), [Costante · Variabile (booleano)](core.valueBool)
+- [Incrementa (++)](core.increment), [Valore Booleano](core.valueBool)
 - [Finestre](ide/windows)
 - [Componenti UI standard](ui)

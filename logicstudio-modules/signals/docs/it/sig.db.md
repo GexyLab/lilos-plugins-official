@@ -70,7 +70,7 @@ Il blocco applica la formula scelta a ogni valore che arriva.
 ### 2. Una potenza in dBm
 
 ```
-[Costante · Variabile: 0,001] valore ──▶ valore [dB ↔ lineare: W → dBm] risultato ──▶ valore [Print (console.log)]
+[Valore Numero: 0,001] valore ──▶ valore [dB ↔ lineare: W → dBm] risultato ──▶ valore [Print (console.log)]
 ```
 
 Scrive `0` (1 mW è 0 dBm); con 1 W scrive `30`.

@@ -41,9 +41,9 @@ With *n* sides of length *s* and height *h*, and for the base apothem *a* = s / 
 ### 1. A square-based pyramid (side 6, height 4)
 
 ```
-[Constant · Variable: 4] value ──▶ sides of the base  [Regular right pyramid] volume ──▶ value [Print (console.log)]
-[Constant · Variable: 6] value ──▶ side                                       apothem (slant height) ──▶ value [Print (console.log)]
-[Constant · Variable: 4] value ──▶ height                                     total area ──▶ value [Print (console.log)]
+[Number value: 4] value ──▶ sides of the base  [Regular right pyramid] volume ──▶ value [Print (console.log)]
+[Number value: 6] value ──▶ side                                       apothem (slant height) ──▶ value [Print (console.log)]
+[Number value: 4] value ──▶ height                                     total area ──▶ value [Print (console.log)]
 ```
 
 Writes these lines, one per output:
@@ -57,9 +57,9 @@ Writes these lines, one per output:
 ### 2. A pyramid with a triangular base (side 2, height 1.5)
 
 ```
-[Constant · Variable: 3] value ──▶ sides of the base  [Regular right pyramid] base area ──▶ value [Print (console.log)]
-[Constant · Variable: 2] value ──▶ side                                       volume ──▶ value [Print (console.log)]
-[Constant · Variable: 1.5] value ──▶ height                                   lateral edge ──▶ value [Print (console.log)]
+[Number value: 3] value ──▶ sides of the base  [Regular right pyramid] base area ──▶ value [Print (console.log)]
+[Number value: 2] value ──▶ side                                       volume ──▶ value [Print (console.log)]
+[Number value: 1.5] value ──▶ height                                   lateral edge ──▶ value [Print (console.log)]
 ```
 
 Writes these lines, one per output:

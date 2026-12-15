@@ -48,7 +48,7 @@ Any other name in the function is a parameter and needs a value (see [Function f
 `x^3` at 2:
 
 ```
-[Constant · Variable: 2] value ──▶ x [Derivative at a point: x^3] f'(x) ──▶ value [Print (console.log)]
+[Number value: 2] value ──▶ x [Derivative at a point: x^3] f'(x) ──▶ value [Print (console.log)]
 ```
 
 Writes `12`. With **Order** 2 it writes `12` again (the second derivative is 6x). `sin(x)` at 0 gives `1`.

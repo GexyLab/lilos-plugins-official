@@ -34,9 +34,9 @@ Il blocco aspetta di avere **lista**, **indice** e **valore**. Poi, a ogni valor
 ### 1. Cambiare il secondo elemento
 
 ```
-[Costante · Variabile (JSON): [1,2,3]] valore ──▶ lista  [Scrivi lista[i]] risultato ──▶ valore [Print (console.log)]
-[Costante · Variabile: 1]              valore ──▶ indice
-[Costante · Variabile (testo): x]      valore ──▶ valore
+[Valore JSON: [1,2,3]] valore ──▶ lista  [Scrivi lista[i]] risultato ──▶ valore [Print (console.log)]
+[Valore Numero: 1]     valore ──▶ indice
+[Valore Stringa: x]    valore ──▶ valore
 ```
 
 Scrive `[1,"x",3]`.

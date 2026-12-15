@@ -55,7 +55,7 @@ The **Also written** column is for [Convert (from · to)](unit.convert) and [Par
 ### 1. 100 kW to CV
 
 ```
-[Constant · Variable: 100] value ──▶ value [Power: kW · CV] result ──▶ value [Print (console.log)]
+[Number value: 100] value ──▶ value [Power: kW · CV] result ──▶ value [Print (console.log)]
 ```
 
 Writes `135.96216173`.
@@ -65,7 +65,7 @@ With **Round** and 2 **Decimals** it writes `135.96`.
 ### 2. 12000 BTU/h to kW
 
 ```
-[Constant · Variable: 12000] value ──▶ value [Power: BTU/h · kW] result ──▶ value [Print (console.log)]
+[Number value: 12000] value ──▶ value [Power: BTU/h · kW] result ──▶ value [Print (console.log)]
 ```
 
 Writes `3.51685284207`.

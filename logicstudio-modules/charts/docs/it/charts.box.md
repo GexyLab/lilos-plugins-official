@@ -92,7 +92,7 @@ Finestra «Serra»
 ```
 
 ```
-[Costante · Variabile (JSON): {"Nord": [20.1, 21.5, 22, 20.8, 21.2, 35], "Centro": [22.4, 23, 22.8, 23.5, 22.9, 23.1], "Sud": [24, 25.2, 24.8, 25, 24.5, 24.9]}] valore ──▶ dati [Box plot: Temperature]
+[Valore JSON: {"Nord": [20.1, 21.5, 22, 20.8, 21.2, 35], "Centro": [22.4, 23, 22.8, 23.5, 22.9, 23.1], "Sud": [24, 25.2, 24.8, 25, 24.5, 24.9]}] valore ──▶ dati [Box plot: Temperature]
 ```
 
 Tre scatole con la legenda. Il 35 della zona Nord sta oltre il limite `Q3 + 1,5·IQR` e compare come pallino fuori dal baffo; con **Mostra ogni valore** vedresti anche tutti gli altri puntini.
@@ -100,7 +100,7 @@ Tre scatole con la legenda. Il 35 della zona Nord sta oltre il limite `Q3 + 1,5�
 ### 2. Scatole già calcolate
 
 ```
-[Costante · Variabile (JSON): [{"name": "Lotto 1", "min": 9, "q1": 11, "median": 12, "q3": 14, "max": 16, "n": 120}]] valore ──▶ dati [Box plot: Lotti]
+[Valore JSON: [{"name": "Lotto 1", "min": 9, "q1": 11, "median": 12, "q3": 14, "max": 16, "n": 120}]] valore ──▶ dati [Box plot: Lotti]
 ```
 
 Se i quartili arrivano da un database, il grafico disegna la scatola così com'è: la mediana è 12, la scatola va da 11 a 14, i baffi da 9 a 16. Il riquadro scrive anche «Conteggio 120».

@@ -42,7 +42,7 @@ With **From** and **To** equal the point passes unchanged. The output φ goes fr
 ### 1. From Cartesian to spherical
 
 ```
-[Constant · Variable: [1,1,0]] value ──▶ point  [Cartesian, cylindrical, spherical coordinates: Cartesian [x, y, z], Spherical [r, θ, φ]] point ──▶ value [Print (console.log)]
+[JSON value: [1,1,0]] value ──▶ point  [Cartesian, cylindrical, spherical coordinates: Cartesian [x, y, z], Spherical [r, θ, φ]] point ──▶ value [Print (console.log)]
 ```
 
 Settings: **From** = Cartesian [x, y, z]; **To** = Spherical [r, θ, φ] (θ from the z axis).
@@ -54,7 +54,7 @@ r = √2, θ = 90° (on the xy plane), φ = 45°.
 ### 2. From cylindrical to Cartesian
 
 ```
-[Constant · Variable: [2,90,5]] value ──▶ point  [Cartesian, cylindrical, spherical coordinates: Cylindrical [ρ, φ, z], Cartesian [x, y, z]] point ──▶ value [Print (console.log)]
+[JSON value: [2,90,5]] value ──▶ point  [Cartesian, cylindrical, spherical coordinates: Cylindrical [ρ, φ, z], Cartesian [x, y, z]] point ──▶ value [Print (console.log)]
 ```
 
 Settings: **From** = Cylindrical [ρ, φ, z]; **To** = Cartesian [x, y, z].

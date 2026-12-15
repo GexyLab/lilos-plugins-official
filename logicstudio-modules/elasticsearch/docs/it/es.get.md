@@ -48,7 +48,7 @@ Quando arriva un valore su **esegui**, il blocco chiede `GET /indice/_doc/id` e 
 
 ```
 [Elasticsearch · Leggi documento (get)] trovato ──▶ a [Confronto (== ≠ < >): a = b] se falso ──▶ invia [Notify: "Documento non trovato"]
-                                        [Costante · Variabile: true] valore ──▶ b
+                                        [Valore Booleano: true]      valore ──▶ b
 ```
 
 Con **trovato** `false` il confronto con `true` dà falso e [Notify](lilos.notify) avvisa.

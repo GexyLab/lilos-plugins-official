@@ -31,7 +31,7 @@ At every matrix that arrives, the block sends the list of its cells, row after r
 ### 1. A 2 × 2 matrix
 
 ```
-[Constant · Variable (JSON): [[1,2],[3,4]]] value ──▶ matrix [Flatten] result ──▶ value [Print (console.log)]
+[JSON value: [[1,2],[3,4]]] value ──▶ matrix [Flatten] result ──▶ value [Print (console.log)]
 ```
 
 It writes `[1,2,3,4]`.

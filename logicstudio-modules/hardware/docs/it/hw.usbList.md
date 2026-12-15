@@ -46,7 +46,7 @@ Alcuni campi possono restare vuoti: su Windows il sistema non dà sempre nomi e 
 
 ```
 [All'avvio (main)] impulso ──▶ elenca [usb.getDevices (dispositivi USB): solo VID 2341] quanti ──▶ a [Confronto (== ≠ < >): a > b] risultato ──▶ accesa [Spia: lamp1]
-                                                                                   [Costante · Variabile: 0] valore ──▶ b
+                                                                                   [Valore Numero: 0] valore ──▶ b
 ```
 
 La [Spia](ui.lamp) si accende se all'avvio c'è almeno un dispositivo Arduino (VID `2341`).

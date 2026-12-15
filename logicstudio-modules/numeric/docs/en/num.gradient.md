@@ -58,7 +58,7 @@ Writes `[2,4]`; the magnitude is 4.47213595499958 and the formulas are `{"x":"2x
 Function `x^2 + 3x*y + y^2` and the point `[1, 2]`:
 
 ```
-[Constant · Variable (JSON): [1, 2]] value ──▶ point [Gradient ∇f: x^2 + 3x*y + y^2] list ──▶ value [Print (console.log)]
+[JSON value: [1, 2]] value ──▶ point [Gradient ∇f: x^2 + 3x*y + y^2] list ──▶ value [Print (console.log)]
 ```
 
 Writes `[8,7]`.

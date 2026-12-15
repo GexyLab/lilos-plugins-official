@@ -68,11 +68,11 @@ Window «Space»
 ```
 
 ```
-[Constant · Variable: 256] value ──▶ max    [Gauge: Used]
-[Constant · Variable: 180] value ──▶ value
+[Number value: 256] value ──▶ max    [Gauge: Used]
+[Number value: 180] value ──▶ value
 ```
 
-At the start the two [Constant · Variable (number)](core.valueNumber) blocks send 256 and 180: the arc is 70% full and you read «180.0 GB». In the real project, instead of the second block put the block that calculates the used space.
+At the start the two [Number value](core.valueNumber) blocks send 256 and 180: the arc is 70% full and you read «180.0 GB». In the real project, instead of the second block put the block that calculates the used space.
 
 ## Accessibility
 

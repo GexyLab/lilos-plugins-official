@@ -53,7 +53,7 @@ The **Also written** column is for [Convert (from · to)](unit.convert) and [Par
 ### 1. 10 kgf to N
 
 ```
-[Constant · Variable: 10] value ──▶ value [Force: kgf · N] result ──▶ value [Print (console.log)]
+[Number value: 10] value ──▶ value [Force: kgf · N] result ──▶ value [Print (console.log)]
 ```
 
 Writes `98.0665`.
@@ -63,7 +63,7 @@ With **Round** and 2 **Decimals** it writes `98.07`.
 ### 2. 500 N to lbf
 
 ```
-[Constant · Variable: 500] value ──▶ value [Force: N · lbf] result ──▶ value [Print (console.log)]
+[Number value: 500] value ──▶ value [Force: N · lbf] result ──▶ value [Print (console.log)]
 ```
 
 Writes `112.40447155`.

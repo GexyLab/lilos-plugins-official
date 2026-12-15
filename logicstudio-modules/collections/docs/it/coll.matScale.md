@@ -32,8 +32,8 @@ Il blocco aspetta di avere **matrice** e **fattore**; poi, a ogni valore nuovo, 
 ### 1. Il doppio
 
 ```
-[Costante · Variabile (JSON): [[1,2,3],[4,5,6]]] valore ──▶ matrice [Scala (k·A)] matrice ──▶ valore [Print (console.log)]
-[Costante · Variabile: 2]                        valore ──▶ fattore
+[Valore JSON: [[1,2,3],[4,5,6]]] valore ──▶ matrice [Scala (k·A)] matrice ──▶ valore [Print (console.log)]
+[Valore Numero: 2]               valore ──▶ fattore
 ```
 
 Scrive `[[2,4,6],[8,10,12]]`.

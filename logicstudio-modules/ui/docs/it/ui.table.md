@@ -86,7 +86,7 @@ La tabella mostra nome e dimensione (in byte) di ogni elemento della cartella; f
 ### 2. Una lista di parole
 
 ```
-[Costante · Variabile: ["rosso","verde","blu"] (JSON)] valore ──▶ righe [Tabella: Colori]
+[Valore JSON: ["rosso","verde","blu"] (JSON)] valore ──▶ righe [Tabella: Colori]
 [Tabella: Colori] riga scelta ──▶ valore [Print (console.log)]
 ```
 

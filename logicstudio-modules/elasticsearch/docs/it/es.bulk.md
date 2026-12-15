@@ -61,7 +61,7 @@ Impostazioni: **Indice** `prodotti`, **Campo con l'id** `codice`. Se la lista co
 
 ```
 [Elasticsearch · Indicizza in blocco (_bulk)] errori ──▶ a [Confronto (== ≠ < >): a < b] se falso ──▶ invia [Notify: "Alcuni documenti non sono stati caricati"]
-                                              [Costante · Variabile: 1] valore ──▶ b
+                                              [Valore Numero: 1] valore ──▶ b
 ```
 
 Con 0 errori `0 < 1` è vero e non succede niente; con 1 o più, [Notify](lilos.notify) avvisa. **non riusciti** dice quali documenti.

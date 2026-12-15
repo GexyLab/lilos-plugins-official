@@ -56,7 +56,7 @@ It is always a numeric estimate: for a continuous function the limit is the valu
 `sin(x)/x` at 0:
 
 ```
-[Constant · Variable: 0] value ──▶ x₀ [Limit (numeric): sin(x)/x] limit ──▶ value [Print (console.log)]
+[Number value: 0] value ──▶ x₀ [Limit (numeric): sin(x)/x] limit ──▶ value [Print (console.log)]
 ```
 
 Writes `1`. **exists** is `true`; **from the left** and **from the right** are `1`.

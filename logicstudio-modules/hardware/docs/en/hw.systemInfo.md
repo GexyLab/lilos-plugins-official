@@ -60,7 +60,7 @@ The memory is in bytes. The temperatures: on Linux and on a Raspberry Pi almost 
 
 ```
 [os (system info): every 60 s] temperature (°C) ──▶ a [Compare (== != < >): a > b] result ──▶ value [On change (edge)] becomes true ──▶ send [Notify: "Raspberry Pi hot"]
-                               [Constant · Variable: 75]          value ──▶ b
+                               [Number value: 75] value ──▶ b
 ```
 
 ## Errors

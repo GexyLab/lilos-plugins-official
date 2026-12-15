@@ -62,7 +62,7 @@ La colonna **Si scrive anche** vale per [Converti (da · a)](unit.convert) e [Le
 ### 1. 500 GB in GiB
 
 ```
-[Costante · Variabile: 500] valore ──▶ valore [Dati: GB · GiB] risultato ──▶ valore [Print (console.log)]
+[Valore Numero: 500] valore ──▶ valore [Dati: GB · GiB] risultato ──▶ valore [Print (console.log)]
 ```
 
 Scrive `465.661287308`.
@@ -72,7 +72,7 @@ Con **Arrotonda** e 2 **Decimali** scrive `465.66`.
 ### 2. 1 MiB in kB
 
 ```
-[Costante · Variabile: 1] valore ──▶ valore [Dati: MiB · kB] risultato ──▶ valore [Print (console.log)]
+[Valore Numero: 1] valore ──▶ valore [Dati: MiB · kB] risultato ──▶ valore [Print (console.log)]
 ```
 
 Scrive `1048.576`.

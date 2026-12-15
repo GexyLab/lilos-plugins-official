@@ -36,8 +36,8 @@ With radius *r* and height *h*:
 ### 1. A can: radius 4, height 10
 
 ```
-[Constant · Variable: 4] value ──▶ radius   [Cylinder] volume ──▶ value [Print (console.log)]
-[Constant · Variable: 10] value ──▶ height             total area ──▶ value [Print (console.log)]
+[Number value: 4] value ──▶ radius   [Cylinder] volume ──▶ value [Print (console.log)]
+[Number value: 10] value ──▶ height             total area ──▶ value [Print (console.log)]
 ```
 
 Writes these lines, one per output:
@@ -50,8 +50,8 @@ Writes these lines, one per output:
 ### 2. A pipe: radius 0.5, height 3
 
 ```
-[Constant · Variable: 0.5] value ──▶ radius  [Cylinder] lateral area ──▶ value [Print (console.log)]
-[Constant · Variable: 3] value ──▶ height               base area ──▶ value [Print (console.log)]
+[Number value: 0.5] value ──▶ radius  [Cylinder] lateral area ──▶ value [Print (console.log)]
+[Number value: 3] value ──▶ height               base area ──▶ value [Print (console.log)]
 ```
 
 Writes these lines, one per output:

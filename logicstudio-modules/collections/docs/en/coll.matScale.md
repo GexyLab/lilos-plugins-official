@@ -32,8 +32,8 @@ The block waits until it has **matrix** and **factor**; then, at every new value
 ### 1. Double
 
 ```
-[Constant · Variable (JSON): [[1,2,3],[4,5,6]]] value ──▶ matrix [Scale (k·A)] matrix ──▶ value [Print (console.log)]
-[Constant · Variable: 2]                        value ──▶ factor
+[JSON value: [[1,2,3],[4,5,6]]] value ──▶ matrix [Scale (k·A)] matrix ──▶ value [Print (console.log)]
+[Number value: 2]               value ──▶ factor
 ```
 
 It writes `[[2,4,6],[8,10,12]]`.

@@ -33,8 +33,8 @@ Valgono le stesse regole di [A + B](coll.matAdd):
 ### 1. Una riga
 
 ```
-[Costante · Variabile (JSON): [[5,5]]] valore ──▶ a  [A − B] risultato ──▶ valore [Print (console.log)]
-[Costante · Variabile (JSON): [[1,2]]] valore ──▶ b
+[Valore JSON: [[5,5]]] valore ──▶ a  [A − B] risultato ──▶ valore [Print (console.log)]
+[Valore JSON: [[1,2]]] valore ──▶ b
 ```
 
 Scrive `[[4,3]]`.

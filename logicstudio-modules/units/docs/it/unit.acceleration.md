@@ -53,7 +53,7 @@ La colonna **Si scrive anche** vale per [Converti (da · a)](unit.convert) e [Le
 ### 1. 3 gn in m/s²
 
 ```
-[Costante · Variabile: 3] valore ──▶ valore [Accelerazione: gn · m/s²] risultato ──▶ valore [Print (console.log)]
+[Valore Numero: 3] valore ──▶ valore [Accelerazione: gn · m/s²] risultato ──▶ valore [Print (console.log)]
 ```
 
 Scrive `29.41995`.
@@ -63,7 +63,7 @@ Con **Arrotonda** e 2 **Decimali** scrive `29.42`.
 ### 2. 20 m/s² in gn
 
 ```
-[Costante · Variabile: 20] valore ──▶ valore [Accelerazione: m/s² · gn] risultato ──▶ valore [Print (console.log)]
+[Valore Numero: 20] valore ──▶ valore [Accelerazione: m/s² · gn] risultato ──▶ valore [Print (console.log)]
 ```
 
 Scrive `2.03943242596`.

@@ -108,7 +108,7 @@ The hidden **value** output is the first value of the first row: the number `n`.
 
 ```
 [SQL · SQLite (open)] connection ──▶ connection [SQL · Query (query)] rows changed ──▶ a [Compare (== != < >): a < b] if true ──▶ send [Notify: "Ordine non trovato"]
-[Selection: stato] value ──▶ stato                              [Constant · Variable: 1] value ──▶ b
+[Selection: stato] value ──▶ stato                              [Number value: 1]        value ──▶ b
 [Number field: id] value ──▶ id
 [Button: Change] pressed ──▶ run
 ```

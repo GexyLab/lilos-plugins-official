@@ -58,7 +58,7 @@ where `shape(θ)` always goes from −1 to 1, depending on the **Shape**:
 ### 1. A sine at a given time
 
 ```
-[Constant · Variable: 0.25] value ──▶ t (seconds) [Wave: sine, 1 Hz] value ──▶ value [Print (console.log)]
+[Number value: 0.25] value ──▶ t (seconds) [Wave: sine, 1 Hz] value ──▶ value [Print (console.log)]
 ```
 
 Writes `1` (a quarter of a period). With t = 0.125 it writes `0.707106781186547`.

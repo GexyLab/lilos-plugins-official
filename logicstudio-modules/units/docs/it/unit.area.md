@@ -60,7 +60,7 @@ La colonna **Si scrive anche** vale per [Converti (da · a)](unit.convert) e [Le
 ### 1. 2,5 ha in m²
 
 ```
-[Costante · Variabile: 2.5] valore ──▶ valore [Superficie: ha · m²] risultato ──▶ valore [Print (console.log)]
+[Valore Numero: 2.5] valore ──▶ valore [Superficie: ha · m²] risultato ──▶ valore [Print (console.log)]
 ```
 
 Scrive `25000`.
@@ -68,7 +68,7 @@ Scrive `25000`.
 ### 2. 1000 ft² in m²
 
 ```
-[Costante · Variabile: 1000] valore ──▶ valore [Superficie: ft² · m²] risultato ──▶ valore [Print (console.log)]
+[Valore Numero: 1000] valore ──▶ valore [Superficie: ft² · m²] risultato ──▶ valore [Print (console.log)]
 ```
 
 Scrive `92.90304`.

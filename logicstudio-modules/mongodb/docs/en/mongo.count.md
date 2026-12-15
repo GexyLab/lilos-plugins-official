@@ -54,11 +54,11 @@ The number does not have the limit of the maximum documents of a result: it is a
 
 ### 1. How many new orders
 
-**Collection** `ordini`. Add an input called `stato`, linked to a [Constant · Variable (text)](core.valueText) with the text `nuovo`.
+**Collection** `ordini`. Add an input called `stato`, linked to a [String value](core.valueText) with the text `nuovo`.
 
 ```
 [Interval (setInterval): 30 s] pulse ──▶ run [MongoDB · Count (countDocuments)] count ──▶ value [Value: new orders]
-[Constant · Variable: "nuovo"] value ──▶ stato
+[String value: "nuovo"]        value ──▶ stato
 ```
 
 Every 30 seconds the [Value](ui.value) shows how many orders have `stato` equal to `nuovo`.
@@ -67,7 +67,7 @@ Every 30 seconds the [Value](ui.value) shows how many orders have `stato` equal 
 
 ```
 [MongoDB · Count (countDocuments): code] count ──▶ a [Compare (== != < >): a > b] if true ──▶ send [Notify: "Too many jobs queued"]
-[Constant · Variable: 100] value ──▶ b
+[Number value: 100] value ──▶ b
 ```
 
 [Compare (== != < >)](core.compare) with `a > b` and 100 sends a [Notify](lilos.notify) when the queue goes over 100 documents.

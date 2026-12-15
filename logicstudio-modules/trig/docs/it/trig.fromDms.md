@@ -53,9 +53,9 @@ Il risultato è arrotondato a **15 cifre significative**.
 ### 1. Da tre numeri
 
 ```
-[Costante · Variabile: 45] valore ──▶ gradi [Gradi, primi, secondi → gradi] angolo (°) ──▶ valore [Print (console.log)]
-[Costante · Variabile: 30] valore ──▶ primi
-[Costante · Variabile: 15] valore ──▶ secondi
+[Valore Numero: 45] valore ──▶ gradi [Gradi, primi, secondi → gradi] angolo (°) ──▶ valore [Print (console.log)]
+[Valore Numero: 30] valore ──▶ primi
+[Valore Numero: 15] valore ──▶ secondi
 ```
 
 Scrive `45.5041666666667`.

@@ -61,7 +61,7 @@ Settings: **Index** `prodotti`, **Field with the id** `codice`. If the list cont
 
 ```
 [Elasticsearch · Bulk index (_bulk)] errors ──▶ a [Compare (== != < >): a < b] if false ──▶ send [Notify: "Some documents were not loaded"]
-                                             [Constant · Variable: 1] value ──▶ b
+                                             [Number value: 1] value ──▶ b
 ```
 
 With 0 errors `0 < 1` is true and nothing happens; with 1 or more, [Notify](lilos.notify) warns you. **failed** says which documents.

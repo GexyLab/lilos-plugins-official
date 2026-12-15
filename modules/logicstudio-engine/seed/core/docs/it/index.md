@@ -16,10 +16,10 @@ Gli altri blocchi arrivano con altri moduli: [Liste e matrici](collections), le 
 
 | Blocco | Cosa fa |
 |---|---|
-| [Costante · Variabile (numero)](core.valueNumber) | Manda un numero fisso: una volta all'avvio dello schema, oppure a ogni impulso se colleghi **invia**. Se colleghi **imposta**, il valore può cambiare e diventa una variabile. |
-| [Costante · Variabile (testo)](core.valueText) | Lo stesso, con un testo. |
-| [Costante · Variabile (booleano)](core.valueBool) | Lo stesso, con un booleano. |
-| [Costante · Variabile (JSON)](core.valueJson) | Lo stesso, con un valore JSON (oggetto, lista…). |
+| [Valore Numero](core.valueNumber) | Manda un numero fisso: una volta all'avvio dello schema, oppure a ogni impulso se colleghi **invia**. Se colleghi **imposta**, il valore può cambiare e diventa una variabile. |
+| [Valore Stringa](core.valueText) | Lo stesso, con un testo. |
+| [Valore Booleano](core.valueBool) | Lo stesso, con un booleano. |
+| [Valore JSON](core.valueJson) | Lo stesso, con un valore JSON (oggetto, lista…). |
 | [Memoria (set · get)](core.store) | Tiene da parte un valore: lo scrivi con **imposta**, lo leggi con **leggi**, lo svuoti con **svuota**. |
 | [Cast in numero (Number())](core.toNumber) | Trasforma un valore in numero. |
 | [Cast in testo (String())](core.toText) | Trasforma un valore in testo. |
@@ -27,7 +27,7 @@ Gli altri blocchi arrivano con altri moduli: [Liste e matrici](collections), le 
 | [Cast in testo JSON (JSON.stringify)](core.toJson) | Scrive un valore come testo JSON. |
 | [Cast da testo JSON (JSON.parse)](core.parseJson) | Legge un testo JSON e manda l'oggetto, la lista o il valore che descrive. |
 
-Il vecchio blocco unico [Cast (converti tipo)](core.convert) è obsoleto: negli schemi salvati funziona ancora, ma non compare più nell'elenco. Dalla 2.1.0 lo è anche il vecchio blocco unico [Costante · Variabile](core.value), con l'impostazione **Tipo**: è stato sostituito dai quattro blocchi Costante · Variabile, uno per ogni tipo di dato.
+Il vecchio blocco unico [Cast (converti tipo)](core.convert) è obsoleto: negli schemi salvati funziona ancora, ma non compare più nell'elenco. Dalla 2.1.0 lo è anche il vecchio blocco unico [Costante · Variabile](core.value), con l'impostazione **Tipo**: è stato sostituito dai quattro blocchi Valore, uno per ogni tipo di dato: [Valore Numero](core.valueNumber), [Valore Stringa](core.valueText), [Valore Booleano](core.valueBool) e [Valore JSON](core.valueJson).
 
 I vecchi blocchi unici [Contatore (++ −−)](core.counter), [Funzioni stringa](core.text) e [Funzioni Math](core.math) (obsoleto dalla 1.10.0) sono obsoleti allo stesso modo: sono stati sostituiti da [Incrementa (++)](core.increment) e [Decrementa (−−)](core.decrement), da un blocco per ogni operazione sui testi e da un blocco per ogni funzione matematica.
 
@@ -202,7 +202,7 @@ Un blocco può avere al massimo il numero di porte aggiunte che dice la sua pagi
 
 ### Il tempo e la partenza
 
-- I blocchi All'avvio (main), Costante · Variabile (se **invia** non è collegato) e Intervallo (setInterval) (con **Parte da solo**) partono quando parte il programma. All'avvio (main) e Costante · Variabile mandano **prima** che arrivino i **valori iniziali** degli ingressi: vedi [All'avvio (main)](core.onStart).
+- I blocchi All'avvio (main), Valore (se **invia** non è collegato) e Intervallo (setInterval) (con **Parte da solo**) partono quando parte il programma. All'avvio (main) e i blocchi Valore mandano **prima** che arrivino i **valori iniziali** degli ingressi: vedi [All'avvio (main)](core.onStart).
 - I tempi di Intervallo (setInterval), Ritardo (setTimeout), Debounce e Throttle contano dal computer su cui gira lilOS. Quando il programma si ferma, i valori che stavano aspettando vanno persi.
 - Tutti i blocchi hanno un **tempo massimo** per fare il loro lavoro (30 secondi di serie): conta per [Input (readline)](core.consoleRead), che aspetta una persona. Le attese di Ritardo (setTimeout) e Debounce invece non contano: il blocco ha già finito, è il valore che aspetta.
 - Un programma che fa più di 10000 esecuzioni di blocchi in 10 secondi (di serie) viene fermato, perché sembra un ciclo senza fine. Vedi [Limiti](logicstudio-engine/limits).
@@ -215,17 +215,17 @@ Uno schema solo, che gioca in console.
 
 ```
 [All'avvio (main)] impulso ──▶ chiedi [Input (readline): "Indovina un numero da 1 a 10", numero] valore    ──▶ a [Confronto (== ≠ < >): a = b]
-                                                                                     annullato ──▶ invia [Costante · Variabile: "Alla prossima!"] valore ──▶ valore [Print (console.log)]
+                                                                                     annullato ──▶ invia [Valore Stringa: "Alla prossima!"] valore ──▶ valore [Print (console.log)]
 
-[Confronto (== ≠ < >)] se vero  ──▶ invia [Costante · Variabile: "Bravo, era 7!"] valore ──▶ valore [Print (console.log): informazione]
-[Confronto (== ≠ < >)] se falso ──▶ invia [Costante · Variabile: "No, riprova"]   valore ──▶ valore [Print (console.log): avviso]
+[Confronto (== ≠ < >)] se vero  ──▶ invia [Valore Stringa: "Bravo, era 7!"]       valore ──▶ valore [Print (console.log): informazione]
+[Confronto (== ≠ < >)] se falso ──▶ invia [Valore Stringa: "No, riprova"]         valore ──▶ valore [Print (console.log): avviso]
 [Confronto (== ≠ < >)] se falso ──▶ chiedi [Input (readline)]
 ```
 
 Impostazioni:
 
 - [Confronto (== ≠ < >)](core.compare): operazione **a = b**; su **b** il valore iniziale 7 e **lo avvia** tolto.
-- I tre blocchi [Costante · Variabile (testo)](core.valueText): con **invia** collegato (in Proprietà mostralo con l'occhio); così mandano solo quando arriva l'impulso.
+- I tre blocchi [Valore Stringa](core.valueText): con **invia** collegato (in Proprietà mostralo con l'occhio); così mandano solo quando arriva l'impulso.
 - [Input (readline)](core.consoleRead): **Tempo massimo** 25 secondi.
 
 Una partita:
@@ -300,7 +300,7 @@ Quando un oggetto senza prezzo arriva a [Get proprietà (obj.campo)](core.get), 
 
 - [Input (readline)](core.consoleRead) che aspetta una risposta più del **tempo massimo di un blocco** (30 secondi di serie) dà un'eccezione e la risposta data dopo va persa: imposta un **Tempo massimo** più breve.
 - Il **Valore predefinito** di Input (readline) vale solo con le console nascoste; non riempie una risposta vuota e non sostituisce l'annullamento per tempo scaduto.
-- [All'avvio (main)](core.onStart) e i blocchi Costante · Variabile (per esempio [Costante · Variabile (numero)](core.valueNumber)) mandano prima dei valori iniziali degli ingressi.
+- [All'avvio (main)](core.onStart) e i blocchi Valore (per esempio [Valore Numero](core.valueNumber)) mandano prima dei valori iniziali degli ingressi.
 - [Now (data e ora)](core.now) usa l'ora del computer su cui gira lilOS, non quella del tuo browser.
 - Due blocchi [Parametro (ingresso di schema)](core.schemaIn) con lo stesso nome nello stesso schema: riceve solo uno dei due.
 - Il **Tipo** delle porte di schema non viene controllato mentre il programma gira.

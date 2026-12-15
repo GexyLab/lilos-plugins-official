@@ -43,8 +43,8 @@ A ogni coppia (x, y) il blocco calcola la distanza `r = √(x² + y²)` e l'ango
 ### 1. Il punto (3, 4)
 
 ```
-[Costante · Variabile: 3] valore ──▶ x [Cartesiane → polari: °] r ──▶ valore [Print (console.log)]
-[Costante · Variabile: 4] valore ──▶ y
+[Valore Numero: 3] valore ──▶ x [Cartesiane → polari: °] r ──▶ valore [Print (console.log)]
+[Valore Numero: 4] valore ──▶ y
 ```
 
 Scrive `5`. L'angolo θ è `53.130102354156`.

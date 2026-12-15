@@ -30,9 +30,9 @@ A text with a number (`"2.5"`) is fine. For the opposite, see [Coordinates of a 
 ### 1. A point from three numbers
 
 ```
-[Constant · Variable: 1] value ──▶ x  [3D point [x, y, z]] point ──▶ value [Print (console.log)]
-[Constant · Variable: 2] value ──▶ y
-[Constant · Variable: 3] value ──▶ z
+[Number value: 1] value ──▶ x  [3D point [x, y, z]] point ──▶ value [Print (console.log)]
+[Number value: 2] value ──▶ y
+[Number value: 3] value ──▶ z
 ```
 
 Writes `[1,2,3]`.
@@ -40,8 +40,8 @@ Writes `[1,2,3]`.
 ### 2. Only x and y linked: z counts as 0
 
 ```
-[Constant · Variable: 4] value ──▶ x   [3D point [x, y, z]] point ──▶ value [Print (console.log)]
-[Constant · Variable: -2] value ──▶ y
+[Number value: 4] value ──▶ x   [3D point [x, y, z]] point ──▶ value [Print (console.log)]
+[Number value: -2] value ──▶ y
 ```
 
 Writes `[4,-2,0]`.

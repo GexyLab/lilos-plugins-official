@@ -43,7 +43,7 @@ At every new **value** the block compares the value with the previous one: rate 
 The value arrives every second: 0, 10, 30, 30 (with **Per** second):
 
 ```
-[Constant · Variable: 0] value ──▶ value [Rate of change of a signal (d/dt)] rate ──▶ value [Print (console.log)]
+[Number value: 0] value ──▶ value [Rate of change of a signal (d/dt)] rate ──▶ value [Print (console.log)]
 ```
 
 The first value writes nothing; then it writes `10`, `20`, `0`.

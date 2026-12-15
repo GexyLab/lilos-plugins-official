@@ -34,7 +34,7 @@ A ogni matrice che arriva il blocco calcola il determinante e lo manda su **dete
 ### 1. Una matrice 2 × 2
 
 ```
-[Costante · Variabile (JSON): [[1,2],[3,4]]] valore ──▶ matrice [Det] determinante ──▶ valore [Print (console.log)]
+[Valore JSON: [[1,2],[3,4]]] valore ──▶ matrice [Det] determinante ──▶ valore [Print (console.log)]
 ```
 
 Scrive `-2` (1×4 − 2×3).
@@ -50,8 +50,8 @@ Scrive `-2` (1×4 − 2×3).
 Un sistema di equazioni lineari ha una soluzione sola quando il determinante della matrice dei coefficienti non è 0:
 
 ```
-[Costante · Variabile (JSON): [[2,1],[1,3]]] valore ──▶ matrice [Det] determinante ──▶ valore [Valore assoluto (Math.abs)] risultato ──▶ a [Confronto (== ≠ < >): a > b] risultato ──▶ accesa [Spia]
-                                                                                                          [Costante · Variabile: 1e-9] valore ──▶ b
+[Valore JSON: [[2,1],[1,3]]] valore ──▶ matrice [Det] determinante ──▶ valore [Valore assoluto (Math.abs)] risultato ──▶ a [Confronto (== ≠ < >): a > b] risultato ──▶ accesa [Spia]
+                                                                                                          [Valore Numero: 1e-9] valore ──▶ b
 ```
 
 Il determinante è 5: la [Spia](ui.lamp) si accende.

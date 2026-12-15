@@ -57,7 +57,7 @@ La colonna **Si scrive anche** vale per [Converti (da · a)](unit.convert) e [Le
 ### 1. 100 Mbit/s in MB/s
 
 ```
-[Costante · Variabile: 100] valore ──▶ valore [Velocità dei dati: Mbit/s · MB/s] risultato ──▶ valore [Print (console.log)]
+[Valore Numero: 100] valore ──▶ valore [Velocità dei dati: Mbit/s · MB/s] risultato ──▶ valore [Print (console.log)]
 ```
 
 Scrive `12.5`.
@@ -65,7 +65,7 @@ Scrive `12.5`.
 ### 2. 25 MB/s in Mbit/s
 
 ```
-[Costante · Variabile: 25] valore ──▶ valore [Velocità dei dati: MB/s · Mbit/s] risultato ──▶ valore [Print (console.log)]
+[Valore Numero: 25] valore ──▶ valore [Velocità dei dati: MB/s · Mbit/s] risultato ──▶ valore [Print (console.log)]
 ```
 
 Scrive `200`.

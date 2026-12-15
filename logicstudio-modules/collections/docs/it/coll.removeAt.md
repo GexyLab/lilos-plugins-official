@@ -34,8 +34,8 @@ Il blocco aspetta di avere **lista** e **indice**, poi a ogni valore nuovo manda
 ### 1. Togliere l'ultimo
 
 ```
-[Costante · Variabile (JSON): [1,2,3]] valore ──▶ lista  [Rimuovi (splice)] risultato ──▶ valore [Print (console.log)]
-[Costante · Variabile: -1]             valore ──▶ indice                         rimosso   ──▶ valore [Print (console.log)]
+[Valore JSON: [1,2,3]] valore ──▶ lista  [Rimuovi (splice)] risultato ──▶ valore [Print (console.log)]
+[Valore Numero: -1]    valore ──▶ indice                         rimosso   ──▶ valore [Print (console.log)]
 ```
 
 Le due console scrivono `[1,2]` e `3`.
@@ -44,20 +44,20 @@ Le due console scrivono `[1,2]` e `3`.
 
 ```
 [Memoria (set · get): Invia quando cambia] valore ──▶ lista  [Rimuovi (splice)] risultato ──▶ imposta [Memoria (set · get)]
-[Pulsante: Avanti] premuto ──▶ invia [Costante · Variabile: 0] valore ──▶ indice    rimosso ──▶ valore [Print (console.log)]
+[Pulsante: Avanti] premuto ──▶ invia [Valore Numero: 0] valore ──▶ indice    rimosso ──▶ valore [Print (console.log)]
 ```
 
-Dai all'ingresso **imposta** del blocco Memoria (set · get) il valore iniziale `["Anna","Bruno","Carla"]`, togli «lo avvia» dall'ingresso **lista** e, nelle Proprietà, mostra con l'occhio l'ingresso **invia** del blocco [Costante · Variabile (numero)](core.valueNumber) e collegaci il Pulsante: così il blocco manda il valore solo all'impulso, non all'avvio. A ogni clic sul [Pulsante](ui.button) il blocco Costante · Variabile manda 0 su **indice**: la console scrive `Anna`, poi `Bruno`, poi `Carla`, e il blocco Memoria tiene chi resta. Al quarto clic la coda è vuota ed esce «Indice fuori dalla lista».
+Dai all'ingresso **imposta** del blocco Memoria (set · get) il valore iniziale `["Anna","Bruno","Carla"]`, togli «lo avvia» dall'ingresso **lista** e, nelle Proprietà, mostra con l'occhio l'ingresso **invia** del blocco [Valore Numero](core.valueNumber) e collegaci il Pulsante: così il blocco manda il valore solo all'impulso, non all'avvio. A ogni clic sul [Pulsante](ui.button) il blocco Valore Numero manda 0 su **indice**: la console scrive `Anna`, poi `Bruno`, poi `Carla`, e il blocco Memoria tiene chi resta. Al quarto clic la coda è vuota ed esce «Indice fuori dalla lista».
 
 ### 3. Togliere un valore cercandolo
 
 ```
-[Costante · Variabile (JSON): ["a","b","c"]] valore ──▶ lista  [Includes · IndexOf] posizione ──▶ indice [Rimuovi (splice)] risultato ──▶ valore [Print (console.log)]
-[Costante · Variabile (testo): b]            valore ──▶ valore
-[Costante · Variabile (JSON): ["a","b","c"]] valore ──▶ lista [Rimuovi (splice)]
+[Valore JSON: ["a","b","c"]] valore ──▶ lista  [Includes · IndexOf] posizione ──▶ indice [Rimuovi (splice)] risultato ──▶ valore [Print (console.log)]
+[Valore Stringa: b]          valore ──▶ valore
+[Valore JSON: ["a","b","c"]] valore ──▶ lista [Rimuovi (splice)]
 ```
 
-(Lo stesso blocco Costante · Variabile collegato a due blocchi.) [Includes · IndexOf](coll.contains) trova `b` in posizione 1 e la console scrive `["a","c"]`. Attenzione: se cerchi un valore che non c'è (`z`), la posizione è -1 e il blocco toglie **l'ultimo** elemento (`["a","b"]`). Controlla prima **trovato**, per esempio con [If · Else](core.if), oppure usa [Filter](coll.filter) con «a ≠ b», che toglie tutti gli elementi uguali e non sbaglia se il valore manca.
+(Lo stesso blocco Valore JSON collegato a due blocchi.) [Includes · IndexOf](coll.contains) trova `b` in posizione 1 e la console scrive `["a","c"]`. Attenzione: se cerchi un valore che non c'è (`z`), la posizione è -1 e il blocco toglie **l'ultimo** elemento (`["a","b"]`). Controlla prima **trovato**, per esempio con [If · Else](core.if), oppure usa [Filter](coll.filter) con «a ≠ b», che toglie tutti gli elementi uguali e non sbaglia se il valore manca.
 
 ## Errori
 

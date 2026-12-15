@@ -59,7 +59,7 @@ La colonna **Si scrive anche** vale per [Converti (da · a)](unit.convert) e [Le
 ### 1. 70 kg in lb
 
 ```
-[Costante · Variabile: 70] valore ──▶ valore [Massa: kg · lb] risultato ──▶ valore [Print (console.log)]
+[Valore Numero: 70] valore ──▶ valore [Massa: kg · lb] risultato ──▶ valore [Print (console.log)]
 ```
 
 Scrive `154.323583529`.
@@ -69,7 +69,7 @@ Con **Arrotonda** e 2 **Decimali** scrive `154.32`.
 ### 2. 8 oz in g
 
 ```
-[Costante · Variabile: 8] valore ──▶ valore [Massa: oz · g] risultato ──▶ valore [Print (console.log)]
+[Valore Numero: 8] valore ──▶ valore [Massa: oz · g] risultato ──▶ valore [Print (console.log)]
 ```
 
 Scrive `226.796185`.

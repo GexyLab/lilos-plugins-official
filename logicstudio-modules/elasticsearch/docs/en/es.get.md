@@ -48,7 +48,7 @@ When a value arrives on **run**, the block asks `GET /index/_doc/id` and sends *
 
 ```
 [Elasticsearch · Get document (get)] found ──▶ a [Compare (== != < >): a = b] if false ──▶ send [Notify: "Document not found"]
-                                     [Constant · Variable: true] value ──▶ b
+                                     [Boolean value: true]       value ──▶ b
 ```
 
 With **found** `false` the comparison with `true` gives false and [Notify](lilos.notify) warns you.

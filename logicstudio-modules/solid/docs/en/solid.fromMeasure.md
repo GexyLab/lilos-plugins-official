@@ -57,7 +57,7 @@ The volume and the area must be greater than 0.
 ### 1. The side of a 1000-litre cube
 
 ```
-[Constant · Variable: 1] value ──▶ volume or area  [From a measure to a dimension: Cube: side from the volume] dimension ──▶ value [Print (console.log)]
+[Number value: 1] value ──▶ volume or area  [From a measure to a dimension: Cube: side from the volume] dimension ──▶ value [Print (console.log)]
 ```
 
 Settings: **Find** = Cube: side from the volume.
@@ -69,7 +69,7 @@ A cubic metre (1000 litres) has a side of 1 m.
 ### 2. The radius of a 100 cm³ sphere
 
 ```
-[Constant · Variable: 100] value ──▶ volume or area  [From a measure to a dimension: Sphere: radius from the volume] dimension ──▶ value [Print (console.log)]
+[Number value: 100] value ──▶ volume or area  [From a measure to a dimension: Sphere: radius from the volume] dimension ──▶ value [Print (console.log)]
 ```
 
 Settings: **Find** = Sphere: radius from the volume.
@@ -79,8 +79,8 @@ Writes `2.87941191148486`.
 ### 3. The radius of a 500 cm³ cylinder 10 cm tall
 
 ```
-[Constant · Variable: 500] value ──▶ volume or area                    [From a measure to a dimension: Cylinder: radius from the volume and the height] dimension ──▶ value [Print (console.log)]
-[Constant · Variable: 10] value ──▶ height or radius (cylinder, cone)
+[Number value: 500] value ──▶ volume or area                    [From a measure to a dimension: Cylinder: radius from the volume and the height] dimension ──▶ value [Print (console.log)]
+[Number value: 10] value ──▶ height or radius (cylinder, cone)
 ```
 
 Settings: **Find** = Cylinder: radius from the volume and the height.

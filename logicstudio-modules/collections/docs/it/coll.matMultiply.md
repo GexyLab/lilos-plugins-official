@@ -36,8 +36,8 @@ Il blocco aspetta di avere **a** e **b**; poi, a ogni valore nuovo su uno dei du
 ### 1. 2 × 3 per 3 × 2
 
 ```
-[Costante · Variabile (JSON): [[1,2,3],[4,5,6]]]     valore ──▶ a  [A × B] risultato ──▶ valore [Print (console.log)]
-[Costante · Variabile (JSON): [[1,0],[0,1],[1,1]]]   valore ──▶ b
+[Valore JSON: [[1,2,3],[4,5,6]]]   valore ──▶ a  [A × B] risultato ──▶ valore [Print (console.log)]
+[Valore JSON: [[1,0],[0,1],[1,1]]] valore ──▶ b
 ```
 
 Scrive `[[4,5],[10,11]]`. Per esempio la prima cella è `1×1 + 2×0 + 3×1 = 4`.

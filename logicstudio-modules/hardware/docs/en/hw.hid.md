@@ -63,8 +63,8 @@ Every time you press a key of the button box, the console writes the second byte
 ### 2. Turning on an LED
 
 ```
-[Switch: toggle1] value ──▶ condition [If · Else] then ──▶ send [Constant · Variable: JSON [0, 1]] value ──▶ write report [HID device (node-hid): VID 1209, PID 2201]
-                                                   else ──▶ send [Constant · Variable: JSON [0, 0]] value ──▶ write report
+[Switch: toggle1] value ──▶ condition [If · Else] then ──▶ send [String value: JSON [0, 1]] value ──▶ write report [HID device (node-hid): VID 1209, PID 2201]
+                                                   else ──▶ send [String value: JSON [0, 0]] value ──▶ write report
 ```
 
 ## Errors

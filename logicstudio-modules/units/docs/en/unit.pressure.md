@@ -62,7 +62,7 @@ The **Also written** column is for [Convert (from · to)](unit.convert) and [Par
 ### 1. 2.2 bar to psi
 
 ```
-[Constant · Variable: 2.2] value ──▶ value [Pressure: bar · psi] result ──▶ value [Print (console.log)]
+[Number value: 2.2] value ──▶ value [Pressure: bar · psi] result ──▶ value [Print (console.log)]
 ```
 
 Writes `31.9083023006`.
@@ -72,7 +72,7 @@ With **Round** and 2 **Decimals** it writes `31.91`.
 ### 2. 1013.25 hPa to mmHg
 
 ```
-[Constant · Variable: 1013.25] value ──▶ value [Pressure: hPa · mmHg] result ──▶ value [Print (console.log)]
+[Number value: 1013.25] value ──▶ value [Pressure: hPa · mmHg] result ──▶ value [Print (console.log)]
 ```
 
 Writes `759.999891726`.

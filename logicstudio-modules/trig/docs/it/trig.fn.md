@@ -47,7 +47,7 @@ A ogni angolo che arriva il blocco calcola la funzione e manda il risultato su *
 ### 1. Il seno di 30°
 
 ```
-[Costante · Variabile: 30] valore ──▶ angolo [Funzioni trigonometriche: sin] valore ──▶ valore [Print (console.log)]
+[Valore Numero: 30] valore ──▶ angolo [Funzioni trigonometriche: sin] valore ──▶ valore [Print (console.log)]
 ```
 
 Scrive `0.5`.

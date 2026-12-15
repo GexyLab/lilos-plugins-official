@@ -42,7 +42,7 @@ Il blocco aspetta di avere un valore su tutti gli ingressi collegati e calcola a
 Posizioni misurate ogni secondo: `[0, 1, 4, 9]`:
 
 ```
-[Costante · Variabile (JSON): [0, 1, 4, 9]] valore ──▶ y [Derivata di dati] derivata ──▶ valore [Print (console.log)]
+[Valore JSON: [0, 1, 4, 9]] valore ──▶ y [Derivata di dati] derivata ──▶ valore [Print (console.log)]
 ```
 
 Scrive `[1,2,4,5]`.
@@ -52,8 +52,8 @@ Scrive `[1,2,4,5]`.
 La parabola `y = x²` misurata in 0, 0.5 e 2:
 
 ```
-[Costante · Variabile (JSON): [0, 0.5, 2]] valore ──▶ x [Derivata di dati]
-[Costante · Variabile (JSON): [0, 0.25, 4]] valore ──▶ y
+[Valore JSON: [0, 0.5, 2]] valore ──▶ x [Derivata di dati]
+[Valore JSON: [0, 0.25, 4]] valore ──▶ y
 ```
 
 La derivata al centro è esatta (1).

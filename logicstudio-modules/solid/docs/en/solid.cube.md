@@ -39,7 +39,7 @@ With side *s*:
 ### 1. A cube of side 2
 
 ```
-[Constant · Variable: 2] value ──▶ side  [Cube] volume ──▶ value [Print (console.log)]
+[Number value: 2] value ──▶ side  [Cube] volume ──▶ value [Print (console.log)]
                                                 total area ──▶ value [Print (console.log)]
                                                 diagonal ──▶ value [Print (console.log)]
 ```
@@ -55,7 +55,7 @@ Writes these lines, one per output:
 ### 2. The inscribed and circumscribed spheres of a cube of side 10
 
 ```
-[Constant · Variable: 10] value ──▶ side  [Cube] inscribed sphere radius ──▶ value [Print (console.log)]
+[Number value: 10] value ──▶ side  [Cube] inscribed sphere radius ──▶ value [Print (console.log)]
                                                  circumscribed sphere radius ──▶ value [Print (console.log)]
 ```
 

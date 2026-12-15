@@ -65,7 +65,7 @@ Finestra «Classifica»
 ```
 
 ```
-[Costante · Variabile (JSON): {"Napoli": 18, "Roma": 42, "Milano": 31, "Torino": 12}] valore ──▶ dati [Barre: Abbonati]
+[Valore JSON: {"Napoli": 18, "Roma": 42, "Milano": 31, "Torino": 12}] valore ──▶ dati [Barre: Abbonati]
 ```
 
 Le righe sono Roma (42), Milano (31), Napoli (18), Torino (12), con il numero in fondo a ogni barra. Un clic su Milano manda `{"category": "Milano", "values": {"Valore": 31}, "index": 2, "series": "", "y": 31}`: `index` è 2 perché nei dati Milano è la terza.

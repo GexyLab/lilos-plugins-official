@@ -40,9 +40,9 @@ With *n* sides of length *s* and height *h*:
 ### 1. A hexagonal prism, side 2, height 10
 
 ```
-[Constant · Variable: 6] value ──▶ sides of the base  [Regular right prism] volume ──▶ value [Print (console.log)]
-[Constant · Variable: 2] value ──▶ side                                     total area ──▶ value [Print (console.log)]
-[Constant · Variable: 10] value ──▶ height
+[Number value: 6] value ──▶ sides of the base  [Regular right prism] volume ──▶ value [Print (console.log)]
+[Number value: 2] value ──▶ side                                     total area ──▶ value [Print (console.log)]
+[Number value: 10] value ──▶ height
 ```
 
 Writes these lines, one per output:
@@ -55,9 +55,9 @@ Writes these lines, one per output:
 ### 2. A prism with a square base, side 3, height 5
 
 ```
-[Constant · Variable: 4] value ──▶ sides of the base  [Regular right prism] base area ──▶ value [Print (console.log)]
-[Constant · Variable: 3] value ──▶ side                                     volume ──▶ value [Print (console.log)]
-[Constant · Variable: 5] value ──▶ height                                   base apothem ──▶ value [Print (console.log)]
+[Number value: 4] value ──▶ sides of the base  [Regular right prism] base area ──▶ value [Print (console.log)]
+[Number value: 3] value ──▶ side                                     volume ──▶ value [Print (console.log)]
+[Number value: 5] value ──▶ height                                   base apothem ──▶ value [Print (console.log)]
 ```
 
 Writes these lines, one per output:

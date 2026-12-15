@@ -146,7 +146,7 @@ Impostazioni: **Metodo** POST, **Indirizzo** `https://esempio.it/api/misure`, **
 
 ```
 [Oggetto { }] oggetto ──▶ corpo [HTTP (fetch)] stato ──▶ a [Confronto (== ≠ < >): a = b] se falso ──▶ invia [Notify: "Invio non riuscito"]
-[Pulsante: Invia] premuto ──▶ invia                    [Costante · Variabile: 201] valore ──▶ b
+[Pulsante: Invia] premuto ──▶ invia                    [Valore Numero: 201] valore ──▶ b
 ```
 
 [Oggetto { }](core.compose) prepara `{ "sensore": "serra", "temp": 22.5 }`, che parte come JSON con `Content-Type: application/json`. Se il server risponde con uno stato diverso da 201 (per esempio 401 se la chiave è sbagliata), ricevi una [Notify](lilos.notify). Ricorda: un 401 non va su **Exception**.

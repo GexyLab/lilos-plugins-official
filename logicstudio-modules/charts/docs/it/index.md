@@ -162,7 +162,7 @@ Finestra «Vendite»
 
 ```
 [All'avvio (main)] impulso ──▶ leggi [readFile: ~/vendite.json, JSON] contenuto ──▶ dati [Colonne: Vendite per mese]
-[Costante · Variabile: {"Nord": 40, "Sud": 34}] valore ──▶ dati [Barre: Totale per zona]
+[Valore JSON: {"Nord": 40, "Sud": 34}]          valore ──▶ dati [Barre: Totale per zona]
 ```
 
 Le Colonne mostrano tre mesi con due colonne ciascuno (Nord e Sud) e la legenda; le Barre mostrano Nord sopra (40) e Sud sotto (34), con i valori in fondo alle barre. [readFile](lilos.fileRead) è del modulo [Blocchi di lilOS](lilos).

@@ -82,7 +82,7 @@ Ogni 5 minuti il programma chiama un sito e, con i [Blocchi di lilOS](lilos), ag
 
 ```
 [Campo numerico: misura] valore ──▶ temp [Oggetto { }] oggetto ──▶ corpo [HTTP (fetch)] stato ──▶ a [Confronto (== ≠ < >): a < b] se falso ──▶ invia [Notify: "Il server ha rifiutato la misura"]
-[Pulsante: Invia]      premuto ──────────────────────────────────────▶ invia            [Costante · Variabile: 300] valore ──▶ b
+[Pulsante: Invia]      premuto ──────────────────────────────────────▶ invia            [Valore Numero: 300] valore ──▶ b
                                                                           [HTTP (fetch)] Exception ──▶ invia [Notify: "Server non raggiungibile"]
 ```
 

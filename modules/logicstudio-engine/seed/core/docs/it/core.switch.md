@@ -49,7 +49,7 @@ Aggiungi tre uscite e chiamale `rosso`, `giallo`, `verde`:
 [Selezione: colore] valore ──▶ valore [Switch · Case] rosso      ──▶ invia [Notify: Fermati]
                                              giallo     ──▶ invia [Notify: Rallenta]
                                              verde      ──▶ invia [Notify: Vai]
-                                             altrimenti ──▶ invia [Costante · Variabile: "colore sconosciuto"] valore ──▶ valore [Print (console.log)]
+                                             altrimenti ──▶ invia [Valore Stringa: "colore sconosciuto"] valore ──▶ valore [Print (console.log)]
 ```
 
 Se la [Selezione](ui.select) manda `giallo`, parte la notifica **Rallenta**. Se manda `blu`, parte **altrimenti** e la console scrive `colore sconosciuto`.

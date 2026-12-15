@@ -32,8 +32,8 @@ The block waits until it has **a** and **b**; then, at every new value on either
 ### 1. Two 2 × 3 matrices
 
 ```
-[Constant · Variable (JSON): [[1,2,3],[4,5,6]]]       value ──▶ a  [A + B] result ──▶ value [Print (console.log)]
-[Constant · Variable (JSON): [[10,20,30],[40,50,60]]] value ──▶ b
+[JSON value: [[1,2,3],[4,5,6]]]       value ──▶ a  [A + B] result ──▶ value [Print (console.log)]
+[JSON value: [[10,20,30],[40,50,60]]] value ──▶ b
 ```
 
 It writes `[[11,22,33],[44,55,66]]`.

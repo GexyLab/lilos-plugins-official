@@ -82,7 +82,7 @@ Finestra «Prestazioni»
 ```
 
 ```
-[Costante · Variabile (JSON): [120, 135, 180, 95, 240, 160, 150, 410, 130, 175]] valore ──▶ valori [Istogramma: Tempi di risposta]
+[Valore JSON: [120, 135, 180, 95, 240, 160, 150, 410, 130, 175]] valore ──▶ valori [Istogramma: Tempi di risposta]
 ```
 
 Le classi sono 50–100 (1 valore), 100–150 (3), 150–200 (4), 200–250 (1), poi tre classi vuote e 400–450 (1): si vede subito che quasi tutte le risposte stanno tra 100 e 200 ms e che una è molto lenta. Il riquadro della terza classe dice «150 – 200 ms» e «Conteggio 4».

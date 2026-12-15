@@ -60,9 +60,9 @@ The block waits until all the linked inputs have a value and computes at every n
 Data (0, 0), (1, 1), (2, 4), method **Linear**, at 1.5:
 
 ```
-[Constant · Variable (JSON): [0, 1, 2]] ──▶ x [Interpolation]
-[Constant · Variable (JSON): [0, 1, 4]] ──▶ y
-[Constant · Variable: 1.5]              ──▶ at
+[JSON value: [0, 1, 2]] ──▶ x [Interpolation]
+[JSON value: [0, 1, 4]] ──▶ y
+[Number value: 1.5]     ──▶ at
 ```
 
 **y** is `2.5`, and **f** is `x + 2 * max(0, x - 1)`.
@@ -92,9 +92,9 @@ Writes `15.625` (2.5 cubed): the polynomial is exactly `x^3`.
 The data 0, 0, 0, 1, 1, 1 at x = 0…5, at 3.5 (a step between 2 and 3):
 
 ```
-[Constant · Variable (JSON): [0, 1, 2, 3, 4, 5]] ──▶ x [Interpolation: method]
-[Constant · Variable (JSON): [0, 0, 0, 1, 1, 1]] ──▶ y
-[Constant · Variable: 3.5]                       ──▶ at
+[JSON value: [0, 1, 2, 3, 4, 5]] ──▶ x [Interpolation: method]
+[JSON value: [0, 0, 0, 1, 1, 1]] ──▶ y
+[Number value: 3.5]              ──▶ at
 ```
 
 With **Lagrange polynomial** it is about `1.203`, with the **Natural cubic spline** about `1.102`, with **not-a-knot** `1.125`: all go above 1, the highest of the data. With **pchip**, **makima** and **Linear** it is `1`. At 2.9 **pchip** and **makima** give `0.972` (the curve rises gently and never goes above 1).

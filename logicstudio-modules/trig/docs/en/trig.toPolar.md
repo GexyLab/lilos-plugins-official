@@ -43,8 +43,8 @@ At every pair (x, y) the block computes the distance `r = √(x² + y²)` and th
 ### 1. The point (3, 4)
 
 ```
-[Constant · Variable: 3] value ──▶ x [Cartesian → polar: °] r ──▶ value [Print (console.log)]
-[Constant · Variable: 4] value ──▶ y
+[Number value: 3] value ──▶ x [Cartesian → polar: °] r ──▶ value [Print (console.log)]
+[Number value: 4] value ──▶ y
 ```
 
 Writes `5`. The angle θ is `53.130102354156`.

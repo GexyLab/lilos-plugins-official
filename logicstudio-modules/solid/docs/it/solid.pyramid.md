@@ -41,9 +41,9 @@ Con *n* lati di lunghezza *s* e altezza *h*, e per la base apotema *a* = s / (2�
 ### 1. La piramide a base quadrata (lato 6, altezza 4)
 
 ```
-[Costante · Variabile: 4] valore ──▶ lati della base  [Piramide retta regolare] volume ──▶ valore [Print (console.log)]
-[Costante · Variabile: 6] valore ──▶ lato                                       apotema ──▶ valore [Print (console.log)]
-[Costante · Variabile: 4] valore ──▶ altezza                                    area totale ──▶ valore [Print (console.log)]
+[Valore Numero: 4] valore ──▶ lati della base  [Piramide retta regolare] volume ──▶ valore [Print (console.log)]
+[Valore Numero: 6] valore ──▶ lato                                       apotema ──▶ valore [Print (console.log)]
+[Valore Numero: 4] valore ──▶ altezza                                    area totale ──▶ valore [Print (console.log)]
 ```
 
 Scrive queste righe, una per uscita:
@@ -57,9 +57,9 @@ Scrive queste righe, una per uscita:
 ### 2. Una piramide a base triangolare (lato 2, altezza 1,5)
 
 ```
-[Costante · Variabile: 3] valore ──▶ lati della base  [Piramide retta regolare] area di base ──▶ valore [Print (console.log)]
-[Costante · Variabile: 2] valore ──▶ lato                                       volume ──▶ valore [Print (console.log)]
-[Costante · Variabile: 1.5] valore ──▶ altezza                                  spigolo laterale ──▶ valore [Print (console.log)]
+[Valore Numero: 3] valore ──▶ lati della base  [Piramide retta regolare] area di base ──▶ valore [Print (console.log)]
+[Valore Numero: 2] valore ──▶ lato                                       volume ──▶ valore [Print (console.log)]
+[Valore Numero: 1.5] valore ──▶ altezza                                  spigolo laterale ──▶ valore [Print (console.log)]
 ```
 
 Scrive queste righe, una per uscita:

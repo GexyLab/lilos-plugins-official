@@ -59,7 +59,7 @@ The **Also written** column is for [Convert (from · to)](unit.convert) and [Par
 ### 1. 70 kg to lb
 
 ```
-[Constant · Variable: 70] value ──▶ value [Mass: kg · lb] result ──▶ value [Print (console.log)]
+[Number value: 70] value ──▶ value [Mass: kg · lb] result ──▶ value [Print (console.log)]
 ```
 
 Writes `154.323583529`.
@@ -69,7 +69,7 @@ With **Round** and 2 **Decimals** it writes `154.32`.
 ### 2. 8 oz to g
 
 ```
-[Constant · Variable: 8] value ──▶ value [Mass: oz · g] result ──▶ value [Print (console.log)]
+[Number value: 8] value ──▶ value [Mass: oz · g] result ──▶ value [Print (console.log)]
 ```
 
 Writes `226.796185`.

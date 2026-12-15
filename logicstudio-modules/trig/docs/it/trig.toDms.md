@@ -41,7 +41,7 @@ A ogni angolo che arriva il blocco lo divide: 1° = 60′ e 1′ = 60″. I grad
 ### 1. Una latitudine
 
 ```
-[Costante · Variabile: 40.7128] valore ──▶ angolo (°) [Gradi → gradi, primi, secondi] testo ──▶ valore [Print (console.log)]
+[Valore Numero: 40.7128] valore ──▶ angolo (°) [Gradi → gradi, primi, secondi] testo ──▶ valore [Print (console.log)]
 ```
 
 Scrive `40° 42′ 46″`. Con 3 **Decimali dei secondi** scrive `40° 42′ 46.080″`.

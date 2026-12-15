@@ -54,7 +54,7 @@ The **Also written** column is for [Convert (from · to)](unit.convert) and [Par
 ### 1. 12 L/min to m³/h
 
 ```
-[Constant · Variable: 12] value ──▶ value [Flow rate: L/min · m³/h] result ──▶ value [Print (console.log)]
+[Number value: 12] value ──▶ value [Flow rate: L/min · m³/h] result ──▶ value [Print (console.log)]
 ```
 
 Writes `0.72`.
@@ -62,7 +62,7 @@ Writes `0.72`.
 ### 2. 5 gal/min to L/min
 
 ```
-[Constant · Variable: 5] value ──▶ value [Flow rate: gal/min · L/min] result ──▶ value [Print (console.log)]
+[Number value: 5] value ──▶ value [Flow rate: gal/min · L/min] result ──▶ value [Print (console.log)]
 ```
 
 Writes `18.92705892`.

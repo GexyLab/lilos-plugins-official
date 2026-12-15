@@ -33,8 +33,8 @@ Con raggio maggiore *R* e raggio del tubo *r*:
 ### 1. Una ciambella: R = 3, r = 1
 
 ```
-[Costante · Variabile: 3] valore ──▶ raggio maggiore (centro–tubo)  [Toro] volume ──▶ valore [Print (console.log)]
-[Costante · Variabile: 1] valore ──▶ raggio del tubo                       superficie ──▶ valore [Print (console.log)]
+[Valore Numero: 3] valore ──▶ raggio maggiore (centro–tubo)  [Toro] volume ──▶ valore [Print (console.log)]
+[Valore Numero: 1] valore ──▶ raggio del tubo                       superficie ──▶ valore [Print (console.log)]
 ```
 
 Scrive queste righe, una per uscita:
@@ -47,8 +47,8 @@ Scrive queste righe, una per uscita:
 ### 2. Un anello di gomma: R = 10, r = 0,5
 
 ```
-[Costante · Variabile: 10] valore ──▶ raggio maggiore (centro–tubo)  [Toro] volume ──▶ valore [Print (console.log)]
-[Costante · Variabile: 0.5] valore ──▶ raggio del tubo                      superficie ──▶ valore [Print (console.log)]
+[Valore Numero: 10] valore ──▶ raggio maggiore (centro–tubo)  [Toro] volume ──▶ valore [Print (console.log)]
+[Valore Numero: 0.5] valore ──▶ raggio del tubo                      superficie ──▶ valore [Print (console.log)]
 ```
 
 Scrive queste righe, una per uscita:

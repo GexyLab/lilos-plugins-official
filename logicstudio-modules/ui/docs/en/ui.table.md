@@ -88,7 +88,7 @@ The table shows the name and size (in bytes) of each item of the folder; clickin
 ### 2. A list of words
 
 ```
-[Constant · Variable: ["red","green","blue"] (JSON)] value ──▶ rows [Table: Colors]
+[JSON value: ["red","green","blue"] (JSON)] value ──▶ rows [Table: Colors]
 [Table: Colors] chosen row ──▶ value [Print (console.log)]
 ```
 

@@ -51,7 +51,7 @@ Il risultato non viene arrotondato: `[0.1, 0.2]` sommati danno `0.30000000000000
 ### 1. Somma e media
 
 ```
-[Costante · Variabile (JSON): [4,8,9]] valore ──▶ lista [Sum · Min · Max · Avg] risultato ──▶ valore [Print (console.log)]
+[Valore JSON: [4,8,9]] valore ──▶ lista [Sum · Min · Max · Avg] risultato ──▶ valore [Print (console.log)]
 ```
 
 Con **Operazione** somma scrive `21`; con media `7`; con minimo `4`; con massimo `9`.
@@ -59,7 +59,7 @@ Con **Operazione** somma scrive `21`; con media `7`; con minimo `4`; con massimo
 ### 2. Il totale di un carrello
 
 ```
-[Costante · Variabile (JSON): [{"articolo":"Penna","prezzo":"2,50"},{"articolo":"Zaino","prezzo":35}]] valore ──▶ lista [Sum · Min · Max · Avg: somma, Campo prezzo] risultato ──▶ valore [Valore mostrato: totale]
+[Valore JSON: [{"articolo":"Penna","prezzo":"2,50"},{"articolo":"Zaino","prezzo":35}]] valore ──▶ lista [Sum · Min · Max · Avg: somma, Campo prezzo] risultato ──▶ valore [Valore mostrato: totale]
 ```
 
 Il totale è 37,5: il testo `"2,50"` vale 2,5. Se un articolo non avesse il campo `prezzo`, il totale non si aggiornerebbe e uscirebbe «Serve un numero in ogni elemento».

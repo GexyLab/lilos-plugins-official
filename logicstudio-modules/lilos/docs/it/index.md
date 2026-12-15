@@ -95,7 +95,7 @@ Ogni minuto il programma legge una temperatura da un file, la aggiunge a un regi
 [readFile] contenuto ──▶ temp
 
 [readFile] contenuto ──▶ a [Confronto (== ≠ < >): a > b] risultato ──▶ valore [Al cambio (fronte ↑↓)] diventa vero ──▶ invia [Notify]
-[Costante · Variabile: 30]    valore ──▶ b
+[Valore Numero: 30]           valore ──▶ b
 [readFile] contenuto ──▶ temp [Notify]
 ```
 
@@ -110,7 +110,7 @@ I valori di un programma si perdono quando si ferma. Per tenerli, salvali in un 
 
 ```
 [All'avvio (main)] impulso ──▶ controlla [exists: ~/serra/impostazioni.json] se esiste     ──▶ leggi [readFile: JSON] contenuto ──▶ oggetto [Get proprietà (obj.campo): soglia] valore ──▶ valore [Campo numerico: soglia]
-                                                                     se non esiste ──▶ invia [Costante · Variabile: JSON {"soglia": 30}] valore ──▶ contenuto [writeFile: JSON]
+                                                                     se non esiste ──▶ invia [Valore Stringa: JSON {"soglia": 30}] valore ──▶ contenuto [writeFile: JSON]
 
 [Campo numerico: soglia] valore ──▶ soglia [Oggetto { }] oggetto ──▶ contenuto [writeFile: JSON]
 ```
@@ -121,7 +121,7 @@ All'avvio il programma legge le impostazioni (o le crea la prima volta) e mette 
 
 ```
 [Intervallo (setInterval): 30 s] impulso ──▶ leggi [readdir (elenca cartella): ~/In arrivo, Solo file] quanti ──▶ a [Confronto (== ≠ < >): a > b] risultato ──▶ valore [Al cambio (fronte ↑↓)] diventa vero ──▶ invia [Notify: "Ci sono file nuovi in In arrivo"]
-                                                          [Costante · Variabile: 0] valore ──▶ b
+                                                          [Valore Numero: 0]        valore ──▶ b
                                        [readdir (elenca cartella)] nomi ──▶ contenuto [appendFile: ~/In arrivo.log, JSON uno per riga]
 ```
 

@@ -46,8 +46,8 @@ Il blocco aspetta solo gli ingressi della parte scelta, e quelli di una parte di
 ### 1. Una calotta alta 1 su una sfera di raggio 5
 
 ```
-[Costante · Variabile: 5] valore ──▶ raggio   [Parti della sfera: Calotta e segmento a una base] volume ──▶ valore [Print (console.log)]
-[Costante · Variabile: 1] valore ──▶ altezza                                                     superficie curva ──▶ valore [Print (console.log)]
+[Valore Numero: 5] valore ──▶ raggio   [Parti della sfera: Calotta e segmento a una base] volume ──▶ valore [Print (console.log)]
+[Valore Numero: 1] valore ──▶ altezza                                                     superficie curva ──▶ valore [Print (console.log)]
                                                                                                  raggio di base ──▶ valore [Print (console.log)]
 ```
 
@@ -66,9 +66,9 @@ Il raggio di base è nascosto di serie.
 ### 2. Una fetta di sfera di raggio 5 tra i piani a distanza −1 e 3 dal centro
 
 ```
-[Costante · Variabile: 5] valore ──▶ raggio               [Parti della sfera: Zona e segmento a due basi] volume ──▶ valore [Print (console.log)]
-[Costante · Variabile: -1] valore ──▶ piano 1 dal centro                                                  superficie curva ──▶ valore [Print (console.log)]
-[Costante · Variabile: 3] valore ──▶ piano 2 dal centro                                                   area totale ──▶ valore [Print (console.log)]
+[Valore Numero: 5] valore ──▶ raggio               [Parti della sfera: Zona e segmento a due basi] volume ──▶ valore [Print (console.log)]
+[Valore Numero: -1] valore ──▶ piano 1 dal centro                                                  superficie curva ──▶ valore [Print (console.log)]
+[Valore Numero: 3] valore ──▶ piano 2 dal centro                                                   area totale ──▶ valore [Print (console.log)]
 ```
 
 Impostazioni: **Parte** = Zona e segmento a due basi (r, d1, d2).
@@ -86,8 +86,8 @@ Gli ingressi **piano 1** e **piano 2** sono nascosti di serie: mostrali con l'oc
 ### 3. Uno spicchio di 90° (un quarto di sfera) di raggio 2
 
 ```
-[Costante · Variabile: 2] valore ──▶ raggio   [Parti della sfera: Fuso e spicchio] volume ──▶ valore [Print (console.log)]
-[Costante · Variabile: 90] valore ──▶ angolo                                       superficie curva ──▶ valore [Print (console.log)]
+[Valore Numero: 2] valore ──▶ raggio   [Parti della sfera: Fuso e spicchio] volume ──▶ valore [Print (console.log)]
+[Valore Numero: 90] valore ──▶ angolo                                       superficie curva ──▶ valore [Print (console.log)]
                                                                                    area totale ──▶ valore [Print (console.log)]
 ```
 

@@ -68,7 +68,7 @@ Nelle impostazioni del blocco Notify: **Titolo** `Irrigazione`, **Testo** `Il pr
 Aggiungi un ingresso al blocco Notify e rinominalo `temp`. Nelle impostazioni: **Titolo** `Serra`, **Testo** `Temperatura alta: {temp} °C`, **Tipo** Avviso.
 
 ```
-[Costante · Variabile: 31,5]  valore ──▶ temp  [Notify]
+[Valore Numero: 31,5] valore ──▶ temp  [Notify]
 [Pulsante: avvisa] premuto ──▶ invia
 ```
 
@@ -79,7 +79,7 @@ Quando premi il [Pulsante](ui.button) ricevi «Serra — Temperatura alta: 31,5 
 ```
 [Intervallo (setInterval): 60 s] impulso ──▶ leggi [readFile: ~/serra/temp.txt] contenuto ──▶ a [Confronto (== ≠ < >): a > b] risultato ──▶ valore [Al cambio (fronte ↑↓)] diventa vero ──▶ invia [Notify]
                                                                  contenuto ──▶ temp
-[Costante · Variabile: 30]                                                    valore ──▶ b
+[Valore Numero: 30] valore ──▶ b
 ```
 
 Ogni minuto il programma legge la temperatura da un file (per esempio `31,5`) e la confronta con 30. Il blocco [Al cambio (fronte ↑↓)](core.edge) manda **diventa vero** solo quando il confronto passa da falso a vero: ricevi una notifica quando la temperatura supera 30, non una al minuto. L'ingresso aggiunto **temp** del blocco Notify riceve il contenuto del file, per scriverlo nel testo `{temp} °C`.
@@ -90,7 +90,7 @@ Ogni minuto il programma legge la temperatura da un file (per esempio `31,5`) e 
 
 ```
 [Template (formatta): "Ordine {numero} arrivato"] testo ──▶ testo [Notify]
-[Costante · Variabile: "Negozio"]                          valore ──▶ titolo
+[Valore Stringa: "Negozio"] valore ──▶ titolo
 [HTTP (fetch)]                               stato ──▶ invia
 ```
 

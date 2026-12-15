@@ -45,7 +45,7 @@ The units of **from** and **to** can also be written as the inputs' **starting v
 **from** has starting value `km/h`, **to** has `m/s`:
 
 ```
-[Constant · Variable: 36] value ──▶ value [Convert (from · to)] result ──▶ value [Print (console.log)]
+[Number value: 36] value ──▶ value [Convert (from · to)] result ──▶ value [Print (console.log)]
 ```
 
 Writes `10`; **quantity** sends `speed`.

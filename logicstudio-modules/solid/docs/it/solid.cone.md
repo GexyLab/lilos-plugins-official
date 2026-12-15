@@ -47,8 +47,8 @@ L'angolo esce nell'unità dell'impostazione **Unità degli angoli**.
 ### 1. Un cono con raggio 3 e altezza 4
 
 ```
-[Costante · Variabile: 3] valore ──▶ raggio   [Cono] volume ──▶ valore [Print (console.log)]
-[Costante · Variabile: 4] valore ──▶ altezza         apotema ──▶ valore [Print (console.log)]
+[Valore Numero: 3] valore ──▶ raggio   [Cono] volume ──▶ valore [Print (console.log)]
+[Valore Numero: 4] valore ──▶ altezza         apotema ──▶ valore [Print (console.log)]
                                                      area totale ──▶ valore [Print (console.log)]
 ```
 
@@ -65,8 +65,8 @@ L'apotema è 5: il triangolo 3-4-5.
 ### 2. L'angolo di apertura, in gradi e in radianti
 
 ```
-[Costante · Variabile: 1] valore ──▶ raggio   [Cono] angolo di apertura ──▶ valore [Print (console.log)]
-[Costante · Variabile: 1] valore ──▶ altezza
+[Valore Numero: 1] valore ──▶ raggio   [Cono] angolo di apertura ──▶ valore [Print (console.log)]
+[Valore Numero: 1] valore ──▶ altezza
 ```
 
 Scrive `90`.

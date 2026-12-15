@@ -116,13 +116,13 @@ For the general rules see [How a block works](ide/blocks).
 
 ```
 [On start (main)] pulse ──▶ ask [Input (readline): "How old are you?", number] value     ──▶ a [Compare (== != < >): a ≥ b]
-                                                                          cancelled ──▶ send [Constant · Variable (text): "No answer"] value ──▶ value [Print (console.log)]
+                                                                          cancelled ──▶ send [String value: "No answer"] value ──▶ value [Print (console.log)]
 
-[Compare (== != < >)] if true  ──▶ send [Constant · Variable (text): "You can come in"]           value ──▶ value [Print (console.log)]
-[Compare (== != < >)] if false ──▶ send [Constant · Variable (text): "Come back in a few years"]  value ──▶ value [Print (console.log)]
+[Compare (== != < >)] if true  ──▶ send [String value: "You can come in"]          value ──▶ value [Print (console.log)]
+[Compare (== != < >)] if false ──▶ send [String value: "Come back in a few years"] value ──▶ value [Print (console.log)]
 ```
 
-On [Compare (== != < >)](core.compare) **b** has the initial value 18 and **starts it** removed. The three [Constant · Variable (text)](core.valueText) blocks have the input **send** linked, so they speak only when they receive a pulse (and not at start). What happens with some answers:
+On [Compare (== != < >)](core.compare) **b** has the initial value 18 and **starts it** removed. The three [String value](core.valueText) blocks have the input **send** linked, so they speak only when they receive a pulse (and not at start). What happens with some answers:
 
 | Written in the console | Result |
 |---|---|

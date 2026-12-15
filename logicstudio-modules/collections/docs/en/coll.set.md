@@ -34,9 +34,9 @@ The block waits until it has **list**, **index** and **value**. Then, at every n
 ### 1. Changing the second item
 
 ```
-[Constant · Variable (JSON): [1,2,3]] value ──▶ list  [Set list[i]] result ──▶ value [Print (console.log)]
-[Constant · Variable: 1]              value ──▶ index
-[Constant · Variable (text): x]       value ──▶ value
+[JSON value: [1,2,3]] value ──▶ list  [Set list[i]] result ──▶ value [Print (console.log)]
+[Number value: 1]     value ──▶ index
+[String value: x]     value ──▶ value
 ```
 
 It writes `[1,"x",3]`.

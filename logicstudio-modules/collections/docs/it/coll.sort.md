@@ -52,7 +52,7 @@ Altri casi:
 ### 1. Numeri
 
 ```
-[Costante · Variabile (JSON): [10,9,100,1]] valore ──▶ lista [Sort] risultato ──▶ valore [Print (console.log)]
+[Valore JSON: [10,9,100,1]] valore ──▶ lista [Sort] risultato ──▶ valore [Print (console.log)]
 ```
 
 Scrive `[1,9,10,100]`. Con **Ordine** decrescente: `[100,10,9,1]`. Con **Confronta come** testo: `[1,10,100,9]`.
@@ -64,7 +64,7 @@ La lista `["10","9","100","1"]` con `auto` dà `["1","9","10","100"]` (sono tutt
 ### 3. Prodotti per prezzo
 
 ```
-[Costante · Variabile (JSON): [{"nome":"Zaino","prezzo":35},{"nome":"Penna","prezzo":2.5},{"nome":"Quaderno","prezzo":4}]] valore ──▶ lista [Sort] risultato ──▶ righe [Tabella]
+[Valore JSON: [{"nome":"Zaino","prezzo":35},{"nome":"Penna","prezzo":2.5},{"nome":"Quaderno","prezzo":4}]] valore ──▶ lista [Sort] risultato ──▶ righe [Tabella]
 ```
 
 Con **Campo** `prezzo` e **Ordine** crescente la [Tabella](ui.table) mostra Penna, Quaderno, Zaino. Con **Campo** `nome` e decrescente: Zaino, Quaderno, Penna.

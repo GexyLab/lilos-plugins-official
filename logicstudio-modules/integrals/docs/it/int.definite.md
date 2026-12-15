@@ -57,7 +57,7 @@ Il blocco calcola ∫ f(x) dx da **a** a **b** con il **metodo** scelto:
 ### 1. L'area di una gobba di seno
 
 ```
-[Costante · Variabile: pi] valore ──▶ b [Integrale definito: sin(x), a = 0] integrale ──▶ valore [Print (console.log)]
+[Valore Stringa: pi] valore ──▶ b [Integrale definito: sin(x), a = 0] integrale ──▶ valore [Print (console.log)]
 ```
 
 Scrive `2`.

@@ -61,7 +61,7 @@ The numbers of faces, edges and vertices follow Euler's formula: vertices − ed
 ### 1. A dodecahedron with edge 1
 
 ```
-[Constant · Variable: 1] value ──▶ edge  [Regular polyhedra: Dodecahedron] volume ──▶ value [Print (console.log)]
+[Number value: 1] value ──▶ edge  [Regular polyhedra: Dodecahedron] volume ──▶ value [Print (console.log)]
                                                                            total area ──▶ value [Print (console.log)]
                                                                            circumscribed sphere radius ──▶ value [Print (console.log)]
 ```
@@ -79,7 +79,7 @@ Writes these lines, one per output:
 ### 2. A tetrahedron with edge 3: angles and counts
 
 ```
-[Constant · Variable: 3] value ──▶ edge  [Regular polyhedra: Tetrahedron] dihedral angle ──▶ value [Print (console.log)]
+[Number value: 3] value ──▶ edge  [Regular polyhedra: Tetrahedron] dihedral angle ──▶ value [Print (console.log)]
                                                                           faces ──▶ value [Print (console.log)]
                                                                           edges ──▶ value [Print (console.log)]
                                                                           vertices ──▶ value [Print (console.log)]

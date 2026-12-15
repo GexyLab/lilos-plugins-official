@@ -1,10 +1,10 @@
-# Costante · Variabile (testo)
+# Valore Stringa
 
 `core.valueText` · Valori · [Blocchi di base](core) · versione 1
 
 Dà un **testo** scritto nelle sue impostazioni. Di serie è una **costante**: il testo esce all'avvio dello schema e non cambia. Se colleghi qualcosa al suo ingresso **imposta** diventa una **variabile**: il valore che arriva, scritto come testo, prende il posto di quello attuale.
 
-È uno dei quattro blocchi Costante · Variabile, uno per ogni tipo di dato: [numero](core.valueNumber), testo, [booleano](core.valueBool) e [JSON](core.valueJson). Funzionano tutti allo stesso modo; cambia solo il tipo del valore. Dalla versione 2.1.0 di Blocchi di base prendono il posto del vecchio blocco unico [Costante · Variabile](core.value), che aveva l'impostazione **Tipo**.
+È uno dei quattro blocchi Valore, uno per ogni tipo di dato: [Valore Numero](core.valueNumber), Valore Stringa, [Valore Booleano](core.valueBool) e [Valore JSON](core.valueJson). Funzionano tutti allo stesso modo; cambia solo il tipo del valore. Dalla versione 2.1.0 di Blocchi di base prendono il posto del vecchio blocco unico [Costante · Variabile](core.value), che aveva l'impostazione **Tipo**.
 
 ## Ingressi
 
@@ -45,14 +45,14 @@ L'invio all'avvio succede prima che gli ingressi dei blocchi ricevano i loro val
 
 Il valore che arriva diventa un testo come in [Cast in testo (String())](core.toText): il numero 42 diventa «42», `true` diventa «true», un oggetto o una lista diventano il loro testo JSON (per esempio `{"a":1}`), un valore vuoto (`null`) diventa un testo vuoto.
 
-Attenzione: il testo `42` scritto qui resta un **testo**, non il numero 42. Per un numero usa [Costante · Variabile (numero)](core.valueNumber).
+Attenzione: il testo `42` scritto qui resta un **testo**, non il numero 42. Per un numero usa [Valore Numero](core.valueNumber).
 
 ## Esempi
 
 ### 1. Un testo mandato quando premi un pulsante
 
 ```
-[Pulsante: Saluta] premuto ──▶ invia [Costante · Variabile (testo)] valore ──▶ valore [Print (console.log)]
+[Pulsante: Saluta] premuto ──▶ invia [Valore Stringa] valore ──▶ valore [Print (console.log)]
 ```
 
 Valore `Ciao a tutti!`. Mostra **invia** con il suo occhio e collegaci il [Pulsante](ui.button): a ogni clic la console scrive `Ciao a tutti!`; all'avvio non scrive niente, perché **invia** è collegato.
@@ -60,7 +60,7 @@ Valore `Ciao a tutti!`. Mostra **invia** con il suo occhio e collegaci il [Pulsa
 ### 2. Una variabile letta a comando
 
 ```
-[Campo di testo: Nome] testo   ──▶ imposta [Costante · Variabile (testo)] valore ──▶ valore [Print (console.log)]
+[Campo di testo: Nome] testo   ──▶ imposta [Valore Stringa] valore ──▶ valore [Print (console.log)]
 [Pulsante: Stampa]     premuto ──▶ invia
 ```
 
@@ -68,7 +68,7 @@ Valore vuoto, **invia** e **imposta** mostrati e collegati. Scrivere nel campo c
 
 ## Vedi anche
 
-- [Costante · Variabile (numero)](core.valueNumber), [Costante · Variabile (booleano)](core.valueBool) e [Costante · Variabile (JSON)](core.valueJson) per gli altri tipi di dato
+- [Valore Numero](core.valueNumber), [Valore Booleano](core.valueBool) e [Valore JSON](core.valueJson) per gli altri tipi di dato
 - [Template (formatta)](core.format) per un testo fatto con dei valori
 - [Memoria (set · get)](core.store) per un valore da scrivere e leggere in momenti diversi
 - [Come funziona un blocco](ide/blocks)

@@ -35,9 +35,9 @@ Se n·v è (quasi) 0 la retta è parallela al piano: il blocco manda solo **para
 ### 1. Una retta verticale che buca il piano z = 5
 
 ```
-[Costante · Variabile: {"a":0,"b":0,"c":1,"d":-5}] valore ──▶ piano  [Intersezione retta–piano] punto ──▶ valore [Print (console.log)]
-[Costante · Variabile: [1,2,0]] valore ──▶ punto della retta                                    t (punto + t·direzione) ──▶ valore [Print (console.log)]
-[Costante · Variabile: [0,0,1]] valore ──▶ direzione della retta                                parallela ──▶ valore [Print (console.log)]
+[Valore JSON: {"a":0,"b":0,"c":1,"d":-5}] valore ──▶ piano  [Intersezione retta–piano] punto ──▶ valore [Print (console.log)]
+[Valore JSON: [1,2,0]] valore ──▶ punto della retta                                    t (punto + t·direzione) ──▶ valore [Print (console.log)]
+[Valore JSON: [0,0,1]] valore ──▶ direzione della retta                                parallela ──▶ valore [Print (console.log)]
 ```
 
 Scrive queste righe, una per uscita:
@@ -53,9 +53,9 @@ false
 ### 2. Una retta orizzontale: parallela
 
 ```
-[Costante · Variabile: {"a":0,"b":0,"c":1,"d":-5}] valore ──▶ piano  [Intersezione retta–piano] parallela ──▶ valore [Print (console.log)]
-[Costante · Variabile: [0,0,0]] valore ──▶ punto della retta                                    punto ──▶ valore [Print (console.log)]
-[Costante · Variabile: [1,0,0]] valore ──▶ direzione della retta
+[Valore JSON: {"a":0,"b":0,"c":1,"d":-5}] valore ──▶ piano  [Intersezione retta–piano] parallela ──▶ valore [Print (console.log)]
+[Valore JSON: [0,0,0]] valore ──▶ punto della retta                                    punto ──▶ valore [Print (console.log)]
+[Valore JSON: [1,0,0]] valore ──▶ direzione della retta
 ```
 
 Scrive `true`.

@@ -128,7 +128,7 @@ Finestra «Crescita»
 ```
 
 ```
-[Costante · Variabile (JSON): [[4, 1.2], [6, 1.9], [7, 2.4], [9, 3.1], [5, 1.5]]] valore ──▶ punti {x, y} [Dispersione: Sole e crescita]
+[Valore JSON: [[4, 1.2], [6, 1.9], [7, 2.4], [9, 3.1], [5, 1.5]]] valore ──▶ punti {x, y} [Dispersione: Sole e crescita]
 ```
 
 Cinque punti che salgono da sinistra a destra: più ore di sole (x), più centimetri (y). Il riquadro sul punto più a destra dice «x 9», «y 3,1 cm».

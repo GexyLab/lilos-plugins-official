@@ -53,7 +53,7 @@ La colonna **Si scrive anche** vale per [Converti (da · a)](unit.convert) e [Le
 ### 1. 7,85 g/cm³ in kg/m³
 
 ```
-[Costante · Variabile: 7.85] valore ──▶ valore [Densità: g/cm³ · kg/m³] risultato ──▶ valore [Print (console.log)]
+[Valore Numero: 7.85] valore ──▶ valore [Densità: g/cm³ · kg/m³] risultato ──▶ valore [Print (console.log)]
 ```
 
 Scrive `7850`.
@@ -61,7 +61,7 @@ Scrive `7850`.
 ### 2. 62,4 lb/ft³ in kg/m³
 
 ```
-[Costante · Variabile: 62.4] valore ──▶ valore [Densità: lb/ft³ · kg/m³] risultato ──▶ valore [Print (console.log)]
+[Valore Numero: 62.4] valore ──▶ valore [Densità: lb/ft³ · kg/m³] risultato ──▶ valore [Print (console.log)]
 ```
 
 Scrive `999.552114535`.

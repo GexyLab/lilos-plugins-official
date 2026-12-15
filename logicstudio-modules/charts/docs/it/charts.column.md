@@ -92,7 +92,7 @@ Finestra «Zone»
 ```
 
 ```
-[Costante · Variabile (JSON): {"Nord": {"2025": 12, "2026": 15}, "Sud": {"2025": 9, "2026": 11}, "Est": {"2025": 14, "2026": 13}}] valore ──▶ dati [Colonne: Ordini]
+[Valore JSON: {"Nord": {"2025": 12, "2026": 15}, "Sud": {"2025": 9, "2026": 11}, "Est": {"2025": 14, "2026": 13}}] valore ──▶ dati [Colonne: Ordini]
 ```
 
 Tre gruppi di due colonne, con la legenda «2025» e «2026». Un clic sulla colonna 2026 di «Sud» manda `{"category": "Sud", "values": {"2025": 9, "2026": 11}, "index": 1, "series": "2026", "y": 11}`.
@@ -101,7 +101,7 @@ Tre gruppi di due colonne, con la legenda «2025» e «2026». Un clic sulla col
 
 ```
 [Pulsante: Rosso] premuto ──▶ più [Incrementa (++): rosso] conteggio ──▶ y   [Oggetto { }] oggetto ──▶ aggiungi punto [Colonne: Voti]
-[Costante · Variabile (testo): Rosso]  valore ──────────────────────────────▶ x
+[Valore Stringa: Rosso] valore ──────────────────────────────▶ x
 ```
 
 [Oggetto { }](core.compose) ha due ingressi aggiunti, chiamati **x** e **y**. A ogni voto manda `{"x": "Rosso", "y": 4}`: la prima volta la colonna «Rosso» compare, le volte dopo cresce. Ripeti per gli altri colori.

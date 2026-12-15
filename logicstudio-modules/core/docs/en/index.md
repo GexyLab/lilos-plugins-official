@@ -16,10 +16,10 @@ The other blocks come with other modules: [Lists and matrices](collections), the
 
 | Block | What it does |
 |---|---|
-| [Constant · Variable (number)](core.valueNumber) | Sends a fixed number: once when the schema starts, or at every pulse if you link **send**. If you link **set**, the value can change and it becomes a variable. |
-| [Constant · Variable (text)](core.valueText) | The same, with a text. |
-| [Constant · Variable (Boolean)](core.valueBool) | The same, with a Boolean. |
-| [Constant · Variable (JSON)](core.valueJson) | The same, with a JSON value (object, list…). |
+| [Number value](core.valueNumber) | Sends a fixed number: once when the schema starts, or at every pulse if you link **send**. If you link **set**, the value can change and it becomes a variable. |
+| [String value](core.valueText) | The same, with a text. |
+| [Boolean value](core.valueBool) | The same, with a Boolean. |
+| [JSON value](core.valueJson) | The same, with a JSON value (object, list…). |
 | [Store (set · get)](core.store) | Keeps a value aside: you write it with **set**, read it with **read**, empty it with **clear**. |
 | [Cast to number (Number())](core.toNumber) | Turns a value into a number. |
 | [Cast to text (String())](core.toText) | Turns a value into text. |
@@ -27,7 +27,7 @@ The other blocks come with other modules: [Lists and matrices](collections), the
 | [Cast to JSON text (JSON.stringify)](core.toJson) | Writes a value as JSON text. |
 | [Cast from JSON text (JSON.parse)](core.parseJson) | Reads a JSON text and sends the object, list or value it describes. |
 
-The old single block [Type cast](core.convert) is obsolete: in saved schemas it still works, but it no longer appears in the list. Since 2.1.0 so is the old single block [Constant · Variable](core.value), with the setting **Kind**: it has been replaced by the four Constant · Variable blocks, one per kind of data.
+The old single block [Type cast](core.convert) is obsolete: in saved schemas it still works, but it no longer appears in the list. Since 2.1.0 so is the old single block [Constant · Variable](core.value), with the setting **Kind**: it has been replaced by the four value blocks, one per kind of data: [Number value](core.valueNumber), [String value](core.valueText), [Boolean value](core.valueBool) and [JSON value](core.valueJson).
 
 The old single blocks [Counter (++ −−)](core.counter), [String functions](core.text) and [Math functions](core.math) (obsolete since 1.10.0) are obsolete in the same way: they have been replaced by [Increment (++)](core.increment) and [Decrement (−−)](core.decrement), by one block for each operation on texts and by one block for each math function.
 
@@ -202,7 +202,7 @@ A block can have at most the number of added ports its page says, and in any cas
 
 ### Time and starting
 
-- The On start (main), Constant · Variable (if **send** is not linked) and Interval (setInterval) (with **Starts on its own**) blocks start when the program starts. On start (main) and Constant · Variable send **before** the **initial values** of the inputs arrive: see [On start (main)](core.onStart).
+- The On start (main), value (if **send** is not linked) and Interval (setInterval) (with **Starts on its own**) blocks start when the program starts. On start (main) and the value blocks send **before** the **initial values** of the inputs arrive: see [On start (main)](core.onStart).
 - The times of Interval (setInterval), Delay (setTimeout), Debounce and Throttle are counted by the computer where lilOS runs. When the program stops, the values that were waiting are lost.
 - All blocks have a **time limit** to do their job (30 seconds by default): it matters for [Input (readline)](core.consoleRead), which waits for a person. The waits of Delay (setTimeout) and Debounce do not count: the block has already finished, it is the value that waits.
 - A program that makes more than 10000 block runs in 10 seconds (by default) is stopped, because it looks like an endless loop. See [Limits](logicstudio-engine/limits).
@@ -215,17 +215,17 @@ A single schema that plays in the console.
 
 ```
 [On start (main)] pulse ──▶ ask [Input (readline): "Guess a number from 1 to 10", number] value     ──▶ a [Compare (== != < >): a = b]
-                                                                                     cancelled ──▶ send [Constant · Variable: "See you next time!"] value ──▶ value [Print (console.log)]
+                                                                                     cancelled ──▶ send [String value: "See you next time!"] value ──▶ value [Print (console.log)]
 
-[Compare (== != < >)] if true  ──▶ send [Constant · Variable: "Well done, it was 7!"] value ──▶ value [Print (console.log): information]
-[Compare (== != < >)] if false ──▶ send [Constant · Variable: "No, try again"]        value ──▶ value [Print (console.log): warning]
+[Compare (== != < >)] if true  ──▶ send [String value: "Well done, it was 7!"] value ──▶ value [Print (console.log): information]
+[Compare (== != < >)] if false ──▶ send [String value: "No, try again"]        value ──▶ value [Print (console.log): warning]
 [Compare (== != < >)] if false ──▶ ask [Input (readline)]
 ```
 
 Settings:
 
 - [Compare (== != < >)](core.compare): operation **a = b**; on **b** the initial value 7 and **starts it** removed.
-- The three [Constant · Variable (text)](core.valueText) blocks: with **send** linked (show it with the eye in the Properties); so they send only when the pulse arrives.
+- The three [String value](core.valueText) blocks: with **send** linked (show it with the eye in the Properties); so they send only when the pulse arrives.
 - [Input (readline)](core.consoleRead): **Time limit** 25 seconds.
 
 A game:
@@ -300,7 +300,7 @@ When an object without price arrives at [Get property](core.get), the console **
 
 - [Input (readline)](core.consoleRead) that waits for an answer longer than the **time limit of a block** (30 seconds by default) gives an exception and the answer given afterwards is lost: set a shorter **Time limit**.
 - The **Default value** of Input (readline) works only with hidden consoles; it does not fill an empty answer and does not replace the cancel on time out.
-- [On start (main)](core.onStart) and the Constant · Variable blocks (for example [Constant · Variable (number)](core.valueNumber)) send before the initial values of the inputs.
+- [On start (main)](core.onStart) and the value blocks (for example [Number value](core.valueNumber)) send before the initial values of the inputs.
 - [Now (date and time)](core.now) uses the time of the computer where lilOS runs, not the one of your browser.
 - Two [Parameter (schema input)](core.schemaIn) blocks with the same name in the same schema: only one of the two receives.
 - The **Type** of the schema ports is not checked while the program runs.

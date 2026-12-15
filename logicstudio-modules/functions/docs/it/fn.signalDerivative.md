@@ -43,7 +43,7 @@ A ogni nuovo **valore** il blocco confronta il valore con il precedente: velocit
 Il valore arriva ogni secondo: 0, 10, 30, 30 (con **Al** secondo):
 
 ```
-[Costante · Variabile: 0] valore ──▶ valore [Derivata di un segnale (d/dt)] velocità di variazione ──▶ valore [Print (console.log)]
+[Valore Numero: 0] valore ──▶ valore [Derivata di un segnale (d/dt)] velocità di variazione ──▶ valore [Print (console.log)]
 ```
 
 Il primo valore non scrive niente; poi scrive `10`, `20`, `0`.

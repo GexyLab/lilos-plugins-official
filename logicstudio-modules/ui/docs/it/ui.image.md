@@ -80,11 +80,11 @@ Finestra «Coda»
 ```
 
 ```
-[Campo numerico: Persone in coda] valore ──▶ a [Confronto (== ≠ < >): a > b] se vero  ──▶ invia [Costante · Variabile: risorse/rosso.png] valore ──▶ sorgente [Immagine: image1]
-[Costante · Variabile: 10] valore ──▶ b                    se falso ──▶ invia [Costante · Variabile: risorse/verde.png] valore ──▶ sorgente
+[Campo numerico: Persone in coda] valore ──▶ a [Confronto (== ≠ < >): a > b] se vero  ──▶ invia [Valore Stringa: risorse/rosso.png] valore ──▶ sorgente [Immagine: image1]
+[Valore Numero: 10]        valore ──▶ b                    se falso ──▶ invia [Valore Stringa: risorse/verde.png] valore ──▶ sorgente
 ```
 
-Con più di 10 persone l'immagine diventa rossa, altrimenti verde. I due blocchi [Costante · Variabile (testo)](core.valueText) hanno l'ingresso **invia** collegato, quindi mandano il percorso solo dopo il confronto.
+Con più di 10 persone l'immagine diventa rossa, altrimenti verde. I due blocchi [Valore Stringa](core.valueText) hanno l'ingresso **invia** collegato, quindi mandano il percorso solo dopo il confronto.
 
 ### 3. La webcam in una finestra
 

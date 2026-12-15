@@ -40,9 +40,9 @@ For the general rules (inputs, "starts it", initial value, Exception) see [How a
 Add three inputs and name them `name`, `age` and `city`:
 
 ```
-[Constant · Variable: text "Ada"]  value ──▶ name  [Object literal { }] object ──▶ value [Print (console.log)]
-[Constant · Variable: number 36]   value ──▶ age
-[Constant · Variable: text "Rome"] value ──▶ city
+[String value: text "Ada"]  value ──▶ name  [Object literal { }] object ──▶ value [Print (console.log)]
+[String value: number 36]   value ──▶ age
+[String value: text "Rome"] value ──▶ city
 ```
 
 At start the console writes three lines, one for each value that arrives:

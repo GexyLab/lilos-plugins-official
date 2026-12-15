@@ -61,7 +61,7 @@ Window «VAT»
 
 ```
 [Number field: Price without VAT] value ──▶ a [Multiply (×)] result ──▶ value [Value: With VAT:]
-[Constant · Variable: 1.22]                     value ──▶ b
+[Number value: 1.22] value ──▶ b
 ```
 
 The user types 100 and presses Enter: you see «With VAT: 122.00 €».

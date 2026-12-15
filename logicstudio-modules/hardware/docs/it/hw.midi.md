@@ -60,7 +60,7 @@ La nota 60 è il Do centrale; ogni numero in più è un semitono.
 
 ```
 [MIDI ingresso · uscita: ingresso «USB Keyboard», Apri all'avvio] nota ──▶ oggetto [Get proprietà (obj.campo): type] valore ──▶ a [Confronto (== ≠ < >): a == b] risultato ──▶ accesa [Spia: lamp1]
-                                                                                                         [Costante · Variabile: "noteon"] valore ──▶ b
+                                                                                                         [Valore Stringa: "noteon"] valore ──▶ b
 ```
 
 La [Spia](ui.lamp) resta accesa finché tieni premuto un tasto.
@@ -68,7 +68,7 @@ La [Spia](ui.lamp) resta accesa finché tieni premuto un tasto.
 ### 2. Suonare una nota con un pulsante
 
 ```
-[Pulsante: Do] premuto ──▶ invia [Costante · Variabile: JSON {"type": "noteon", "note": 60}] valore ──▶ invia [MIDI ingresso · uscita: uscita «Microsoft GS Wavetable Synth», Apri all'avvio]
+[Pulsante: Do] premuto ──▶ invia [Valore Stringa: JSON {"type": "noteon", "note": 60}] valore ──▶ invia [MIDI ingresso · uscita: uscita «Microsoft GS Wavetable Synth», Apri all'avvio]
 ```
 
 Per fermare la nota manda poi `{"type": "noteoff", "note": 60}`.

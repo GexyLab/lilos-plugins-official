@@ -54,7 +54,7 @@ The **Also written** column is for [Convert (from · to)](unit.convert) and [Par
 ### 1. 3000 rpm to Hz
 
 ```
-[Constant · Variable: 3000] value ──▶ value [Frequency: rpm · Hz] result ──▶ value [Print (console.log)]
+[Number value: 3000] value ──▶ value [Frequency: rpm · Hz] result ──▶ value [Print (console.log)]
 ```
 
 Writes `50`.
@@ -62,7 +62,7 @@ Writes `50`.
 ### 2. 2.4 GHz to MHz
 
 ```
-[Constant · Variable: 2.4] value ──▶ value [Frequency: GHz · MHz] result ──▶ value [Print (console.log)]
+[Number value: 2.4] value ──▶ value [Frequency: GHz · MHz] result ──▶ value [Print (console.log)]
 ```
 
 Writes `2400`.

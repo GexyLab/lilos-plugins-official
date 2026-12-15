@@ -44,9 +44,9 @@ Con una lista di lunghezza N gli indici validi sono **da 0 a N** (uno in più ch
 ### 1. In mezzo
 
 ```
-[Costante · Variabile (JSON): ["a","b","c"]] valore ──▶ lista  [Inserisci (splice)] risultato ──▶ valore [Print (console.log)]
-[Costante · Variabile: 1]                    valore ──▶ indice
-[Costante · Variabile (testo): X]            valore ──▶ valore
+[Valore JSON: ["a","b","c"]] valore ──▶ lista  [Inserisci (splice)] risultato ──▶ valore [Print (console.log)]
+[Valore Numero: 1]           valore ──▶ indice
+[Valore Stringa: X]          valore ──▶ valore
 ```
 
 Scrive `["a","X","b","c"]`.

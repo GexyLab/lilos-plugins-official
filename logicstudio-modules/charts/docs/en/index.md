@@ -162,7 +162,7 @@ Window "Sales"
 
 ```
 [On start (main)] pulse ──▶ read [readFile: ~/sales.json, JSON] content ──▶ data [Columns: Sales by month]
-[Constant · Variable: {"North": 40, "South": 34}] value ──▶ data [Bars: Total by zone]
+[JSON value: {"North": 40, "South": 34}] value ──▶ data [Bars: Total by zone]
 ```
 
 The Columns show three months with two columns each (North and South) and the legend; the Bars show North on top (40) and South below (34), with the values at the end of the bars. [readFile](lilos.fileRead) is from the [lilOS blocks](lilos) module.

@@ -40,12 +40,12 @@ Colours are written `#rrggbb`, `#rrggbbaa`, `rgb()`, `hsl()` or with a name (`re
 ### 1. A coloured state
 
 ```
-[Compare (== != < >): a > b] if true  ──▶ send [Constant · Variable (text): "red"]   value ──▶ colour [Styled text: state]
-[Compare (== != < >): a > b] if false ──▶ send [Constant · Variable (text): "green"] value ──▶ colour [Styled text: state]
+[Compare (== != < >): a > b] if true  ──▶ send [String value: "red"]   value ──▶ colour [Styled text: state]
+[Compare (== != < >): a > b] if false ──▶ send [String value: "green"] value ──▶ colour [Styled text: state]
 [Template string: "Temperature {t} °C"] text ──▶ text [Styled text: state]
 ```
 
-The [Compare](core.compare) receives the temperature on **a** and the threshold on **b**; the two [Constant · Variable (text)](core.valueText) blocks, with **send** shown and linked. The text shows the temperature and turns red when it exceeds the threshold, green when it goes back under.
+The [Compare](core.compare) receives the temperature on **a** and the threshold on **b**; the two [String value](core.valueText) blocks, with **send** shown and linked. The text shows the temperature and turns red when it exceeds the threshold, green when it goes back under.
 
 ### 2. A title
 

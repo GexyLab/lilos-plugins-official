@@ -63,7 +63,7 @@ The engine takes these steps, in order. If one fails, the program does not start
 3. **Saving.** An active program is saved in the engine, with a copy of the project. At most 2 MB of project: beyond that, «Progetto troppo grande per un programma attivo (al massimo 2 MB)» ("Project too big for an active program (at most 2 MB)").
 4. **The worker.** If you do not have a worker yet (the thread where your programs run), the engine opens it. Here the memory of everybody counts: if it is not enough, the program stops at once with the message «Logic Studio usa già … MB: al massimo … MB per tutti» ("Logic Studio already uses … MB: at most … MB for everybody").
 5. **Starting the blocks.** In the worker the program starts like this:
-   - every block that has something to do at start does it (for example the [Constant · Variable (number)](core.valueNumber) block, if nothing is linked to **send**, sends its value);
+   - every block that has something to do at start does it (for example the [Number value](core.valueNumber) block, if nothing is linked to **send**, sends its value);
    - what the blocks send in this phase arrives only once every block has done its start: a block never works before its own (an [Increment (++)](core.increment) linked to [On start (main)](core.onStart) still starts from **Start from**, since version 1.13.1 of the engine);
    - then every input that has a **start value** receives it;
    - then the blocks that run by themselves in a loop start.
@@ -229,7 +229,7 @@ Press **Test**: in the main console 1, 2, 3… appear, one line per second. Afte
 ### 2. A loop of links
 
 ```
-[Constant · Variable: 1] value ──▶ a [Add (+)] result ──▶ b [the same Add (+)]
+[Number value: 1] value ──▶ a [Add (+)] result ──▶ b [the same Add (+)]
 ```
 
 The **result** of the [Add (+)](core.add) block comes back to its input **b**: every result makes it work again, and the block never stops (1, 2, 3, 4…). After 10000 runs in 10 seconds the engine stops the program with «Troppe esecuzioni: più di 10000 in 10 secondi (un ciclo di collegamenti?)». To really count use the [Increment (++)](core.increment), or untick **starts it** on the input that closes the circuit.

@@ -68,10 +68,10 @@ Finestra «Ordine»
 Aggiungi al blocco [Switch · Case](core.switch) le uscite **S**, **M**, **L**, **XL**:
 
 ```
-[Pulsanti di opzione: Taglia] valore ──▶ valore [Switch · Case] S  ──▶ invia [Costante · Variabile: 9]  valore ──▶ valore [Valore: Prezzo:]
-                                                       M  ──▶ invia [Costante · Variabile: 10] valore ──▶ valore
-                                                       L  ──▶ invia [Costante · Variabile: 11] valore ──▶ valore
-                                                       XL ──▶ invia [Costante · Variabile: 12] valore ──▶ valore
+[Pulsanti di opzione: Taglia] valore ──▶ valore [Switch · Case] S  ──▶ invia [Valore Numero: 9] valore ──▶ valore [Valore: Prezzo:]
+                                                       M  ──▶ invia [Valore Numero: 10] valore ──▶ valore
+                                                       L  ──▶ invia [Valore Numero: 11] valore ──▶ valore
+                                                       XL ──▶ invia [Valore Numero: 12] valore ──▶ valore
 ```
 
 Scegliendo **L**, il prezzo diventa «11,00 €». (Il prezzo di M non si vede finché l'utente non sceglie qualcosa: per mostrarlo subito, collega un blocco [All'avvio (main)](core.onStart) anche all'ingresso **invia** del blocco che manda 10.)
@@ -81,11 +81,11 @@ Scegliendo **L**, il prezzo diventa «11,00 €». (Il prezzo di M non si vede f
 Lo schema dà le opzioni all'avvio, con un codice diverso dal testo:
 
 ```
-[Costante · Variabile: JSON] valore ──▶ opzioni [Pulsanti di opzione: Spedizione]
+[Valore Stringa: JSON] valore ──▶ opzioni [Pulsanti di opzione: Spedizione]
 [Pulsanti di opzione: Spedizione] valore ──▶ valore [Print (console.log)]
 ```
 
-Il blocco [Costante · Variabile (JSON)](core.valueJson) contiene `[{"value":"std","label":"Standard (3-5 giorni)"},{"value":"exp","label":"Espresso (24 ore)"}]`. L'utente vede i due testi lunghi; scegliendo «Espresso (24 ore)» la console scrive `exp`.
+Il blocco [Valore JSON](core.valueJson) contiene `[{"value":"std","label":"Standard (3-5 giorni)"},{"value":"exp","label":"Espresso (24 ore)"}]`. L'utente vede i due testi lunghi; scegliendo «Espresso (24 ore)» la console scrive `exp`.
 
 ## Accessibilità e tastiera
 

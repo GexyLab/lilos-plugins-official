@@ -36,7 +36,7 @@ Quando un elemento è «uguale» al valore cercato:
 ### 1. Un nome nell'elenco degli invitati
 
 ```
-[Costante · Variabile (JSON): ["Anna","Bruno","Carla"]] valore ──▶ lista  [Includes · IndexOf] trovato   ──▶ accesa [Spia]
+[Valore JSON: ["Anna","Bruno","Carla"]] valore ──▶ lista  [Includes · IndexOf] trovato   ──▶ accesa [Spia]
 [Campo di testo: nome]                    testo  ──▶ valore                       posizione ──▶ valore [Valore mostrato]
 ```
 

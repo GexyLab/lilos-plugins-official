@@ -37,9 +37,9 @@ This block is in the **Objects** category. To work on lists (add, sort, filter, 
 ### 1. Three values in order
 
 ```
-[Constant · Variable: text "a"]      value ──▶ 1  [Array literal [ ]] list ──▶ value [Print (console.log)]
-[Constant · Variable: text "b"]      value ──▶ 2
-[Constant · Variable: JSON {"z":1}]  value ──▶ 3
+[String value: text "a"]     value ──▶ 1  [Array literal [ ]] list ──▶ value [Print (console.log)]
+[String value: text "b"]     value ──▶ 2
+[String value: JSON {"z":1}] value ──▶ 3
 ```
 
 At start the three values arrive one after the other and the console writes:
@@ -53,9 +53,9 @@ At start the three values arrive one after the other and the console writes:
 ### 2. The options of a Selection
 
 ```
-[Constant · Variable: text "Red"]   value ──▶ 1  [Array literal [ ]] list ──▶ options [Selection: color]
-[Constant · Variable: text "Green"] value ──▶ 2
-[Constant · Variable: text "Blue"]  value ──▶ 3
+[String value: text "Red"]   value ──▶ 1  [Array literal [ ]] list ──▶ options [Selection: color]
+[String value: text "Green"] value ──▶ 2
+[String value: text "Blue"]  value ──▶ 3
 ```
 
 The last list that arrives, `["Red", "Green", "Blue"]`, becomes the list of choices of the [Selection](ui.select) (the object of the component in the schema).

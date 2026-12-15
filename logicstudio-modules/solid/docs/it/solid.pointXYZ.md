@@ -28,7 +28,7 @@ A ogni punto che arriva il blocco manda le tre coordinate sulle tre uscite. Con 
 ### 1. Le coordinate di un punto
 
 ```
-[Costante · Variabile: [3,-4,12]] valore ──▶ punto  [Coordinate di un punto] x ──▶ valore [Print (console.log)]
+[Valore JSON: [3,-4,12]] valore ──▶ punto  [Coordinate di un punto] x ──▶ valore [Print (console.log)]
                                                                              y ──▶ valore [Print (console.log)]
                                                                              z ──▶ valore [Print (console.log)]
 ```
@@ -44,7 +44,7 @@ Scrive queste righe, una per uscita:
 ### 2. Un oggetto {x, y} senza z
 
 ```
-[Costante · Variabile: {"x":5,"y":6}] valore ──▶ punto  [Coordinate di un punto] x ──▶ valore [Print (console.log)]
+[Valore JSON: {"x":5,"y":6}] valore ──▶ punto  [Coordinate di un punto] x ──▶ valore [Print (console.log)]
                                                                                  y ──▶ valore [Print (console.log)]
                                                                                  z ──▶ valore [Print (console.log)]
 ```

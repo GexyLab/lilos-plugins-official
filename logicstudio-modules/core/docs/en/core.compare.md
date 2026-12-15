@@ -83,11 +83,11 @@ With the slider at 25 the [Lamp](ui.lamp) is off (**no**); at 31 it turns on (**
 ### 2. Do a different thing in the two cases
 
 ```
-[Number field: age] value ──▶ a [Compare (== != < >): a ≥ b] if true  ──▶ send [Constant · Variable (text): "Welcome"]
-                                                  if false ──▶ send [Constant · Variable (text): "Access denied"]
+[Number field: age] value ──▶ a [Compare (== != < >): a ≥ b] if true  ──▶ send [String value: "Welcome"]
+                                                  if false ──▶ send [String value: "Access denied"]
 ```
 
-With **b** initially `18`: if the user writes 20, **if true** goes off and the first [Constant · Variable (text)](core.valueText) sends `Welcome`; if they write 15, **if false** goes off.
+With **b** initially `18`: if the user writes 20, **if true** goes off and the first [String value](core.valueText) sends `Welcome`; if they write 15, **if false** goes off.
 
 ### 3. An equal word
 

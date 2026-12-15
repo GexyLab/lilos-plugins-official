@@ -47,7 +47,7 @@ Quando arriva un valore su **x** (o un nuovo **f**) il blocco calcola la funzion
 ### 1. Un valore
 
 ```
-[Costante · Variabile: 3] valore ──▶ x [Calcola f(x): x^2 + 1] f(x) ──▶ valore [Print (console.log)]
+[Valore Numero: 3] valore ──▶ x [Calcola f(x): x^2 + 1] f(x) ──▶ valore [Print (console.log)]
 ```
 
 Scrive `10`.
@@ -89,6 +89,6 @@ Funzione `sin(pi x)` con **x** = 1: scrive `1.22464679914735e-16`, cioè zero co
 - [Tabella valori](fn.table) per calcolare la funzione su tanti punti vicini
 - [Funzione f(x)](fn.define) per dare un valore ai parametri
 - [Derivata in un punto f'(x)](fn.derivativeAt) per la derivata nello stesso punto
-- [Costante · Variabile (numero)](core.valueNumber) per dare un valore a **x**
+- [Valore Numero](core.valueNumber) per dare un valore a **x**
 - [Funzioni e derivate](functions), la sintassi delle espressioni e tutti i blocchi
 - [Come funziona un blocco](ide/blocks)

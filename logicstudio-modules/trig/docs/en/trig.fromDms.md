@@ -53,9 +53,9 @@ The result is rounded to **15 significant digits**.
 ### 1. From three numbers
 
 ```
-[Constant · Variable: 45] value ──▶ degrees [Degrees, minutes, seconds → degrees] angle (°) ──▶ value [Print (console.log)]
-[Constant · Variable: 30] value ──▶ minutes
-[Constant · Variable: 15] value ──▶ seconds
+[Number value: 45] value ──▶ degrees [Degrees, minutes, seconds → degrees] angle (°) ──▶ value [Print (console.log)]
+[Number value: 30] value ──▶ minutes
+[Number value: 15] value ──▶ seconds
 ```
 
 Writes `45.5041666666667`.

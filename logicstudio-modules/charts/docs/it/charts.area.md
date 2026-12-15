@@ -106,7 +106,7 @@ Finestra «Consumi»
 ```
 
 ```
-[Costante · Variabile (JSON): {"Gen": {"Acqua": 30, "Concime": 10, "Energia": 25}, "Feb": {"Acqua": 28, "Concime": 12, "Energia": 22}, "Mar": {"Acqua": 35, "Concime": 15, "Energia": 18}}] valore ──▶ dati [Aree: Consumi]
+[Valore JSON: {"Gen": {"Acqua": 30, "Concime": 10, "Energia": 25}, "Feb": {"Acqua": 28, "Concime": 12, "Energia": 22}, "Mar": {"Acqua": 35, "Concime": 15, "Energia": 18}}] valore ──▶ dati [Aree: Consumi]
 ```
 
 Tre fasce una sopra l'altra; la cima a gennaio è 65 €, a febbraio 62 €, a marzo 68 €. Il riquadro su «Feb» dice «Acqua 28 €», «Concime 12 €», «Energia 22 €».

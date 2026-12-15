@@ -42,7 +42,7 @@ The disks of the computer where lilOS runs: for each one the total, used and fre
 
 ```
 [fsSize (disks): every 600 s] fullest (%) ──▶ a [Compare (== != < >): a > b] result ──▶ value [On change (edge)] becomes true ──▶ send [Notify: "Disk almost full"]
-                              [Constant · Variable: 90]  value ──▶ b
+                              [Number value: 90]         value ──▶ b
 ```
 
 ## Errors

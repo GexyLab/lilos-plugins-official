@@ -47,7 +47,7 @@ The block differentiates the function symbolically from 0 to **Order** times, co
 `e^x`, **Order** 3, **x₀** = 0:
 
 ```
-[Constant · Variable: 0] value ──▶ x₀ [Taylor polynomial: e^x] polynomial ──▶ value [Print (console.log)]
+[Number value: 0] value ──▶ x₀ [Taylor polynomial: e^x] polynomial ──▶ value [Print (console.log)]
 ```
 
 Writes `x^3/6 + x^2/2 + x + 1`. **coefficients** is `[1,1,0.5,0.166666666666667]`.

@@ -6,10 +6,10 @@
 
 | Value of **Kind** | Block that replaces it |
 |---|---|
-| number | [Constant · Variable (number)](core.valueNumber) |
-| text | [Constant · Variable (text)](core.valueText) |
-| Boolean | [Constant · Variable (Boolean)](core.valueBool) |
-| JSON | [Constant · Variable (JSON)](core.valueJson) |
+| number | [Number value](core.valueNumber) |
+| text | [String value](core.valueText) |
+| Boolean | [Boolean value](core.valueBool) |
+| JSON | [JSON value](core.valueJson) |
 
 The new blocks work the same way (the hidden inputs **send** and **set**, the value that goes out at the start if **send** is not linked), but their output **value** has the type of the data (number, text or Boolean; any for JSON) and the setting **Value** is a field suited to the kind: a number, a text on several lines, a **Yes** box, a JSON text. For the rules, the examples and the errors see the pages of the new blocks.
 

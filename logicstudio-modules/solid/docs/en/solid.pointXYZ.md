@@ -28,7 +28,7 @@ At every point that arrives the block sends the three coordinates on the three o
 ### 1. The coordinates of a point
 
 ```
-[Constant · Variable: [3,-4,12]] value ──▶ point  [Coordinates of a point] x ──▶ value [Print (console.log)]
+[JSON value: [3,-4,12]] value ──▶ point  [Coordinates of a point] x ──▶ value [Print (console.log)]
                                                                            y ──▶ value [Print (console.log)]
                                                                            z ──▶ value [Print (console.log)]
 ```
@@ -44,7 +44,7 @@ Writes these lines, one per output:
 ### 2. An {x, y} object without z
 
 ```
-[Constant · Variable: {"x":5,"y":6}] value ──▶ point  [Coordinates of a point] x ──▶ value [Print (console.log)]
+[JSON value: {"x":5,"y":6}] value ──▶ point  [Coordinates of a point] x ──▶ value [Print (console.log)]
                                                                                y ──▶ value [Print (console.log)]
                                                                                z ──▶ value [Print (console.log)]
 ```

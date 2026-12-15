@@ -80,11 +80,11 @@ A signal with an impulse response `[1, 0, 0, 0, 0.5]`: the output is the signal 
 
 ### 3. A moving average with the impulse response
 
-A [Constant · Variable (JSON)](core.valueJson) with `[0.2, 0.2, 0.2, 0.2, 0.2]` as the impulse response **h**: the output is the 5-sample moving average of the signal (like an [FIR filter (firwin)](sig.fir) of the moving average kind, but on a whole frame and with no state between one frame and the next).
+A [JSON value](core.valueJson) with `[0.2, 0.2, 0.2, 0.2, 0.2]` as the impulse response **h**: the output is the 5-sample moving average of the signal (like an [FIR filter (firwin)](sig.fir) of the moving average kind, but on a whole frame and with no state between one frame and the next).
 
 ```
 [Oscillator (waveform generator)] signal ──▶ signal (a) [Convolution (np.convolve)] signal ──▶ signal or spectrum [To chart]
-[Constant · Variable: [0.2, 0.2, 0.2, 0.2, 0.2]] value ──▶ impulse response h (b)
+[JSON value: [0.2, 0.2, 0.2, 0.2, 0.2]] value ──▶ impulse response h (b)
 ```
 
 With the mode **same length as a** the output has the length and the time of the signal.

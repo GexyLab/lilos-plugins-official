@@ -61,7 +61,7 @@ At every new value on an input the block recalculates the result with the last v
 
 ```
 [Oscillator (waveform generator)] signal ──▶ a [Add · Multiply signals] signal ──▶ signal [To chart]
-[Constant · Variable: 2]          value  ──▶ b
+[Number value: 2]                 value  ──▶ b
 ```
 
 With **Add**, a sine from −1 to +1 becomes a sine from 1 to 3. The number 2 counts for every sample.

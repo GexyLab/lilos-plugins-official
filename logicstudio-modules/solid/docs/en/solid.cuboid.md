@@ -39,9 +39,9 @@ With the measures *a*, *b*, *c*:
 ### 1. A 3 × 4 × 12 box
 
 ```
-[Constant · Variable: 3] value ──▶ length a   [Cuboid] volume ──▶ value [Print (console.log)]
-[Constant · Variable: 4] value ──▶ width b             total area ──▶ value [Print (console.log)]
-[Constant · Variable: 12] value ──▶ height c           diagonal ──▶ value [Print (console.log)]
+[Number value: 3] value ──▶ length a   [Cuboid] volume ──▶ value [Print (console.log)]
+[Number value: 4] value ──▶ width b             total area ──▶ value [Print (console.log)]
+[Number value: 12] value ──▶ height c           diagonal ──▶ value [Print (console.log)]
 ```
 
 Writes these lines, one per output:
@@ -55,9 +55,9 @@ Writes these lines, one per output:
 ### 2. A brick 25 × 12 × 6.5
 
 ```
-[Constant · Variable: 25] value ──▶ length a   [Cuboid] volume ──▶ value [Print (console.log)]
-[Constant · Variable: 12] value ──▶ width b             lateral area ──▶ value [Print (console.log)]
-[Constant · Variable: 6.5] value ──▶ height c
+[Number value: 25] value ──▶ length a   [Cuboid] volume ──▶ value [Print (console.log)]
+[Number value: 12] value ──▶ width b             lateral area ──▶ value [Print (console.log)]
+[Number value: 6.5] value ──▶ height c
 ```
 
 Writes these lines, one per output:

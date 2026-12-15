@@ -43,8 +43,8 @@ A ogni valore che arriva il blocco fa l'operazione scelta. Per xⁿ e ⁿ√x as
 Operazione **xⁿ**, **x** = 2 e **n** = 10:
 
 ```
-[Costante · Variabile: 2] valore ──▶ x [Potenze e radici] risultato ──▶ valore [Print (console.log)]
-[Costante · Variabile: 10] valore ──▶ n
+[Valore Numero: 2] valore ──▶ x [Potenze e radici] risultato ──▶ valore [Print (console.log)]
+[Valore Numero: 10] valore ──▶ n
 ```
 
 Scrive `1024`.

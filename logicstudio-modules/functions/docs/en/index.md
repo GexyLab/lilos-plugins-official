@@ -168,7 +168,7 @@ The blocks that take a number also accept a text with a number (`"2,5"` and `"2.
 ## See also
 
 - [Integrals](integrals) to integrate the same functions, for example [Definite integral ∫ₐᵇ f(x) dx](int.definite) and [Antiderivative (indefinite integral)](int.primitive)
-- [Basic blocks](core), for example [Constant · Variable (number)](core.valueNumber) and [Print (console.log)](core.consoleWrite)
+- [Basic blocks](core), for example [Number value](core.valueNumber) and [Print (console.log)](core.consoleWrite)
 - [Charts](charts) to draw a [Table of values](fn.table)
 - [3D surface](p3d.surface), [Contour plot](cart.contour), [Colour map](cart.colormap), [Vector field](cart.vector) and [Field lines](cart.streamlines) to draw a [Grid z = f(x, y)](fn.grid) and a [Vector field (u, v)](fn.field)
 - [Quantities and units](units) for degrees and radians

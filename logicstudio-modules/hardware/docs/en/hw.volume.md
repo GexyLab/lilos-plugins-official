@@ -46,7 +46,7 @@ The [Slider](ui.slider) starts from the current volume and changes it when you m
 
 ```
 [Interval (setInterval): 60 s] pulse ──▶ read [Now (date and time)] parts ──▶ object [Get property: hour] value ──▶ a [Compare (== != < >): a >= b] result ──▶ value [On change (edge)] value ──▶ mute [System volume (get · set · mute)]
-                                                                                    [Constant · Variable: 22] value ──▶ b
+                                                                                    [Number value: 22] value ──▶ b
 ```
 
 At 22 the computer goes mute (and at 0 the mute is removed).

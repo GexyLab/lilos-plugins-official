@@ -87,8 +87,8 @@ L'[Indicatore](ui.gauge) della finestra si muove con il valore letto dall'Arduin
 ### 2. Mandare comandi con un pulsante
 
 ```
-[Pulsante: Accendi] premuto ──▶ invia [Costante · Variabile: "LED ON"] valore ──▶ tx [SerialPort (porta seriale COM): COM3, aggiunto \n] rx ──▶ valore [Print (console.log)]
-[Pulsante: Spegni]  premuto ──▶ invia [Costante · Variabile: "LED OFF"] valore ──▶ tx
+[Pulsante: Accendi] premuto ──▶ invia [Valore Stringa: "LED ON"] valore ──▶ tx [SerialPort (porta seriale COM): COM3, aggiunto \n] rx ──▶ valore [Print (console.log)]
+[Pulsante: Spegni]  premuto ──▶ invia [Valore Stringa: "LED OFF"] valore ──▶ tx
 [All'avvio (main)]  impulso ──▶ apri
 ```
 

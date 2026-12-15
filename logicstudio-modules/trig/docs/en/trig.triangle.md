@@ -72,9 +72,9 @@ Then it computes the area `½·b·c·sin α`, the perimeter, the heights `2 × a
 ### 1. Three sides
 
 ```
-[Constant · Variable: 3] value ──▶ side a [Solve a triangle: °] gamma ──▶ value [Print (console.log)]
-[Constant · Variable: 4] value ──▶ side b
-[Constant · Variable: 5] value ──▶ side c
+[Number value: 3] value ──▶ side a [Solve a triangle: °] gamma ──▶ value [Print (console.log)]
+[Number value: 4] value ──▶ side b
+[Number value: 5] value ──▶ side c
 ```
 
 Writes `90`. The other outputs: α `36.869897645844`, β `53.130102354156`, area `6`, perimeter `12`, heights `4`, `3` and `2.4`, inradius `1`, circumradius `2.5`, solutions `1`.

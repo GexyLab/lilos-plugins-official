@@ -35,9 +35,9 @@ Il blocco aspetta di avere **matrice**, **riga** e **colonna**; poi, a ogni valo
 ### 1. Una cella
 
 ```
-[Costante · Variabile (JSON): [[1,2,3],[4,5,6]]] valore ──▶ matrice [Leggi m[r][c]] valore ──▶ valore [Print (console.log)]
-[Costante · Variabile: 1]                        valore ──▶ riga
-[Costante · Variabile: 2]                        valore ──▶ colonna
+[Valore JSON: [[1,2,3],[4,5,6]]] valore ──▶ matrice [Leggi m[r][c]] valore ──▶ valore [Print (console.log)]
+[Valore Numero: 1]               valore ──▶ riga
+[Valore Numero: 2]               valore ──▶ colonna
 ```
 
 Scrive `6` (seconda riga, terza colonna).
@@ -51,7 +51,7 @@ Sulla stessa matrice, riga `-1` e colonna `-3` danno `4` (ultima riga, prima col
 ```
 [Campo numerico: riga]    valore ──▶ riga    [Leggi m[r][c]] valore ──▶ valore [Valore mostrato]
 [Campo numerico: colonna] valore ──▶ colonna
-[Costante · Variabile (JSON): [[1,2,3],[2,4,6],[3,6,9]]] valore ──▶ matrice
+[Valore JSON: [[1,2,3],[2,4,6],[3,6,9]]] valore ──▶ matrice
 ```
 
 Scrivendo 2 nel campo **riga** e 1 nel campo **colonna** il [Valore mostrato](ui.value) indica `6`. Per contare da 1 nei campi, togli 1 con [Sottrazione (−)](core.subtract) prima di **riga** e **colonna**.

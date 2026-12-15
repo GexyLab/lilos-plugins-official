@@ -59,7 +59,7 @@ No input is linked: it calculates at the start. It writes `x*e^x - e^x`. With **
 ### 2. A polynomial with the constant
 
 ```
-[Constant · Variable: 3x^2+2x+1] value ──▶ f [Antiderivative, C = 5] F (antiderivative) ──▶ value [Print (console.log)]
+[String value: 3x^2+2x+1] value ──▶ f [Antiderivative, C = 5] F (antiderivative) ──▶ value [Print (console.log)]
 ```
 
 Writes `x^3 + x^2 + x + 5`.

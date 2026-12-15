@@ -58,7 +58,7 @@ Nessun ingresso collegato: calcola all'avvio. Scrive `3`. L'integrale è `9` e *
 ### 2. La media di un'onda
 
 ```
-[Costante · Variabile: pi] valore ──▶ b [Valore medio: sin(x), a = 0] valore medio ──▶ valore [Print (console.log)]
+[Valore Stringa: pi] valore ──▶ b [Valore medio: sin(x), a = 0] valore medio ──▶ valore [Print (console.log)]
 ```
 
 Scrive `0.636619772367581` (2/π). Con le altre uscite collegate: **integrale** `2`, **c** `0.69010709137454`.

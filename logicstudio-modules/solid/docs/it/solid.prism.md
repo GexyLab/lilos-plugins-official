@@ -40,9 +40,9 @@ Con *n* lati di lunghezza *s* e altezza *h*:
 ### 1. Un prisma esagonale, lato 2, altezza 10
 
 ```
-[Costante · Variabile: 6] valore ──▶ lati della base  [Prisma retto regolare] volume ──▶ valore [Print (console.log)]
-[Costante · Variabile: 2] valore ──▶ lato                                     area totale ──▶ valore [Print (console.log)]
-[Costante · Variabile: 10] valore ──▶ altezza
+[Valore Numero: 6] valore ──▶ lati della base  [Prisma retto regolare] volume ──▶ valore [Print (console.log)]
+[Valore Numero: 2] valore ──▶ lato                                     area totale ──▶ valore [Print (console.log)]
+[Valore Numero: 10] valore ──▶ altezza
 ```
 
 Scrive queste righe, una per uscita:
@@ -55,9 +55,9 @@ Scrive queste righe, una per uscita:
 ### 2. Un prisma a base quadrata, lato 3, altezza 5
 
 ```
-[Costante · Variabile: 4] valore ──▶ lati della base  [Prisma retto regolare] area di base ──▶ valore [Print (console.log)]
-[Costante · Variabile: 3] valore ──▶ lato                                     volume ──▶ valore [Print (console.log)]
-[Costante · Variabile: 5] valore ──▶ altezza                                  apotema di base ──▶ valore [Print (console.log)]
+[Valore Numero: 4] valore ──▶ lati della base  [Prisma retto regolare] area di base ──▶ valore [Print (console.log)]
+[Valore Numero: 3] valore ──▶ lato                                     volume ──▶ valore [Print (console.log)]
+[Valore Numero: 5] valore ──▶ altezza                                  apotema di base ──▶ valore [Print (console.log)]
 ```
 
 Scrive queste righe, una per uscita:

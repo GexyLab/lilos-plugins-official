@@ -164,7 +164,7 @@ One block per constant: 25 mathematical, 45 physical and 17 astronomical and Ear
 
 ## How to use them
 
-Drag into the schema the block of the constant you need: it has no settings. As for [Constant · Variable (number)](core.valueNumber), the value goes out **once at the start** of the schema; if you link the hidden input **send**, it goes out instead at each pulse that arrives there.
+Drag into the schema the block of the constant you need: it has no settings. As for [Number value](core.valueNumber), the value goes out **once at the start** of the schema; if you link the hidden input **send**, it goes out instead at each pulse that arrives there.
 
 The **value** output is always visible. The others (**symbol**, and for physical and astronomical constants **unit** and **uncertainty**) are hidden by default: show them with the **eye** in Properties when you need them.
 

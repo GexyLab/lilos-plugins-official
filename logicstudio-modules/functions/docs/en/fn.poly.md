@@ -46,7 +46,7 @@ The coefficients arrive in a list of numbers. With the order **From the highest 
 `x³ − 6x² + 11x − 6`, list `[1, -6, 11, -6]` (from the highest power), **x** = 2:
 
 ```
-[Constant · Variable (list): 1, -6, 11, -6] value ──▶ coefficients [Polynomial: value and roots] real roots ──▶ value [Print (console.log)]
+[JSON value: [1, -6, 11, -6]] value ──▶ coefficients [Polynomial: value and roots] real roots ──▶ value [Print (console.log)]
 ```
 
 Writes `[1,2,3]`. On the other outputs: **p(x)** = 0, **degree** = 3, **expression** = `x^3 - 6x^2 + 11x - 6`, **derivative coefficients** = `[3,-12,11]`.

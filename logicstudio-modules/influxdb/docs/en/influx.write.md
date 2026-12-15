@@ -73,7 +73,7 @@ Settings: **Measurement** `ambiente`, **Tags** `{"sito": "casa"}`. One added inp
 
 ```
 [InfluxDB · Connection (connect)] connection ──▶ connection [InfluxDB · Write point (write)] done ──▶ value [Print (console.log)]
-[Constant · Variable: cucina] value ──▶ stanza                    Exception ──▶ value [Print (console.log): error]
+[String value: cucina] value ──▶ stanza                    Exception ──▶ value [Print (console.log): error]
 [Number field: temperature] value ──▶ fields
 [Interval (setInterval): 60 s] pulse ──▶ run
 ```

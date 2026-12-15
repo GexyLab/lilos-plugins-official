@@ -34,8 +34,8 @@ Il blocco aspetta piano e punto. I coefficienti non devono essere tutti 0 per a,
 ### 1. Il punto (1, 2, 8) dal piano z = 5
 
 ```
-[Costante · Variabile: {"a":0,"b":0,"c":1,"d":-5}] valore ──▶ piano  [Distanza punto–piano] distanza ──▶ valore [Print (console.log)]
-[Costante · Variabile: [1,2,8]] valore ──▶ punto                                            proiezione sul piano ──▶ valore [Print (console.log)]
+[Valore JSON: {"a":0,"b":0,"c":1,"d":-5}] valore ──▶ piano  [Distanza punto–piano] distanza ──▶ valore [Print (console.log)]
+[Valore JSON: [1,2,8]] valore ──▶ punto                                            proiezione sul piano ──▶ valore [Print (console.log)]
 ```
 
 Scrive queste righe, una per uscita:
@@ -48,8 +48,8 @@ Scrive queste righe, una per uscita:
 ### 2. Un piano come lista [a, b, c, d]: x + y + z = 3
 
 ```
-[Costante · Variabile: [1,1,1,-3]] valore ──▶ piano  [Distanza punto–piano] distanza ──▶ valore [Print (console.log)]
-[Costante · Variabile: [0,0,0]] valore ──▶ punto                            distanza con segno ──▶ valore [Print (console.log)]
+[Valore JSON: [1,1,1,-3]] valore ──▶ piano  [Distanza punto–piano] distanza ──▶ valore [Print (console.log)]
+[Valore JSON: [0,0,0]] valore ──▶ punto                            distanza con segno ──▶ valore [Print (console.log)]
                                                                             proiezione sul piano ──▶ valore [Print (console.log)]
 ```
 

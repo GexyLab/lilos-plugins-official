@@ -60,7 +60,7 @@ The **Also written** column is for [Convert (from · to)](unit.convert) and [Par
 ### 1. 2.5 ha to m²
 
 ```
-[Constant · Variable: 2.5] value ──▶ value [Area: ha · m²] result ──▶ value [Print (console.log)]
+[Number value: 2.5] value ──▶ value [Area: ha · m²] result ──▶ value [Print (console.log)]
 ```
 
 Writes `25000`.
@@ -68,7 +68,7 @@ Writes `25000`.
 ### 2. 1000 ft² to m²
 
 ```
-[Constant · Variable: 1000] value ──▶ value [Area: ft² · m²] result ──▶ value [Print (console.log)]
+[Number value: 1000] value ──▶ value [Area: ft² · m²] result ──▶ value [Print (console.log)]
 ```
 
 Writes `92.90304`.

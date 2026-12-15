@@ -59,7 +59,7 @@ Nessun ingresso collegato: calcola all'avvio. Scrive `x*e^x - e^x`. Con **∫ f 
 ### 2. Un polinomio con la costante
 
 ```
-[Costante · Variabile: 3x^2+2x+1] valore ──▶ f [Primitiva, C = 5] F (primitiva) ──▶ valore [Print (console.log)]
+[Valore Stringa: 3x^2+2x+1] valore ──▶ f [Primitiva, C = 5] F (primitiva) ──▶ valore [Print (console.log)]
 ```
 
 Scrive `x^3 + x^2 + x + 5`.

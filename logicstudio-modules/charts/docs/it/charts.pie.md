@@ -82,7 +82,7 @@ Finestra «Spese»
 ```
 
 ```
-[Costante · Variabile (JSON): {"Acqua": 45, "Concime": 25, "Energia": 18, "Altro": 12}] valore ──▶ dati [Torta · Ciambella: Spese di ottobre]
+[Valore JSON: {"Acqua": 45, "Concime": 25, "Energia": 18, "Altro": 12}] valore ──▶ dati [Torta · Ciambella: Spese di ottobre]
 ```
 
 Quattro fette (45%, 25%, 18%, 12%) e al centro «100 €» con sotto «totale». Un clic sulla fetta dell'energia manda `{"name": "Energia", "value": 18, "share": 0.18, "index": 2}`.
@@ -90,7 +90,7 @@ Quattro fette (45%, 25%, 18%, 12%) e al centro «100 €» con sotto «totale».
 ### 2. Più di sei voci
 
 ```
-[Costante · Variabile (JSON): {"Foto": 120, "Video": 300, "Musica": 80, "Documenti": 40, "Archivi": 25, "Programmi": 60, "Varie": 10, "Temporanei": 5}] valore ──▶ dati [Torta · Ciambella: Disco]
+[Valore JSON: {"Foto": 120, "Video": 300, "Musica": 80, "Documenti": 40, "Archivi": 25, "Programmi": 60, "Varie": 10, "Temporanei": 5}] valore ──▶ dati [Torta · Ciambella: Disco]
 ```
 
 Otto voci, quindi restano le 5 più grandi (Video 300, Foto 120, Musica 80, Programmi 60, Documenti 40), disegnate nell'ordine dei dati: Foto, Video, Musica, Documenti, Programmi. Archivi, Varie e Temporanei diventano l'ultima fetta, grigia, «Altro», da 40. Il riquadro di quella fetta elenca «Archivi, Varie, Temporanei».

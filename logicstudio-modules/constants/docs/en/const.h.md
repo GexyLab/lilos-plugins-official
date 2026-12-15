@@ -56,5 +56,5 @@ Show with the **eye** the input **send** and the outputs **symbol** and **unit**
 ## See also
 
 - The other constants of the group "The 7 defining constants of the SI, and ħ": [Speed of light in vacuum · c](const.c), [Reduced Planck constant (h/2π) · ħ](const.hbar), [Elementary charge · e](const.qe), [Boltzmann constant · k](const.kB), [Avogadro constant · Nᴀ](const.NA), [Caesium hyperfine frequency · ΔνCs](const.dnuCs), [Luminous efficacy (540 THz) · Kcd](const.Kcd)
-- [Constants](constants): the list of all the constants, [Constant · Variable (number)](core.valueNumber) for any number
+- [Constants](constants): the list of all the constants, [Number value](core.valueNumber) for any number
 - [How a block works](ide/blocks)

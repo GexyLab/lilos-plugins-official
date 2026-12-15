@@ -70,10 +70,10 @@ Window «Messages»
 [Text field: text1] enter ──▶ condition [If · Else]
 ```
 
-In the [If · Else](core.if) block remove «starts it» from **value**: the block starts with **enter** (always `true`) and sends to the console the last confirmed text. So the user types, presses Enter and the line appears in the console. To empty the field after sending, also link **then** to an empty [Constant · Variable (text)](core.valueText) block (with the **send** input linked, shown with the eye next to the port) and that one to the **text** input of the field:
+In the [If · Else](core.if) block remove «starts it» from **value**: the block starts with **enter** (always `true`) and sends to the console the last confirmed text. So the user types, presses Enter and the line appears in the console. To empty the field after sending, also link **then** to an empty [String value](core.valueText) block (with the **send** input linked, shown with the eye next to the port) and that one to the **text** input of the field:
 
 ```
-[If · Else] then ──▶ send [Constant · Variable: «»] value ──▶ text [Text field: text1]
+[If · Else] then ──▶ send [String value: «»] value ──▶ text [Text field: text1]
 ```
 
 ### 2. A password to unlock
@@ -87,15 +87,15 @@ Window «Login»
 ```
 
 ```
-[Text field: Password] text ──▶ a [Compare (== != < >): a = b] result ──▶ condition [If · Else] then ──▶ send [Constant · Variable: «Welcome!»]       value ──▶ text [Label: label1]
-[Constant · Variable: «secret»] value ──▶ b                                                else ──▶ send [Constant · Variable: «Wrong password.»] value ──▶ text [Label: label1]
+[Text field: Password] text ──▶ a [Compare (== != < >): a = b] result ──▶ condition [If · Else] then ──▶ send [String value: «Welcome!»] value ──▶ text [Label: label1]
+[String value: «secret»]        value ──▶ b                                                else ──▶ send [String value: «Wrong password.»] value ──▶ text [Label: label1]
 [Button: Enter]            pressed ──▶ value [If · Else]
 [Text field: Password]     enter   ──▶ value [If · Else]
 ```
 
-In the [If · Else](core.if) block remove «starts it» from **condition**: the block starts when the user presses **Enter** (the button) or Enter in the field, with the last result of the comparison. Clicking the **Enter** button makes the field lose the focus and confirm the password **before** the click, so the comparison is already up to date. The two [Constant · Variable (text)](core.valueText) blocks of the messages have the **send** input linked.
+In the [If · Else](core.if) block remove «starts it» from **condition**: the block starts when the user presses **Enter** (the button) or Enter in the field, with the last result of the comparison. Clicking the **Enter** button makes the field lose the focus and confirm the password **before** the click, so the comparison is already up to date. The two [String value](core.valueText) blocks of the messages have the **send** input linked.
 
-> This is only an example: a password written in a [Constant · Variable (text)](core.valueText) block can be read by opening the project.
+> This is only an example: a password written in a [String value](core.valueText) block can be read by opening the project.
 
 ## Accessibility and keyboard
 

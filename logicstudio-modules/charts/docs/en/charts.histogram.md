@@ -82,7 +82,7 @@ Window "Performance"
 ```
 
 ```
-[Constant · Variable (JSON): [120, 135, 180, 95, 240, 160, 150, 410, 130, 175]] value ──▶ values [Histogram: Response times]
+[JSON value: [120, 135, 180, 95, 240, 160, 150, 410, 130, 175]] value ──▶ values [Histogram: Response times]
 ```
 
 The classes are 50–100 (1 value), 100–150 (3), 150–200 (4), 200–250 (1), then three empty classes and 400–450 (1): you see at once that almost all the responses are between 100 and 200 ms and that one is very slow. The box of the third class says "150 – 200 ms" and "Count 4".

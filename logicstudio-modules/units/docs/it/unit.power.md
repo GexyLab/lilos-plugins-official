@@ -55,7 +55,7 @@ La colonna **Si scrive anche** vale per [Converti (da · a)](unit.convert) e [Le
 ### 1. 100 kW in CV
 
 ```
-[Costante · Variabile: 100] valore ──▶ valore [Potenza: kW · CV] risultato ──▶ valore [Print (console.log)]
+[Valore Numero: 100] valore ──▶ valore [Potenza: kW · CV] risultato ──▶ valore [Print (console.log)]
 ```
 
 Scrive `135.96216173`.
@@ -65,7 +65,7 @@ Con **Arrotonda** e 2 **Decimali** scrive `135.96`.
 ### 2. 12000 BTU/h in kW
 
 ```
-[Costante · Variabile: 12000] valore ──▶ valore [Potenza: BTU/h · kW] risultato ──▶ valore [Print (console.log)]
+[Valore Numero: 12000] valore ──▶ valore [Potenza: BTU/h · kW] risultato ──▶ valore [Print (console.log)]
 ```
 
 Scrive `3.51685284207`.

@@ -73,7 +73,7 @@ Impostazioni: **Misura** `ambiente`, **Tag** `{"sito": "casa"}`. Un ingresso agg
 
 ```
 [InfluxDB · Connessione (connect)] connessione ──▶ connessione [InfluxDB · Scrivi punto (write)] fatto ──▶ valore [Print (console.log)]
-[Costante · Variabile: cucina] valore ──▶ stanza                    Exception ──▶ valore [Print (console.log): errore]
+[Valore Stringa: cucina] valore ──▶ stanza                    Exception ──▶ valore [Print (console.log): errore]
 [Campo numerico: temperatura] valore ──▶ campi
 [Intervallo (setInterval): 60 s] impulso ──▶ esegui
 ```

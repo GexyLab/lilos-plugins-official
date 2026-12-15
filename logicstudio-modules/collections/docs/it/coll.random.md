@@ -37,7 +37,7 @@ Se vuoi estrarre **solo** con l'impulso, togli «lo avvia» da **lista**: così 
 ### 1. Chi offre il caffè
 
 ```
-[Costante · Variabile (JSON): ["Anna","Bruno","Carla"]] valore ──▶ lista [Random (lista non avvia)] elemento ──▶ valore [Valore mostrato]
+[Valore JSON: ["Anna","Bruno","Carla"]] valore ──▶ lista [Random (lista non avvia)] elemento ──▶ valore [Valore mostrato]
 [Pulsante: Estrai]                        premuto ──▶ estrai
 ```
 
@@ -46,7 +46,7 @@ A ogni clic il [Valore mostrato](ui.value) indica uno dei tre nomi, per esempio 
 ### 2. Un dado
 
 ```
-[Costante · Variabile: 6] valore ──▶ a [Range (da = 1)] risultato ──▶ lista [Random] elemento ──▶ valore [Print (console.log)]
+[Valore Numero: 6] valore ──▶ a [Range (da = 1)] risultato ──▶ lista [Random] elemento ──▶ valore [Print (console.log)]
 [Intervallo (setInterval): 2 secondi] impulso ──▶ estrai
 ```
 

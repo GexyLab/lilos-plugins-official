@@ -45,7 +45,7 @@ A ogni **x** che arriva il blocco calcola ∫ f(t) dt da **a** a **x** con il me
 ### 1. La curva di F(x)
 
 ```
-[Costante · Variabile: [0, 0.5, 1, 2]] valore ──▶ x [Funzione integrale: e^(-t^2), a = 0] F(x) ──▶ valore [Print (console.log)]
+[Valore JSON: [0, 0.5, 1, 2]] valore ──▶ x [Funzione integrale: e^(-t^2), a = 0] F(x) ──▶ valore [Print (console.log)]
 ```
 
 Scrive `[0,0.46128100641279,0.74682413281242,0.88208139076242]`. Il blocco funziona come la funzione degli errori (non normalizzata): per x molto grande si avvicina a √π/2.

@@ -47,7 +47,7 @@ Altri dettagli:
 ### 1. Da 0 a 5
 
 ```
-[Costante · Variabile: 5] valore ──▶ a [Range] risultato ──▶ valore [Print (console.log)]
+[Valore Numero: 5] valore ──▶ a [Range] risultato ──▶ valore [Print (console.log)]
 ```
 
 Scrive `[0,1,2,3,4,5]`. Con **Includi l'ultimo valore** spento: `[0,1,2,3,4]`.

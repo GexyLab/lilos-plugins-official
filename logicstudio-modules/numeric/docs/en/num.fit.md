@@ -49,8 +49,8 @@ The block waits until all the linked inputs have a value and computes at every n
 The points (0, 1), (1, 3), (2, 5), (3, 7):
 
 ```
-[Constant · Variable (JSON): [0, 1, 2, 3]] ──▶ x [Regression]
-[Constant · Variable (JSON): [1, 3, 5, 7]] ──▶ y
+[JSON value: [0, 1, 2, 3]] ──▶ x [Regression]
+[JSON value: [1, 3, 5, 7]] ──▶ y
 ```
 
 **coefficients** `[2, 1]`, **f** `2 * x + 1`, **R²** `1`.

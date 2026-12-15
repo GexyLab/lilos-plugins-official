@@ -63,8 +63,8 @@ Ogni volta che premi un tasto della pulsantiera, la console scrive il secondo by
 ### 2. Accendere un LED
 
 ```
-[Interruttore: toggle1] valore ──▶ condizione [If · Else] allora     ──▶ invia [Costante · Variabile: JSON [0, 1]] valore ──▶ scrivi report [Dispositivo HID (node-hid): VID 1209, PID 2201]
-                                                    altrimenti ──▶ invia [Costante · Variabile: JSON [0, 0]] valore ──▶ scrivi report
+[Interruttore: toggle1] valore ──▶ condizione [If · Else] allora     ──▶ invia [Valore Stringa: JSON [0, 1]] valore ──▶ scrivi report [Dispositivo HID (node-hid): VID 1209, PID 2201]
+                                                    altrimenti ──▶ invia [Valore Stringa: JSON [0, 0]] valore ──▶ scrivi report
 ```
 
 ## Errori

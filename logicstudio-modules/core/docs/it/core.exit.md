@@ -45,8 +45,8 @@
 ### 1. Un codice di uscita per uno script
 
 ```
-[Confronto (== ≠ < >): a > b] se vero  ──▶ invia [Costante · Variabile: 1] valore ──▶ valore [Exit]
-[Confronto (== ≠ < >): a > b] se falso ──▶ invia [Costante · Variabile: 0] valore ──▶ valore [Exit]
+[Confronto (== ≠ < >): a > b] se vero  ──▶ invia [Valore Numero: 1] valore ──▶ valore [Exit]
+[Confronto (== ≠ < >): a > b] se falso ──▶ invia [Valore Numero: 0] valore ──▶ valore [Exit]
 ```
 
 Da un terminale del computer, `lilos logic run controllo.lsch && echo tutto bene` scrive «tutto bene» solo se il confronto è falso (codice 0).

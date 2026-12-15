@@ -58,5 +58,5 @@ Show with the **eye** the input **send** and the outputs **symbol** and **unit**
 ## See also
 
 - The other constants of the group "Physico-chemical": [Molar gas constant · R](const.R), [Stefan–Boltzmann constant · σ](const.sigma), [Wien wavelength displacement constant · b](const.b), [Molar volume of ideal gas (0 °C, 1 atm) · Vm](const.Vm), [Loschmidt constant (0 °C, 1 atm) · n₀](const.n0), [Standard atmosphere · atm](const.atm), [Zero Celsius in kelvin · T₀](const.T0)
-- [Constants](constants): the list of all the constants, [Constant · Variable (number)](core.valueNumber) for any number
+- [Constants](constants): the list of all the constants, [Number value](core.valueNumber) for any number
 - [How a block works](ide/blocks)

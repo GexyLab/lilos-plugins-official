@@ -46,7 +46,7 @@ Cases to know:
 ### 1. The names
 
 ```
-[Constant · Variable (JSON): [{"nome":"Anna","età":31},{"nome":"Bruno","età":27}]] value ──▶ list [Map field: nome] result ──▶ value [Print (console.log)]
+[JSON value: [{"nome":"Anna","età":31},{"nome":"Bruno","età":27}]] value ──▶ list [Map field: nome] result ──▶ value [Print (console.log)]
 ```
 
 It writes `["Anna","Bruno"]`. With **Field** `età`: `[31,27]`.
@@ -58,7 +58,7 @@ On the list `[{"a":{"c":3}}, 5, null, {"a":{}}]` the field `a.c` gives `[3, null
 ### 3. The average of the prices
 
 ```
-[Constant · Variable (JSON): [{"p":2},{"p":4},{"p":9}]] value ──▶ list [Map field: p] result ──▶ list [Sum · Min · Max · Avg: average] result ──▶ value [Value]
+[JSON value: [{"p":2},{"p":4},{"p":9}]] value ──▶ list [Map field: p] result ──▶ list [Sum · Min · Max · Avg: average] result ──▶ value [Value]
 ```
 
 It shows 5. You get the same result without Map field too, by putting **Field** `p` directly in the [Sum · Min · Max · Avg](coll.stat) block.

@@ -41,7 +41,7 @@ Un interruttore a levetta, acceso o spento. Quando l'utente lo sposta, manda il 
 
 > Attenzione: il **testo** `"1"` e il testo `"sì"` lo **spengono**. Se il valore viene da un file o da un testo, passalo prima da [Cast in booleano (Boolean())](core.toBool).
 
-**All'apertura** si vede lo stato di **Acceso all'inizio**, ma il programma non lo riceve: l'uscita manda qualcosa solo quando l'utente lo sposta. Se lo schema deve sapere lo stato iniziale, dagli lo stesso valore con un blocco [Costante · Variabile (booleano)](core.valueBool). Con l'opzione «Una finestra riaperta mostra subito gli ultimi valori», riaprendo la finestra l'interruttore mostra l'ultimo stato (dell'utente o dello schema).
+**All'apertura** si vede lo stato di **Acceso all'inizio**, ma il programma non lo riceve: l'uscita manda qualcosa solo quando l'utente lo sposta. Se lo schema deve sapere lo stato iniziale, dagli lo stesso valore con un blocco [Valore Booleano](core.valueBool). Con l'opzione «Una finestra riaperta mostra subito gli ultimi valori», riaprendo la finestra l'interruttore mostra l'ultimo stato (dell'utente o dello schema).
 
 **L'etichetta non si vede.** L'interruttore disegna solo la levetta: il testo dell'**Etichetta** è solo per i lettori di schermo. Per una scritta visibile, metti l'interruttore in una [Riga](ui.row) con un'[Etichetta](ui.label) accanto, oppure usa una [Casella di spunta](ui.checkbox), che mostra il suo testo.
 

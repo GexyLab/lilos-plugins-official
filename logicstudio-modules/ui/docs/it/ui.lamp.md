@@ -57,7 +57,7 @@ Finestra «Frigo»
 
 ```
 [readFile: ~/frigo.txt] contenuto ──▶ valore [Cast (converti tipo): numero] risultato ──▶ a [Confronto (== ≠ < >): a > b] risultato ──▶ accesa [Spia: Troppo caldo]
-[Costante · Variabile: 8] valore ──▶ b [Confronto (== ≠ < >)]
+[Valore Numero: 8] valore ──▶ b [Confronto (== ≠ < >)]
 ```
 
 Con 9 gradi la spia rossa si accende; con 6 si spegne.
@@ -75,14 +75,14 @@ Finestra «Servizio»
 Aggiungi al blocco [Switch · Case](core.switch) le uscite **ok**, **avviso**, **errore**:
 
 ```
-[Costante · Variabile: sì] valore ──▶ accesa [Spia: Stato del servizio]
+[Valore Booleano: sì]      valore ──▶ accesa [Spia: Stato del servizio]
 [Intervallo (setInterval): 30 s] impulso ──▶ leggi [readFile: ~/stato.txt] contenuto ──▶ testo [Togli spazi ai lati (trim)] risultato ──▶ valore [Switch · Case]
-[Switch · Case] ok     ──▶ invia [Costante · Variabile: green]  valore ──▶ colore [Spia: Stato del servizio]
-       avviso ──▶ invia [Costante · Variabile: yellow] valore ──▶ colore
-       errore ──▶ invia [Costante · Variabile: red]    valore ──▶ colore
+[Switch · Case] ok     ──▶ invia [Valore Stringa: green] valore ──▶ colore [Spia: Stato del servizio]
+       avviso ──▶ invia [Valore Stringa: yellow] valore ──▶ colore
+       errore ──▶ invia [Valore Stringa: red]    valore ──▶ colore
 ```
 
-Il file `stato.txt` contiene una parola: `ok`, `avviso` o `errore`. Il primo blocco [Costante · Variabile (booleano)](core.valueBool) (niente su **invia**) accende la spia all'avvio; gli altri tre, blocchi [Costante · Variabile (testo)](core.valueText), hanno l'ingresso **invia** collegato (mostralo con l'occhio accanto alla porta, nelle Proprietà), quindi mandano il colore solo quando serve. Finché il file non è letto, la spia è accesa nel suo colore delle Proprietà.
+Il file `stato.txt` contiene una parola: `ok`, `avviso` o `errore`. Il primo blocco [Valore Booleano](core.valueBool) (niente su **invia**) accende la spia all'avvio; gli altri tre, blocchi [Valore Stringa](core.valueText), hanno l'ingresso **invia** collegato (mostralo con l'occhio accanto alla porta, nelle Proprietà), quindi mandano il colore solo quando serve. Finché il file non è letto, la spia è accesa nel suo colore delle Proprietà.
 
 ## Accessibilità
 

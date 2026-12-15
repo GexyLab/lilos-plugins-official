@@ -68,7 +68,7 @@ In the settings of the Notify block: **Title** `Irrigation`, **Text** `The progr
 Add an input to the Notify block and rename it `temp`. In the settings: **Title** `Greenhouse`, **Text** `High temperature: {temp} °C`, **Kind** Warning.
 
 ```
-[Constant · Variable: 31.5]  value ──▶ temp  [Notify]
+[Number value: 31.5] value ──▶ temp  [Notify]
 [Button: alert] pressed ──▶ send
 ```
 
@@ -79,7 +79,7 @@ When you press the [Button](ui.button) you receive "Greenhouse — High temperat
 ```
 [Interval (setInterval): 60 s] pulse ──▶ read [readFile: ~/serra/temp.txt] content ──▶ a [Compare (== != < >): a > b] result ──▶ value [On change (edge)] becomes true ──▶ send [Notify]
                                                                  content ──▶ temp
-[Constant · Variable: 30]                                                    value ──▶ b
+[Number value: 30]                                                           value ──▶ b
 ```
 
 Every minute the program reads the temperature from a file (for example `31.5`) and compares it with 30. The [On change (edge)](core.edge) block sends **becomes true** only when the comparison goes from false to true: you receive a notification when the temperature goes over 30, not one per minute. The added input **temp** of the Notify block receives the content of the file, to write it in the text `{temp} °C`.
@@ -90,7 +90,7 @@ Every minute the program reads the temperature from a file (for example `31.5`) 
 
 ```
 [Template string: "Order {number} arrived"] text ──▶ text [Notify]
-[Constant · Variable: "Shop"]                         value ──▶ title
+[String value: "Shop"] value ──▶ title
 [HTTP request (fetch)]                           status ──▶ send
 ```
 

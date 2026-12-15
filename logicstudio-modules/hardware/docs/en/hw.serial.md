@@ -87,8 +87,8 @@ The [Gauge](ui.gauge) of the window moves with the value read from the Arduino.
 ### 2. Sending commands with a button
 
 ```
-[Button: Turn on]  pressed ──▶ send [Constant · Variable: "LED ON"] value ──▶ tx [SerialPort (COM port): COM3, added \n] rx ──▶ value [Print (console.log)]
-[Button: Turn off] pressed ──▶ send [Constant · Variable: "LED OFF"] value ──▶ tx
+[Button: Turn on]  pressed ──▶ send [String value: "LED ON"] value ──▶ tx [SerialPort (COM port): COM3, added \n] rx ──▶ value [Print (console.log)]
+[Button: Turn off] pressed ──▶ send [String value: "LED OFF"] value ──▶ tx
 [On start (main)]  pulse ──▶ open
 ```
 

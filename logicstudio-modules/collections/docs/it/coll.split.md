@@ -44,7 +44,7 @@ A ogni testo che arriva il blocco lo taglia dove trova il separatore e manda la 
 ### 1. Una lista scritta con le virgole
 
 ```
-[Costante · Variabile (testo): mele, pere ,uva] valore ──▶ testo [Split] risultato ──▶ valore [Print (console.log)]
+[Valore Stringa: mele, pere ,uva] valore ──▶ testo [Split] risultato ──▶ valore [Print (console.log)]
 ```
 
 Scrive `["mele","pere","uva"]`. Con **Togli gli spazi ai lati** spento: `["mele"," pere ","uva"]`.
@@ -62,7 +62,7 @@ Con il **Separatore** `\n` ogni riga del testo diventa una voce dell'[Elenco](ui
 I voti `7,5; 8; 6` non si possono dividere con la virgola (è anche nei numeri). Usa il separatore `;`:
 
 ```
-[Costante · Variabile (testo): 7,5; 8; 6] valore ──▶ testo [Split: ;] risultato ──▶ lista [Sum · Min · Max · Avg: media] risultato ──▶ valore [Print (console.log)]
+[Valore Stringa: 7,5; 8; 6] valore ──▶ testo [Split: ;] risultato ──▶ lista [Sum · Min · Max · Avg: media] risultato ──▶ valore [Print (console.log)]
 ```
 
 I pezzi sono `["7,5", "8", "6"]` e la media è 7,1666…

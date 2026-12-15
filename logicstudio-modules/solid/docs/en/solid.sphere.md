@@ -36,7 +36,7 @@ With radius *r*:
 ### 1. A ball of radius 1
 
 ```
-[Constant · Variable: 1] value ──▶ radius  [Sphere] volume ──▶ value [Print (console.log)]
+[Number value: 1] value ──▶ radius  [Sphere] volume ──▶ value [Print (console.log)]
                                                     surface ──▶ value [Print (console.log)]
 ```
 
@@ -50,7 +50,7 @@ Writes these lines, one per output:
 ### 2. The Earth (mean radius 6371 km)
 
 ```
-[Constant · Variable: 6371] value ──▶ radius  [Sphere] surface ──▶ value [Print (console.log)]
+[Number value: 6371] value ──▶ radius  [Sphere] surface ──▶ value [Print (console.log)]
                                                        great circle length ──▶ value [Print (console.log)]
 ```
 

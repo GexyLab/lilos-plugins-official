@@ -44,9 +44,9 @@ With a list of length N the valid indexes are **from 0 to N** (one more than in 
 ### 1. In the middle
 
 ```
-[Constant · Variable (JSON): ["a","b","c"]] value ──▶ list  [Insert (splice)] result ──▶ value [Print (console.log)]
-[Constant · Variable: 1]                    value ──▶ index
-[Constant · Variable (text): X]             value ──▶ value
+[JSON value: ["a","b","c"]] value ──▶ list  [Insert (splice)] result ──▶ value [Print (console.log)]
+[Number value: 1]           value ──▶ index
+[String value: X]           value ──▶ value
 ```
 
 It writes `["a","X","b","c"]`.

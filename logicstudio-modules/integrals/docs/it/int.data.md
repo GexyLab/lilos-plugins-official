@@ -40,7 +40,7 @@ Per una lista di numeri il dato *i* sta in x = *i* · dx. Per una lista di punti
 ### 1. Cinque misure
 
 ```
-[Costante · Variabile: [0, 1, 4, 9, 16]] valore ──▶ dati [Integrale di dati campionati, dx = 1] integrale ──▶ valore [Print (console.log)]
+[Valore JSON: [0, 1, 4, 9, 16]] valore ──▶ dati [Integrale di dati campionati, dx = 1] integrale ──▶ valore [Print (console.log)]
 ```
 
 Scrive `22`. Con **integrale progressivo** collegata scrive `[0,0.5,3,9.5,22]`.

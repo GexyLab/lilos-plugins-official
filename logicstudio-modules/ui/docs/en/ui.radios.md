@@ -68,10 +68,10 @@ Window «Order»
 Add to the [Switch · Case](core.switch) block the outputs **S**, **M**, **L**, **XL**:
 
 ```
-[Option buttons: Size] value ──▶ value [Switch · Case] S  ──▶ send [Constant · Variable: 9]  value ──▶ value [Value: Price:]
-                                               M  ──▶ send [Constant · Variable: 10] value ──▶ value
-                                               L  ──▶ send [Constant · Variable: 11] value ──▶ value
-                                               XL ──▶ send [Constant · Variable: 12] value ──▶ value
+[Option buttons: Size] value ──▶ value [Switch · Case] S  ──▶ send [Number value: 9] value ──▶ value [Value: Price:]
+                                               M  ──▶ send [Number value: 10] value ──▶ value
+                                               L  ──▶ send [Number value: 11] value ──▶ value
+                                               XL ──▶ send [Number value: 12] value ──▶ value
 ```
 
 Choosing **L**, the price becomes «11.00 €». (The price of M is not shown until the user chooses something: to show it at once, link an [On start (main)](core.onStart) block also to the **send** input of the block that sends 10.)
@@ -81,11 +81,11 @@ Choosing **L**, the price becomes «11.00 €». (The price of M is not shown un
 The schema gives the options at the start, with a code different from the text:
 
 ```
-[Constant · Variable: JSON] value ──▶ options [Option buttons: Shipping]
+[String value: JSON] value ──▶ options [Option buttons: Shipping]
 [Option buttons: Shipping] value ──▶ value [Print (console.log)]
 ```
 
-The [Constant · Variable (JSON)](core.valueJson) contains `[{"value":"std","label":"Standard (3-5 days)"},{"value":"exp","label":"Express (24 hours)"}]`. The user sees the two long texts; choosing «Express (24 hours)» the console writes `exp`.
+The [JSON value](core.valueJson) contains `[{"value":"std","label":"Standard (3-5 days)"},{"value":"exp","label":"Express (24 hours)"}]`. The user sees the two long texts; choosing «Express (24 hours)» the console writes `exp`.
 
 ## Accessibility and keyboard
 

@@ -65,7 +65,7 @@ The default settings (8 elements, 0.5, steering 0°, uniform):
 **Steering angle** 30°: the beam is at 30° and the width is `14.8` degrees; the side lobes stay at −12.8 dB.
 
 ```
-[Constant · Variable: 30] ──▶ steering angle [Array pattern (beamforming)] pattern ──▶ data [Polar chart]
+[Number value: 30] ──▶ steering angle [Array pattern (beamforming)] pattern ──▶ data [Polar chart]
 ```
 
 ### 3. Lowering the side lobes

@@ -42,7 +42,7 @@ At every angle that arrives the block converts it from the **From** unit to the 
 ### 1. From degrees to radians
 
 ```
-[Constant · Variable: 180] value ──▶ angle [Convert and normalize an angle: ° → rad] angle ──▶ value [Print (console.log)]
+[Number value: 180] value ──▶ angle [Convert and normalize an angle: ° → rad] angle ──▶ value [Print (console.log)]
 ```
 
 Writes `3.14159265358979`.

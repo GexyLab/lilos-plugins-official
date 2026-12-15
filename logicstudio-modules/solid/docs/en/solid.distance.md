@@ -35,8 +35,8 @@ The block waits for both points.
 ### 1. From the origin to (3, 4, 12)
 
 ```
-[Constant · Variable: [0,0,0]] value ──▶ point P   [Distance and midpoint] distance ──▶ value [Print (console.log)]
-[Constant · Variable: [3,4,12]] value ──▶ point Q                          midpoint ──▶ value [Print (console.log)]
+[JSON value: [0,0,0]] value ──▶ point P   [Distance and midpoint] distance ──▶ value [Print (console.log)]
+[JSON value: [3,4,12]] value ──▶ point Q                          midpoint ──▶ value [Print (console.log)]
 ```
 
 Writes these lines, one per output:
@@ -49,8 +49,8 @@ Writes these lines, one per output:
 ### 2. Any two points, with the vector
 
 ```
-[Constant · Variable: [1,2,3]] value ──▶ point P   [Distance and midpoint] distance ──▶ value [Print (console.log)]
-[Constant · Variable: [4,-2,3]] value ──▶ point Q                          vector P→Q ──▶ value [Print (console.log)]
+[JSON value: [1,2,3]] value ──▶ point P   [Distance and midpoint] distance ──▶ value [Print (console.log)]
+[JSON value: [4,-2,3]] value ──▶ point Q                          vector P→Q ──▶ value [Print (console.log)]
 ```
 
 Writes these lines, one per output:

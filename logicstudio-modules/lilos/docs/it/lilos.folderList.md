@@ -90,7 +90,7 @@ La componente [Tabella](ui.table), con **Colonne** `name, size`, mostra il nome 
 
 ```
 [Intervallo (setInterval): 300 s] impulso ──▶ leggi [readdir (elenca cartella): ~/In arrivo] quanti ──▶ a [Confronto (== ≠ < >): a > b] se vero ──▶ invia [Notify: "Ci sono file nuovi"]
-                                                  [Costante · Variabile: 0] valore ──▶ b
+                                                  [Valore Numero: 0] valore ──▶ b
 ```
 
 Ogni 5 minuti il programma conta gli elementi di `~/In arrivo` e ti manda una [Notify](lilos.notify) se ce n'è almeno uno. Ricorda il limite di 10 notifiche al minuto.

@@ -56,5 +56,5 @@ Show with the **eye** the input **send** and the outputs **symbol** and **unit**
 ## See also
 
 - The other constants of the group "Gravitation and Planck units": [Newtonian constant of gravitation · G](const.G), [Planck length · lP](const.planckLength), [Planck mass · mP](const.planckMass), [Planck time · tP](const.planckTime)
-- [Constants](constants): the list of all the constants, [Constant · Variable (number)](core.valueNumber) for any number
+- [Constants](constants): the list of all the constants, [Number value](core.valueNumber) for any number
 - [How a block works](ide/blocks)

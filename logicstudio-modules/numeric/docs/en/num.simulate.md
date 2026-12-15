@@ -72,7 +72,7 @@ After 1 real second y is about 0.6065 (e^(−0.5)); the chart shows the decay.
 Variables `y, v`, equations `v; -k*y`, starting values `1, 0`, **parameters** `{"k": 1}`:
 
 ```
-[Constant · Variable (JSON): {"k": 1}] value ──▶ parameters [Simulate over time: v; -k*y] state ──▶ value [Label]
+[JSON value: {"k": 1}] value ──▶ parameters [Simulate over time: v; -k*y] state ──▶ value [Label]
 ```
 
 After 2π seconds **state** is `[1, 0]` again.

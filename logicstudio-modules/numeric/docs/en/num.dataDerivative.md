@@ -42,7 +42,7 @@ The block waits until all the linked inputs have a value and computes at every n
 Positions measured every second: `[0, 1, 4, 9]`:
 
 ```
-[Constant · Variable (JSON): [0, 1, 4, 9]] value ──▶ y [Derivative of data] derivative ──▶ value [Print (console.log)]
+[JSON value: [0, 1, 4, 9]] value ──▶ y [Derivative of data] derivative ──▶ value [Print (console.log)]
 ```
 
 Writes `[1,2,4,5]`.
@@ -52,8 +52,8 @@ Writes `[1,2,4,5]`.
 The parabola `y = x²` measured at 0, 0.5 and 2:
 
 ```
-[Constant · Variable (JSON): [0, 0.5, 2]] value ──▶ x [Derivative of data]
-[Constant · Variable (JSON): [0, 0.25, 4]] value ──▶ y
+[JSON value: [0, 0.5, 2]] value ──▶ x [Derivative of data]
+[JSON value: [0, 0.25, 4]] value ──▶ y
 ```
 
 The derivative at the middle is exact (1).

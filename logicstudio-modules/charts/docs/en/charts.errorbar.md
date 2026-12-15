@@ -107,7 +107,7 @@ Window "Tests"
 ```
 
 ```
-[Constant · Variable (JSON): [{"x": "Mon", "y": 21, "err": 0.5}, {"x": "Tue", "y": 23, "err": 1}, {"x": "Wed", "y": 22, "err": 0.8}]] value ──▶ data [Error bars: Temperature]
+[JSON value: [{"x": "Mon", "y": 21, "err": 0.5}, {"x": "Tue", "y": 23, "err": 1}, {"x": "Wed", "y": 22, "err": 0.8}]] value ──▶ data [Error bars: Temperature]
 ```
 
 Three points with their bars: Tuesday goes from 22 to 24 °C. A click on the second sends `{"series": "", "x": "Tue", "y": 23, "lo": 22, "hi": 24}`.
@@ -115,7 +115,7 @@ Three points with their bars: Tuesday goes from 22 to 24 °C. A click on the sec
 ### 2. Different ends above and below
 
 ```
-[Constant · Variable (JSON): [{"x": 1, "y": 10, "errLow": 2, "errHigh": 6}, {"x": 2, "y": 14, "lo": 12, "hi": 15}]] value ──▶ data [Error bars: Estimate]
+[JSON value: [{"x": 1, "y": 10, "errLow": 2, "errHigh": 6}, {"x": 2, "y": 14, "lo": 12, "hi": 15}]] value ──▶ data [Error bars: Estimate]
 ```
 
 The first point goes from 8 to 16 (2 below, 6 above); the second from 12 to 15, with the ends given as values.
@@ -123,7 +123,7 @@ The first point goes from 8 to 16 (2 below, 6 above); the second from 12 to 15, 
 ### 3. Two instruments compared
 
 ```
-[Constant · Variable (JSON): {"Instrument A": [[1, 5, 0.4], [2, 7, 0.5]], "Instrument B": [[1, 5.3, 0.2], [2, 6.8, 0.3]]}] value ──▶ data [Error bars: Comparison]
+[JSON value: {"Instrument A": [[1, 5, 0.4], [2, 7, 0.5]], "Instrument B": [[1, 5.3, 0.2], [2, 6.8, 0.3]]}] value ──▶ data [Error bars: Comparison]
 ```
 
 Two series with the legend: for each x the two bars stand side by side.

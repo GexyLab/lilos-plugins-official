@@ -93,5 +93,5 @@ Errors (a badly written expression, a parameter without a value, a function with
 
 - [Functions and derivatives](functions) for the full syntax, derivatives and the table of values ([Derivative](fn.derivative), [Table of values](fn.table))
 - [Solid geometry](solid) for volumes and surfaces of the common solids (for example [Sphere](solid.sphere))
-- [Constant · Variable (number)](core.valueNumber) and [Print (console.log)](core.consoleWrite) to give a block a value and see its result
+- [Number value](core.valueNumber) and [Print (console.log)](core.consoleWrite) to give a block a value and see its result
 - [How a block works](ide/blocks)

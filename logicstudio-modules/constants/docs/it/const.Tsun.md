@@ -58,5 +58,5 @@ Mostra con l'**occhio** l'ingresso **invia** e le uscite **simbolo** e **unità*
 ## Vedi anche
 
 - Le altre costanti del gruppo «Il Sole»: [Parametro gravitazionale del Sole · GM☉](const.GMsun), [Massa del Sole · M☉](const.Msun), [Raggio del Sole · R☉](const.Rsun), [Luminosità del Sole · L☉](const.Lsun), [Costante solare (irraggiamento a 1 au) · S☉](const.S)
-- [Costanti](constants): l'elenco di tutte le costanti, [Costante · Variabile (numero)](core.valueNumber) per un numero qualsiasi
+- [Costanti](constants): l'elenco di tutte le costanti, [Valore Numero](core.valueNumber) per un numero qualsiasi
 - [Come funziona un blocco](ide/blocks)

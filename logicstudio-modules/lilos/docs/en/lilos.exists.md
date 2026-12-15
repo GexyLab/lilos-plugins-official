@@ -52,10 +52,10 @@ See also [How a block works](ide/blocks).
 
 ```
 [On start (main)] pulse ──▶ check [exists: ~/serra/impostazioni.json] if it exists ──▶ read [readFile: ~/serra/impostazioni.json]
-                                                                 if not       ──▶ send [Constant · Variable: {"threshold": 30}] value ──▶ content [writeFile: ~/serra/impostazioni.json]
+                                                                 if not       ──▶ send [JSON value: {"threshold": 30}] value ──▶ content [writeFile: ~/serra/impostazioni.json]
 ```
 
-At start: if the file is there, it is read; if it is not, the program creates it with the starting values. The [Constant · Variable (JSON)](core.valueJson) block has **send** linked (shown with the eye next to the port, in Properties), so it sends its value only when **if not** arrives. [readFile](lilos.fileRead) and [writeFile](lilos.fileWrite) use the JSON format.
+At start: if the file is there, it is read; if it is not, the program creates it with the starting values. The [JSON value](core.valueJson) block has **send** linked (shown with the eye next to the port, in Properties), so it sends its value only when **if not** arrives. [readFile](lilos.fileRead) and [writeFile](lilos.fileWrite) use the JSON format.
 
 ### 2. Checking a name written by the user
 

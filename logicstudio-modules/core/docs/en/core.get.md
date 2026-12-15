@@ -90,10 +90,10 @@ The [readFile](lilos.fileRead) block has the **Format** text. If the file contai
 
 ```
 [Get property: discount] value     ──▶ value [Print (console.log)]
-                      Exception ──▶ send  [Constant · Variable (number): 0] value ──▶ value [Print (console.log)]
+                      Exception ──▶ send  [Number value: 0] value ──▶ value [Print (console.log)]
 ```
 
-When the discount is there, the console writes it; when it is missing, `0` comes out instead of the error in the main console: the [Constant · Variable (number)](core.valueNumber) block has its **send** input linked, so it sends its `0` only when the error arrives.
+When the discount is there, the console writes it; when it is missing, `0` comes out instead of the error in the main console: the [Number value](core.valueNumber) block has its **send** input linked, so it sends its `0` only when the error arrives.
 
 ## Errors
 

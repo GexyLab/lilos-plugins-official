@@ -35,8 +35,8 @@ Il blocco aspetta tutti e due i punti.
 ### 1. Dall'origine a (3, 4, 12)
 
 ```
-[Costante · Variabile: [0,0,0]] valore ──▶ punto P   [Distanza e punto medio] distanza ──▶ valore [Print (console.log)]
-[Costante · Variabile: [3,4,12]] valore ──▶ punto Q                           punto medio ──▶ valore [Print (console.log)]
+[Valore JSON: [0,0,0]] valore ──▶ punto P   [Distanza e punto medio] distanza ──▶ valore [Print (console.log)]
+[Valore JSON: [3,4,12]] valore ──▶ punto Q                           punto medio ──▶ valore [Print (console.log)]
 ```
 
 Scrive queste righe, una per uscita:
@@ -49,8 +49,8 @@ Scrive queste righe, una per uscita:
 ### 2. Due punti qualsiasi, con il vettore
 
 ```
-[Costante · Variabile: [1,2,3]] valore ──▶ punto P   [Distanza e punto medio] distanza ──▶ valore [Print (console.log)]
-[Costante · Variabile: [4,-2,3]] valore ──▶ punto Q                           vettore P→Q ──▶ valore [Print (console.log)]
+[Valore JSON: [1,2,3]] valore ──▶ punto P   [Distanza e punto medio] distanza ──▶ valore [Print (console.log)]
+[Valore JSON: [4,-2,3]] valore ──▶ punto Q                           vettore P→Q ──▶ valore [Print (console.log)]
 ```
 
 Scrive queste righe, una per uscita:

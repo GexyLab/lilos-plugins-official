@@ -72,7 +72,7 @@ Window «Export»
 
 ```
 [Choose file: Save in] path ──▶ folder [Template string: «{folder}/report.txt»] text ──▶ path [writeFile]
-[Button: Export] pressed ──▶ send [Constant · Variable: «Report of the day»] value ──▶ content [writeFile]
+[Button: Export] pressed ──▶ send [String value: «Report of the day»] value ──▶ content [writeFile]
 ```
 
 The user chooses the folder and then presses **Export**: the [writeFile](lilos.fileWrite) writes `report.txt` in that folder. If they press **Export** before choosing, the file goes to the path in the settings of the block.

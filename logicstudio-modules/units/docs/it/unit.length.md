@@ -60,7 +60,7 @@ La colonna **Si scrive anche** vale per [Converti (da · a)](unit.convert) e [Le
 ### 1. 5 mi in km
 
 ```
-[Costante · Variabile: 5] valore ──▶ valore [Lunghezza: mi · km] risultato ──▶ valore [Print (console.log)]
+[Valore Numero: 5] valore ──▶ valore [Lunghezza: mi · km] risultato ──▶ valore [Print (console.log)]
 ```
 
 Scrive `8.04672`.
@@ -70,7 +70,7 @@ Con **Arrotonda** e 2 **Decimali** scrive `8.05`.
 ### 2. 180 cm in ft
 
 ```
-[Costante · Variabile: 180] valore ──▶ valore [Lunghezza: cm · ft] risultato ──▶ valore [Print (console.log)]
+[Valore Numero: 180] valore ──▶ valore [Lunghezza: cm · ft] risultato ──▶ valore [Print (console.log)]
 ```
 
 Scrive `5.90551181102`.

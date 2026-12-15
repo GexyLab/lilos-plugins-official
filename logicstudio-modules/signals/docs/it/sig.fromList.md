@@ -48,7 +48,7 @@ Un segnale **complesso** ha una parte reale e una immaginaria: `z[n] = x[n] + j�
 Una lista di 8 letture prese ogni 0,5 secondi (fs = 2 Hz) diventa un segnale:
 
 ```
-[Costante · Variabile: [1, 2, 3, 4, 5, 6, 7, 8]] valore ──▶ campioni [Segnale da lista] segnale ──▶ segnale [Misure (RMS, picco, media)]
+[Valore JSON: [1, 2, 3, 4, 5, 6, 7, 8]] valore ──▶ campioni [Segnale da lista] segnale ──▶ segnale [Misure (RMS, picco, media)]
 ```
 
 Con **fs** 2 e **t₀** 0 i campioni sono ai tempi `0; 0,5; 1; 1,5…`. La lista `[1, 2, 3]` con fs 2 dà `{ "fs": 2, "t0": 0, "samples": [1, 2, 3] }`.
@@ -58,8 +58,8 @@ Con **fs** 2 e **t₀** 0 i campioni sono ai tempi `0; 0,5; 1; 1,5…`. La lista
 Due liste, parte reale e parte immaginaria, di uguale lunghezza:
 
 ```
-[Costante · Variabile: reale]       valore ──▶ campioni         [Segnale da lista] segnale ──▶ segnale [FFT (np.fft.fft)]
-[Costante · Variabile: immaginaria] valore ──▶ parte immaginaria
+[Valore Stringa: reale]       valore ──▶ campioni         [Segnale da lista] segnale ──▶ segnale [FFT (np.fft.fft)]
+[Valore Stringa: immaginaria] valore ──▶ parte immaginaria
 ```
 
 Con `[1, 2, 3]` e `[0, 1, 0]` esce `{ "samples": [1, 2, 3], "im": [0, 1, 0], … }`.

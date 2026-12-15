@@ -42,7 +42,7 @@ I dischi del computer dove gira lilOS: per ognuno lo spazio totale, usato e libe
 
 ```
 [fsSize (dischi): ogni 600 s] il più pieno (%) ──▶ a [Confronto (== ≠ < >): a > b] risultato ──▶ valore [Al cambio (fronte ↑↓)] diventa vero ──▶ invia [Notify: "Disco quasi pieno"]
-                              [Costante · Variabile: 90]  valore ──▶ b
+                              [Valore Numero: 90] valore ──▶ b
 ```
 
 ## Errori

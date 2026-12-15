@@ -56,7 +56,7 @@ Cases to know:
 ### 1. Numbers above a threshold
 
 ```
-[Constant · Variable (JSON): [1,5,10,"5",null]] value ──▶ list [Filter: a > b, Value 4] result   ──▶ value [Print (console.log)]
+[JSON value: [1,5,10,"5",null]] value ──▶ list [Filter: a > b, Value 4] result   ──▶ value [Print (console.log)]
                                                                        rejected ──▶ value [Print (console.log)]
 ```
 
@@ -65,7 +65,7 @@ The two consoles write `[5,10,"5"]` and `[1,null]`.
 ### 2. Cheap products
 
 ```
-[Constant · Variable (JSON): [{"nome":"Penna","prezzo":2.5},{"nome":"Zaino","prezzo":35},{"nome":"Quaderno","prezzo":4}]] value ──▶ list [Filter] result ──▶ rows [Table]
+[JSON value: [{"nome":"Penna","prezzo":2.5},{"nome":"Zaino","prezzo":35},{"nome":"Quaderno","prezzo":4}]] value ──▶ list [Filter] result ──▶ rows [Table]
 [Number field: maximum price] value ──▶ value (optional)
 ```
 
@@ -74,7 +74,7 @@ With **Keep items that are** "a ≤ b" and **Field** `prezzo`: typing 5 in the n
 ### 3. Looking for a piece of text
 
 ```
-[Constant · Variable (JSON): ["mela","pera","melone","Melagrana"]] value ──▶ list [Filter: contains] result ──▶ items [List]
+[JSON value: ["mela","pera","melone","Melagrana"]] value ──▶ list [Filter: contains] result ──▶ items [List]
 [Text field: search]                                  text  ──▶ value (optional)
 ```
 

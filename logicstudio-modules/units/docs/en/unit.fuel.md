@@ -54,7 +54,7 @@ The **Also written** column is for [Convert (from · to)](unit.convert) and [Par
 ### 1. 6.5 L/100km to km/L
 
 ```
-[Constant · Variable: 6.5] value ──▶ value [Fuel consumption: L/100km · km/L] result ──▶ value [Print (console.log)]
+[Number value: 6.5] value ──▶ value [Fuel consumption: L/100km · km/L] result ──▶ value [Print (console.log)]
 ```
 
 Writes `15.3846153846`.
@@ -64,7 +64,7 @@ With **Round** and 2 **Decimals** it writes `15.38`.
 ### 2. 35 mpg US to L/100km
 
 ```
-[Constant · Variable: 35] value ──▶ value [Fuel consumption: mpg US · L/100km] result ──▶ value [Print (console.log)]
+[Number value: 35] value ──▶ value [Fuel consumption: mpg US · L/100km] result ──▶ value [Print (console.log)]
 ```
 
 Writes `6.72041666667`.

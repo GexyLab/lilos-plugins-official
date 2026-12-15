@@ -47,7 +47,7 @@ A ogni valore che arriva il blocco calcola l'angolo e lo manda su **angolo**.
 ### 1. L'angolo che ha seno 0,5
 
 ```
-[Costante · Variabile: 0.5] valore ──▶ valore [Funzioni inverse: asin] angolo ──▶ valore [Print (console.log)]
+[Valore Numero: 0.5] valore ──▶ valore [Funzioni inverse: asin] angolo ──▶ valore [Print (console.log)]
 ```
 
 Scrive `30`.

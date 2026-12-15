@@ -40,12 +40,12 @@ I colori si scrivono `#rrggbb`, `#rrggbbaa`, `rgb()`, `hsl()` o con un nome (`re
 ### 1. Uno stato colorato
 
 ```
-[Confronto (== ≠ < >): a > b] se vero  ──▶ invia [Costante · Variabile (testo): "red"]   valore ──▶ colore [Testo formattato: stato]
-[Confronto (== ≠ < >): a > b] se falso ──▶ invia [Costante · Variabile (testo): "green"] valore ──▶ colore [Testo formattato: stato]
+[Confronto (== ≠ < >): a > b] se vero  ──▶ invia [Valore Stringa: "red"]   valore ──▶ colore [Testo formattato: stato]
+[Confronto (== ≠ < >): a > b] se falso ──▶ invia [Valore Stringa: "green"] valore ──▶ colore [Testo formattato: stato]
 [Template (formatta): "Temperatura {t} °C"] testo ──▶ testo [Testo formattato: stato]
 ```
 
-Sul [Confronto](core.compare) arriva la temperatura su **a** e la soglia su **b**; i due blocchi [Costante · Variabile (testo)](core.valueText), con **invia** mostrato e collegato. Il testo mostra la temperatura e diventa rosso quando supera la soglia, verde quando torna sotto.
+Sul [Confronto](core.compare) arriva la temperatura su **a** e la soglia su **b**; i due blocchi [Valore Stringa](core.valueText), con **invia** mostrato e collegato. Il testo mostra la temperatura e diventa rosso quando supera la soglia, verde quando torna sotto.
 
 ### 2. Un titolo
 

@@ -64,7 +64,7 @@ A **list** is an ordered list of values, written in JSON between square brackets
 
 You can get a list:
 
-- from a [Constant · Variable (JSON)](core.valueJson), writing for example `[3, 1, 2]`;
+- from a [JSON value](core.valueJson), writing for example `[3, 1, 2]`;
 - as the **starting value** of an input (in the Properties): `[3, 1, 2]` is read as a list;
 - from [Array literal [ ]](core.list), which makes a list with the values of its inputs;
 - from the blocks of this module ([Range](coll.range), [Split](coll.split), [Accumulate (bounded push)](coll.accumulate)…) and from other blocks and components (rows of a [Table](ui.table), files read…).
@@ -176,7 +176,7 @@ Typing `7,5; 8; 6;` the pieces are `["7,5", "8", "6", ""]`, the filter removes `
 ### 2. Products under a price, most expensive first
 
 ```
-[Constant · Variable (JSON): catalog]               value ──▶ list [Filter: prezzo ≤ b] result ──▶ list [Sort: prezzo, descending] result ──▶ list [Map field: nome] result ──▶ list [Join] text ──▶ value [Print (console.log)]
+[JSON value: catalog] value ──▶ list [Filter: prezzo ≤ b] result ──▶ list [Sort: prezzo, descending] result ──▶ list [Map field: nome] result ──▶ list [Join] text ──▶ value [Print (console.log)]
 [Number field: maximum price]         value ──▶ value (optional) [Filter]
 ```
 
@@ -192,7 +192,7 @@ At start the console writes `Astuccio, Quaderno, Penna`. If the user types 10 in
 ### 3. Product of a matrix by its transpose, and determinant
 
 ```
-[Constant · Variable (JSON): [1,2,3,4]] value ──▶ list [Reshape (columns 2)] matrix ──▶ a [A × B] result ──▶ matrix [Det] determinant ──▶ value [Print (console.log)]
+[JSON value: [1,2,3,4]] value ──▶ list [Reshape (columns 2)] matrix ──▶ a [A × B] result ──▶ matrix [Det] determinant ──▶ value [Print (console.log)]
                                                                          matrix ──▶ matrix [Transpose] matrix ──▶ b [A × B]
 ```
 
@@ -244,6 +244,6 @@ Every second the latest reading enters [Accumulate (bounded push)](coll.accumula
 
 ## See also
 
-- [Basic blocks](core): [Array literal [ ]](core.list), [Get property](core.get), [Constant · Variable (JSON)](core.valueJson), [Store (set · get)](core.store)
+- [Basic blocks](core): [Array literal [ ]](core.list), [Get property](core.get), [JSON value](core.valueJson), [Store (set · get)](core.store)
 - [How a block works](ide/blocks), [Links](ide/links)
 - [The engine](logicstudio-engine), [Limits](logicstudio-engine/limits)

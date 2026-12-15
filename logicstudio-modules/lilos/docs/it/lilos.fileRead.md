@@ -93,7 +93,7 @@ L'utente scrive `lista.txt` nel [Campo di testo](ui.text) e preme il [Pulsante](
 ```
 [Intervallo (setInterval): 60 s] impulso ──▶ leggi [readFile: ~/sensori/ultimo.txt] contenuto ──▶ valore [Print (console.log)]
                                               dimensione (byte) ──▶ a [Confronto (== ≠ < >): a = b] se vero ──▶ invia [Notify: "Il file è vuoto"]
-                                                       [Costante · Variabile: 0] valore ──▶ b
+                                                       [Valore Numero: 0]        valore ──▶ b
 ```
 
 Utile quando un altro programma (o un'app) aggiorna il file. Con **dimensione (byte)** ti accorgi di un file vuoto (0 byte) e ricevi una [Notify](lilos.notify).

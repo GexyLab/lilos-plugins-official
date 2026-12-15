@@ -46,7 +46,7 @@ Come diventano testo gli elementi:
 ### 1. Con il separatore predefinito
 
 ```
-[Costante · Variabile (JSON): ["Anna","Bruno","Carla"]] valore ──▶ lista [Join] testo ──▶ valore [Print (console.log)]
+[Valore JSON: ["Anna","Bruno","Carla"]] valore ──▶ lista [Join] testo ──▶ valore [Print (console.log)]
 ```
 
 Scrive `Anna, Bruno, Carla`.

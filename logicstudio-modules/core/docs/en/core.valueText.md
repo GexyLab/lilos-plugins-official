@@ -1,10 +1,10 @@
-# Constant · Variable (text)
+# String value
 
 `core.valueText` · Values · [Core blocks](core) · version 1
 
 Gives a **text** written in its settings. By default it is a **constant**: the text goes out at the start of the schema and does not change. If you link something to its **set** input it becomes a **variable**: the value that arrives, written as text, replaces the current one.
 
-It is one of the four Constant · Variable blocks, one per kind of data: [number](core.valueNumber), text, [Boolean](core.valueBool) and [JSON](core.valueJson). They all work the same way; only the kind of the value changes. Since version 2.1.0 of Core blocks they take the place of the old single block [Constant · Variable](core.value), which had the setting **Kind**.
+It is one of the four value blocks, one per kind of data: [Number value](core.valueNumber), String value, [Boolean value](core.valueBool) and [JSON value](core.valueJson). They all work the same way; only the kind of the value changes. Since version 2.1.0 of Core blocks they take the place of the old single block [Constant · Variable](core.value), which had the setting **Kind**.
 
 ## Inputs
 
@@ -45,14 +45,14 @@ The sending at the start happens before the inputs of the blocks receive their i
 
 The value that arrives becomes a text as in [Cast to text (String())](core.toText): the number 42 becomes «42», `true` becomes «true», an object or a list becomes its JSON text (for example `{"a":1}`), an empty value (`null`) becomes an empty text.
 
-Note: the text `42` written here stays a **text**, not the number 42. For a number use [Constant · Variable (number)](core.valueNumber).
+Note: the text `42` written here stays a **text**, not the number 42. For a number use [Number value](core.valueNumber).
 
 ## Examples
 
 ### 1. A text sent when you press a button
 
 ```
-[Button: Greet] pressed ──▶ send [Constant · Variable (text)] value ──▶ value [Print (console.log)]
+[Button: Greet] pressed ──▶ send [String value] value ──▶ value [Print (console.log)]
 ```
 
 Value `Hello everyone!`. Show **send** with its eye and link the [Button](ui.button) to it: at each click the console writes `Hello everyone!`; at the start it writes nothing, because **send** is linked.
@@ -60,7 +60,7 @@ Value `Hello everyone!`. Show **send** with its eye and link the [Button](ui.but
 ### 2. A variable read on demand
 
 ```
-[Text field: Name] text    ──▶ set [Constant · Variable (text)] value ──▶ value [Print (console.log)]
+[Text field: Name] text    ──▶ set [String value] value ──▶ value [Print (console.log)]
 [Button: Print]    pressed ──▶ send
 ```
 
@@ -68,7 +68,7 @@ Empty value, **send** and **set** shown and linked. Typing in the field only cha
 
 ## See also
 
-- [Constant · Variable (number)](core.valueNumber), [Constant · Variable (Boolean)](core.valueBool) and [Constant · Variable (JSON)](core.valueJson) for the other kinds of data
+- [Number value](core.valueNumber), [Boolean value](core.valueBool) and [JSON value](core.valueJson) for the other kinds of data
 - [Template string](core.format) for a text made with values
 - [Store (set · get)](core.store) for a value to write and read at different moments
 - [How a block works](ide/blocks)

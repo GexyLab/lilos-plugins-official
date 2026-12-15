@@ -46,7 +46,7 @@ I coefficienti arrivano in una lista di numeri. Con l'ordine **Dal grado più al
 `x³ − 6x² + 11x − 6`, lista `[1, -6, 11, -6]` (dal grado più alto), **x** = 2:
 
 ```
-[Costante · Variabile (lista): 1, -6, 11, -6] valore ──▶ coefficienti [Polinomio: valore e radici] radici reali ──▶ valore [Print (console.log)]
+[Valore JSON: [1, -6, 11, -6]] valore ──▶ coefficienti [Polinomio: valore e radici] radici reali ──▶ valore [Print (console.log)]
 ```
 
 Scrive `[1,2,3]`. Sulle altre uscite: **p(x)** = 0, **grado** = 3, **espressione** = `x^3 - 6x^2 + 11x - 6`, **coefficienti della derivata** = `[3,-12,11]`.

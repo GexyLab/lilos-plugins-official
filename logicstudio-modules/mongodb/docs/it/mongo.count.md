@@ -54,11 +54,11 @@ Il numero non ha il limite dei documenti massimi di un risultato: è un numero s
 
 ### 1. Quanti ordini nuovi
 
-**Raccolta** `ordini`. Aggiungi un ingresso chiamato `stato`, collegato a una [Costante · Variabile (testo)](core.valueText) con il testo `nuovo`.
+**Raccolta** `ordini`. Aggiungi un ingresso chiamato `stato`, collegato a una [Valore Stringa](core.valueText) con il testo `nuovo`.
 
 ```
 [Intervallo (setInterval): 30 s] impulso ──▶ esegui [MongoDB · Conta (countDocuments)] quanti ──▶ valore [Valore: ordini nuovi]
-[Costante · Variabile: "nuovo"] valore ──▶ stato
+[Valore Stringa: "nuovo"] valore ──▶ stato
 ```
 
 Ogni 30 secondi il [Valore](ui.value) mostra quanti ordini hanno `stato` uguale a `nuovo`.
@@ -67,7 +67,7 @@ Ogni 30 secondi il [Valore](ui.value) mostra quanti ordini hanno `stato` uguale 
 
 ```
 [MongoDB · Conta (countDocuments): code] quanti ──▶ a [Confronto (== ≠ < >): a > b] se vero ──▶ invia [Notify: "Troppi lavori in coda"]
-[Costante · Variabile: 100] valore ──▶ b
+[Valore Numero: 100] valore ──▶ b
 ```
 
 [Confronto (== ≠ < >)](core.compare) con `a > b` e 100 manda una [Notify](lilos.notify) quando la coda supera 100 documenti.

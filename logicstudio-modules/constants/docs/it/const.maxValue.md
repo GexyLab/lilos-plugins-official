@@ -55,5 +55,5 @@ Mostra con l'**occhio** l'ingresso **invia** e l'uscita **simbolo**, e aggiungi 
 ## Vedi anche
 
 - Le altre costanti del gruppo «I limiti dei numeri»: [Epsilon di macchina (Number.EPSILON) · ε](const.epsilon), [Intero sicuro più grande (Number.MAX_SAFE_INTEGER) · 2⁵³ − 1](const.maxSafe), [Numero positivo più piccolo (Number.MIN_VALUE) · min](const.minValue)
-- [Costanti](constants): l'elenco di tutte le costanti, [Costante · Variabile (numero)](core.valueNumber) per un numero qualsiasi
+- [Costanti](constants): l'elenco di tutte le costanti, [Valore Numero](core.valueNumber) per un numero qualsiasi
 - [Come funziona un blocco](ide/blocks)

@@ -41,7 +41,7 @@ The block sends **value** first, then the other outputs. Hidden outputs send the
 
 The values are double-precision numbers, like all the numbers in Logic Studio and JavaScript: they have 15-17 significant digits. So a calculation can give a result slightly different from the exact one: for example the sine of 30° comes out as `0.49999999999999994`, not `0.5`. To show it rounded use [Round (Math.round)](core.round) after a multiplication, or [Template string](core.format).
 
-For any number that is not in the list use [Constant · Variable (number)](core.valueNumber).
+For any number that is not in the list use [Number value](core.valueNumber).
 
 ### Notes on the constants
 
@@ -116,5 +116,5 @@ Remove "starts it" from the input **b**, so the start does not send gₙ alone. 
 ## See also
 
 - [Physical constants (CODATA)](const.physics), [Math constants (Math.PI, Math.E…)](const.math)
-- [Constant · Variable (number)](core.valueNumber), [Divide (÷ %)](core.divide)
+- [Number value](core.valueNumber), [Divide (÷ %)](core.divide)
 - [How a block works](ide/blocks)

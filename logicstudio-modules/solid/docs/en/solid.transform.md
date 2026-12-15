@@ -54,8 +54,8 @@ A point with two values `[x, y]` counts as `[x, y, 0]`: for **Scale**, two facto
 ### 1. Rotating a point by 90° about z
 
 ```
-[Constant · Variable: [1,0,0]] value ──▶ point or list of points  [Transform points: Rotate about the z axis through the centre] point or list of points ──▶ value [Print (console.log)]
-[Constant · Variable: 90] value ──▶ angle
+[JSON value: [1,0,0]] value ──▶ point or list of points  [Transform points: Rotate about the z axis through the centre] point or list of points ──▶ value [Print (console.log)]
+[Number value: 90] value ──▶ angle
 ```
 
 Settings: **Transform** = Rotate about the z axis through the centre.
@@ -65,8 +65,8 @@ Writes `[0,1,0]`.
 ### 2. Moving three points together
 
 ```
-[Constant · Variable: [[0,0,0],[1,0,0],[1,1,0]]] value ──▶ point or list of points  [Transform points: Translate by the vector] point or list of points ──▶ value [Print (console.log)]
-[Constant · Variable: [10,20,30]] value ──▶ vector (offset, factors, axis)
+[JSON value: [[0,0,0],[1,0,0],[1,1,0]]] value ──▶ point or list of points  [Transform points: Translate by the vector] point or list of points ──▶ value [Print (console.log)]
+[JSON value: [10,20,30]] value ──▶ vector (offset, factors, axis)
 ```
 
 Settings: **Transform** = Translate by the vector.
@@ -78,9 +78,9 @@ A list of points comes out as a list of points.
 ### 3. Doubling a point relative to a centre
 
 ```
-[Constant · Variable: [3,3,3]] value ──▶ point or list of points         [Transform points: Scale by the factors [kx, ky, kz] from the centre] point or list of points ──▶ value [Print (console.log)]
-[Constant · Variable: [2,2,2]] value ──▶ vector (offset, factors, axis)
-[Constant · Variable: [1,1,1]] value ──▶ centre
+[JSON value: [3,3,3]] value ──▶ point or list of points         [Transform points: Scale by the factors [kx, ky, kz] from the centre] point or list of points ──▶ value [Print (console.log)]
+[JSON value: [2,2,2]] value ──▶ vector (offset, factors, axis)
+[JSON value: [1,1,1]] value ──▶ centre
 ```
 
 Settings: **Transform** = Scale by the factors [kx, ky, kz] from the centre.

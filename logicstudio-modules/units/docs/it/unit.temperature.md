@@ -54,7 +54,7 @@ La colonna **Si scrive anche** vale per [Converti (da · a)](unit.convert) e [Le
 ### 1. 37 °C in °F
 
 ```
-[Costante · Variabile: 37] valore ──▶ valore [Temperatura: °C · °F] risultato ──▶ valore [Print (console.log)]
+[Valore Numero: 37] valore ──▶ valore [Temperatura: °C · °F] risultato ──▶ valore [Print (console.log)]
 ```
 
 Scrive `98.6`.
@@ -62,7 +62,7 @@ Scrive `98.6`.
 ### 2. −40 °C in °F
 
 ```
-[Costante · Variabile: -40] valore ──▶ valore [Temperatura: °C · °F] risultato ──▶ valore [Print (console.log)]
+[Valore Numero: -40] valore ──▶ valore [Temperatura: °C · °F] risultato ──▶ valore [Print (console.log)]
 ```
 
 Scrive `-40`.

@@ -76,7 +76,7 @@ Window "Comparison"
 ```
 
 ```
-[Constant · Variable (JSON): {"Speed": {"Car A": 8, "Car B": 6}, "Cost": {"Car A": 5, "Car B": 8}, "Quality": {"Car A": 7, "Car B": 6}, "Safety": {"Car A": 9, "Car B": 7}, "Comfort": {"Car A": 6, "Car B": 8}}] value ──▶ data [Radar: Cars]
+[JSON value: {"Speed": {"Car A": 8, "Car B": 6}, "Cost": {"Car A": 5, "Car B": 8}, "Quality": {"Car A": 7, "Car B": 6}, "Safety": {"Car A": 9, "Car B": 7}, "Comfort": {"Car A": 6, "Car B": 8}}] value ──▶ data [Radar: Cars]
 ```
 
 Five axes and two shapes with the legend "Car A" and "Car B". With Minimum 0 and Maximum 10 a score of 10 touches the edge. A click on the "Cost" axis sends `{"category": "Cost", "values": {"Car A": 5, "Car B": 8}, "index": 1}`.

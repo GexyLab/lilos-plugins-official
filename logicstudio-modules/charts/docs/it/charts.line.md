@@ -143,7 +143,7 @@ Finestra «Meteo»
 ```
 
 ```
-[Costante · Variabile (JSON): {"Gen": {"Roma": 80, "Milano": 58}, "Feb": {"Roma": 72, "Milano": 49}, "Mar": {"Roma": 61, "Milano": 70}}] valore ──▶ dati [Linee: Pioggia]
+[Valore JSON: {"Gen": {"Roma": 80, "Milano": 58}, "Feb": {"Roma": 72, "Milano": 49}, "Mar": {"Roma": 61, "Milano": 70}}] valore ──▶ dati [Linee: Pioggia]
 ```
 
 Un oggetto i cui valori sono tutti oggetti è letto come **categoria → serie**: l'asse ha Gen, Feb, Mar e ci sono due linee, Roma e Milano, con la legenda. Il riquadro su «Feb» dice «Roma 72 mm», «Milano 49 mm».

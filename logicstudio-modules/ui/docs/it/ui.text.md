@@ -70,10 +70,10 @@ Finestra «Messaggi»
 [Campo di testo: text1] invio ──▶ condizione [If · Else]
 ```
 
-Nel blocco [If · Else](core.if) togli «lo avvia» da **valore**: il blocco parte con **invio** (sempre `true`) e manda alla console l'ultimo testo confermato. Quindi l'utente scrive, preme Invio e la riga compare nella console. Per svuotare il campo dopo l'invio, collega anche **allora** a un blocco [Costante · Variabile (testo)](core.valueText) vuoto (con l'ingresso **invia** collegato, mostrato con l'occhio accanto alla porta) e quello all'ingresso **testo** del campo:
+Nel blocco [If · Else](core.if) togli «lo avvia» da **valore**: il blocco parte con **invio** (sempre `true`) e manda alla console l'ultimo testo confermato. Quindi l'utente scrive, preme Invio e la riga compare nella console. Per svuotare il campo dopo l'invio, collega anche **allora** a un blocco [Valore Stringa](core.valueText) vuoto (con l'ingresso **invia** collegato, mostrato con l'occhio accanto alla porta) e quello all'ingresso **testo** del campo:
 
 ```
-[If · Else] allora ──▶ invia [Costante · Variabile: «»] valore ──▶ testo [Campo di testo: text1]
+[If · Else] allora ──▶ invia [Valore Stringa: «»] valore ──▶ testo [Campo di testo: text1]
 ```
 
 ### 2. Una password per sbloccare
@@ -87,15 +87,15 @@ Finestra «Accesso»
 ```
 
 ```
-[Campo di testo: Password] testo ──▶ a [Confronto (== ≠ < >): a = b] risultato ──▶ condizione [If · Else] allora     ──▶ invia [Costante · Variabile: «Benvenuto!»]          valore ──▶ testo [Etichetta: label1]
-[Costante · Variabile: «segreta»] valore ──▶ b                                                      altrimenti ──▶ invia [Costante · Variabile: «Password sbagliata.»] valore ──▶ testo [Etichetta: label1]
+[Campo di testo: Password] testo ──▶ a [Confronto (== ≠ < >): a = b] risultato ──▶ condizione [If · Else] allora     ──▶ invia [Valore Stringa: «Benvenuto!»] valore ──▶ testo [Etichetta: label1]
+[Valore Stringa: «segreta»]       valore ──▶ b                                                      altrimenti ──▶ invia [Valore Stringa: «Password sbagliata.»] valore ──▶ testo [Etichetta: label1]
 [Pulsante: Entra]          premuto ──▶ valore [If · Else]
 [Campo di testo: Password] invio   ──▶ valore [If · Else]
 ```
 
-Nel blocco [If · Else](core.if) togli «lo avvia» da **condizione**: il blocco parte quando l'utente preme **Entra** o Invio nel campo, con l'ultimo risultato del confronto. Facendo clic su **Entra** il campo perde il fuoco e conferma la password **prima** del clic, quindi il confronto è già aggiornato. I due blocchi [Costante · Variabile (testo)](core.valueText) dei messaggi hanno l'ingresso **invia** collegato.
+Nel blocco [If · Else](core.if) togli «lo avvia» da **condizione**: il blocco parte quando l'utente preme **Entra** o Invio nel campo, con l'ultimo risultato del confronto. Facendo clic su **Entra** il campo perde il fuoco e conferma la password **prima** del clic, quindi il confronto è già aggiornato. I due blocchi [Valore Stringa](core.valueText) dei messaggi hanno l'ingresso **invia** collegato.
 
-> Questo è solo un esempio: una password scritta in un blocco [Costante · Variabile (testo)](core.valueText) si legge aprendo il progetto.
+> Questo è solo un esempio: una password scritta in un blocco [Valore Stringa](core.valueText) si legge aprendo il progetto.
 
 ## Accessibilità e tastiera
 

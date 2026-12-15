@@ -168,7 +168,7 @@ I blocchi che prendono un numero accettano anche un testo con un numero (`"2,5"`
 ## Vedi anche
 
 - [Integrali](integrals) per integrare le stesse funzioni, ad esempio [Integrale definito ∫ₐᵇ f(x) dx](int.definite) e [Primitiva (integrale indefinito)](int.primitive)
-- [Blocchi di base](core), per esempio [Costante · Variabile (numero)](core.valueNumber) e [Print (console.log)](core.consoleWrite)
+- [Blocchi di base](core), per esempio [Valore Numero](core.valueNumber) e [Print (console.log)](core.consoleWrite)
 - [Grafici](charts) per disegnare una [Tabella valori](fn.table)
 - [Superficie 3D](p3d.surface), [Curve di livello](cart.contour), [Mappa di colori](cart.colormap), [Campo vettoriale](cart.vector) e [Linee di campo](cart.streamlines) per disegnare una [Griglia z = f(x, y)](fn.grid) e un [Campo vettoriale (u, v)](fn.field)
 - [Grandezze e unità](units) per i gradi e i radianti

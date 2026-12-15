@@ -1,10 +1,10 @@
-# Constant · Variable (number)
+# Number value
 
 `core.valueNumber` · Values · [Core blocks](core) · version 1
 
 Gives a **number** written in its settings. By default it is a **constant**: the number goes out at the start of the schema and does not change. If you link something to its **set** input it becomes a **variable**: the number that arrives replaces the current one.
 
-It is one of the four Constant · Variable blocks, one per kind of data: number, [text](core.valueText), [Boolean](core.valueBool) and [JSON](core.valueJson). They all work the same way; only the kind of the value changes. Since version 2.1.0 of Core blocks they take the place of the old single block [Constant · Variable](core.value), which had the setting **Kind**.
+It is one of the four value blocks, one per kind of data: Number value, [String value](core.valueText), [Boolean value](core.valueBool) and [JSON value](core.valueJson). They all work the same way; only the kind of the value changes. Since version 2.1.0 of Core blocks they take the place of the old single block [Constant · Variable](core.value), which had the setting **Kind**.
 
 ## Inputs
 
@@ -52,8 +52,8 @@ For a variable to read at a different moment from when you write it you can also
 ### 1. Two constants to add
 
 ```
-[Constant · Variable (number): 2] value ──▶ a  [Add (+)] result ──▶ value [Print (console.log)]
-[Constant · Variable (number): 3] value ──▶ b
+[Number value: 2] value ──▶ a  [Add (+)] result ──▶ value [Print (console.log)]
+[Number value: 3] value ──▶ b
 ```
 
 Nothing linked to the hidden inputs. At the start the console shows `2` and then `5` ([Add (+)](core.add) runs at each value that arrives).
@@ -61,7 +61,7 @@ Nothing linked to the hidden inputs. At the start the console shows `2` and then
 ### 2. A variable: the threshold chosen by the user
 
 ```
-[Slider: Threshold] value ──▶ set [Constant · Variable (number): 30] value ──▶ b [Compare (== != < >): a > b]
+[Slider: Threshold] value ──▶ set [Number value: 30] value ──▶ b [Compare (== != < >): a > b]
 [Interval (setInterval): 5 s] pulse ──▶ … temperature ──▶ a
 ```
 
@@ -75,7 +75,7 @@ Value `30`. At the start the comparison receives 30; each time the user moves th
 
 ## See also
 
-- [Constant · Variable (text)](core.valueText), [Constant · Variable (Boolean)](core.valueBool) and [Constant · Variable (JSON)](core.valueJson) for the other kinds of data
+- [String value](core.valueText), [Boolean value](core.valueBool) and [JSON value](core.valueJson) for the other kinds of data
 - [Constants](constants) for π, the speed of light and the other ready-made constants
 - [Store (set · get)](core.store) for a value to write and read at different moments, which can also be cleared
 - [On start (main)](core.onStart) for a simple pulse at the start

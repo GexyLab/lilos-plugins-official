@@ -93,7 +93,7 @@ The user writes `list.txt` in the [Text field](ui.text) and presses the [Button]
 ```
 [Interval (setInterval): 60 s] pulse ──▶ read [readFile: ~/sensors/last.txt] content ──▶ value [Print (console.log)]
                                               size (bytes) ──▶ a [Compare (== != < >): a = b] if true ──▶ send [Notify: "The file is empty"]
-                                                       [Constant · Variable: 0] value ──▶ b
+                                                       [Number value: 0] value ──▶ b
 ```
 
 Useful when another program (or an app) updates the file. With **size (bytes)** you notice an empty file (0 bytes) and receive a [Notify](lilos.notify).

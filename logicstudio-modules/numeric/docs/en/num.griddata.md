@@ -49,9 +49,9 @@ The block waits until all the linked inputs have a value and computes at every n
 The points (0, 0, 0), (1, 0, 1), (0, 1, 1), (1, 1, 2) and (0.5, 0.5, 1), **Nodes along x** and **y** 3, method **Linear**:
 
 ```
-[Constant · Variable (JSON): [0, 1, 0, 1, 0.5]] ──▶ x [Scattered points to a grid (griddata)]
-[Constant · Variable (JSON): [0, 0, 1, 1, 0.5]] ──▶ y
-[Constant · Variable (JSON): [0, 1, 1, 2, 1]]   ──▶ z
+[JSON value: [0, 1, 0, 1, 0.5]] ──▶ x [Scattered points to a grid (griddata)]
+[JSON value: [0, 0, 1, 1, 0.5]] ──▶ y
+[JSON value: [0, 1, 1, 2, 1]]   ──▶ z
 [Scattered points to a grid (griddata)] grid ──▶ data [3D surface]
 ```
 

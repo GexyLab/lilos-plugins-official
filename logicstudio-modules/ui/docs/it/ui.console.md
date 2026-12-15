@@ -49,7 +49,7 @@ Finestra «Backup»
 ```
 
 ```
-[Pulsante: Avvia il backup] premuto ──▶ leggi [readFile: ~/dati.txt] contenuto ──▶ contenuto [writeFile: ~/backup/dati.txt] scritto ──▶ invia [Costante · Variabile: «Backup fatto.»] valore ──▶ valore [Print (console.log): livello informazione]
+[Pulsante: Avvia il backup] premuto ──▶ leggi [readFile: ~/dati.txt] contenuto ──▶ contenuto [writeFile: ~/backup/dati.txt] scritto ──▶ invia [Valore Stringa: «Backup fatto.»] valore ──▶ valore [Print (console.log): livello informazione]
 [readFile] Exception ──▶ valore [Print (console.log): livello errore]
 ```
 
@@ -65,8 +65,8 @@ Finestra «Quiz»
 ```
 
 ```
-[Pulsante: Nuova domanda] premuto ──▶ chiedi [Input (readline): «Quanto fa 7 × 8?» tipo numero] valore ──▶ a [Confronto (== ≠ < >): a = b] se vero ──▶ invia [Costante · Variabile: «Giusto!»] valore ──▶ valore [Print (console.log)]
-[Costante · Variabile: 56] valore ──▶ b [Confronto (== ≠ < >)]                                                                se falso ──▶ invia [Costante · Variabile: «No, è 56.»] valore ──▶ valore [Print (console.log)]
+[Pulsante: Nuova domanda] premuto ──▶ chiedi [Input (readline): «Quanto fa 7 × 8?» tipo numero] valore ──▶ a [Confronto (== ≠ < >): a = b] se vero ──▶ invia [Valore Stringa: «Giusto!»] valore ──▶ valore [Print (console.log)]
+[Valore Numero: 56]        valore ──▶ b [Confronto (== ≠ < >)]                                                                se falso ──▶ invia [Valore Stringa: «No, è 56.»] valore ──▶ valore [Print (console.log)]
 ```
 
 La domanda compare in fondo alla console della finestra; l'utente scrive 56 e preme Invio.

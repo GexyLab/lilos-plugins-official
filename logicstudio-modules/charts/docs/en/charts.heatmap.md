@@ -81,7 +81,7 @@ Window "Visits"
 ```
 
 ```
-[Constant · Variable (JSON): [[3, 12, 8, 5], [4, 15, 9, 6], [2, 10, 11, 7]]] value ──▶ grid [Heat map: Visits]
+[JSON value: [[3, 12, 8, 5], [4, 15, 9, 6], [2, 10, 11, 7]]] value ──▶ grid [Heat map: Visits]
 ```
 
 Three rows (Mon, Tue, Wed) and four columns (8, 10, 12, 14). The most intense cell is Tuesday at 10 (15), the lightest Wednesday at 8 (2); the scale says "2" and "15". A click on Tuesday at 12 sends `{"row": "Tue", "col": "12", "rowIndex": 1, "colIndex": 2, "value": 9, "series": "Tue", "y": 9}`.

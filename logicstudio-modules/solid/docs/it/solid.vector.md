@@ -61,8 +61,8 @@ Il blocco aspetta gli ingressi che servono all'operazione scelta (quelli nascost
 ### 1. Il prodotto vettoriale di due versori
 
 ```
-[Costante · Variabile: [1,0,0]] valore ──▶ u  [Vettori 3D: u × v] risultato ──▶ valore [Print (console.log)]
-[Costante · Variabile: [0,1,0]] valore ──▶ v
+[Valore JSON: [1,0,0]] valore ──▶ u  [Vettori 3D: u × v] risultato ──▶ valore [Print (console.log)]
+[Valore JSON: [0,1,0]] valore ──▶ v
 ```
 
 Impostazioni: **Operazione** = u × v (prodotto vettoriale).
@@ -72,8 +72,8 @@ Scrive `[0,0,1]`.
 ### 2. L'angolo tra due vettori
 
 ```
-[Costante · Variabile: [1,0,0]] valore ──▶ u  [Vettori 3D: Angolo tra u e v] risultato ──▶ valore [Print (console.log)]
-[Costante · Variabile: [1,1,0]] valore ──▶ v
+[Valore JSON: [1,0,0]] valore ──▶ u  [Vettori 3D: Angolo tra u e v] risultato ──▶ valore [Print (console.log)]
+[Valore JSON: [1,1,0]] valore ──▶ v
 ```
 
 Impostazioni: **Operazione** = Angolo tra u e v.
@@ -85,7 +85,7 @@ Con **Unità degli angoli** in gradi (di serie).
 ### 3. Il modulo di un vettore
 
 ```
-[Costante · Variabile: [2,3,6]] valore ──▶ u  [Vettori 3D: |u|] risultato ──▶ valore [Print (console.log)]
+[Valore JSON: [2,3,6]] valore ──▶ u  [Vettori 3D: |u|] risultato ──▶ valore [Print (console.log)]
 ```
 
 Impostazioni: **Operazione** = |u| (modulo).
@@ -95,9 +95,9 @@ Scrive `7`.
 ### 4. Il prodotto misto
 
 ```
-[Costante · Variabile: [1,0,0]] valore ──▶ u                   [Vettori 3D: u · (v × w)] risultato ──▶ valore [Print (console.log)]
-[Costante · Variabile: [0,2,0]] valore ──▶ v
-[Costante · Variabile: [0,0,3]] valore ──▶ w (prodotto misto)
+[Valore JSON: [1,0,0]] valore ──▶ u                   [Vettori 3D: u · (v × w)] risultato ──▶ valore [Print (console.log)]
+[Valore JSON: [0,2,0]] valore ──▶ v
+[Valore JSON: [0,0,3]] valore ──▶ w (prodotto misto)
 ```
 
 Impostazioni: **Operazione** = u · (v × w) (prodotto misto).

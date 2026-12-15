@@ -34,10 +34,10 @@ Il blocco aspetta di avere tutti e quattro gli ingressi; poi, a ogni valore nuov
 ### 1. Una cella
 
 ```
-[Costante · Variabile (JSON): [[1,2,3],[4,5,6]]] valore ──▶ matrice [Scrivi m[r][c]] matrice ──▶ valore [Print (console.log)]
-[Costante · Variabile: 0]                        valore ──▶ riga
-[Costante · Variabile: 0]                        valore ──▶ colonna
-[Costante · Variabile: 9]                        valore ──▶ valore
+[Valore JSON: [[1,2,3],[4,5,6]]] valore ──▶ matrice [Scrivi m[r][c]] matrice ──▶ valore [Print (console.log)]
+[Valore Numero: 0]               valore ──▶ riga
+[Valore Numero: 0]               valore ──▶ colonna
+[Valore Numero: 9]               valore ──▶ valore
 ```
 
 Scrive `[[9,2,3],[4,5,6]]`.
@@ -53,7 +53,7 @@ Sulla stessa matrice, riga `-1`, colonna `-1` e valore `"x"` danno `[[1,2,3],[4,
                                                                     matrice ──▶ righe [Tabella]
 [Campo numerico: riga]    valore ──▶ riga
 [Campo numerico: colonna] valore ──▶ colonna
-[Costante · Variabile (testo): X]       valore ──▶ valore
+[Valore Stringa: X] valore ──▶ valore
 ```
 
 Dai all'ingresso **imposta** del blocco Memoria (set · get) la matrice di partenza (per esempio fatta con [Nuova matrice (fill)](coll.matNew) 3 × 3 di `"-"`) e togli «lo avvia» da **matrice**. A ogni coppia riga e colonna la X va nella cella. La [Tabella](ui.table) mostra una riga per ogni riga della griglia, scritta come lista (per esempio `["X","-","-"]`): la Tabella divide in colonne solo le righe fatte di oggetti.

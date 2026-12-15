@@ -46,7 +46,7 @@ Some fields may stay empty: on Windows the system does not always give names and
 
 ```
 [On start (main)] pulse ──▶ list [usb.getDevices (USB devices): only VID 2341] count ──▶ a [Compare (== != < >): a > b] result ──▶ on [Lamp: lamp1]
-                                                                                [Constant · Variable: 0] value ──▶ b
+                                                                                [Number value: 0] value ──▶ b
 ```
 
 The [Lamp](ui.lamp) turns on if at start there is at least one Arduino device (VID `2341`).

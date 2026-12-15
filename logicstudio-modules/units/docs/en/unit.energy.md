@@ -58,7 +58,7 @@ The **Also written** column is for [Convert (from · to)](unit.convert) and [Par
 ### 1. 2000 kcal to kWh
 
 ```
-[Constant · Variable: 2000] value ──▶ value [Energy: kcal · kWh] result ──▶ value [Print (console.log)]
+[Number value: 2000] value ──▶ value [Energy: kcal · kWh] result ──▶ value [Print (console.log)]
 ```
 
 Writes `2.32444444444`.
@@ -68,7 +68,7 @@ With **Round** and 2 **Decimals** it writes `2.32`.
 ### 2. 1 kWh to MJ
 
 ```
-[Constant · Variable: 1] value ──▶ value [Energy: kWh · MJ] result ──▶ value [Print (console.log)]
+[Number value: 1] value ──▶ value [Energy: kWh · MJ] result ──▶ value [Print (console.log)]
 ```
 
 Writes `3.6`.

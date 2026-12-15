@@ -47,7 +47,7 @@ When a value arrives on **x** (or a new **f**) the block computes the function. 
 ### 1. One value
 
 ```
-[Constant · Variable: 3] value ──▶ x [Evaluate f(x): x^2 + 1] f(x) ──▶ value [Print (console.log)]
+[Number value: 3] value ──▶ x [Evaluate f(x): x^2 + 1] f(x) ──▶ value [Print (console.log)]
 ```
 
 Writes `10`.
@@ -89,6 +89,6 @@ Function `sin(pi x)` with **x** = 1: writes `1.22464679914735e-16`, that is zero
 - [Table of values](fn.table) to compute the function on many close points
 - [Function f(x)](fn.define) to give a value to the parameters
 - [Derivative at a point f'(x)](fn.derivativeAt) for the derivative at the same point
-- [Constant · Variable (number)](core.valueNumber) to give a value to **x**
+- [Number value](core.valueNumber) to give a value to **x**
 - [Functions and derivatives](functions), the syntax of the expressions and all the blocks
 - [How a block works](ide/blocks)

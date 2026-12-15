@@ -35,9 +35,9 @@ The block waits until it has **matrix**, **row** and **column**; then, at every 
 ### 1. A cell
 
 ```
-[Constant · Variable (JSON): [[1,2,3],[4,5,6]]] value ──▶ matrix [Get m[r][c]] value ──▶ value [Print (console.log)]
-[Constant · Variable: 1]                        value ──▶ row
-[Constant · Variable: 2]                        value ──▶ column
+[JSON value: [[1,2,3],[4,5,6]]] value ──▶ matrix [Get m[r][c]] value ──▶ value [Print (console.log)]
+[Number value: 1]               value ──▶ row
+[Number value: 2]               value ──▶ column
 ```
 
 It writes `6` (second row, third column).
@@ -51,7 +51,7 @@ On the same matrix, row `-1` and column `-3` give `4` (last row, first column). 
 ```
 [Number field: row]    value ──▶ row    [Get m[r][c]] value ──▶ value [Value]
 [Number field: column] value ──▶ column
-[Constant · Variable (JSON): [[1,2,3],[2,4,6],[3,6,9]]] value ──▶ matrix
+[JSON value: [[1,2,3],[2,4,6],[3,6,9]]] value ──▶ matrix
 ```
 
 Typing 2 in the **row** field and 1 in the **column** field makes the [Value](ui.value) show `6`. To count from 1 in the fields, subtract 1 with [Subtract (−)](core.subtract) before **row** and **column**.

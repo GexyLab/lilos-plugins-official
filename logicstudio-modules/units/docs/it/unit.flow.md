@@ -54,7 +54,7 @@ La colonna **Si scrive anche** vale per [Converti (da · a)](unit.convert) e [Le
 ### 1. 12 L/min in m³/h
 
 ```
-[Costante · Variabile: 12] valore ──▶ valore [Portata: L/min · m³/h] risultato ──▶ valore [Print (console.log)]
+[Valore Numero: 12] valore ──▶ valore [Portata: L/min · m³/h] risultato ──▶ valore [Print (console.log)]
 ```
 
 Scrive `0.72`.
@@ -62,7 +62,7 @@ Scrive `0.72`.
 ### 2. 5 gal/min in L/min
 
 ```
-[Costante · Variabile: 5] valore ──▶ valore [Portata: gal/min · L/min] risultato ──▶ valore [Print (console.log)]
+[Valore Numero: 5] valore ──▶ valore [Portata: gal/min · L/min] risultato ──▶ valore [Print (console.log)]
 ```
 
 Scrive `18.92705892`.

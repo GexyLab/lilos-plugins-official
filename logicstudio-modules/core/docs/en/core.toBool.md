@@ -45,7 +45,7 @@ If the file contains `false`, the text becomes **no** and the component is hidde
 ## See also
 
 - [NOT](core.not) to flip a Boolean
-- The Constant · Variable blocks, one per kind of data (for example [Constant · Variable (number)](core.valueNumber)) for a fixed value
+- The value blocks, one per kind of data (for example [Number value](core.valueNumber)) for a fixed value
 - [Cast to number (Number())](core.toNumber)
 - [Cast to text (String())](core.toText)
 - [Cast to JSON text (JSON.stringify)](core.toJson)

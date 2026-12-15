@@ -2,7 +2,7 @@
 
 `core.store` · Valori · [Blocchi di base](core) · versione 1
 
-Tiene da parte un valore e lo manda quando glielo chiedi. È la «variabile» di uno schema (in alternativa ci sono i blocchi Costante · Variabile, che con **imposta** collegato diventano anch'essi una variabile): la scrivi con **imposta**, la leggi con **leggi**, la svuoti con **svuota**.
+Tiene da parte un valore e lo manda quando glielo chiedi. È la «variabile» di uno schema (in alternativa ci sono i blocchi Valore, come Valore Numero, che con **imposta** collegato diventano anch'essi una variabile): la scrivi con **imposta**, la leggi con **leggi**, la svuoti con **svuota**.
 
 ## Ingressi
 
@@ -84,7 +84,7 @@ Questo blocco non ha errori suoi.
 
 ## Vedi anche
 
-- I blocchi Costante · Variabile, uno per tipo di dato (per esempio [Costante · Variabile (numero)](core.valueNumber)) per un valore fisso
+- I blocchi Valore, uno per tipo di dato (per esempio [Valore Numero](core.valueNumber)) per un valore fisso
 - [Incrementa (++)](core.increment) / [Decrementa (−−)](core.decrement) per un numero che sale e scende
 - [Al cambio (fronte ↑↓)](core.edge) per sapere quando un booleano cambia
 - [Come funziona un blocco](ide/blocks)

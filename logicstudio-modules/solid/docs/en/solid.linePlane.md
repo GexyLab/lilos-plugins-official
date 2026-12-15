@@ -35,9 +35,9 @@ If n·v is (almost) 0 the line is parallel to the plane: the block sends only **
 ### 1. A vertical line that pierces the plane z = 5
 
 ```
-[Constant · Variable: {"a":0,"b":0,"c":1,"d":-5}] value ──▶ plane  [Line–plane intersection] point ──▶ value [Print (console.log)]
-[Constant · Variable: [1,2,0]] value ──▶ point of the line                                   t (point + t·direction) ──▶ value [Print (console.log)]
-[Constant · Variable: [0,0,1]] value ──▶ direction of the line                               parallel ──▶ value [Print (console.log)]
+[JSON value: {"a":0,"b":0,"c":1,"d":-5}] value ──▶ plane  [Line–plane intersection] point ──▶ value [Print (console.log)]
+[JSON value: [1,2,0]] value ──▶ point of the line                                   t (point + t·direction) ──▶ value [Print (console.log)]
+[JSON value: [0,0,1]] value ──▶ direction of the line                               parallel ──▶ value [Print (console.log)]
 ```
 
 Writes these lines, one per output:
@@ -53,9 +53,9 @@ false
 ### 2. A horizontal line: parallel
 
 ```
-[Constant · Variable: {"a":0,"b":0,"c":1,"d":-5}] value ──▶ plane  [Line–plane intersection] parallel ──▶ value [Print (console.log)]
-[Constant · Variable: [0,0,0]] value ──▶ point of the line                                   point ──▶ value [Print (console.log)]
-[Constant · Variable: [1,0,0]] value ──▶ direction of the line
+[JSON value: {"a":0,"b":0,"c":1,"d":-5}] value ──▶ plane  [Line–plane intersection] parallel ──▶ value [Print (console.log)]
+[JSON value: [0,0,0]] value ──▶ point of the line                                   point ──▶ value [Print (console.log)]
+[JSON value: [1,0,0]] value ──▶ direction of the line
 ```
 
 Writes `true`.

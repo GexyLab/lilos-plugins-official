@@ -36,7 +36,7 @@ When an item is "equal" to the value you look for:
 ### 1. A name in the guest list
 
 ```
-[Constant · Variable (JSON): ["Anna","Bruno","Carla"]] value ──▶ list  [Includes · IndexOf] found ──▶ on [Lamp]
+[JSON value: ["Anna","Bruno","Carla"]] value ──▶ list  [Includes · IndexOf] found ──▶ on [Lamp]
 [Text field: name]                       text  ──▶ value                       index ──▶ value [Value]
 ```
 

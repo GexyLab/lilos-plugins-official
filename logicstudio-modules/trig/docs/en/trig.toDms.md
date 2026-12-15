@@ -41,7 +41,7 @@ At every angle that arrives the block splits it: 1° = 60′ and 1′ = 60″. D
 ### 1. A latitude
 
 ```
-[Constant · Variable: 40.7128] value ──▶ angle (°) [Degrees → degrees, minutes, seconds] text ──▶ value [Print (console.log)]
+[Number value: 40.7128] value ──▶ angle (°) [Degrees → degrees, minutes, seconds] text ──▶ value [Print (console.log)]
 ```
 
 Writes `40° 42′ 46″`. With 3 **Decimals of the seconds** it writes `40° 42′ 46.080″`.

@@ -44,10 +44,10 @@ With *l* = *L* the frustum becomes a prism.
 ### 1. A frustum with a square base (sides 6 and 3, height 4)
 
 ```
-[Constant · Variable: 4] value ──▶ sides of the bases  [Frustum of a regular pyramid] volume ──▶ value [Print (console.log)]
-[Constant · Variable: 6] value ──▶ big base side                                      apothem (slant height) ──▶ value [Print (console.log)]
-[Constant · Variable: 3] value ──▶ small base side                                    total area ──▶ value [Print (console.log)]
-[Constant · Variable: 4] value ──▶ height
+[Number value: 4] value ──▶ sides of the bases  [Frustum of a regular pyramid] volume ──▶ value [Print (console.log)]
+[Number value: 6] value ──▶ big base side                                      apothem (slant height) ──▶ value [Print (console.log)]
+[Number value: 3] value ──▶ small base side                                    total area ──▶ value [Print (console.log)]
+[Number value: 4] value ──▶ height
 ```
 
 Writes these lines, one per output:
@@ -61,10 +61,10 @@ Writes these lines, one per output:
 ### 2. A hexagonal frustum (sides 4 and 2, height 3)
 
 ```
-[Constant · Variable: 6] value ──▶ sides of the bases  [Frustum of a regular pyramid] volume ──▶ value [Print (console.log)]
-[Constant · Variable: 4] value ──▶ big base side                                      lateral area ──▶ value [Print (console.log)]
-[Constant · Variable: 2] value ──▶ small base side                                    lateral edge ──▶ value [Print (console.log)]
-[Constant · Variable: 3] value ──▶ height
+[Number value: 6] value ──▶ sides of the bases  [Frustum of a regular pyramid] volume ──▶ value [Print (console.log)]
+[Number value: 4] value ──▶ big base side                                      lateral area ──▶ value [Print (console.log)]
+[Number value: 2] value ──▶ small base side                                    lateral edge ──▶ value [Print (console.log)]
+[Number value: 3] value ──▶ height
 ```
 
 Writes these lines, one per output:

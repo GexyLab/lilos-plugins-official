@@ -34,8 +34,8 @@ The block waits for the plane and the point. The coefficients a, b, c must not a
 ### 1. The point (1, 2, 8) from the plane z = 5
 
 ```
-[Constant · Variable: {"a":0,"b":0,"c":1,"d":-5}] value ──▶ plane  [Point–plane distance] distance ──▶ value [Print (console.log)]
-[Constant · Variable: [1,2,8]] value ──▶ point                                            projection on the plane ──▶ value [Print (console.log)]
+[JSON value: {"a":0,"b":0,"c":1,"d":-5}] value ──▶ plane  [Point–plane distance] distance ──▶ value [Print (console.log)]
+[JSON value: [1,2,8]] value ──▶ point                                            projection on the plane ──▶ value [Print (console.log)]
 ```
 
 Writes these lines, one per output:
@@ -48,8 +48,8 @@ Writes these lines, one per output:
 ### 2. A plane as a list [a, b, c, d]: x + y + z = 3
 
 ```
-[Constant · Variable: [1,1,1,-3]] value ──▶ plane  [Point–plane distance] distance ──▶ value [Print (console.log)]
-[Constant · Variable: [0,0,0]] value ──▶ point                            signed distance ──▶ value [Print (console.log)]
+[JSON value: [1,1,1,-3]] value ──▶ plane  [Point–plane distance] distance ──▶ value [Print (console.log)]
+[JSON value: [0,0,0]] value ──▶ point                            signed distance ──▶ value [Print (console.log)]
                                                                           projection on the plane ──▶ value [Print (console.log)]
 ```
 

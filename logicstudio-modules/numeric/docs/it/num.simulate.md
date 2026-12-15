@@ -72,7 +72,7 @@ Dopo 1 secondo vero y vale circa 0.6065 (e^(−0.5)); il grafico mostra il decad
 Variabili `y, v`, equazioni `v; -k*y`, valori iniziali `1, 0`, **parametri** `{"k": 1}`:
 
 ```
-[Costante · Variabile (JSON): {"k": 1}] valore ──▶ parametri [Simula nel tempo: v; -k*y] stato ──▶ valore [Etichetta]
+[Valore JSON: {"k": 1}] valore ──▶ parametri [Simula nel tempo: v; -k*y] stato ──▶ valore [Etichetta]
 ```
 
 Dopo 2π secondi **stato** è di nuovo `[1, 0]`.

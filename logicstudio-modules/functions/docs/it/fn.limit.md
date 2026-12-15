@@ -56,7 +56,7 @@ La variabile è **x**, oppure il nome scelto in **Variabile** (lettere, cifre e 
 `sin(x)/x` in 0:
 
 ```
-[Costante · Variabile: 0] valore ──▶ x₀ [Limite (numerico): sin(x)/x] limite ──▶ valore [Print (console.log)]
+[Valore Numero: 0] valore ──▶ x₀ [Limite (numerico): sin(x)/x] limite ──▶ valore [Print (console.log)]
 ```
 
 Scrive `1`. **esiste** è `true`; **da sinistra** e **da destra** sono `1`.

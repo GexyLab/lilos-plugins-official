@@ -1,6 +1,6 @@
 {
   "name": "db",
-  "version": "2.0.2",
+  "version": "2.0.3",
   "label": {
     "en": "Database blocks (SQL)",
     "it": "Blocchi database (SQL)"

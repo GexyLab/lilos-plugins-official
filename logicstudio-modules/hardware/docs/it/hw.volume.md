@@ -46,7 +46,7 @@ Il [Cursore](ui.slider) parte dal volume attuale e lo cambia quando lo muovi. (P
 
 ```
 [Intervallo (setInterval): 60 s] impulso ──▶ leggi [Now (data e ora)] parti ──▶ oggetto [Get proprietà (obj.campo): hour] valore ──▶ a [Confronto (== ≠ < >): a >= b] risultato ──▶ valore [Al cambio (fronte ↑↓)] valore ──▶ muto [Volume di sistema (get · set · mute)]
-                                                                                       [Costante · Variabile: 22] valore ──▶ b
+                                                                                       [Valore Numero: 22] valore ──▶ b
 ```
 
 Alle 22 il computer va muto (e alle 0 il muto si toglie).

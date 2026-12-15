@@ -42,7 +42,7 @@ A ogni angolo che arriva il blocco lo converte dall'unità **Da** all'unità **A
 ### 1. Da gradi a radianti
 
 ```
-[Costante · Variabile: 180] valore ──▶ angolo [Converti e normalizza angolo: ° → rad] angolo ──▶ valore [Print (console.log)]
+[Valore Numero: 180] valore ──▶ angolo [Converti e normalizza angolo: ° → rad] angolo ──▶ valore [Print (console.log)]
 ```
 
 Scrive `3.14159265358979`.

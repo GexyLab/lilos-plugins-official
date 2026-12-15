@@ -60,9 +60,9 @@ Il blocco aspetta di avere un valore su tutti gli ingressi collegati e calcola a
 Dati (0, 0), (1, 1), (2, 4), metodo **Lineare**, in 1.5:
 
 ```
-[Costante · Variabile (JSON): [0, 1, 2]] ──▶ x [Interpolazione]
-[Costante · Variabile (JSON): [0, 1, 4]] ──▶ y
-[Costante · Variabile: 1.5]             ──▶ in
+[Valore JSON: [0, 1, 2]] ──▶ x [Interpolazione]
+[Valore JSON: [0, 1, 4]] ──▶ y
+[Valore Numero: 1.5] ──▶ in
 ```
 
 **y** vale `2.5`, e **f** è `x + 2 * max(0, x - 1)`.
@@ -92,9 +92,9 @@ Scrive `15.625` (2.5 al cubo): il polinomio è proprio `x^3`.
 I dati 0, 0, 0, 1, 1, 1 su x = 0…5, in 3.5 (un gradino tra 2 e 3):
 
 ```
-[Costante · Variabile (JSON): [0, 1, 2, 3, 4, 5]] ──▶ x [Interpolazione: metodo]
-[Costante · Variabile (JSON): [0, 0, 0, 1, 1, 1]] ──▶ y
-[Costante · Variabile: 3.5]                     ──▶ in
+[Valore JSON: [0, 1, 2, 3, 4, 5]] ──▶ x [Interpolazione: metodo]
+[Valore JSON: [0, 0, 0, 1, 1, 1]] ──▶ y
+[Valore Numero: 3.5] ──▶ in
 ```
 
 Con **Polinomio di Lagrange** vale circa `1.203`, con la **Spline cubica naturale** circa `1.102`, con **not-a-knot** `1.125`: tutti superano 1, il valore più alto dei dati. Con **pchip**, **makima** e **Lineare** vale `1`. In 2.9 **pchip** e **makima** danno `0.972` (la curva sale piano e non supera mai 1).

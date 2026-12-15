@@ -46,8 +46,8 @@ The block waits only for the inputs of the chosen part; those of a different par
 ### 1. A cap 1 high on a sphere of radius 5
 
 ```
-[Constant · Variable: 5] value ──▶ radius  [Parts of a sphere: Cap and segment with one base] volume ──▶ value [Print (console.log)]
-[Constant · Variable: 1] value ──▶ height                                                     curved surface ──▶ value [Print (console.log)]
+[Number value: 5] value ──▶ radius  [Parts of a sphere: Cap and segment with one base] volume ──▶ value [Print (console.log)]
+[Number value: 1] value ──▶ height                                                     curved surface ──▶ value [Print (console.log)]
                                                                                               base radius ──▶ value [Print (console.log)]
 ```
 
@@ -66,9 +66,9 @@ The base radius is hidden by default.
 ### 2. A slice of a sphere of radius 5 between the planes at −1 and 3 from the centre
 
 ```
-[Constant · Variable: 5] value ──▶ radius                    [Parts of a sphere: Zone and segment with two bases] volume ──▶ value [Print (console.log)]
-[Constant · Variable: -1] value ──▶ plane 1 from the centre                                                       curved surface ──▶ value [Print (console.log)]
-[Constant · Variable: 3] value ──▶ plane 2 from the centre                                                        total area ──▶ value [Print (console.log)]
+[Number value: 5] value ──▶ radius                    [Parts of a sphere: Zone and segment with two bases] volume ──▶ value [Print (console.log)]
+[Number value: -1] value ──▶ plane 1 from the centre                                                       curved surface ──▶ value [Print (console.log)]
+[Number value: 3] value ──▶ plane 2 from the centre                                                        total area ──▶ value [Print (console.log)]
 ```
 
 Settings: **Part** = Zone and segment with two bases (r, d1, d2).
@@ -86,8 +86,8 @@ The inputs **plane 1** and **plane 2** are hidden by default: show them with the
 ### 3. A 90° wedge (a quarter of a sphere) of radius 2
 
 ```
-[Constant · Variable: 2] value ──▶ radius  [Parts of a sphere: Lune and wedge] volume ──▶ value [Print (console.log)]
-[Constant · Variable: 90] value ──▶ angle                                      curved surface ──▶ value [Print (console.log)]
+[Number value: 2] value ──▶ radius  [Parts of a sphere: Lune and wedge] volume ──▶ value [Print (console.log)]
+[Number value: 90] value ──▶ angle                                      curved surface ──▶ value [Print (console.log)]
                                                                                total area ──▶ value [Print (console.log)]
 ```
 

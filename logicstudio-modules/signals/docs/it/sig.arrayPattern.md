@@ -65,7 +65,7 @@ Le impostazioni di serie (8 elementi, 0.5, puntamento 0°, uniforme):
 **Angolo di puntamento** 30°: il fascio è a 30° e la larghezza è `14.8` gradi; i lobi laterali restano a −12.8 dB.
 
 ```
-[Costante · Variabile: 30] ──▶ angolo di puntamento [Diagramma di un array (beamforming)] diagramma ──▶ dati [Grafico polare]
+[Valore Numero: 30] ──▶ angolo di puntamento [Diagramma di un array (beamforming)] diagramma ──▶ dati [Grafico polare]
 ```
 
 ### 3. Abbassare i lobi laterali

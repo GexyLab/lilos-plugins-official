@@ -36,7 +36,7 @@ Con raggio *r*:
 ### 1. Una palla di raggio 1
 
 ```
-[Costante · Variabile: 1] valore ──▶ raggio  [Sfera] volume ──▶ valore [Print (console.log)]
+[Valore Numero: 1] valore ──▶ raggio  [Sfera] volume ──▶ valore [Print (console.log)]
                                                      superficie ──▶ valore [Print (console.log)]
 ```
 
@@ -50,7 +50,7 @@ Scrive queste righe, una per uscita:
 ### 2. La Terra (raggio medio 6371 km)
 
 ```
-[Costante · Variabile: 6371] valore ──▶ raggio  [Sfera] superficie ──▶ valore [Print (console.log)]
+[Valore Numero: 6371] valore ──▶ raggio  [Sfera] superficie ──▶ valore [Print (console.log)]
                                                         circonferenza massima ──▶ valore [Print (console.log)]
 ```
 

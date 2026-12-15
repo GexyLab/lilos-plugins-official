@@ -36,9 +36,9 @@ La superficie dell'ellissoide non ha una formula semplice: quella di Thomsen sba
 ### 1. Un pallone da rugby: semiassi 15, 8, 8
 
 ```
-[Costante · Variabile: 15] valore ──▶ semiasse a  [Ellissoide] volume ──▶ valore [Print (console.log)]
-[Costante · Variabile: 8] valore ──▶ semiasse b                superficie (≈, errore < 1,1%) ──▶ valore [Print (console.log)]
-[Costante · Variabile: 8] valore ──▶ semiasse c
+[Valore Numero: 15] valore ──▶ semiasse a  [Ellissoide] volume ──▶ valore [Print (console.log)]
+[Valore Numero: 8] valore ──▶ semiasse b                superficie (≈, errore < 1,1%) ──▶ valore [Print (console.log)]
+[Valore Numero: 8] valore ──▶ semiasse c
 ```
 
 Scrive queste righe, una per uscita:
@@ -51,9 +51,9 @@ Scrive queste righe, una per uscita:
 ### 2. Con tre semiassi uguali è una sfera
 
 ```
-[Costante · Variabile: 1] valore ──▶ semiasse a  [Ellissoide] volume ──▶ valore [Print (console.log)]
-[Costante · Variabile: 1] valore ──▶ semiasse b               superficie (≈, errore < 1,1%) ──▶ valore [Print (console.log)]
-[Costante · Variabile: 1] valore ──▶ semiasse c
+[Valore Numero: 1] valore ──▶ semiasse a  [Ellissoide] volume ──▶ valore [Print (console.log)]
+[Valore Numero: 1] valore ──▶ semiasse b               superficie (≈, errore < 1,1%) ──▶ valore [Print (console.log)]
+[Valore Numero: 1] valore ──▶ semiasse c
 ```
 
 Scrive queste righe, una per uscita:

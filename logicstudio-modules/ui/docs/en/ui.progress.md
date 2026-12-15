@@ -49,7 +49,7 @@ Window «Wait»
 
 ```
 [Interval (setInterval): 1 s] pulse ──▶ up [Increment (++)] count ──▶ a [Multiply (×)] result ──▶ value (0–100) [Bar: Preparing…]
-                                      [Constant · Variable: 10] value ──▶ b
+                                      [Number value: 10] value ──▶ b
 ```
 
 Every second the [Increment (++)](core.increment) goes up by 1 and the [Multiply (×)](core.multiply) turns it into a percentage: the bar shows 10%, 20%… and after 10 seconds 100%. After that, the count goes on (110, 120…) but the bar stays full.
@@ -64,7 +64,7 @@ Window «Break»
 
 ```
 [Interval (setInterval): 1 s] pulse ──▶ up [Increment (++)] count ──▶ b [Subtract (−)] result ──▶ value (0–100) [Bar: Time left]
-                                      [Constant · Variable: 100] value ──▶ a
+                                      [Number value: 100] value ──▶ a
 ```
 
 For a break of 100 seconds: the [Subtract (−)](core.subtract) calculates 100 − seconds passed, and the bar empties by one hundredth per second, with no number next to it. Below zero the bar stays empty.

@@ -49,9 +49,9 @@ Il blocco aspetta di avere un valore su tutti gli ingressi collegati e calcola a
 I punti (0, 0, 0), (1, 0, 1), (0, 1, 1), (1, 1, 2) e (0.5, 0.5, 1), **Nodi lungo x** e **y** 3, metodo **Lineare**:
 
 ```
-[Costante · Variabile (JSON): [0, 1, 0, 1, 0.5]] ──▶ x [Da punti sparsi a una griglia (griddata)]
-[Costante · Variabile (JSON): [0, 0, 1, 1, 0.5]] ──▶ y
-[Costante · Variabile (JSON): [0, 1, 1, 2, 1]]   ──▶ z
+[Valore JSON: [0, 1, 0, 1, 0.5]] ──▶ x [Da punti sparsi a una griglia (griddata)]
+[Valore JSON: [0, 0, 1, 1, 0.5]] ──▶ y
+[Valore JSON: [0, 1, 1, 2, 1]]   ──▶ z
 [Da punti sparsi a una griglia (griddata)] griglia ──▶ dati [Superficie 3D]
 ```
 

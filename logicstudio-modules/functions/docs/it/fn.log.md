@@ -39,7 +39,7 @@ Nelle funzioni scritte come testo (per esempio in [Calcola f(x)](fn.eval)) `ln` 
 Funzione **ln x**, **x** = 2,718281828459045 (il numero e): il risultato è `1`.
 
 ```
-[Costante · Variabile: 1000] valore ──▶ x [Logaritmi: log₁₀ x] risultato ──▶ valore [Print (console.log)]
+[Valore Numero: 1000] valore ──▶ x [Logaritmi: log₁₀ x] risultato ──▶ valore [Print (console.log)]
 ```
 
 Con **log₁₀ x** scrive `3`.

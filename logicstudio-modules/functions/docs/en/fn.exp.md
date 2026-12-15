@@ -39,7 +39,7 @@ A result too big for the computer (for eˣ, x over about 709) is an error. For t
 Function **eˣ**, **x** = 1:
 
 ```
-[Constant · Variable: 1] value ──▶ x [Exponentials: eˣ] result ──▶ value [Print (console.log)]
+[Number value: 1] value ──▶ x [Exponentials: eˣ] result ──▶ value [Print (console.log)]
 ```
 
 Writes `2.71828182845905`.

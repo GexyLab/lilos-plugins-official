@@ -53,7 +53,7 @@ La colonna **Si scrive anche** vale per [Converti (da · a)](unit.convert) e [Le
 ### 1. 10 kgf in N
 
 ```
-[Costante · Variabile: 10] valore ──▶ valore [Forza: kgf · N] risultato ──▶ valore [Print (console.log)]
+[Valore Numero: 10] valore ──▶ valore [Forza: kgf · N] risultato ──▶ valore [Print (console.log)]
 ```
 
 Scrive `98.0665`.
@@ -63,7 +63,7 @@ Con **Arrotonda** e 2 **Decimali** scrive `98.07`.
 ### 2. 500 N in lbf
 
 ```
-[Costante · Variabile: 500] valore ──▶ valore [Forza: N · lbf] risultato ──▶ valore [Print (console.log)]
+[Valore Numero: 500] valore ──▶ valore [Forza: N · lbf] risultato ──▶ valore [Print (console.log)]
 ```
 
 Scrive `112.40447155`.

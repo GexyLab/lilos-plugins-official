@@ -61,8 +61,8 @@ The block waits for the inputs the chosen operation needs (the hidden ones **v**
 ### 1. The cross product of two unit vectors
 
 ```
-[Constant · Variable: [1,0,0]] value ──▶ u  [3D vectors: u × v] result ──▶ value [Print (console.log)]
-[Constant · Variable: [0,1,0]] value ──▶ v
+[JSON value: [1,0,0]] value ──▶ u  [3D vectors: u × v] result ──▶ value [Print (console.log)]
+[JSON value: [0,1,0]] value ──▶ v
 ```
 
 Settings: **Operation** = u × v (cross product).
@@ -72,8 +72,8 @@ Writes `[0,0,1]`.
 ### 2. The angle between two vectors
 
 ```
-[Constant · Variable: [1,0,0]] value ──▶ u  [3D vectors: Angle between u and v] result ──▶ value [Print (console.log)]
-[Constant · Variable: [1,1,0]] value ──▶ v
+[JSON value: [1,0,0]] value ──▶ u  [3D vectors: Angle between u and v] result ──▶ value [Print (console.log)]
+[JSON value: [1,1,0]] value ──▶ v
 ```
 
 Settings: **Operation** = Angle between u and v.
@@ -85,7 +85,7 @@ With **Angle unit** in degrees (default).
 ### 3. The length of a vector
 
 ```
-[Constant · Variable: [2,3,6]] value ──▶ u  [3D vectors: |u|] result ──▶ value [Print (console.log)]
+[JSON value: [2,3,6]] value ──▶ u  [3D vectors: |u|] result ──▶ value [Print (console.log)]
 ```
 
 Settings: **Operation** = |u| (length).
@@ -95,9 +95,9 @@ Writes `7`.
 ### 4. The triple product
 
 ```
-[Constant · Variable: [1,0,0]] value ──▶ u                   [3D vectors: u · (v × w)] result ──▶ value [Print (console.log)]
-[Constant · Variable: [0,2,0]] value ──▶ v
-[Constant · Variable: [0,0,3]] value ──▶ w (triple product)
+[JSON value: [1,0,0]] value ──▶ u                   [3D vectors: u · (v × w)] result ──▶ value [Print (console.log)]
+[JSON value: [0,2,0]] value ──▶ v
+[JSON value: [0,0,3]] value ──▶ w (triple product)
 ```
 
 Settings: **Operation** = u · (v × w) (triple product).

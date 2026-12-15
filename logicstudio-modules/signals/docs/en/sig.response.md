@@ -65,7 +65,7 @@ With **Frequencies** logarithmic the plot is like the ones in books. In the IIR 
 The list `[0.5, 0.5]` comes in on the **coefficients** input (with **fs of plain lists** = 1000 Hz, **Points** 9):
 
 ```
-[Constant · Variable: [0.5, 0.5]] value ──▶ coefficients [Frequency response (freqz, Bode)]
+[JSON value: [0.5, 0.5]] value ──▶ coefficients [Frequency response (freqz, Bode)]
 ```
 
 The frequencies are 0, 62.5, 125 … 500 Hz; the magnitude is 0 dB at 0 Hz, −3.01 dB at 250 Hz and −300 dB (zero) at 500 Hz; the phase goes from 0° down to −90° (at 500 Hz); the group delay is 0.0005 s (half a sample); **poles** empty, **zeros** `[{ re: -1, im: 0, abs: 1 }]`, **stable** true.

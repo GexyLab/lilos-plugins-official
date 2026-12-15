@@ -31,7 +31,7 @@ A ogni matrice che arriva il blocco manda la lista delle sue celle, riga dopo ri
 ### 1. Una matrice 2 × 2
 
 ```
-[Costante · Variabile (JSON): [[1,2],[3,4]]] valore ──▶ matrice [Flatten] risultato ──▶ valore [Print (console.log)]
+[Valore JSON: [[1,2],[3,4]]] valore ──▶ matrice [Flatten] risultato ──▶ valore [Print (console.log)]
 ```
 
 Scrive `[1,2,3,4]`.

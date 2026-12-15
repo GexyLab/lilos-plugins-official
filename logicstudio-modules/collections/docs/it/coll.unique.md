@@ -45,7 +45,7 @@ Una lista vuota dà `[]`.
 ### 1. Numeri e testi
 
 ```
-[Costante · Variabile (JSON): [1,"1",1,2,2]] valore ──▶ lista [Distinct] risultato ──▶ valore [Print (console.log)]
+[Valore JSON: [1,"1",1,2,2]] valore ──▶ lista [Distinct] risultato ──▶ valore [Print (console.log)]
 ```
 
 Scrive `[1,"1",2]`.
@@ -53,7 +53,7 @@ Scrive `[1,"1",2]`.
 ### 2. Le città dei clienti
 
 ```
-[Costante · Variabile (JSON): [{"nome":"Anna","città":"Roma"},{"nome":"Bruno","città":"Milano"},{"nome":"Carla","città":"Roma"}]] valore ──▶ lista [Map campo: città] risultato ──▶ lista [Distinct] risultato ──▶ valore [Print (console.log)]
+[Valore JSON: [{"nome":"Anna","città":"Roma"},{"nome":"Bruno","città":"Milano"},{"nome":"Carla","città":"Roma"}]] valore ──▶ lista [Map campo: città] risultato ──▶ lista [Distinct] risultato ──▶ valore [Print (console.log)]
 ```
 
 Scrive `["Roma","Milano"]`. Senza [Map campo](coll.pluck), con **Campo** `città` sul blocco Distinct, avresti invece i clienti (Anna e Bruno), uno per città.

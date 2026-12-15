@@ -37,9 +37,9 @@ Questo blocco sta nella categoria **Oggetti**. Per lavorare sulle liste (aggiung
 ### 1. Tre valori in ordine
 
 ```
-[Costante · Variabile: testo "a"] valore ──▶ 1  [Lista [ ]] lista ──▶ valore [Print (console.log)]
-[Costante · Variabile: testo "b"] valore ──▶ 2
-[Costante · Variabile: JSON {"z":1}] valore ──▶ 3
+[Valore Stringa: testo "a"] valore ──▶ 1  [Lista [ ]] lista ──▶ valore [Print (console.log)]
+[Valore Stringa: testo "b"] valore ──▶ 2
+[Valore Stringa: JSON {"z":1}] valore ──▶ 3
 ```
 
 All'avvio i tre valori arrivano uno dopo l'altro e la console scrive:
@@ -53,9 +53,9 @@ All'avvio i tre valori arrivano uno dopo l'altro e la console scrive:
 ### 2. Le opzioni di una Selezione
 
 ```
-[Costante · Variabile: testo "Rosso"] valore ──▶ 1  [Lista [ ]] lista ──▶ opzioni [Selezione: colore]
-[Costante · Variabile: testo "Verde"] valore ──▶ 2
-[Costante · Variabile: testo "Blu"]   valore ──▶ 3
+[Valore Stringa: testo "Rosso"] valore ──▶ 1  [Lista [ ]] lista ──▶ opzioni [Selezione: colore]
+[Valore Stringa: testo "Verde"] valore ──▶ 2
+[Valore Stringa: testo "Blu"]   valore ──▶ 3
 ```
 
 L'ultima lista che arriva, `["Rosso", "Verde", "Blu"]`, diventa l'elenco delle scelte della [Selezione](ui.select) (l'oggetto della componente nello schema).

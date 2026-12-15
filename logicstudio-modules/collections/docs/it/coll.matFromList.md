@@ -33,8 +33,8 @@ Il blocco aspetta di avere **lista** e **colonne**; poi, a ogni valore nuovo, ma
 ### 1. Sei numeri in due righe
 
 ```
-[Costante · Variabile (JSON): [1,2,3,4,5,6]] valore ──▶ lista   [Reshape] matrice ──▶ valore [Print (console.log)]
-[Costante · Variabile: 3]                    valore ──▶ colonne
+[Valore JSON: [1,2,3,4,5,6]] valore ──▶ lista   [Reshape] matrice ──▶ valore [Print (console.log)]
+[Valore Numero: 3]           valore ──▶ colonne
 ```
 
 Scrive `[[1,2,3],[4,5,6]]`. Con **colonne** 2 scrive `[[1,2],[3,4],[5,6]]`; con **colonne** 4 dà «La lista (6 elementi) non si divide in righe di 4».
@@ -45,7 +45,7 @@ Scrive `[[1,2,3],[4,5,6]]`. Con **colonne** 2 scrive `[[1,2],[3,4],[5,6]]`; con 
 [Campo di testo] testo ──▶ testo [Split: ;] risultato ──▶ lista [Reshape (colonne 2)] matrice ──▶ matrice [Det]
 ```
 
-Scrivendo `1; 2; 3; 4` si ottiene la matrice `[["1","2"],["3","4"]]`, ma i valori sono **testi** e il blocco [Det](coll.matDet) dà «La matrice deve contenere solo numeri». Per i calcoli i valori devono essere numeri: usa per esempio un blocco [Costante · Variabile (JSON)](core.valueJson) con `[1,2,3,4]`.
+Scrivendo `1; 2; 3; 4` si ottiene la matrice `[["1","2"],["3","4"]]`, ma i valori sono **testi** e il blocco [Det](coll.matDet) dà «La matrice deve contenere solo numeri». Per i calcoli i valori devono essere numeri: usa per esempio un blocco [Valore JSON](core.valueJson) con `[1,2,3,4]`.
 
 ### 3. Righe di 1
 

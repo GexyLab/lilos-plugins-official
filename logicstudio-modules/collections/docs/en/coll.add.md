@@ -38,8 +38,8 @@ The block waits until it has both **list** and **value**. Then, for each new val
 ### 1. At the end
 
 ```
-[Constant · Variable (JSON): ["mele","pere"]] value ──▶ list  [Push · Unshift] result ──▶ value [Print (console.log)]
-[Constant · Variable (text): uva]             value ──▶ value
+[JSON value: ["mele","pere"]] value ──▶ list  [Push · Unshift] result ──▶ value [Print (console.log)]
+[String value: uva]           value ──▶ value
 ```
 
 It writes `["mele","pere","uva"]`. With **Where** = `start` it would write `["uva","mele","pere"]`.

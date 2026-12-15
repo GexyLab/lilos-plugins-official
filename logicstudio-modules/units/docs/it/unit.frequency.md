@@ -54,7 +54,7 @@ La colonna **Si scrive anche** vale per [Converti (da · a)](unit.convert) e [Le
 ### 1. 3000 rpm in Hz
 
 ```
-[Costante · Variabile: 3000] valore ──▶ valore [Frequenza: rpm · Hz] risultato ──▶ valore [Print (console.log)]
+[Valore Numero: 3000] valore ──▶ valore [Frequenza: rpm · Hz] risultato ──▶ valore [Print (console.log)]
 ```
 
 Scrive `50`.
@@ -62,7 +62,7 @@ Scrive `50`.
 ### 2. 2,4 GHz in MHz
 
 ```
-[Costante · Variabile: 2.4] valore ──▶ valore [Frequenza: GHz · MHz] risultato ──▶ valore [Print (console.log)]
+[Valore Numero: 2.4] valore ──▶ valore [Frequenza: GHz · MHz] risultato ──▶ valore [Print (console.log)]
 ```
 
 Scrive `2400`.

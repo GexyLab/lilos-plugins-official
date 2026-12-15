@@ -54,7 +54,7 @@ The **Also written** column is for [Convert (from · to)](unit.convert) and [Par
 ### 1. 37 °C to °F
 
 ```
-[Constant · Variable: 37] value ──▶ value [Temperature: °C · °F] result ──▶ value [Print (console.log)]
+[Number value: 37] value ──▶ value [Temperature: °C · °F] result ──▶ value [Print (console.log)]
 ```
 
 Writes `98.6`.
@@ -62,7 +62,7 @@ Writes `98.6`.
 ### 2. −40 °C to °F
 
 ```
-[Constant · Variable: -40] value ──▶ value [Temperature: °C · °F] result ──▶ value [Print (console.log)]
+[Number value: -40] value ──▶ value [Temperature: °C · °F] result ──▶ value [Print (console.log)]
 ```
 
 Writes `-40`.

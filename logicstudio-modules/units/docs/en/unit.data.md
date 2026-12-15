@@ -62,7 +62,7 @@ The **Also written** column is for [Convert (from · to)](unit.convert) and [Par
 ### 1. 500 GB to GiB
 
 ```
-[Constant · Variable: 500] value ──▶ value [Data: GB · GiB] result ──▶ value [Print (console.log)]
+[Number value: 500] value ──▶ value [Data: GB · GiB] result ──▶ value [Print (console.log)]
 ```
 
 Writes `465.661287308`.
@@ -72,7 +72,7 @@ With **Round** and 2 **Decimals** it writes `465.66`.
 ### 2. 1 MiB to kB
 
 ```
-[Constant · Variable: 1] value ──▶ value [Data: MiB · kB] result ──▶ value [Print (console.log)]
+[Number value: 1] value ──▶ value [Data: MiB · kB] result ──▶ value [Print (console.log)]
 ```
 
 Writes `1048.576`.

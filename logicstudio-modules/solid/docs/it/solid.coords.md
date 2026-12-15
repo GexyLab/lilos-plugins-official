@@ -42,7 +42,7 @@ Con **Da** e **A** uguali il punto passa senza cambiare. Gli angoli in uscita di
 ### 1. Da cartesiane a sferiche
 
 ```
-[Costante · Variabile: [1,1,0]] valore ──▶ punto  [Coordinate cartesiane, cilindriche, sferiche: Cartesiane [x, y, z], Sferiche [r, θ, φ]] punto ──▶ valore [Print (console.log)]
+[Valore JSON: [1,1,0]] valore ──▶ punto  [Coordinate cartesiane, cilindriche, sferiche: Cartesiane [x, y, z], Sferiche [r, θ, φ]] punto ──▶ valore [Print (console.log)]
 ```
 
 Impostazioni: **Da** = Cartesiane [x, y, z]; **A** = Sferiche [r, θ, φ] (θ dall'asse z).
@@ -54,7 +54,7 @@ r = √2, θ = 90° (sul piano xy), φ = 45°.
 ### 2. Da cilindriche a cartesiane
 
 ```
-[Costante · Variabile: [2,90,5]] valore ──▶ punto  [Coordinate cartesiane, cilindriche, sferiche: Cilindriche [ρ, φ, z], Cartesiane [x, y, z]] punto ──▶ valore [Print (console.log)]
+[Valore JSON: [2,90,5]] valore ──▶ punto  [Coordinate cartesiane, cilindriche, sferiche: Cilindriche [ρ, φ, z], Cartesiane [x, y, z]] punto ──▶ valore [Print (console.log)]
 ```
 
 Impostazioni: **Da** = Cilindriche [ρ, φ, z]; **A** = Cartesiane [x, y, z].

@@ -49,8 +49,8 @@ How **from** and **to** are read:
 ### 1. The first three
 
 ```
-[Constant · Variable (JSON): ["a","b","c","d","e"]] value ──▶ list         [Slice] result ──▶ value [Print (console.log)]
-[Constant · Variable: 3]                            value ──▶ to (excluded)
+[JSON value: ["a","b","c","d","e"]] value ──▶ list         [Slice] result ──▶ value [Print (console.log)]
+[Number value: 3]                   value ──▶ to (excluded)
 ```
 
 It writes `["a","b","c"]` (**from** does not arrive and is 0).

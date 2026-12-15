@@ -90,7 +90,7 @@ The [Table](ui.table) component, with **Columns** `name, size`, shows the name a
 
 ```
 [Interval (setInterval): 300 s] pulse ──▶ read [readdir (list folder): ~/Incoming] count ──▶ a [Compare (== != < >): a > b] if true ──▶ send [Notify: "There are new files"]
-                                                  [Constant · Variable: 0] value ──▶ b
+                                                  [Number value: 0] value ──▶ b
 ```
 
 Every 5 minutes the program counts the items of `~/Incoming` and sends you a [Notify](lilos.notify) if there is at least one. Remember the limit of 10 notifications per minute.

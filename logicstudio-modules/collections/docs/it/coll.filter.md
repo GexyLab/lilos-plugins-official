@@ -56,7 +56,7 @@ Casi da sapere:
 ### 1. Numeri sopra una soglia
 
 ```
-[Costante · Variabile (JSON): [1,5,10,"5",null]] valore ──▶ lista [Filter: a > b, Valore 4] risultato ──▶ valore [Print (console.log)]
+[Valore JSON: [1,5,10,"5",null]] valore ──▶ lista [Filter: a > b, Valore 4] risultato ──▶ valore [Print (console.log)]
                                                                      scartati  ──▶ valore [Print (console.log)]
 ```
 
@@ -65,7 +65,7 @@ Le due console scrivono `[5,10,"5"]` e `[1,null]`.
 ### 2. Prodotti economici
 
 ```
-[Costante · Variabile (JSON): [{"nome":"Penna","prezzo":2.5},{"nome":"Zaino","prezzo":35},{"nome":"Quaderno","prezzo":4}]] valore ──▶ lista [Filter] risultato ──▶ righe [Tabella]
+[Valore JSON: [{"nome":"Penna","prezzo":2.5},{"nome":"Zaino","prezzo":35},{"nome":"Quaderno","prezzo":4}]] valore ──▶ lista [Filter] risultato ──▶ righe [Tabella]
 [Campo numerico: prezzo massimo] valore ──▶ valore (facoltativo)
 ```
 
@@ -74,7 +74,7 @@ Con **Tieni gli elementi** «a ≤ b» e **Campo** `prezzo`: scrivendo 5 nel cam
 ### 3. Cercare un pezzo di testo
 
 ```
-[Costante · Variabile (JSON): ["mela","pera","melone","Melagrana"]] valore ──▶ lista [Filter: contiene] risultato ──▶ voci [Elenco]
+[Valore JSON: ["mela","pera","melone","Melagrana"]] valore ──▶ lista [Filter: contiene] risultato ──▶ voci [Elenco]
 [Campo di testo: cerca]                                testo  ──▶ valore (facoltativo)
 ```
 

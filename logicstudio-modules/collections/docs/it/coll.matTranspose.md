@@ -31,7 +31,7 @@ A ogni matrice che arriva il blocco manda la trasposta: la cella in riga *i* e c
 ### 1. Una matrice 2 × 3
 
 ```
-[Costante · Variabile (JSON): [[1,2,3],[4,5,6]]] valore ──▶ matrice [Transpose] matrice ──▶ valore [Print (console.log)]
+[Valore JSON: [[1,2,3],[4,5,6]]] valore ──▶ matrice [Transpose] matrice ──▶ valore [Print (console.log)]
 ```
 
 Scrive `[[1,4],[2,5],[3,6]]` (3 × 2).

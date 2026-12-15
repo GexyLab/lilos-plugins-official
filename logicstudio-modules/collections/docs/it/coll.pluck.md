@@ -46,7 +46,7 @@ Casi da sapere:
 ### 1. I nomi
 
 ```
-[Costante · Variabile (JSON): [{"nome":"Anna","età":31},{"nome":"Bruno","età":27}]] valore ──▶ lista [Map campo: nome] risultato ──▶ valore [Print (console.log)]
+[Valore JSON: [{"nome":"Anna","età":31},{"nome":"Bruno","età":27}]] valore ──▶ lista [Map campo: nome] risultato ──▶ valore [Print (console.log)]
 ```
 
 Scrive `["Anna","Bruno"]`. Con **Campo** `età`: `[31,27]`.
@@ -58,7 +58,7 @@ Sulla lista `[{"a":{"c":3}}, 5, null, {"a":{}}]` il campo `a.c` dà `[3, null, n
 ### 3. La media dei prezzi
 
 ```
-[Costante · Variabile (JSON): [{"p":2},{"p":4},{"p":9}]] valore ──▶ lista [Map campo: p] risultato ──▶ lista [Sum · Min · Max · Avg: media] risultato ──▶ valore [Valore mostrato]
+[Valore JSON: [{"p":2},{"p":4},{"p":9}]] valore ──▶ lista [Map campo: p] risultato ──▶ lista [Sum · Min · Max · Avg: media] risultato ──▶ valore [Valore mostrato]
 ```
 
 Mostra 5. Lo stesso risultato si ha anche senza Map campo, mettendo **Campo** `p` direttamente nel blocco [Sum · Min · Max · Avg](coll.stat).

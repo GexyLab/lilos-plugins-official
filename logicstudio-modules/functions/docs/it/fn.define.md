@@ -50,8 +50,8 @@ La semplificazione fa i conti che si possono fare, mette in ordine i termini e s
 Funzione `a x^2 + b`, ingressi aggiunti **a** e **b**:
 
 ```
-[Costante · Variabile: 3] valore ──▶ a [Funzione f(x): a x^2 + b] f ──▶ valore [Print (console.log)]
-[Costante · Variabile: 1] valore ──▶ b
+[Valore Numero: 3] valore ──▶ a [Funzione f(x): a x^2 + b] f ──▶ valore [Print (console.log)]
+[Valore Numero: 1] valore ──▶ b
 ```
 
 Scrive `3x^2 + 1`.
@@ -91,6 +91,6 @@ Funzione `3x^2 + 2sin(x) - ln(x)`, niente collegato: all'avvio scrive `3x^2 + 2s
 - [Calcola f(x)](fn.eval) per valutare la funzione in un punto
 - [Derivata (simbolica)](fn.derivative) per derivare la funzione
 - [Integrale definito ∫ₐᵇ f(x) dx](int.definite) per integrarla
-- [Costante · Variabile (numero)](core.valueNumber) per dare un valore ai parametri
+- [Valore Numero](core.valueNumber) per dare un valore ai parametri
 - [Funzioni e derivate](functions), la sintassi delle espressioni e tutti i blocchi
 - [Come funziona un blocco](ide/blocks)

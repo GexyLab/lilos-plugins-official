@@ -83,11 +83,11 @@ All'avvio l'elenco si riempie con i nomi dei file della cartella. Un clic su una
 ### 3. Voci con un codice
 
 ```
-[Costante · Variabile: JSON] valore ──▶ voci [Elenco: Reparti]
+[Valore Stringa: JSON]       valore ──▶ voci [Elenco: Reparti]
 [Elenco: Reparti] scelto ──▶ valore [Print (console.log)]
 ```
 
-Il blocco [Costante · Variabile (JSON)](core.valueJson) contiene `[{"value":"A1","label":"Amministrazione"},{"value":"M2","label":"Magazzino"}]`. L'elenco mostra «Amministrazione» e «Magazzino»; un clic su «Magazzino» scrive `M2` nella console. Per evidenziare una voce dallo schema, manda `"M2"` (il valore, non il testo) su **scelto**.
+Il blocco [Valore JSON](core.valueJson) contiene `[{"value":"A1","label":"Amministrazione"},{"value":"M2","label":"Magazzino"}]`. L'elenco mostra «Amministrazione» e «Magazzino»; un clic su «Magazzino» scrive `M2` nella console. Per evidenziare una voce dallo schema, manda `"M2"` (il valore, non il testo) su **scelto**.
 
 ## Accessibilità e tastiera
 

@@ -60,7 +60,7 @@ Note 60 is the middle C; every number more is a semitone.
 
 ```
 [MIDI in · out: input «USB Keyboard», Open at start] note ──▶ object [Get property: type] value ──▶ a [Compare (== != < >): a == b] result ──▶ on [Lamp: lamp1]
-                                                                                                     [Constant · Variable: "noteon"] value ──▶ b
+                                                                                                     [String value: "noteon"] value ──▶ b
 ```
 
 The [Lamp](ui.lamp) stays on as long as you hold down a key.
@@ -68,7 +68,7 @@ The [Lamp](ui.lamp) stays on as long as you hold down a key.
 ### 2. Playing a note with a button
 
 ```
-[Button: C] pressed ──▶ send [Constant · Variable: JSON {"type": "noteon", "note": 60}] value ──▶ send [MIDI in · out: output «Microsoft GS Wavetable Synth», Open at start]
+[Button: C] pressed ──▶ send [String value: JSON {"type": "noteon", "note": 60}] value ──▶ send [MIDI in · out: output «Microsoft GS Wavetable Synth», Open at start]
 ```
 
 To stop the note, then send `{"type": "noteoff", "note": 60}`.

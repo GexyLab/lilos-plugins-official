@@ -116,13 +116,13 @@ Per le regole generali vedi [Come funziona un blocco](ide/blocks).
 
 ```
 [All'avvio (main)] impulso ──▶ chiedi [Input (readline): "Quanti anni hai?", numero] valore    ──▶ a [Confronto (== ≠ < >): a ≥ b]
-                                                                             annullato ──▶ invia [Costante · Variabile (testo): "Nessuna risposta"] valore ──▶ valore [Print (console.log)]
+                                                                             annullato ──▶ invia [Valore Stringa: "Nessuna risposta"] valore ──▶ valore [Print (console.log)]
 
-[Confronto (== ≠ < >)] se vero  ──▶ invia [Costante · Variabile (testo): "Puoi entrare"]           valore ──▶ valore [Print (console.log)]
-[Confronto (== ≠ < >)] se falso ──▶ invia [Costante · Variabile (testo): "Torna fra qualche anno"] valore ──▶ valore [Print (console.log)]
+[Confronto (== ≠ < >)] se vero  ──▶ invia [Valore Stringa: "Puoi entrare"]                         valore ──▶ valore [Print (console.log)]
+[Confronto (== ≠ < >)] se falso ──▶ invia [Valore Stringa: "Torna fra qualche anno"]               valore ──▶ valore [Print (console.log)]
 ```
 
-Su [Confronto (== ≠ < >)](core.compare) **b** ha il valore iniziale 18 e **lo avvia** tolto. I tre [Costante · Variabile (testo)](core.valueText) hanno collegato l'ingresso **invia**, così parlano solo quando ricevono un impulso (e non all'avvio). Cosa succede con alcune risposte:
+Su [Confronto (== ≠ < >)](core.compare) **b** ha il valore iniziale 18 e **lo avvia** tolto. I tre [Valore Stringa](core.valueText) hanno collegato l'ingresso **invia**, così parlano solo quando ricevono un impulso (e non all'avvio). Cosa succede con alcune risposte:
 
 | Scritto nella console | Risultato |
 |---|---|

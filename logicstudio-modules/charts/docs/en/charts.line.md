@@ -143,7 +143,7 @@ Window "Weather"
 ```
 
 ```
-[Constant · Variable (JSON): {"Jan": {"Rome": 80, "Milan": 58}, "Feb": {"Rome": 72, "Milan": 49}, "Mar": {"Rome": 61, "Milan": 70}}] value ──▶ data [Lines: Rain]
+[JSON value: {"Jan": {"Rome": 80, "Milan": 58}, "Feb": {"Rome": 72, "Milan": 49}, "Mar": {"Rome": 61, "Milan": 70}}] value ──▶ data [Lines: Rain]
 ```
 
 An object whose values are all objects is read as **category → series**: the axis has Jan, Feb, Mar and there are two lines, Rome and Milan, with the legend. The box on "Feb" says "Rome 72 mm", "Milan 49 mm".

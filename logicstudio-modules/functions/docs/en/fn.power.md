@@ -43,8 +43,8 @@ At every value that arrives the block does the chosen operation. For xⁿ and �
 Operation **xⁿ**, **x** = 2 and **n** = 10:
 
 ```
-[Constant · Variable: 2] value ──▶ x [Powers and roots] result ──▶ value [Print (console.log)]
-[Constant · Variable: 10] value ──▶ n
+[Number value: 2] value ──▶ x [Powers and roots] result ──▶ value [Print (console.log)]
+[Number value: 10] value ──▶ n
 ```
 
 Writes `1024`.

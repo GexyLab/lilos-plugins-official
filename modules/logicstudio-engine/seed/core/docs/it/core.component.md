@@ -52,7 +52,7 @@ Le **Colonne**, **Righe** e gli altri contenitori non hanno la sezione **Oggetti
 - Gli ingressi dell'oggetto **non hanno** le opzioni **lo avvia** e **valore iniziale**: i valori di partenza della componente si impostano nelle sue proprietà, nell'editor della finestra.
 - Se la finestra **non è aperta**, l'ultimo valore di ogni ingresso viene tenuto e la finestra lo mostra quando si apre (con l'opzione del progetto **Una finestra riaperta mostra subito gli ultimi valori**, accesa di serie). Il programma tiene al massimo 2000 valori di questo tipo.
 - Impostare un valore da uno schema **non** fa mandare niente alla componente: per esempio, mandare sì all'ingresso **valore** di un Interruttore lo accende, ma la sua uscita **valore** non manda niente. Escono solo i gesti dell'utente.
-- **abilitato** e **visibile** reagiscono solo al valore **no** vero e proprio (`false`): `false` disabilita o nasconde la componente, qualsiasi altro valore la riabilita o la mostra. Il testo `"no"` o il numero 0 **non** la nascondono: per un testo usa prima [Cast in booleano (Boolean())](core.toBool), o un blocco [Costante · Variabile (booleano)](core.valueBool).
+- **abilitato** e **visibile** reagiscono solo al valore **no** vero e proprio (`false`): `false` disabilita o nasconde la componente, qualsiasi altro valore la riabilita o la mostra. Il testo `"no"` o il numero 0 **non** la nascondono: per un testo usa prima [Cast in booleano (Boolean())](core.toBool), o un blocco [Valore Booleano](core.valueBool).
 
 ### Dalla finestra allo schema (uscite)
 

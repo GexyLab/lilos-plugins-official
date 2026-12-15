@@ -156,7 +156,7 @@ L'Arduino manda una riga al secondo come `T=23.5`.
 [SerialPort (porta seriale COM): COM3, 9600, uno per riga, apri all'avvio] rx ──▶ testo [Sostituisci (replaceAll): "T=" con ""] risultato ──▶ valore [Cast (converti tipo): number] risultato ──▶ valore [Valore: temp1]
 ```
 
-Il [Valore](ui.value) della finestra mostra la temperatura appena arriva. Per mandare un comando all'Arduino, collega un [Pulsante](ui.button) a un [Costante · Variabile (testo)](core.valueText) con il testo del comando e quella all'ingresso **tx**.
+Il [Valore](ui.value) della finestra mostra la temperatura appena arriva. Per mandare un comando all'Arduino, collega un [Pulsante](ui.button) a un [Valore Stringa](core.valueText) con il testo del comando e quella all'ingresso **tx**.
 
 ### 2. Una foto quando qualcuno si avvicina
 
@@ -171,7 +171,7 @@ Un sensore di movimento sul pin 17 di un Raspberry Pi: a ogni passaggio una foto
 
 ```
 [fsSize (dischi): ogni 600 s] il più pieno ──▶ a [Confronto (== ≠ < >): a > b] risultato ──▶ valore [Al cambio (fronte ↑↓)] diventa vero ──▶ invia [Notify: "Disco quasi pieno"]
-[Costante · Variabile: 90]                  valore ──▶ b
+[Valore Numero: 90] valore ──▶ b
 ```
 
 ## Vedi anche

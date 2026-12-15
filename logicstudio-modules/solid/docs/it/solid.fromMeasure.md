@@ -57,7 +57,7 @@ Il volume e l'area devono essere maggiori di 0.
 ### 1. Il lato di un cubo da 1000 litri
 
 ```
-[Costante · Variabile: 1] valore ──▶ volume o area  [Dalla misura alla dimensione: Cubo: lato dal volume] dimensione ──▶ valore [Print (console.log)]
+[Valore Numero: 1] valore ──▶ volume o area  [Dalla misura alla dimensione: Cubo: lato dal volume] dimensione ──▶ valore [Print (console.log)]
 ```
 
 Impostazioni: **Trova** = Cubo: lato dal volume.
@@ -69,7 +69,7 @@ Un metro cubo (1000 litri) ha il lato di 1 m.
 ### 2. Il raggio di una sfera da 100 cm³
 
 ```
-[Costante · Variabile: 100] valore ──▶ volume o area  [Dalla misura alla dimensione: Sfera: raggio dal volume] dimensione ──▶ valore [Print (console.log)]
+[Valore Numero: 100] valore ──▶ volume o area  [Dalla misura alla dimensione: Sfera: raggio dal volume] dimensione ──▶ valore [Print (console.log)]
 ```
 
 Impostazioni: **Trova** = Sfera: raggio dal volume.
@@ -79,8 +79,8 @@ Scrive `2.87941191148486`.
 ### 3. Il raggio di un cilindro da 500 cm³ alto 10 cm
 
 ```
-[Costante · Variabile: 500] valore ──▶ volume o area                     [Dalla misura alla dimensione: Cilindro: raggio dal volume e dall'altezza] dimensione ──▶ valore [Print (console.log)]
-[Costante · Variabile: 10] valore ──▶ altezza o raggio (cilindro, cono)
+[Valore Numero: 500] valore ──▶ volume o area                     [Dalla misura alla dimensione: Cilindro: raggio dal volume e dall'altezza] dimensione ──▶ valore [Print (console.log)]
+[Valore Numero: 10] valore ──▶ altezza o raggio (cilindro, cono)
 ```
 
 Impostazioni: **Trova** = Cilindro: raggio dal volume e dall'altezza.

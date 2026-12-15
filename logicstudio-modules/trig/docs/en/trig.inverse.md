@@ -47,7 +47,7 @@ At every value that arrives the block computes the angle and sends it on **angle
 ### 1. The angle that has sine 0.5
 
 ```
-[Constant · Variable: 0.5] value ──▶ value [Inverse functions: asin] angle ──▶ value [Print (console.log)]
+[Number value: 0.5] value ──▶ value [Inverse functions: asin] angle ──▶ value [Print (console.log)]
 ```
 
 Writes `30`.

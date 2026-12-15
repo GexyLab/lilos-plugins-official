@@ -39,7 +39,7 @@ Un risultato troppo grande per il computer (per eˣ, x oltre circa 709) è un er
 Funzione **eˣ**, **x** = 1:
 
 ```
-[Costante · Variabile: 1] valore ──▶ x [Esponenziali: eˣ] risultato ──▶ valore [Print (console.log)]
+[Valore Numero: 1] valore ──▶ x [Esponenziali: eˣ] risultato ──▶ valore [Print (console.log)]
 ```
 
 Scrive `2.71828182845905`.

@@ -82,7 +82,7 @@ Window "Expenses"
 ```
 
 ```
-[Constant · Variable (JSON): {"Water": 45, "Fertiliser": 25, "Energy": 18, "Other": 12}] value ──▶ data [Pie · Donut: October expenses]
+[JSON value: {"Water": 45, "Fertiliser": 25, "Energy": 18, "Other": 12}] value ──▶ data [Pie · Donut: October expenses]
 ```
 
 Four slices (45%, 25%, 18%, 12%) and in the middle "100 €" with "total" below. A click on the energy slice sends `{"name": "Energy", "value": 18, "share": 0.18, "index": 2}`.
@@ -90,7 +90,7 @@ Four slices (45%, 25%, 18%, 12%) and in the middle "100 €" with "total" below.
 ### 2. More than six items
 
 ```
-[Constant · Variable (JSON): {"Photos": 120, "Videos": 300, "Music": 80, "Documents": 40, "Archives": 25, "Programs": 60, "Misc": 10, "Temporary": 5}] value ──▶ data [Pie · Donut: Disk]
+[JSON value: {"Photos": 120, "Videos": 300, "Music": 80, "Documents": 40, "Archives": 25, "Programs": 60, "Misc": 10, "Temporary": 5}] value ──▶ data [Pie · Donut: Disk]
 ```
 
 Eight items, so the 5 largest stay (Videos 300, Photos 120, Music 80, Programs 60, Documents 40), drawn in the order of the data: Photos, Videos, Music, Documents, Programs. Archives, Misc and Temporary become the last slice, grey, "Other", worth 40. The box of that slice lists "Archives, Misc, Temporary".

@@ -39,9 +39,9 @@ Con le misure *a*, *b*, *c*:
 ### 1. Una scatola 3 × 4 × 12
 
 ```
-[Costante · Variabile: 3] valore ──▶ lunghezza a  [Parallelepipedo rettangolo] volume ──▶ valore [Print (console.log)]
-[Costante · Variabile: 4] valore ──▶ larghezza b                               area totale ──▶ valore [Print (console.log)]
-[Costante · Variabile: 12] valore ──▶ altezza c                                diagonale ──▶ valore [Print (console.log)]
+[Valore Numero: 3] valore ──▶ lunghezza a  [Parallelepipedo rettangolo] volume ──▶ valore [Print (console.log)]
+[Valore Numero: 4] valore ──▶ larghezza b                               area totale ──▶ valore [Print (console.log)]
+[Valore Numero: 12] valore ──▶ altezza c                                diagonale ──▶ valore [Print (console.log)]
 ```
 
 Scrive queste righe, una per uscita:
@@ -55,9 +55,9 @@ Scrive queste righe, una per uscita:
 ### 2. Un mattone 25 × 12 × 6,5
 
 ```
-[Costante · Variabile: 25] valore ──▶ lunghezza a  [Parallelepipedo rettangolo] volume ──▶ valore [Print (console.log)]
-[Costante · Variabile: 12] valore ──▶ larghezza b                               area laterale ──▶ valore [Print (console.log)]
-[Costante · Variabile: 6.5] valore ──▶ altezza c
+[Valore Numero: 25] valore ──▶ lunghezza a  [Parallelepipedo rettangolo] volume ──▶ valore [Print (console.log)]
+[Valore Numero: 12] valore ──▶ larghezza b                               area laterale ──▶ valore [Print (console.log)]
+[Valore Numero: 6.5] valore ──▶ altezza c
 ```
 
 Scrive queste righe, una per uscita:

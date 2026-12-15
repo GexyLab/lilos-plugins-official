@@ -49,7 +49,7 @@ The equations are simplified: `y = x - 1`, `y = -x/4 + 1`. Irrational numbers ar
 `x^2` at **x₀** = 1:
 
 ```
-[Constant · Variable: 1] value ──▶ x₀ [Tangent line: x^2] equation ──▶ value [Print (console.log)]
+[Number value: 1] value ──▶ x₀ [Tangent line: x^2] equation ──▶ value [Print (console.log)]
 ```
 
 Writes `y = 2x - 1`. **slope m** is `2`, **intercept q** `-1`, **f(x₀)** `1`, **normal line** `y = -x/2 + 3/2`.

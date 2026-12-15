@@ -34,7 +34,7 @@ Every time a value arrives on **a** or on **b**, the block calculates a − b wi
 ### 1. How much is missing
 
 ```
-[Constant · Variable: 100]            value ──▶ a  [Subtract (−)] result ──▶ value [Value: missing]
+[Number value: 100] value ──▶ a  [Subtract (−)] result ──▶ value [Value: missing]
 [Number field: gathered] value ──▶ b
 ```
 

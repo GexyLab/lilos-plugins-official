@@ -68,11 +68,11 @@ Finestra «Spazio»
 ```
 
 ```
-[Costante · Variabile: 256] valore ──▶ max    [Indicatore: Usati]
-[Costante · Variabile: 180] valore ──▶ valore
+[Valore Numero: 256] valore ──▶ max    [Indicatore: Usati]
+[Valore Numero: 180] valore ──▶ valore
 ```
 
-All'avvio i due blocchi [Costante · Variabile (numero)](core.valueNumber) mandano 256 e 180: l'arco è pieno al 70% e si legge «180,0 GB». Nel progetto vero, al posto del secondo blocco metti il blocco che calcola lo spazio usato.
+All'avvio i due blocchi [Valore Numero](core.valueNumber) mandano 256 e 180: l'arco è pieno al 70% e si legge «180,0 GB». Nel progetto vero, al posto del secondo blocco metti il blocco che calcola lo spazio usato.
 
 ## Accessibilità
 

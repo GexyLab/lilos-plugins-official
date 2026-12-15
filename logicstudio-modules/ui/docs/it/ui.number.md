@@ -61,7 +61,7 @@ Finestra «IVA»
 
 ```
 [Campo numerico: Prezzo senza IVA] valore ──▶ a [Moltiplicazione (×)] risultato ──▶ valore [Valore: Con IVA:]
-[Costante · Variabile: 1.22]                     valore ──▶ b
+[Valore Numero: 1.22] valore ──▶ b
 ```
 
 L'utente scrive 100 e preme Invio: si vede «Con IVA: 122,00 €».

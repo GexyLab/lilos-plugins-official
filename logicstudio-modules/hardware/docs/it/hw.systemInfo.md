@@ -60,7 +60,7 @@ La memoria è in byte. Le temperature: su Linux e su un Raspberry Pi quasi sempr
 
 ```
 [os (info di sistema): ogni 60 s] temperatura (°C) ──▶ a [Confronto (== ≠ < >): a > b] risultato ──▶ valore [Al cambio (fronte ↑↓)] diventa vero ──▶ invia [Notify: "Raspberry Pi caldo"]
-                                  [Costante · Variabile: 75]          valore ──▶ b
+                                  [Valore Numero: 75] valore ──▶ b
 ```
 
 ## Errori

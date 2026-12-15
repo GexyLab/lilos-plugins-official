@@ -118,7 +118,7 @@ Window "Filter"
 ```
 
 ```
-[Constant · Variable (JSON): [1, 0.8, 0.64, 0.51, 0.41, 0.33]] value ──▶ data [Stems: Impulse response]
+[JSON value: [1, 0.8, 0.64, 0.51, 0.41, 0.33]] value ──▶ data [Stems: Impulse response]
 ```
 
 Six stems, at n = 0…5, each as tall as its value and with a dot on top. A click on the third sends `{"series": "", "x": 2, "y": 0.64}`.
@@ -126,7 +126,7 @@ Six stems, at n = 0…5, each as tall as its value and with a dot on top. A clic
 ### 2. Signals compared
 
 ```
-[Constant · Variable (JSON): {"Input": [1, 0, 0, 0], "Output": [0.5, 0.25, 0.12, 0.06]}] value ──▶ data [Stems: Comparison]
+[JSON value: {"Input": [1, 0, 0, 0], "Output": [0.5, 0.25, 0.12, 0.06]}] value ──▶ data [Stems: Comparison]
 ```
 
 Two series, with the legend: for each x the two stems stand side by side.
@@ -134,7 +134,7 @@ Two series, with the legend: for each x the two stems stand side by side.
 ### 3. Very different values, on a logarithmic scale
 
 ```
-[Constant · Variable (JSON): [0.001, 0.1, 10, 0]] value ──▶ data [Stems: Levels]
+[JSON value: [0.001, 0.1, 10, 0]] value ──▶ data [Stems: Levels]
 ```
 
 With **Scale of the values** Logarithmic, 0.001, 0.1 and 10 are each two decades from the previous one and you can read them all. The 0 is not drawn and the note at the top right says "One value ≤ 0 not shown".

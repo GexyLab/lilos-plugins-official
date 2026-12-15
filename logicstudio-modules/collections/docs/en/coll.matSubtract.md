@@ -33,8 +33,8 @@ The same rules as [A + B](coll.matAdd) apply:
 ### 1. One row
 
 ```
-[Constant · Variable (JSON): [[5,5]]] value ──▶ a  [A − B] result ──▶ value [Print (console.log)]
-[Constant · Variable (JSON): [[1,2]]] value ──▶ b
+[JSON value: [[5,5]]] value ──▶ a  [A − B] result ──▶ value [Print (console.log)]
+[JSON value: [[1,2]]] value ──▶ b
 ```
 
 It writes `[[4,3]]`.

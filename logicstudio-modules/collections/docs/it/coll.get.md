@@ -49,11 +49,11 @@ Altri casi:
 ### 1. Il secondo elemento
 
 ```
-[Costante · Variabile (JSON): [10,20,30]] valore ──▶ lista  [Leggi lista[i]] elemento ──▶ valore [Print (console.log)]
-[Costante · Variabile: 1]                 valore ──▶ indice
+[Valore JSON: [10,20,30]] valore ──▶ lista  [Leggi lista[i]] elemento ──▶ valore [Print (console.log)]
+[Valore Numero: 1]        valore ──▶ indice
 ```
 
-Scrive `20` (l'indice 1 è il secondo elemento). Se nel blocco Costante · Variabile metti `3` invece di `1`, nella console principale compare «Leggi lista[i]: Indice fuori dalla lista».
+Scrive `20` (l'indice 1 è il secondo elemento). Se nel blocco Valore Numero metti `3` invece di `1`, nella console principale compare «Leggi lista[i]: Indice fuori dalla lista».
 
 ### 2. L'ultimo elemento, qualunque sia la lunghezza
 
@@ -68,7 +68,7 @@ Ogni volta che [Accumula (push con limite)](coll.accumulate) manda la lista aggi
 ### 3. Una voce scelta da un elenco
 
 ```
-[Costante · Variabile (JSON): ["Lunedì","Martedì","Mercoledì"]] valore ──▶ lista  [Leggi lista[i]] elemento ──▶ valore [Valore mostrato]
+[Valore JSON: ["Lunedì","Martedì","Mercoledì"]] valore ──▶ lista  [Leggi lista[i]] elemento ──▶ valore [Valore mostrato]
 [Campo numerico: giorno]                          valore ──▶ indice
 ```
 

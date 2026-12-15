@@ -67,7 +67,7 @@ Un clic su un ramo scrive il k di quel punto.
 ### 2. I poli di un k dato
 
 ```
-[Costante · Variabile: 12] valore ──▶ k [Luogo delle radici (grafico)]
+[Valore Numero: 12] valore ──▶ k [Luogo delle radici (grafico)]
 ```
 
 I quadrati dicono dove stanno i poli ad anello chiuso con k = 12.

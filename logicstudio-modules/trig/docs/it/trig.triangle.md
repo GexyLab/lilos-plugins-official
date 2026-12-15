@@ -72,9 +72,9 @@ Poi calcola l'area `½·b·c·sin α`, il perimetro, le altezze `2 × area ÷ la
 ### 1. Tre lati
 
 ```
-[Costante · Variabile: 3] valore ──▶ lato a [Risolvi triangolo: °] gamma ──▶ valore [Print (console.log)]
-[Costante · Variabile: 4] valore ──▶ lato b
-[Costante · Variabile: 5] valore ──▶ lato c
+[Valore Numero: 3] valore ──▶ lato a [Risolvi triangolo: °] gamma ──▶ valore [Print (console.log)]
+[Valore Numero: 4] valore ──▶ lato b
+[Valore Numero: 5] valore ──▶ lato c
 ```
 
 Scrive `90`. Le altre uscite: α `36.869897645844`, β `53.130102354156`, area `6`, perimetro `12`, altezze `4`, `3` e `2.4`, raggio inscritto `1`, raggio circoscritto `2.5`, soluzioni `1`.

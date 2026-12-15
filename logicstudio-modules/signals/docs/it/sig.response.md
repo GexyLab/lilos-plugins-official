@@ -65,7 +65,7 @@ Con **Frequenze** logaritmica il diagramma è come quello dei libri. Nel filtro 
 Sull'ingresso **coefficienti** arriva la lista `[0.5, 0.5]` (con **fs delle liste semplici** = 1000 Hz, **Punti** 9):
 
 ```
-[Costante · Variabile: [0.5, 0.5]] valore ──▶ coefficienti [Risposta in frequenza (freqz, Bode)]
+[Valore JSON: [0.5, 0.5]] valore ──▶ coefficienti [Risposta in frequenza (freqz, Bode)]
 ```
 
 Le frequenze sono 0, 62,5, 125 … 500 Hz; il modulo è 0 dB a 0 Hz, −3,01 dB a 250 Hz e −300 dB (zero) a 500 Hz; la fase scende da 0° a −90° (a 500 Hz); il ritardo di gruppo è 0,0005 s (mezzo campione); **poli** vuota, **zeri** `[{ re: -1, im: 0, abs: 1 }]`, **stabile** vero.

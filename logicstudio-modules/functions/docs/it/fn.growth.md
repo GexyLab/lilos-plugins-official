@@ -47,8 +47,8 @@ Il blocco gira quando arriva **N₀** o **t** (e aspetta finché ci sono tutti e
 Modo **Tasso**, **k** = 0,05 (il 5% per unità di tempo), **N₀** = 100, **t** = 10:
 
 ```
-[Costante · Variabile: 100] valore ──▶ N₀ [Crescita e decadimento] N(t) ──▶ valore [Print (console.log)]
-[Costante · Variabile: 10] valore ──▶ t
+[Valore Numero: 100] valore ──▶ N₀ [Crescita e decadimento] N(t) ──▶ valore [Print (console.log)]
+[Valore Numero: 10] valore ──▶ t
 ```
 
 Scrive `164.872127070013`. **k** è `0.05` e il tempo di raddoppio `13.8629436111989`.

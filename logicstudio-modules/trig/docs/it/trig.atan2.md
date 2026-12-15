@@ -42,8 +42,8 @@ A ogni coppia (y, x) il blocco calcola l'angolo della semiretta che va dall'orig
 ### 1. Il punto (1, 1)
 
 ```
-[Costante · Variabile: 1] valore ──▶ y [Angolo di un punto: °] angolo ──▶ valore [Print (console.log)]
-[Costante · Variabile: 1] valore ──▶ x
+[Valore Numero: 1] valore ──▶ y [Angolo di un punto: °] angolo ──▶ valore [Print (console.log)]
+[Valore Numero: 1] valore ──▶ x
 ```
 
 Scrive `45`.

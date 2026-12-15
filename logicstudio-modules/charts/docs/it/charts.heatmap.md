@@ -81,7 +81,7 @@ Finestra «Accessi»
 ```
 
 ```
-[Costante · Variabile (JSON): [[3, 12, 8, 5], [4, 15, 9, 6], [2, 10, 11, 7]]] valore ──▶ griglia [Mappa di calore: Accessi]
+[Valore JSON: [[3, 12, 8, 5], [4, 15, 9, 6], [2, 10, 11, 7]]] valore ──▶ griglia [Mappa di calore: Accessi]
 ```
 
 Tre righe (Lun, Mar, Mer) e quattro colonne (8, 10, 12, 14). La casella più intensa è martedì alle 10 (15), la più chiara mercoledì alle 8 (2); la scala dice «2» e «15». Un clic su martedì alle 12 manda `{"row": "Mar", "col": "12", "rowIndex": 1, "colIndex": 2, "value": 9, "series": "Mar", "y": 9}`.

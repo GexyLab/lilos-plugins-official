@@ -45,7 +45,7 @@ At every **x** that arrives the block calculates ∫ f(t) dt from **a** to **x**
 ### 1. The curve of F(x)
 
 ```
-[Constant · Variable: [0, 0.5, 1, 2]] value ──▶ x [Integral function: e^(-t^2), a = 0] F(x) ──▶ value [Print (console.log)]
+[JSON value: [0, 0.5, 1, 2]] value ──▶ x [Integral function: e^(-t^2), a = 0] F(x) ──▶ value [Print (console.log)]
 ```
 
 Writes `[0,0.46128100641279,0.74682413281242,0.88208139076242]`. The block works like the error function (not normalized): for a very large x it gets close to √π/2.

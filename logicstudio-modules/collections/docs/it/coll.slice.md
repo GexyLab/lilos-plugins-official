@@ -49,8 +49,8 @@ Come vengono letti **da** e **a**:
 ### 1. I primi tre
 
 ```
-[Costante · Variabile (JSON): ["a","b","c","d","e"]] valore ──▶ lista      [Slice] risultato ──▶ valore [Print (console.log)]
-[Costante · Variabile: 3]                            valore ──▶ a (escluso)
+[Valore JSON: ["a","b","c","d","e"]] valore ──▶ lista      [Slice] risultato ──▶ valore [Print (console.log)]
+[Valore Numero: 3]                   valore ──▶ a (escluso)
 ```
 
 Scrive `["a","b","c"]` (**da** non arriva e vale 0).

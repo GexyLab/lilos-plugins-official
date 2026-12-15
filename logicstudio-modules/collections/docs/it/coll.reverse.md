@@ -31,7 +31,7 @@ A ogni lista che arriva, il blocco manda la sua copia al contrario.
 ### 1. Una lista di numeri
 
 ```
-[Costante · Variabile (JSON): [1,2,3]] valore ──▶ lista [Reverse] risultato ──▶ valore [Print (console.log)]
+[Valore JSON: [1,2,3]] valore ──▶ lista [Reverse] risultato ──▶ valore [Print (console.log)]
 ```
 
 Scrive `[3,2,1]`.
@@ -47,7 +47,7 @@ Scrive `[3,2,1]`.
 ### 3. Una parola al contrario
 
 ```
-[Costante · Variabile (testo): roma] valore ──▶ testo [Split (separatore vuoto)] risultato ──▶ lista [Reverse] risultato ──▶ lista [Join (separatore vuoto)] testo ──▶ valore [Print (console.log)]
+[Valore Stringa: roma] valore ──▶ testo [Split (separatore vuoto)] risultato ──▶ lista [Reverse] risultato ──▶ lista [Join (separatore vuoto)] testo ──▶ valore [Print (console.log)]
 ```
 
 Scrive `amor`. Nel separatore delle due impostazioni cancella il testo predefinito, lasciando la casella vuota.

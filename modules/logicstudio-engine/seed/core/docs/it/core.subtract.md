@@ -34,7 +34,7 @@ Ogni volta che arriva un valore su **a** o su **b**, il blocco calcola a − b c
 ### 1. Quanto manca
 
 ```
-[Costante · Variabile: 100]              valore ──▶ a  [Sottrazione (−)] risultato ──▶ valore [Valore: mancano]
+[Valore Numero: 100] valore ──▶ a  [Sottrazione (−)] risultato ──▶ valore [Valore: mancano]
 [Campo numerico: raccolti] valore ──▶ b
 ```
 

@@ -69,7 +69,7 @@ Dal secondo 1 in poi la console scrive una riga al secondo, per esempio `2026-11
 ### 3. Un conto alla rovescia
 
 ```
-[Intervallo (setInterval): 1 s] impulso ──▶ meno [Decrementa (−−): Parte da 10] conteggio ──▶ a [Confronto (== ≠ < >): a ≤ b, b = 0] se vero ──▶ invia [Costante · Variabile (booleano): booleano "no"] valore ──▶ acceso [Intervallo (setInterval): 1 s]
+[Intervallo (setInterval): 1 s] impulso ──▶ meno [Decrementa (−−): Parte da 10] conteggio ──▶ a [Confronto (== ≠ < >): a ≤ b, b = 0] se vero ──▶ invia [Valore Booleano: booleano "no"] valore ──▶ acceso [Intervallo (setInterval): 1 s]
                                                        conteggio ──▶ valore [Print (console.log)]
 ```
 
@@ -77,7 +77,7 @@ Nel blocco [Confronto (== ≠ < >)](core.compare) l'ingresso **b** ha il valore 
 
 Il collegamento torna indietro al primo blocco: è un ciclo, ma va bene perché passa da un blocco [Intervallo (setInterval)](core.every) che rallenta. La console scrive 9, 8, … 0, poi gli impulsi si fermano.
 
-Il blocco [Costante · Variabile (booleano)](core.valueBool) ha l'ingresso **invia** collegato (lo mostri con l'occhio accanto alla porta, nelle **Proprietà**): per questo manda il suo «no» solo quando arriva l'impulso, e non all'avvio.
+Il blocco [Valore Booleano](core.valueBool) ha l'ingresso **invia** collegato (lo mostri con l'occhio accanto alla porta, nelle **Proprietà**): per questo manda il suo «no» solo quando arriva l'impulso, e non all'avvio.
 
 ### 4. Un impulso subito e poi ogni minuto
 

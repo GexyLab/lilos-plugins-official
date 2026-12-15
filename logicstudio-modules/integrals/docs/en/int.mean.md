@@ -58,7 +58,7 @@ No input is linked: it calculates at the start. It writes `3`. The integral is `
 ### 2. The mean of a wave
 
 ```
-[Constant · Variable: pi] value ──▶ b [Mean value: sin(x), a = 0] mean value ──▶ value [Print (console.log)]
+[String value: pi] value ──▶ b [Mean value: sin(x), a = 0] mean value ──▶ value [Print (console.log)]
 ```
 
 Writes `0.636619772367581` (2/π). With the other outputs linked: **integral** `2`, **c** `0.69010709137454`.

@@ -40,7 +40,7 @@ For a list of numbers the datum *i* is at x = *i* · dx. For a list of points th
 ### 1. Five measures
 
 ```
-[Constant · Variable: [0, 1, 4, 9, 16]] value ──▶ data [Integral of sampled data, dx = 1] integral ──▶ value [Print (console.log)]
+[JSON value: [0, 1, 4, 9, 16]] value ──▶ data [Integral of sampled data, dx = 1] integral ──▶ value [Print (console.log)]
 ```
 
 Writes `22`. With **running integral** linked it writes `[0,0.5,3,9.5,22]`.

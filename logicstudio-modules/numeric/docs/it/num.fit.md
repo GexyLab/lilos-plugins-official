@@ -49,8 +49,8 @@ Il blocco aspetta di avere un valore su tutti gli ingressi collegati e calcola a
 I punti (0, 1), (1, 3), (2, 5), (3, 7):
 
 ```
-[Costante · Variabile (JSON): [0, 1, 2, 3]] ──▶ x [Regressione]
-[Costante · Variabile (JSON): [1, 3, 5, 7]] ──▶ y
+[Valore JSON: [0, 1, 2, 3]] ──▶ x [Regressione]
+[Valore JSON: [1, 3, 5, 7]] ──▶ y
 ```
 
 **coefficienti** `[2, 1]`, **f** `2 * x + 1`, **R²** `1`.

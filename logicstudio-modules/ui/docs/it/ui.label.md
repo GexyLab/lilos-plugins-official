@@ -65,7 +65,7 @@ Finestra «Copia»
 ```
 
 ```
-[Pulsante: Copia] premuto ──▶ leggi [readFile: ~/dati.txt] contenuto ──▶ contenuto [writeFile: ~/copia.txt] scritto ──▶ invia [Costante · Variabile: «Copiato.»] valore ──▶ testo [Etichetta: label1]
+[Pulsante: Copia] premuto ──▶ leggi [readFile: ~/dati.txt] contenuto ──▶ contenuto [writeFile: ~/copia.txt] scritto ──▶ invia [Valore Stringa: «Copiato.»] valore ──▶ testo [Etichetta: label1]
 [readFile] Exception ──▶ oggetto [Get proprietà (obj.campo): message] valore ──▶ testo [Etichetta: label1]
 ```
 

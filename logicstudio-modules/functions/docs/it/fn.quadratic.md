@@ -56,9 +56,9 @@ Il vertice è il punto (−b / 2a ; a·x² + b·x + c) calcolato in quella x. I 
 ### 4. Su una console
 
 ```
-[Costante · Variabile: 2] valore ──▶ a [Equazione di 2° grado] x₁ ──▶ valore [Print (console.log)]
-[Costante · Variabile: -4] valore ──▶ b
-[Costante · Variabile: -6] valore ──▶ c
+[Valore Numero: 2] valore ──▶ a [Equazione di 2° grado] x₁ ──▶ valore [Print (console.log)]
+[Valore Numero: -4] valore ──▶ b
+[Valore Numero: -6] valore ──▶ c
 ```
 
 Scrive `-1` (le soluzioni di `2x² − 4x − 6 = 0` sono −1 e 3; **Δ** = 64).

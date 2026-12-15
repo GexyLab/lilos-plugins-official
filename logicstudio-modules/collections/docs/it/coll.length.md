@@ -33,7 +33,7 @@ Ogni volta che arriva una lista su **lista**, il blocco manda su **lunghezza** q
 ### 1. Quanti nomi ci sono
 
 ```
-[Costante · Variabile (JSON): ["Anna","Bruno","Carla"]] valore ──▶ lista [Length] lunghezza ──▶ valore [Print (console.log)]
+[Valore JSON: ["Anna","Bruno","Carla"]] valore ──▶ lista [Length] lunghezza ──▶ valore [Print (console.log)]
 ```
 
 Scrive `3`.
@@ -41,7 +41,7 @@ Scrive `3`.
 ### 2. Lista vuota
 
 ```
-[Costante · Variabile (JSON): []] valore ──▶ lista [Length] lunghezza ──▶ valore [Print (console.log)]
+[Valore JSON: []] valore ──▶ lista [Length] lunghezza ──▶ valore [Print (console.log)]
 ```
 
 Scrive `0`. Nessun errore.

@@ -69,7 +69,7 @@ From second 1 on, the console writes a line a second, for example `2026-11-11T14
 ### 3. A countdown
 
 ```
-[Interval (setInterval): 1 s] pulse ──▶ down [Decrement (−−): Start from 10] count ──▶ a [Compare (== != < >): a ≤ b, b = 0] if true ──▶ send [Constant · Variable (Boolean): Boolean "no"] value ──▶ on [Interval (setInterval): 1 s]
+[Interval (setInterval): 1 s] pulse ──▶ down [Decrement (−−): Start from 10] count ──▶ a [Compare (== != < >): a ≤ b, b = 0] if true ──▶ send [Boolean value: Boolean "no"] value ──▶ on [Interval (setInterval): 1 s]
                                                       count ──▶ value [Print (console.log)]
 ```
 
@@ -77,7 +77,7 @@ On the [Compare (== != < >)](core.compare) block the input **b** has the initial
 
 The link goes back to the first block: it is a loop, but it is fine because it goes through an [Interval (setInterval)](core.every) block that slows it down. The console writes 9, 8, … 0, then the pulses stop.
 
-The [Constant · Variable (Boolean)](core.valueBool) block has its **send** input linked (you show it with the eye next to the port, in the **Properties**): that is why it sends its "no" only when the pulse arrives, and not at start.
+The [Boolean value](core.valueBool) block has its **send** input linked (you show it with the eye next to the port, in the **Properties**): that is why it sends its "no" only when the pulse arrives, and not at start.
 
 ### 4. A pulse at once and then every minute
 

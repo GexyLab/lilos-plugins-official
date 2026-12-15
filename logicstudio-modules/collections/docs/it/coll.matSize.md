@@ -35,7 +35,7 @@ Le celle possono contenere qualsiasi valore: `[["a", null]]` è una matrice 1 ×
 ### 1. Una matrice 2 × 3
 
 ```
-[Costante · Variabile (JSON): [[1,2,3],[4,5,6]]] valore ──▶ matrice [Shape] righe   ──▶ valore [Print (console.log)]
+[Valore JSON: [[1,2,3],[4,5,6]]] valore ──▶ matrice [Shape] righe   ──▶ valore [Print (console.log)]
                                                                    colonne ──▶ valore [Print (console.log)]
 ```
 

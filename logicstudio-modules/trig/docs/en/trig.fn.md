@@ -47,7 +47,7 @@ At every angle that arrives the block computes the function and sends the result
 ### 1. The sine of 30°
 
 ```
-[Constant · Variable: 30] value ──▶ angle [Trigonometric functions: sin] value ──▶ value [Print (console.log)]
+[Number value: 30] value ──▶ angle [Trigonometric functions: sin] value ──▶ value [Print (console.log)]
 ```
 
 Writes `0.5`.

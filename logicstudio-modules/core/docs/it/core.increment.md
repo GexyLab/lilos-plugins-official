@@ -46,7 +46,7 @@ Cose da sapere:
 - Con un **Passo** con i decimali si accumulano piccoli scarti: partendo da 10 con passo 0,1, dopo quattro **più** il conteggio è 10,399999999999999. Arrotonda con [Arrotonda (Math.round)](core.round) prima di mostrarlo.
 - Con un **Passo** negativo, **più** fa scendere il conteggio.
 - Se lasci vuoto il **Passo**, vale 0 (il conteggio non cambia). Se lasci vuoto **Parte da**, il conteggio parte da 0: il primo **più** dà il Passo.
-- Ogni blocco ha il suo conteggio: [Incrementa (++)](core.increment) e [Decrementa (−−)](core.decrement) non lo condividono. Per portare un conteggio a un valore deciso da un altro blocco (un campo numerico, una [Costante · Variabile (numero)](core.valueNumber)…), mostra **imposta** e collegala.
+- Ogni blocco ha il suo conteggio: [Incrementa (++)](core.increment) e [Decrementa (−−)](core.decrement) non lo condividono. Per portare un conteggio a un valore deciso da un altro blocco (un campo numerico, una [Valore Numero](core.valueNumber)…), mostra **imposta** e collegala.
 - Il conteggio riparte da **Parte da** a ogni avvio del programma: non viene salvato.
 - Non togliere «lo avvia» dagli ingressi: un ingresso senza «lo avvia» non fa più niente.
 

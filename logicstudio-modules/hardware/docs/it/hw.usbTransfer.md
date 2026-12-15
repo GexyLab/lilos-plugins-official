@@ -70,7 +70,7 @@ La console scrive per esempio `[1, 2, 0, 7]`.
 ### 2. Mandare un comando bulk
 
 ```
-[Pulsante: Avvia] premuto ──▶ invia [Costante · Variabile: JSON [2, 1, 0]] valore ──▶ trasferisci [transferIn · transferOut (trasferimento USB): Bulk, Out, endpoint 2] risultato ──▶ valore [Print (console.log)]
+[Pulsante: Avvia] premuto ──▶ invia [Valore Stringa: JSON [2, 1, 0]] valore ──▶ trasferisci [transferIn · transferOut (trasferimento USB): Bulk, Out, endpoint 2] risultato ──▶ valore [Print (console.log)]
 ```
 
 Il dispositivo riceve i 3 byte sull'endpoint 2; la console scrive `{ "status": "ok", "written": 3 }`.

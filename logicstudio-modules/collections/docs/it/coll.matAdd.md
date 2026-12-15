@@ -32,8 +32,8 @@ Il blocco aspetta di avere **a** e **b**; poi, a ogni valore nuovo su uno dei du
 ### 1. Due matrici 2 × 3
 
 ```
-[Costante · Variabile (JSON): [[1,2,3],[4,5,6]]]       valore ──▶ a  [A + B] risultato ──▶ valore [Print (console.log)]
-[Costante · Variabile (JSON): [[10,20,30],[40,50,60]]] valore ──▶ b
+[Valore JSON: [[1,2,3],[4,5,6]]]       valore ──▶ a  [A + B] risultato ──▶ valore [Print (console.log)]
+[Valore JSON: [[10,20,30],[40,50,60]]] valore ──▶ b
 ```
 
 Scrive `[[11,22,33],[44,55,66]]`.

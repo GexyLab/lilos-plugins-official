@@ -55,7 +55,7 @@ La colonna **Si scrive anche** vale per [Converti (da · a)](unit.convert) e [Le
 ### 1. 90 ° in rad
 
 ```
-[Costante · Variabile: 90] valore ──▶ valore [Angolo: ° · rad] risultato ──▶ valore [Print (console.log)]
+[Valore Numero: 90] valore ──▶ valore [Angolo: ° · rad] risultato ──▶ valore [Print (console.log)]
 ```
 
 Scrive `1.57079632679`.
@@ -65,7 +65,7 @@ Con **Arrotonda** e 2 **Decimali** scrive `1.57`.
 ### 2. 0,5 rev in °
 
 ```
-[Costante · Variabile: 0.5] valore ──▶ valore [Angolo: rev · °] risultato ──▶ valore [Print (console.log)]
+[Valore Numero: 0.5] valore ──▶ valore [Angolo: rev · °] risultato ──▶ valore [Print (console.log)]
 ```
 
 Scrive `180`.

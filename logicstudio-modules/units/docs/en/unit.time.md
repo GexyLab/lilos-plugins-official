@@ -58,7 +58,7 @@ The **Also written** column is for [Convert (from · to)](unit.convert) and [Par
 ### 1. 90 min to h
 
 ```
-[Constant · Variable: 90] value ──▶ value [Time: min · h] result ──▶ value [Print (console.log)]
+[Number value: 90] value ──▶ value [Time: min · h] result ──▶ value [Print (console.log)]
 ```
 
 Writes `1.5`.
@@ -66,7 +66,7 @@ Writes `1.5`.
 ### 2. 2 d to s
 
 ```
-[Constant · Variable: 2] value ──▶ value [Time: d · s] result ──▶ value [Print (console.log)]
+[Number value: 2] value ──▶ value [Time: d · s] result ──▶ value [Print (console.log)]
 ```
 
 Writes `172800`.

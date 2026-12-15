@@ -95,7 +95,7 @@ Every minute the program reads a temperature from a file, adds it to a log and, 
 [readFile] content ──▶ temp
 
 [readFile] content ──▶ a [Compare (== != < >): a > b] result ──▶ value [On change (edge)] becomes true ──▶ send [Notify]
-[Constant · Variable: 30]    value ──▶ b
+[Number value: 30]           value ──▶ b
 [readFile] content ──▶ temp [Notify]
 ```
 
@@ -110,7 +110,7 @@ The values of a program are lost when it stops. To keep them, save them in a JSO
 
 ```
 [On start (main)] pulse ──▶ check [exists: ~/serra/impostazioni.json] if it exists ──▶ read [readFile: JSON] content ──▶ object [Get property: threshold] value ──▶ value [Number field: threshold]
-                                                                if not       ──▶ send [Constant · Variable: JSON {"threshold": 30}] value ──▶ content [writeFile: JSON]
+                                                                if not       ──▶ send [String value: JSON {"threshold": 30}] value ──▶ content [writeFile: JSON]
 
 [Number field: threshold] value ──▶ threshold [Object literal { }] object ──▶ content [writeFile: JSON]
 ```
@@ -121,7 +121,7 @@ At start the program reads the settings (or creates them the first time) and put
 
 ```
 [Interval (setInterval): 30 s] pulse ──▶ read [readdir (list folder): ~/Incoming, Files only] count ──▶ a [Compare (== != < >): a > b] result ──▶ value [On change (edge)] becomes true ──▶ send [Notify: "There are new files in Incoming"]
-                                                          [Constant · Variable: 0] value ──▶ b
+                                                          [Number value: 0] value ──▶ b
                                        [readdir (list folder)] names ──▶ content [appendFile: ~/Incoming.log, JSON one per line]
 ```
 

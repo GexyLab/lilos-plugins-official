@@ -61,7 +61,7 @@ A ogni nuovo valore su un ingresso il blocco ricalcola il risultato con l'ultimo
 
 ```
 [Generatore (oscillatore)] segnale ──▶ a [Somma · Prodotto di segnali] segnale ──▶ segnale [Per grafico]
-[Costante · Variabile: 2]  valore  ──▶ b
+[Valore Numero: 2]         valore  ──▶ b
 ```
 
 Con **Somma**, un seno da −1 a +1 diventa un seno da 1 a 3. Il numero 2 vale per ogni campione.

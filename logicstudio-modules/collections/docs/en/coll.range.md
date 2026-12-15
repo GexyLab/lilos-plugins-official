@@ -47,7 +47,7 @@ Other details:
 ### 1. From 0 to 5
 
 ```
-[Constant · Variable: 5] value ──▶ to [Range] result ──▶ value [Print (console.log)]
+[Number value: 5] value ──▶ to [Range] result ──▶ value [Print (console.log)]
 ```
 
 It writes `[0,1,2,3,4,5]`. With **Include the last value** off: `[0,1,2,3,4]`.

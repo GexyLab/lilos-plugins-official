@@ -47,8 +47,8 @@ The block runs when **N₀** or **t** arrives (and waits until both are there) a
 **Rate** mode, **k** = 0.05, **N₀** = 100, **t** = 10:
 
 ```
-[Constant · Variable: 100] value ──▶ N₀ [Exponential growth and decay] N(t) ──▶ value [Print (console.log)]
-[Constant · Variable: 10] value ──▶ t
+[Number value: 100] value ──▶ N₀ [Exponential growth and decay] N(t) ──▶ value [Print (console.log)]
+[Number value: 10] value ──▶ t
 ```
 
 Writes `164.872127070013`. **k** is `0.05` and the doubling time `13.8629436111989`.

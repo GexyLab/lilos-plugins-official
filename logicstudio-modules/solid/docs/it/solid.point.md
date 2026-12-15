@@ -30,9 +30,9 @@ Un testo con un numero (`"2,5"`) va bene. Per il contrario, vedi [Coordinate di 
 ### 1. Un punto da tre numeri
 
 ```
-[Costante · Variabile: 1] valore ──▶ x  [Punto 3D [x, y, z]] punto ──▶ valore [Print (console.log)]
-[Costante · Variabile: 2] valore ──▶ y
-[Costante · Variabile: 3] valore ──▶ z
+[Valore Numero: 1] valore ──▶ x  [Punto 3D [x, y, z]] punto ──▶ valore [Print (console.log)]
+[Valore Numero: 2] valore ──▶ y
+[Valore Numero: 3] valore ──▶ z
 ```
 
 Scrive `[1,2,3]`.
@@ -40,8 +40,8 @@ Scrive `[1,2,3]`.
 ### 2. Solo x e y collegati: z vale 0
 
 ```
-[Costante · Variabile: 4] valore ──▶ x   [Punto 3D [x, y, z]] punto ──▶ valore [Print (console.log)]
-[Costante · Variabile: -2] valore ──▶ y
+[Valore Numero: 4] valore ──▶ x   [Punto 3D [x, y, z]] punto ──▶ valore [Print (console.log)]
+[Valore Numero: -2] valore ──▶ y
 ```
 
 Scrive `[4,-2,0]`.

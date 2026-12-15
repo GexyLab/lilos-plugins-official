@@ -57,7 +57,7 @@ Sono i prefissi decimali del Sistema Internazionale. Per i prefissi binari dei d
 ### 1. Un condensatore da 4,7 µF in nanofarad
 
 ```
-[Costante · Variabile: 4.7] valore ──▶ valore [Prefissi SI (k, M, m, µ…): µ · n] risultato ──▶ valore [Print (console.log)]
+[Valore Numero: 4.7] valore ──▶ valore [Prefissi SI (k, M, m, µ…): µ · n] risultato ──▶ valore [Print (console.log)]
 ```
 
 Scrive `4700`.

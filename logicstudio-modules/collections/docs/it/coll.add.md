@@ -38,8 +38,8 @@ Il blocco aspetta di avere **lista** e **valore**. Poi, a ogni valore nuovo su u
 ### 1. In fondo
 
 ```
-[Costante · Variabile (JSON): ["mele","pere"]] valore ──▶ lista  [Push · Unshift] risultato ──▶ valore [Print (console.log)]
-[Costante · Variabile (testo): uva]            valore ──▶ valore
+[Valore JSON: ["mele","pere"]] valore ──▶ lista  [Push · Unshift] risultato ──▶ valore [Print (console.log)]
+[Valore Stringa: uva]          valore ──▶ valore
 ```
 
 Scrive `["mele","pere","uva"]`. Con **Dove** = `start` scriverebbe `["uva","mele","pere"]`.

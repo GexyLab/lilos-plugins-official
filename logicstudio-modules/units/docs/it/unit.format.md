@@ -56,7 +56,7 @@ Con **Scegli il prefisso** il blocco cambia il prefisso dell'unità, se l'unità
 ### 1. Una temperatura con un decimale
 
 ```
-[Costante · Variabile: 21.456] valore ──▶ valore [Scrivi misura (format)] testo ──▶ testo [Etichetta]
+[Valore Numero: 21.456] valore ──▶ valore [Scrivi misura (format)] testo ──▶ testo [Etichetta]
 ```
 
 Con **unità** `°C` (valore iniziale dell'ingresso), **Decimali** 1 e **Separatore decimale** `,`, l'etichetta mostra `21,5 °C`.

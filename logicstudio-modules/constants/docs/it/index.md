@@ -164,7 +164,7 @@ Un blocco per ogni costante: 25 matematiche, 45 fisiche e 17 astronomiche e dell
 
 ## Come si usano
 
-Trascina nello schema il blocco della costante che ti serve: non ha impostazioni. Come per [Costante · Variabile (numero)](core.valueNumber), il valore esce **una volta all'avvio** dello schema; se colleghi l'ingresso nascosto **invia**, esce invece a ogni impulso che arriva lì.
+Trascina nello schema il blocco della costante che ti serve: non ha impostazioni. Come per [Valore Numero](core.valueNumber), il valore esce **una volta all'avvio** dello schema; se colleghi l'ingresso nascosto **invia**, esce invece a ogni impulso che arriva lì.
 
 L'uscita **valore** è sempre visibile. Le altre (**simbolo**, e per le costanti fisiche e astronomiche **unità** e **incertezza**) sono nascoste di serie: mostrale con l'**occhio** nelle Proprietà quando ti servono.
 

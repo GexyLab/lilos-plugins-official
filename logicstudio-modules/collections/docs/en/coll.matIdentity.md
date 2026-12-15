@@ -31,7 +31,7 @@ At every value on **size**, the block sends the identity matrix of that size.
 ### 1. 3 × 3
 
 ```
-[Constant · Variable: 3] value ──▶ size [Identity (eye)] matrix ──▶ value [Print (console.log)]
+[Number value: 3] value ──▶ size [Identity (eye)] matrix ──▶ value [Print (console.log)]
 ```
 
 It writes `[[1,0,0],[0,1,0],[0,0,1]]`.
@@ -40,7 +40,7 @@ It writes `[[1,0,0],[0,1,0],[0,0,1]]`.
 
 ```
 [Identity (eye): 2] matrix ──▶ matrix [Scale (k·A)] matrix ──▶ value [Print (console.log)]
-[Constant · Variable: 5]    value  ──▶ factor
+[Number value: 5] value  ──▶ factor
 ```
 
 With size 2 it writes `[[5,0],[0,5]]`.

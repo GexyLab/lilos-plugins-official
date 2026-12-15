@@ -40,8 +40,8 @@ The block waits until it has **rows** and **columns**; then, at every new value 
 ### 1. A matrix of zeros
 
 ```
-[Constant · Variable: 2] value ──▶ rows    [New matrix (fill)] matrix ──▶ value [Print (console.log)]
-[Constant · Variable: 3] value ──▶ columns
+[Number value: 2] value ──▶ rows    [New matrix (fill)] matrix ──▶ value [Print (console.log)]
+[Number value: 3] value ──▶ columns
 ```
 
 It writes `[[0,0,0],[0,0,0]]`.

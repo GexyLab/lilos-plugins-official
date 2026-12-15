@@ -177,7 +177,7 @@ Il programma gira anche quando nessuna finestra è aperta: gli schemi continuano
 Cose da sapere:
 
 - Quando una finestra si apre, **nessuna componente manda niente** al programma: un pulsante non viene «ripremuto», un interruttore non rimanda il suo stato. Le uscite mandano solo quando l'utente agisce.
-- Allo stesso modo, il valore «all'inizio» di una componente (per esempio **Acceso all'inizio** di un Interruttore) è solo quello che si vede: il programma non lo riceve. Se uno schema deve conoscerlo, dagli lo stesso valore con un blocco [Costante · Variabile (booleano)](core.valueBool).
+- Allo stesso modo, il valore «all'inizio» di una componente (per esempio **Acceso all'inizio** di un Interruttore) è solo quello che si vede: il programma non lo riceve. Se uno schema deve conoscerlo, dagli lo stesso valore con un blocco [Valore Booleano](core.valueBool).
 - Il motore ricorda i valori **per porta**: se a un Valore arrivano 10 numeri mentre la finestra è chiusa, riaprendola vedi solo l'ultimo.
 - In lilOS una finestra di un programma si apre **una volta sola**: aprirla di nuovo la porta davanti. Due copie della stessa finestra esistono solo su due dispositivi o due browser.
 - Se il programma si ferma, le sue finestre si chiudono. Se chiudi l'ultima finestra di un'app fatta con **Crea app**, il suo programma si ferma.
@@ -231,7 +231,7 @@ Il pulsante deve salvare i valori del momento, non uno a ogni modifica. Usa un b
 [Campo di testo: Email]      testo  ──▶ email
 [Casella di spunta: Iscrivimi…] valore ──▶ newsletter
 [Pulsante: Salva]            premuto ──▶ salva
-[appendFile] scritto ──▶ invia [Costante · Variabile «Salvato.»] valore ──▶ testo [Etichetta: label1]
+[appendFile] scritto ──▶ invia [Valore Stringa: Salvato.] valore ──▶ testo [Etichetta: label1]
 ```
 
 Nell'[appendFile](lilos.fileAppend) scegli il **Formato** «JSON, uno per riga».
@@ -241,7 +241,7 @@ Il Campo di testo manda **testo** quando l'utente conferma (Invio o uscendo dal 
 - Anche **salva** finisce nell'oggetto, perché è uno dei suoi campi.
 - Se l'utente non tocca mai la casella, **newsletter** manca dalla riga: la casella manda il suo valore solo quando la cambi.
 
-> Il blocco [Costante · Variabile (testo)](core.valueText) qui ha il suo ingresso **invia** collegato (si mostra con l'occhio accanto alla porta, nelle Proprietà), così «Salvato.» compare solo dopo il primo salvataggio e non all'avvio.
+> Il blocco [Valore Stringa](core.valueText) qui ha il suo ingresso **invia** collegato (si mostra con l'occhio accanto alla porta, nelle Proprietà), così «Salvato.» compare solo dopo il primo salvataggio e non all'avvio.
 
 ### 3. Una sonda con allarme e due schede
 
@@ -261,11 +261,11 @@ Nello schema, un blocco [readFile](lilos.fileRead) legge ogni 10 secondi la temp
 ```
 [Intervallo (setInterval): 10 s] impulso ──▶ leggi [readFile: ~/serra.txt] contenuto ──▶ valore [Cast (converti tipo): numero] risultato ──▶ valore [Indicatore: Temperatura]
                                                                           risultato ──▶ a [Confronto (== ≠ < >): a > b] risultato ──▶ accesa [Spia: Troppo caldo]
-[Costante · Variabile: 30] valore ──▶ b [Confronto (== ≠ < >)]
+[Valore Numero: 30]        valore ──▶ b [Confronto (== ≠ < >)]
 [Cursore: Soglia] valore ──▶ b [Confronto (== ≠ < >)]
 ```
 
-L'indicatore segue la temperatura; la spia si accende quando supera la soglia. Il blocco [Costante · Variabile (numero)](core.valueNumber) 30 dà al confronto la stessa soglia che il cursore mostra all'inizio (il cursore non la manda finché l'utente non lo sposta). Il valore della pagina «Impostazioni» arriva al confronto anche se l'utente sta guardando la pagina «Ora».
+L'indicatore segue la temperatura; la spia si accende quando supera la soglia. Il blocco [Valore Numero](core.valueNumber) 30 dà al confronto la stessa soglia che il cursore mostra all'inizio (il cursore non la manda finché l'utente non lo sposta). Il valore della pagina «Impostazioni» arriva al confronto anche se l'utente sta guardando la pagina «Ora».
 
 ## Limiti noti
 

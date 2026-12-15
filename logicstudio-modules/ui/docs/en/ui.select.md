@@ -36,7 +36,7 @@ A drop-down menu: the choice made is shown, and a click opens the list of option
 
 **The Selection always shows an option.** Without **Chosen at the start** it shows the first one. This has an important consequence:
 
-> **Choosing the option already shown sends nothing.** If «Milan» is shown when opened and the user wants it, there is no way to send it: the Selection sends something only when the choice **changes**. If the schema must know the choice even when the user does not change it, either give it the same initial value with a [Constant · Variable (text)](core.valueText) block, or put as the first option an invitation such as `— choose —` and check in the schema that it is not that one.
+> **Choosing the option already shown sends nothing.** If «Milan» is shown when opened and the user wants it, there is no way to send it: the Selection sends something only when the choice **changes**. If the schema must know the choice even when the user does not change it, either give it the same initial value with a [String value](core.valueText) block, or put as the first option an invitation such as `— choose —` and check in the schema that it is not that one.
 
 **From the schema.** A value on **value** shows the option with that value (compared as text). If no option has that value, the menu shows the first option, even if the schema had asked for another. When new **options** arrive, the one with the same value as before stays shown, if it is still there, otherwise the first.
 
@@ -55,7 +55,7 @@ Window «Weather»
 
 ```
 [Selection: City] value ──▶ a [Compare (== != < >): a ≠ b] result ──▶ condition [If · Else] then ──▶ name [Template string: «You chose {name}»] text ──▶ text [Label: label1]
-[Constant · Variable: «— choose —»] value ──▶ b [Compare (== != < >)]
+[String value: «— choose —»] value ──▶ b [Compare (== != < >)]
 [Selection: City] value ──▶ value [If · Else]
 ```
 

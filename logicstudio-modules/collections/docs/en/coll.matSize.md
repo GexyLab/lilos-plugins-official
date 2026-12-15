@@ -35,7 +35,7 @@ The cells can contain any value: `[["a", null]]` is a 1 × 2 matrix.
 ### 1. A 2 × 3 matrix
 
 ```
-[Constant · Variable (JSON): [[1,2,3],[4,5,6]]] value ──▶ matrix [Shape] rows    ──▶ value [Print (console.log)]
+[JSON value: [[1,2,3],[4,5,6]]] value ──▶ matrix [Shape] rows    ──▶ value [Print (console.log)]
                                                           columns ──▶ value [Print (console.log)]
 ```
 

@@ -39,9 +39,9 @@ Con *r* = *R* il tronco diventa un cilindro.
 ### 1. Un secchio: raggi 12 e 9, altezza 20
 
 ```
-[Costante · Variabile: 12] valore ──▶ raggio maggiore  [Tronco di cono] volume ──▶ valore [Print (console.log)]
-[Costante · Variabile: 9] valore ──▶ raggio minore                      apotema ──▶ valore [Print (console.log)]
-[Costante · Variabile: 20] valore ──▶ altezza                           area laterale ──▶ valore [Print (console.log)]
+[Valore Numero: 12] valore ──▶ raggio maggiore  [Tronco di cono] volume ──▶ valore [Print (console.log)]
+[Valore Numero: 9] valore ──▶ raggio minore                      apotema ──▶ valore [Print (console.log)]
+[Valore Numero: 20] valore ──▶ altezza                           area laterale ──▶ valore [Print (console.log)]
 ```
 
 Scrive queste righe, una per uscita:
@@ -55,9 +55,9 @@ Scrive queste righe, una per uscita:
 ### 2. Con raggi uguali è un cilindro
 
 ```
-[Costante · Variabile: 2] valore ──▶ raggio maggiore  [Tronco di cono] volume ──▶ valore [Print (console.log)]
-[Costante · Variabile: 2] valore ──▶ raggio minore                     area totale ──▶ valore [Print (console.log)]
-[Costante · Variabile: 5] valore ──▶ altezza
+[Valore Numero: 2] valore ──▶ raggio maggiore  [Tronco di cono] volume ──▶ valore [Print (console.log)]
+[Valore Numero: 2] valore ──▶ raggio minore                     area totale ──▶ valore [Print (console.log)]
+[Valore Numero: 5] valore ──▶ altezza
 ```
 
 Scrive queste righe, una per uscita:

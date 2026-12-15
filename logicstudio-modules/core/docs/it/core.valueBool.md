@@ -1,10 +1,10 @@
-# Costante · Variabile (booleano)
+# Valore Booleano
 
 `core.valueBool` · Valori · [Blocchi di base](core) · versione 1
 
 Dà un **booleano** (`true` o `false`) scelto nelle sue impostazioni. Di serie è una **costante**: il valore esce all'avvio dello schema e non cambia. Se colleghi qualcosa al suo ingresso **imposta** diventa una **variabile**: il valore che arriva, convertito in booleano, prende il posto di quello attuale.
 
-È uno dei quattro blocchi Costante · Variabile, uno per ogni tipo di dato: [numero](core.valueNumber), [testo](core.valueText), booleano e [JSON](core.valueJson). Funzionano tutti allo stesso modo; cambia solo il tipo del valore. Dalla versione 2.1.0 di Blocchi di base prendono il posto del vecchio blocco unico [Costante · Variabile](core.value), che aveva l'impostazione **Tipo**.
+È uno dei quattro blocchi Valore, uno per ogni tipo di dato: [Valore Numero](core.valueNumber), [Valore Stringa](core.valueText), Valore Booleano e [Valore JSON](core.valueJson). Funzionano tutti allo stesso modo; cambia solo il tipo del valore. Dalla versione 2.1.0 di Blocchi di base prendono il posto del vecchio blocco unico [Costante · Variabile](core.value), che aveva l'impostazione **Tipo**.
 
 ## Ingressi
 
@@ -50,15 +50,15 @@ Il valore che arriva diventa booleano come in [Cast in booleano (Boolean())](cor
 ### 1. Avvia e ferma una spia
 
 ```
-[Pulsante: Avvia] premuto ──▶ invia [Costante · Variabile (booleano): spuntato]     valore ──▶ acceso [Spia]
-[Pulsante: Ferma] premuto ──▶ invia [Costante · Variabile (booleano): non spuntato] valore ──▶ acceso
+[Pulsante: Avvia] premuto ──▶ invia [Valore Booleano: spuntato]     valore ──▶ acceso [Spia]
+[Pulsante: Ferma] premuto ──▶ invia [Valore Booleano: non spuntato] valore ──▶ acceso
 ```
 
 Mostra **invia** con il suo occhio in tutti e due i blocchi e collegaci i [Pulsanti](ui.button): mandano il valore solo quando premi, non all'avvio. **Avvia** accende la [Spia](ui.lamp), **Ferma** la spegne.
 
 ## Vedi anche
 
-- [Costante · Variabile (numero)](core.valueNumber), [Costante · Variabile (testo)](core.valueText) e [Costante · Variabile (JSON)](core.valueJson) per gli altri tipi di dato
+- [Valore Numero](core.valueNumber), [Valore Stringa](core.valueText) e [Valore JSON](core.valueJson) per gli altri tipi di dato
 - [NOT](core.not) per invertire un booleano
 - [Memoria (set · get)](core.store) per un valore da scrivere e leggere in momenti diversi
 - [Come funziona un blocco](ide/blocks)

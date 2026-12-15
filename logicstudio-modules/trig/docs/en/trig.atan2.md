@@ -42,8 +42,8 @@ At every pair (y, x) the block computes the angle of the ray going from the orig
 ### 1. The point (1, 1)
 
 ```
-[Constant · Variable: 1] value ──▶ y [Angle of a point: °] angle ──▶ value [Print (console.log)]
-[Constant · Variable: 1] value ──▶ x
+[Number value: 1] value ──▶ y [Angle of a point: °] angle ──▶ value [Print (console.log)]
+[Number value: 1] value ──▶ x
 ```
 
 Writes `45`.

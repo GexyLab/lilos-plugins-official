@@ -58,5 +58,5 @@ Show with the **eye** the input **send** and the outputs **symbol** and **unit**
 ## See also
 
 - The other constants of the group "Electromagnetic": [Vacuum magnetic permeability · μ₀](const.mu0), [Vacuum electric permittivity · ε₀](const.eps0), [Coulomb constant (1/4πε₀) · kₑ](const.ke), [Characteristic impedance of vacuum · Z₀](const.Z0), [Conductance quantum (2e²/h) · G₀](const.G0), [Josephson constant (2e/h) · Kᴊ](const.KJ), [von Klitzing constant (h/e²) · Rᴋ](const.RK), [Bohr magneton · μB](const.muB), [Nuclear magneton · μN](const.muN)
-- [Constants](constants): the list of all the constants, [Constant · Variable (number)](core.valueNumber) for any number
+- [Constants](constants): the list of all the constants, [Number value](core.valueNumber) for any number
 - [How a block works](ide/blocks)

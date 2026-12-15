@@ -41,8 +41,8 @@ A ogni coppia (r, θ) il blocco calcola `x = r × cos θ` e `y = r × sin θ` e 
 ### 1. Un punto sull'asse y
 
 ```
-[Costante · Variabile: 2] valore ──▶ r (distanza) [Polari → cartesiane: °] y ──▶ valore [Print (console.log)]
-[Costante · Variabile: 90] valore ──▶ θ (angolo)
+[Valore Numero: 2] valore ──▶ r (distanza) [Polari → cartesiane: °] y ──▶ valore [Print (console.log)]
+[Valore Numero: 90] valore ──▶ θ (angolo)
 ```
 
 Scrive `2`. La x è `0`.

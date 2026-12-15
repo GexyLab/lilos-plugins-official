@@ -32,8 +32,8 @@ Il blocco aspetta di avere **matrice** e **riga**; poi, a ogni valore nuovo, man
 ### 1. La seconda riga
 
 ```
-[Costante · Variabile (JSON): [[1,2,3],[4,5,6]]] valore ──▶ matrice [Riga m[r]] riga ──▶ valore [Print (console.log)]
-[Costante · Variabile: 1]                        valore ──▶ riga
+[Valore JSON: [[1,2,3],[4,5,6]]] valore ──▶ matrice [Riga m[r]] riga ──▶ valore [Print (console.log)]
+[Valore Numero: 1]               valore ──▶ riga
 ```
 
 Scrive `[4,5,6]`. Con riga `-2` scrive `[1,2,3]`; con riga `2` esce «Indice fuori dalla lista».

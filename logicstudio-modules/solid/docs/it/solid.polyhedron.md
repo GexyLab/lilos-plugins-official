@@ -61,7 +61,7 @@ Numero di facce, spigoli e vertici seguono la formula di Eulero: vertici − spi
 ### 1. Un dodecaedro con spigolo 1
 
 ```
-[Costante · Variabile: 1] valore ──▶ spigolo  [Poliedri regolari: Dodecaedro] volume ──▶ valore [Print (console.log)]
+[Valore Numero: 1] valore ──▶ spigolo  [Poliedri regolari: Dodecaedro] volume ──▶ valore [Print (console.log)]
                                                                               area totale ──▶ valore [Print (console.log)]
                                                                               raggio della sfera circoscritta ──▶ valore [Print (console.log)]
 ```
@@ -79,7 +79,7 @@ Scrive queste righe, una per uscita:
 ### 2. Un tetraedro con spigolo 3: gli angoli e i conteggi
 
 ```
-[Costante · Variabile: 3] valore ──▶ spigolo  [Poliedri regolari: Tetraedro] angolo diedro ──▶ valore [Print (console.log)]
+[Valore Numero: 3] valore ──▶ spigolo  [Poliedri regolari: Tetraedro] angolo diedro ──▶ valore [Print (console.log)]
                                                                              facce ──▶ valore [Print (console.log)]
                                                                              spigoli ──▶ valore [Print (console.log)]
                                                                              vertici ──▶ valore [Print (console.log)]

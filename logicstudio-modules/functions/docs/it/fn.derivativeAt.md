@@ -48,7 +48,7 @@ Gli altri nomi della funzione sono parametri e devono avere un valore (vedi [Fun
 `x^3` in 2:
 
 ```
-[Costante · Variabile: 2] valore ──▶ x [Derivata in un punto: x^3] f'(x) ──▶ valore [Print (console.log)]
+[Valore Numero: 2] valore ──▶ x [Derivata in un punto: x^3] f'(x) ──▶ valore [Print (console.log)]
 ```
 
 Scrive `12`. Con **Ordine** 2 scrive ancora `12` (la derivata seconda è 6x). `sin(x)` in 0 dà `1`.

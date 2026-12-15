@@ -40,8 +40,8 @@ Il blocco aspetta di avere **righe** e **colonne**; poi, a ogni valore nuovo su 
 ### 1. Una matrice di zeri
 
 ```
-[Costante · Variabile: 2] valore ──▶ righe   [Nuova matrice (fill)] matrice ──▶ valore [Print (console.log)]
-[Costante · Variabile: 3] valore ──▶ colonne
+[Valore Numero: 2] valore ──▶ righe   [Nuova matrice (fill)] matrice ──▶ valore [Print (console.log)]
+[Valore Numero: 3] valore ──▶ colonne
 ```
 
 Scrive `[[0,0,0],[0,0,0]]`.

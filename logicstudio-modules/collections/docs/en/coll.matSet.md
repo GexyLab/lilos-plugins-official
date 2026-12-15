@@ -34,10 +34,10 @@ The block waits until it has all four inputs; then, at every new value, it sends
 ### 1. A cell
 
 ```
-[Constant · Variable (JSON): [[1,2,3],[4,5,6]]] value ──▶ matrix [Set m[r][c]] matrix ──▶ value [Print (console.log)]
-[Constant · Variable: 0]                        value ──▶ row
-[Constant · Variable: 0]                        value ──▶ column
-[Constant · Variable: 9]                        value ──▶ value
+[JSON value: [[1,2,3],[4,5,6]]] value ──▶ matrix [Set m[r][c]] matrix ──▶ value [Print (console.log)]
+[Number value: 0]               value ──▶ row
+[Number value: 0]               value ──▶ column
+[Number value: 9]               value ──▶ value
 ```
 
 It writes `[[9,2,3],[4,5,6]]`.
@@ -53,7 +53,7 @@ On the same matrix, row `-1`, column `-1` and value `"x"` give `[[1,2,3],[4,5,"x
                                                      matrix ──▶ rows [Table]
 [Number field: row]    value ──▶ row
 [Number field: column] value ──▶ column
-[Constant · Variable (text): X]      value ──▶ value
+[String value: X] value ──▶ value
 ```
 
 Give the **set** input of the Store (set · get) block the starting matrix (for example made with [New matrix (fill)](coll.matNew) 3 × 3 of `"-"`) and remove "starts it" from **matrix**. At every row and column pair the X goes into the cell. The [Table](ui.table) shows one line for each row of the grid, written as a list (for example `["X","-","-"]`): the Table splits into columns only rows made of objects.

@@ -53,7 +53,7 @@ La colonna **Si scrive anche** vale per [Converti (da · a)](unit.convert) e [Le
 ### 1. 100 km/h in mph
 
 ```
-[Costante · Variabile: 100] valore ──▶ valore [Velocità: km/h · mph] risultato ──▶ valore [Print (console.log)]
+[Valore Numero: 100] valore ──▶ valore [Velocità: km/h · mph] risultato ──▶ valore [Print (console.log)]
 ```
 
 Scrive `62.1371192237`.
@@ -63,7 +63,7 @@ Con **Arrotonda** e 2 **Decimali** scrive `62.14`.
 ### 2. 10 m/s in km/h
 
 ```
-[Costante · Variabile: 10] valore ──▶ valore [Velocità: m/s · km/h] risultato ──▶ valore [Print (console.log)]
+[Valore Numero: 10] valore ──▶ valore [Velocità: m/s · km/h] risultato ──▶ valore [Print (console.log)]
 ```
 
 Scrive `36`.

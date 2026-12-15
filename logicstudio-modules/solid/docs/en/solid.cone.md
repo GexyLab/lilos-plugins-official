@@ -47,8 +47,8 @@ The angle goes out in the unit of the **Angle unit** setting.
 ### 1. A cone with radius 3 and height 4
 
 ```
-[Constant · Variable: 3] value ──▶ radius  [Cone] volume ──▶ value [Print (console.log)]
-[Constant · Variable: 4] value ──▶ height         apothem (slant height) ──▶ value [Print (console.log)]
+[Number value: 3] value ──▶ radius  [Cone] volume ──▶ value [Print (console.log)]
+[Number value: 4] value ──▶ height         apothem (slant height) ──▶ value [Print (console.log)]
                                                   total area ──▶ value [Print (console.log)]
 ```
 
@@ -65,8 +65,8 @@ The slant height is 5: the 3-4-5 triangle.
 ### 2. The opening angle, in degrees and in radians
 
 ```
-[Constant · Variable: 1] value ──▶ radius  [Cone] opening angle ──▶ value [Print (console.log)]
-[Constant · Variable: 1] value ──▶ height
+[Number value: 1] value ──▶ radius  [Cone] opening angle ──▶ value [Print (console.log)]
+[Number value: 1] value ──▶ height
 ```
 
 Writes `90`.

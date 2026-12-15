@@ -106,7 +106,7 @@ Window "Consumption"
 ```
 
 ```
-[Constant · Variable (JSON): {"Jan": {"Water": 30, "Fertiliser": 10, "Energy": 25}, "Feb": {"Water": 28, "Fertiliser": 12, "Energy": 22}, "Mar": {"Water": 35, "Fertiliser": 15, "Energy": 18}}] value ──▶ data [Areas: Consumption]
+[JSON value: {"Jan": {"Water": 30, "Fertiliser": 10, "Energy": 25}, "Feb": {"Water": 28, "Fertiliser": 12, "Energy": 22}, "Mar": {"Water": 35, "Fertiliser": 15, "Energy": 18}}] value ──▶ data [Areas: Consumption]
 ```
 
 Three bands one on top of the other; the top in January is 65 €, in February 62 €, in March 68 €. The box on "Feb" says "Water 28 €", "Fertiliser 12 €", "Energy 22 €".

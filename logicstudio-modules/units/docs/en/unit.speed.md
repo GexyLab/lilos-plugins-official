@@ -53,7 +53,7 @@ The **Also written** column is for [Convert (from · to)](unit.convert) and [Par
 ### 1. 100 km/h to mph
 
 ```
-[Constant · Variable: 100] value ──▶ value [Speed: km/h · mph] result ──▶ value [Print (console.log)]
+[Number value: 100] value ──▶ value [Speed: km/h · mph] result ──▶ value [Print (console.log)]
 ```
 
 Writes `62.1371192237`.
@@ -63,7 +63,7 @@ With **Round** and 2 **Decimals** it writes `62.14`.
 ### 2. 10 m/s to km/h
 
 ```
-[Constant · Variable: 10] value ──▶ value [Speed: m/s · km/h] result ──▶ value [Print (console.log)]
+[Number value: 10] value ──▶ value [Speed: m/s · km/h] result ──▶ value [Print (console.log)]
 ```
 
 Writes `36`.

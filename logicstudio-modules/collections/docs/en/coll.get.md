@@ -49,11 +49,11 @@ Other cases:
 ### 1. The second item
 
 ```
-[Constant · Variable (JSON): [10,20,30]] value ──▶ list  [Get list[i]] item ──▶ value [Print (console.log)]
-[Constant · Variable: 1]                 value ──▶ index
+[JSON value: [10,20,30]] value ──▶ list  [Get list[i]] item ──▶ value [Print (console.log)]
+[Number value: 1]        value ──▶ index
 ```
 
-It writes `20` (index 1 is the second item). If you put `3` in the Constant · Variable block instead of `1`, «Leggi lista[i]: Indice fuori dalla lista» ("Get list[i]: Index outside the list") appears in the main console.
+It writes `20` (index 1 is the second item). If you put `3` in the Number value block instead of `1`, «Leggi lista[i]: Indice fuori dalla lista» ("Get list[i]: Index outside the list") appears in the main console.
 
 ### 2. The last item, whatever the length
 
@@ -68,7 +68,7 @@ Every time [Accumulate (bounded push)](coll.accumulate) sends the updated list, 
 ### 3. An entry chosen from a list
 
 ```
-[Constant · Variable (JSON): ["Lunedì","Martedì","Mercoledì"]] value ──▶ list  [Get list[i]] item ──▶ value [Value]
+[JSON value: ["Lunedì","Martedì","Mercoledì"]] value ──▶ list  [Get list[i]] item ──▶ value [Value]
 [Number field: day]                              value ──▶ index
 ```
 

@@ -83,11 +83,11 @@ At the start the list fills with the names of the files of the folder. A click o
 ### 3. Items with a code
 
 ```
-[Constant · Variable: JSON] value ──▶ items [List: Departments]
+[String value: JSON] value ──▶ items [List: Departments]
 [List: Departments] chosen ──▶ value [Print (console.log)]
 ```
 
-The [Constant · Variable (JSON)](core.valueJson) contains `[{"value":"A1","label":"Administration"},{"value":"M2","label":"Warehouse"}]`. The list shows «Administration» and «Warehouse»; a click on «Warehouse» writes `M2` in the console. To highlight an item from the schema, send `"M2"` (the value, not the text) on **chosen**.
+The [JSON value](core.valueJson) contains `[{"value":"A1","label":"Administration"},{"value":"M2","label":"Warehouse"}]`. The list shows «Administration» and «Warehouse»; a click on «Warehouse» writes `M2` in the console. To highlight an item from the schema, send `"M2"` (the value, not the text) on **chosen**.
 
 ## Accessibility and keyboard
 

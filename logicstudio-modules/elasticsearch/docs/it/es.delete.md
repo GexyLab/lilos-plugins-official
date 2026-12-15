@@ -44,7 +44,7 @@ Quando arriva un valore su **esegui**, il blocco manda `DELETE /indice/_doc/id` 
 
 ```
 [Campo di testo: id] testo ──▶ id [Elasticsearch · Elimina documento (delete)] trovato ──▶ a [Confronto (== ≠ < >): a = b] se falso ──▶ invia [Notify: "Non c'era"]
-[Pulsante: Elimina] premuto ──▶ esegui                                      [Costante · Variabile: true] valore ──▶ b
+[Pulsante: Elimina] premuto ──▶ esegui                                      [Valore Booleano: true] valore ──▶ b
 ```
 
 ### 2. Cancellare l'id letto da un elenco

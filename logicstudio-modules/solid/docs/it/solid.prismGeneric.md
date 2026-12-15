@@ -37,9 +37,9 @@ Il blocco non controlla che area e perimetro siano compatibili (per una data are
 ### 1. Una base a L: area 12, perimetro 16, altezza 5
 
 ```
-[Costante · Variabile: 12] valore ──▶ area di base       [Prisma retto] volume ──▶ valore [Print (console.log)]
-[Costante · Variabile: 16] valore ──▶ perimetro di base                 area laterale ──▶ valore [Print (console.log)]
-[Costante · Variabile: 5] valore ──▶ altezza                            area totale ──▶ valore [Print (console.log)]
+[Valore Numero: 12] valore ──▶ area di base       [Prisma retto] volume ──▶ valore [Print (console.log)]
+[Valore Numero: 16] valore ──▶ perimetro di base                 area laterale ──▶ valore [Print (console.log)]
+[Valore Numero: 5] valore ──▶ altezza                            area totale ──▶ valore [Print (console.log)]
 ```
 
 Scrive queste righe, una per uscita:
@@ -53,9 +53,9 @@ Scrive queste righe, una per uscita:
 ### 2. Un cilindro visto come prisma (cerchio di raggio 1)
 
 ```
-[Costante · Variabile: 3.141592653589793] valore ──▶ area di base       [Prisma retto] volume ──▶ valore [Print (console.log)]
-[Costante · Variabile: 6.283185307179586] valore ──▶ perimetro di base                 area totale ──▶ valore [Print (console.log)]
-[Costante · Variabile: 2] valore ──▶ altezza
+[Valore Numero: 3.141592653589793] valore ──▶ area di base       [Prisma retto] volume ──▶ valore [Print (console.log)]
+[Valore Numero: 6.283185307179586] valore ──▶ perimetro di base                 area totale ──▶ valore [Print (console.log)]
+[Valore Numero: 2] valore ──▶ altezza
 ```
 
 Scrive queste righe, una per uscita:

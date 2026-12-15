@@ -65,7 +65,7 @@ Window «Copy»
 ```
 
 ```
-[Button: Copy] pressed ──▶ read [readFile: ~/data.txt] content ──▶ content [writeFile: ~/copy.txt] written ──▶ send [Constant · Variable: «Copied.»] value ──▶ text [Label: label1]
+[Button: Copy] pressed ──▶ read [readFile: ~/data.txt] content ──▶ content [writeFile: ~/copy.txt] written ──▶ send [String value: «Copied.»] value ──▶ text [Label: label1]
 [readFile] Exception ──▶ object [Get property: message] value ──▶ text [Label: label1]
 ```
 

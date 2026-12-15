@@ -92,7 +92,7 @@ Window "Greenhouse"
 ```
 
 ```
-[Constant · Variable (JSON): {"North": [20.1, 21.5, 22, 20.8, 21.2, 35], "Centre": [22.4, 23, 22.8, 23.5, 22.9, 23.1], "South": [24, 25.2, 24.8, 25, 24.5, 24.9]}] value ──▶ data [Box plot: Temperatures]
+[JSON value: {"North": [20.1, 21.5, 22, 20.8, 21.2, 35], "Centre": [22.4, 23, 22.8, 23.5, 22.9, 23.1], "South": [24, 25.2, 24.8, 25, 24.5, 24.9]}] value ──▶ data [Box plot: Temperatures]
 ```
 
 Three boxes with the legend. The 35 of the North zone lies beyond the limit `Q3 + 1.5·IQR` and appears as a dot outside the whisker; with **Show every value** you would see all the other small dots too.
@@ -100,7 +100,7 @@ Three boxes with the legend. The 35 of the North zone lies beyond the limit `Q3 
 ### 2. Boxes already computed
 
 ```
-[Constant · Variable (JSON): [{"name": "Lot 1", "min": 9, "q1": 11, "median": 12, "q3": 14, "max": 16, "n": 120}]] value ──▶ data [Box plot: Lots]
+[JSON value: [{"name": "Lot 1", "min": 9, "q1": 11, "median": 12, "q3": 14, "max": 16, "n": 120}]] value ──▶ data [Box plot: Lots]
 ```
 
 If the quartiles come from a database, the chart draws the box as it is: the median is 12, the box goes from 11 to 14, the whiskers from 9 to 16. The box also says "Count 120".

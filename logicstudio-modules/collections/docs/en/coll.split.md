@@ -44,7 +44,7 @@ At every text that arrives, the block cuts it where it finds the separator and s
 ### 1. A list written with commas
 
 ```
-[Constant · Variable (text): mele, pere ,uva] value ──▶ text [Split] result ──▶ value [Print (console.log)]
+[String value: mele, pere ,uva] value ──▶ text [Split] result ──▶ value [Print (console.log)]
 ```
 
 It writes `["mele","pere","uva"]`. With **Trim spaces** off: `["mele"," pere ","uva"]`.
@@ -62,7 +62,7 @@ With the **Separator** `\n` every line of the text becomes an entry of the [List
 The grades `7,5; 8; 6` cannot be split with the comma (it is also in the numbers). Use the separator `;`:
 
 ```
-[Constant · Variable (text): 7,5; 8; 6] value ──▶ text [Split: ;] result ──▶ list [Sum · Min · Max · Avg: average] result ──▶ value [Print (console.log)]
+[String value: 7,5; 8; 6] value ──▶ text [Split: ;] result ──▶ list [Sum · Min · Max · Avg: average] result ──▶ value [Print (console.log)]
 ```
 
 The pieces are `["7,5", "8", "6"]` and the average is 7.1666…

@@ -44,10 +44,10 @@ Con *l* = *L* il tronco diventa un prisma.
 ### 1. Un tronco a base quadrata (lati 6 e 3, altezza 4)
 
 ```
-[Costante · Variabile: 4] valore ──▶ lati delle basi           [Tronco di piramide regolare] volume ──▶ valore [Print (console.log)]
-[Costante · Variabile: 6] valore ──▶ lato della base maggiore                                apotema ──▶ valore [Print (console.log)]
-[Costante · Variabile: 3] valore ──▶ lato della base minore                                  area totale ──▶ valore [Print (console.log)]
-[Costante · Variabile: 4] valore ──▶ altezza
+[Valore Numero: 4] valore ──▶ lati delle basi           [Tronco di piramide regolare] volume ──▶ valore [Print (console.log)]
+[Valore Numero: 6] valore ──▶ lato della base maggiore                                apotema ──▶ valore [Print (console.log)]
+[Valore Numero: 3] valore ──▶ lato della base minore                                  area totale ──▶ valore [Print (console.log)]
+[Valore Numero: 4] valore ──▶ altezza
 ```
 
 Scrive queste righe, una per uscita:
@@ -61,10 +61,10 @@ Scrive queste righe, una per uscita:
 ### 2. Un tronco esagonale (lati 4 e 2, altezza 3)
 
 ```
-[Costante · Variabile: 6] valore ──▶ lati delle basi           [Tronco di piramide regolare] volume ──▶ valore [Print (console.log)]
-[Costante · Variabile: 4] valore ──▶ lato della base maggiore                                area laterale ──▶ valore [Print (console.log)]
-[Costante · Variabile: 2] valore ──▶ lato della base minore                                  spigolo laterale ──▶ valore [Print (console.log)]
-[Costante · Variabile: 3] valore ──▶ altezza
+[Valore Numero: 6] valore ──▶ lati delle basi           [Tronco di piramide regolare] volume ──▶ valore [Print (console.log)]
+[Valore Numero: 4] valore ──▶ lato della base maggiore                                area laterale ──▶ valore [Print (console.log)]
+[Valore Numero: 2] valore ──▶ lato della base minore                                  spigolo laterale ──▶ valore [Print (console.log)]
+[Valore Numero: 3] valore ──▶ altezza
 ```
 
 Scrive queste righe, una per uscita:

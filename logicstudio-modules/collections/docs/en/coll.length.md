@@ -33,7 +33,7 @@ Every time a list arrives on **list**, the block sends on **length** how many it
 ### 1. How many names there are
 
 ```
-[Constant · Variable (JSON): ["Anna","Bruno","Carla"]] value ──▶ list [Length] length ──▶ value [Print (console.log)]
+[JSON value: ["Anna","Bruno","Carla"]] value ──▶ list [Length] length ──▶ value [Print (console.log)]
 ```
 
 It writes `3`.
@@ -41,7 +41,7 @@ It writes `3`.
 ### 2. Empty list
 
 ```
-[Constant · Variable (JSON): []] value ──▶ list [Length] length ──▶ value [Print (console.log)]
+[JSON value: []] value ──▶ list [Length] length ──▶ value [Print (console.log)]
 ```
 
 It writes `0`. No error.

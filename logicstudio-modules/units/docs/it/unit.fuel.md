@@ -54,7 +54,7 @@ La colonna **Si scrive anche** vale per [Converti (da · a)](unit.convert) e [Le
 ### 1. 6,5 L/100km in km/L
 
 ```
-[Costante · Variabile: 6.5] valore ──▶ valore [Consumo di carburante: L/100km · km/L] risultato ──▶ valore [Print (console.log)]
+[Valore Numero: 6.5] valore ──▶ valore [Consumo di carburante: L/100km · km/L] risultato ──▶ valore [Print (console.log)]
 ```
 
 Scrive `15.3846153846`.
@@ -64,7 +64,7 @@ Con **Arrotonda** e 2 **Decimali** scrive `15.38`.
 ### 2. 35 mpg US in L/100km
 
 ```
-[Costante · Variabile: 35] valore ──▶ valore [Consumo di carburante: mpg US · L/100km] risultato ──▶ valore [Print (console.log)]
+[Valore Numero: 35] valore ──▶ valore [Consumo di carburante: mpg US · L/100km] risultato ──▶ valore [Print (console.log)]
 ```
 
 Scrive `6.72041666667`.

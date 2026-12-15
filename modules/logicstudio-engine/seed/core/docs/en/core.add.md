@@ -50,13 +50,13 @@ Every time a value arrives on an input, the Add (+) block recalculates the total
 ### 1. Two fixed numbers
 
 ```
-[Constant · Variable (number): 2] value ──▶ a  [Add (+)] result ──▶ value [Print (console.log)]
-[Constant · Variable (number): 3] value ──▶ b
+[Number value: 2] value ──▶ a  [Add (+)] result ──▶ value [Print (console.log)]
+[Number value: 3] value ──▶ b
 ```
 
-At start the two [Constant · Variable (number)](core.valueNumber) blocks send 2 and 3. The Add (+) block runs twice: first it writes 2 (only **a**), then 5.
+At start the two [Number value](core.valueNumber) blocks send 2 and 3. The Add (+) block runs twice: first it writes 2 (only **a**), then 5.
 
-> If you only want the final total, remove "starts it" from the input **a**: the Add (+) block will run only when **b** arrives. It works if **a** arrives before **b**; if **b** arrived first, the Add (+) block would run with **b** alone (3). Alternatively, give **a** the initial value `2` instead of using a [Constant · Variable (number)](core.valueNumber) block.
+> If you only want the final total, remove "starts it" from the input **a**: the Add (+) block will run only when **b** arrives. It works if **a** arrives before **b**; if **b** arrived first, the Add (+) block would run with **b** alone (3). Alternatively, give **a** the initial value `2` instead of using a [Number value](core.valueNumber) block.
 
 ### 2. A total from three fields of a window
 

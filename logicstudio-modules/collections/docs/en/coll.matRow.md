@@ -32,8 +32,8 @@ The block waits until it has **matrix** and **row**; then, at every new value, i
 ### 1. The second row
 
 ```
-[Constant · Variable (JSON): [[1,2,3],[4,5,6]]] value ──▶ matrix [Row m[r]] row ──▶ value [Print (console.log)]
-[Constant · Variable: 1]                        value ──▶ row
+[JSON value: [[1,2,3],[4,5,6]]] value ──▶ matrix [Row m[r]] row ──▶ value [Print (console.log)]
+[Number value: 1]               value ──▶ row
 ```
 
 It writes `[4,5,6]`. With row `-2` it writes `[1,2,3]`; with row `2` the output is «Indice fuori dalla lista».

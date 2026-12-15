@@ -49,7 +49,7 @@ Window «Backup»
 ```
 
 ```
-[Button: Start the backup] pressed ──▶ read [readFile: ~/data.txt] content ──▶ content [writeFile: ~/backup/data.txt] written ──▶ send [Constant · Variable: «Backup done.»] value ──▶ value [Print (console.log): level information]
+[Button: Start the backup] pressed ──▶ read [readFile: ~/data.txt] content ──▶ content [writeFile: ~/backup/data.txt] written ──▶ send [String value: «Backup done.»] value ──▶ value [Print (console.log): level information]
 [readFile] Exception ──▶ value [Print (console.log): level error]
 ```
 
@@ -65,8 +65,8 @@ Window «Quiz»
 ```
 
 ```
-[Button: New question] pressed ──▶ ask [Input (readline): «What is 7 × 8?» kind number] value ──▶ a [Compare (== != < >): a = b] if true ──▶ send [Constant · Variable: «Right!»] value ──▶ value [Print (console.log)]
-[Constant · Variable: 56] value ──▶ b [Compare (== != < >)]                                                                   if false ──▶ send [Constant · Variable: «No, it is 56.»] value ──▶ value [Print (console.log)]
+[Button: New question] pressed ──▶ ask [Input (readline): «What is 7 × 8?» kind number] value ──▶ a [Compare (== != < >): a = b] if true ──▶ send [String value: «Right!»] value ──▶ value [Print (console.log)]
+[Number value: 56]        value ──▶ b [Compare (== != < >)]                                                                   if false ──▶ send [String value: «No, it is 56.»] value ──▶ value [Print (console.log)]
 ```
 
 The question appears at the bottom of the console of the window; the user types 56 and presses Enter.

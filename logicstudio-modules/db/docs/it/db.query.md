@@ -107,7 +107,7 @@ L'uscita nascosta **valore** è il primo valore della prima riga: il numero `n`.
 
 ```
 [SQL · SQLite (open)] connessione ──▶ connessione [SQL · Query (query)] righe modificate ──▶ a [Confronto (== ≠ < >): a < b] se vero ──▶ invia [Notify: "Ordine non trovato"]
-[Selezione: stato] valore ──▶ stato                              [Costante · Variabile: 1] valore ──▶ b
+[Selezione: stato] valore ──▶ stato                              [Valore Numero: 1] valore ──▶ b
 [Campo numerico: id] valore ──▶ id
 [Pulsante: Cambia] premuto ──▶ esegui
 ```

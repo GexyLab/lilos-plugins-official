@@ -36,9 +36,9 @@ The surface of an ellipsoid has no simple formula: Thomsen's is wrong by 1.1% at
 ### 1. A rugby ball: semi-axes 15, 8, 8
 
 ```
-[Constant · Variable: 15] value ──▶ semi-axis a  [Ellipsoid] volume ──▶ value [Print (console.log)]
-[Constant · Variable: 8] value ──▶ semi-axis b               surface (≈, error < 1.1%) ──▶ value [Print (console.log)]
-[Constant · Variable: 8] value ──▶ semi-axis c
+[Number value: 15] value ──▶ semi-axis a  [Ellipsoid] volume ──▶ value [Print (console.log)]
+[Number value: 8] value ──▶ semi-axis b               surface (≈, error < 1.1%) ──▶ value [Print (console.log)]
+[Number value: 8] value ──▶ semi-axis c
 ```
 
 Writes these lines, one per output:
@@ -51,9 +51,9 @@ Writes these lines, one per output:
 ### 2. With three equal semi-axes it is a sphere
 
 ```
-[Constant · Variable: 1] value ──▶ semi-axis a  [Ellipsoid] volume ──▶ value [Print (console.log)]
-[Constant · Variable: 1] value ──▶ semi-axis b              surface (≈, error < 1.1%) ──▶ value [Print (console.log)]
-[Constant · Variable: 1] value ──▶ semi-axis c
+[Number value: 1] value ──▶ semi-axis a  [Ellipsoid] volume ──▶ value [Print (console.log)]
+[Number value: 1] value ──▶ semi-axis b              surface (≈, error < 1.1%) ──▶ value [Print (console.log)]
+[Number value: 1] value ──▶ semi-axis c
 ```
 
 Writes these lines, one per output:

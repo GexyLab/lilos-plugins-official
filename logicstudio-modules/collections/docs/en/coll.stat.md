@@ -51,7 +51,7 @@ The result is not rounded: `[0.1, 0.2]` added give `0.30000000000000004`, as in 
 ### 1. Sum and average
 
 ```
-[Constant · Variable (JSON): [4,8,9]] value ──▶ list [Sum · Min · Max · Avg] result ──▶ value [Print (console.log)]
+[JSON value: [4,8,9]] value ──▶ list [Sum · Min · Max · Avg] result ──▶ value [Print (console.log)]
 ```
 
 With **Operation** sum it writes `21`; with average `7`; with minimum `4`; with maximum `9`.
@@ -59,7 +59,7 @@ With **Operation** sum it writes `21`; with average `7`; with minimum `4`; with 
 ### 2. The total of a cart
 
 ```
-[Constant · Variable (JSON): [{"articolo":"Penna","prezzo":"2,50"},{"articolo":"Zaino","prezzo":35}]] value ──▶ list [Sum · Min · Max · Avg: sum, Field prezzo] result ──▶ value [Value: total]
+[JSON value: [{"articolo":"Penna","prezzo":"2,50"},{"articolo":"Zaino","prezzo":35}]] value ──▶ list [Sum · Min · Max · Avg: sum, Field prezzo] result ──▶ value [Value: total]
 ```
 
 The total is 37.5: the text `"2,50"` is worth 2.5. If an article did not have the `prezzo` field, the total would not update and the output would be «Serve un numero in ogni elemento».

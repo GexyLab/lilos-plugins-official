@@ -45,7 +45,7 @@ Le unità di **da** e **a** si possono anche scrivere come **valore iniziale** d
 **da** ha valore iniziale `km/h`, **a** ha `m/s`:
 
 ```
-[Costante · Variabile: 36] valore ──▶ valore [Converti (da · a)] risultato ──▶ valore [Print (console.log)]
+[Valore Numero: 36] valore ──▶ valore [Converti (da · a)] risultato ──▶ valore [Print (console.log)]
 ```
 
 Scrive `10`; **grandezza** manda `speed`.

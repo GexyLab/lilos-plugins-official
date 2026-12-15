@@ -107,7 +107,7 @@ Finestra «Prove»
 ```
 
 ```
-[Costante · Variabile (JSON): [{"x": "Lun", "y": 21, "err": 0.5}, {"x": "Mar", "y": 23, "err": 1}, {"x": "Mer", "y": 22, "err": 0.8}]] valore ──▶ dati [Barre di errore: Temperatura]
+[Valore JSON: [{"x": "Lun", "y": 21, "err": 0.5}, {"x": "Mar", "y": 23, "err": 1}, {"x": "Mer", "y": 22, "err": 0.8}]] valore ──▶ dati [Barre di errore: Temperatura]
 ```
 
 Tre punti con le loro barre: martedì va da 22 a 24 °C. Un clic sul secondo manda `{"series": "", "x": "Mar", "y": 23, "lo": 22, "hi": 24}`.
@@ -115,7 +115,7 @@ Tre punti con le loro barre: martedì va da 22 a 24 °C. Un clic sul secondo man
 ### 2. Estremi diversi sopra e sotto
 
 ```
-[Costante · Variabile (JSON): [{"x": 1, "y": 10, "errLow": 2, "errHigh": 6}, {"x": 2, "y": 14, "lo": 12, "hi": 15}]] valore ──▶ dati [Barre di errore: Stima]
+[Valore JSON: [{"x": 1, "y": 10, "errLow": 2, "errHigh": 6}, {"x": 2, "y": 14, "lo": 12, "hi": 15}]] valore ──▶ dati [Barre di errore: Stima]
 ```
 
 Il primo punto va da 8 a 16 (2 sotto, 6 sopra); il secondo da 12 a 15, con gli estremi dati come valori.
@@ -123,7 +123,7 @@ Il primo punto va da 8 a 16 (2 sotto, 6 sopra); il secondo da 12 a 15, con gli e
 ### 3. Due strumenti a confronto
 
 ```
-[Costante · Variabile (JSON): {"Strumento A": [[1, 5, 0.4], [2, 7, 0.5]], "Strumento B": [[1, 5.3, 0.2], [2, 6.8, 0.3]]}] valore ──▶ dati [Barre di errore: Confronto]
+[Valore JSON: {"Strumento A": [[1, 5, 0.4], [2, 7, 0.5]], "Strumento B": [[1, 5.3, 0.2], [2, 6.8, 0.3]]}] valore ──▶ dati [Barre di errore: Confronto]
 ```
 
 Due serie con la legenda: per ogni x le due barre stanno affiancate.

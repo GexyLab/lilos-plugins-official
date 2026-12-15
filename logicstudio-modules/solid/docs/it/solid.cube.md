@@ -39,7 +39,7 @@ Con lato *s*:
 ### 1. Un cubo di lato 2
 
 ```
-[Costante · Variabile: 2] valore ──▶ lato  [Cubo] volume ──▶ valore [Print (console.log)]
+[Valore Numero: 2] valore ──▶ lato  [Cubo] volume ──▶ valore [Print (console.log)]
                                                   area totale ──▶ valore [Print (console.log)]
                                                   diagonale ──▶ valore [Print (console.log)]
 ```
@@ -55,7 +55,7 @@ Scrive queste righe, una per uscita:
 ### 2. Le sfere inscritta e circoscritta di un cubo di lato 10
 
 ```
-[Costante · Variabile: 10] valore ──▶ lato  [Cubo] raggio della sfera inscritta ──▶ valore [Print (console.log)]
+[Valore Numero: 10] valore ──▶ lato  [Cubo] raggio della sfera inscritta ──▶ valore [Print (console.log)]
                                                    raggio della sfera circoscritta ──▶ valore [Print (console.log)]
 ```
 

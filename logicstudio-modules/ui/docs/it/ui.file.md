@@ -72,7 +72,7 @@ Finestra «Esporta»
 
 ```
 [Scegli file: Salva in] percorso ──▶ cartella [Template (formatta): «{cartella}/rapporto.txt»] testo ──▶ percorso [writeFile]
-[Pulsante: Esporta] premuto ──▶ invia [Costante · Variabile: «Rapporto del giorno»] valore ──▶ contenuto [writeFile]
+[Pulsante: Esporta] premuto ──▶ invia [Valore Stringa: «Rapporto del giorno»] valore ──▶ contenuto [writeFile]
 ```
 
 L'utente sceglie la cartella e poi preme **Esporta**: il blocco [writeFile](lilos.fileWrite) scrive `rapporto.txt` in quella cartella. Se preme **Esporta** prima di scegliere, il file va nel percorso delle impostazioni del blocco.

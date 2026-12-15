@@ -56,9 +56,9 @@ The vertex is the point (−b / 2a ; a·x² + b·x + c) computed at that x. The 
 ### 4. On a console
 
 ```
-[Constant · Variable: 2] value ──▶ a [Quadratic equation] x₁ ──▶ value [Print (console.log)]
-[Constant · Variable: -4] value ──▶ b
-[Constant · Variable: -6] value ──▶ c
+[Number value: 2] value ──▶ a [Quadratic equation] x₁ ──▶ value [Print (console.log)]
+[Number value: -4] value ──▶ b
+[Number value: -6] value ──▶ c
 ```
 
 Writes `-1` (the solutions of `2x² − 4x − 6 = 0` are −1 and 3; **Δ** = 64).

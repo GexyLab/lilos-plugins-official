@@ -44,7 +44,7 @@ When a value arrives on **run**, the block sends `DELETE /index/_doc/id` and sen
 
 ```
 [Text field: id] text ──▶ id [Elasticsearch · Delete document (delete)] found ──▶ a [Compare (== != < >): a = b] if false ──▶ send [Notify: "It was not there"]
-[Button: Delete] pressed ──▶ run                                       [Constant · Variable: true] value ──▶ b
+[Button: Delete] pressed ──▶ run                                       [Boolean value: true] value ──▶ b
 ```
 
 ### 2. Delete the id read from a list

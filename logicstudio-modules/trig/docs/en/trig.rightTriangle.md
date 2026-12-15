@@ -60,8 +60,8 @@ Then it computes the angles (β = right angle − α), the area `a·b ÷ 2`, the
 ### 1. The 3-4-5 triangle
 
 ```
-[Constant · Variable: 3] value ──▶ leg a [Right triangle: °] c ──▶ value [Print (console.log)]
-[Constant · Variable: 4] value ──▶ leg b
+[Number value: 3] value ──▶ leg a [Right triangle: °] c ──▶ value [Print (console.log)]
+[Number value: 4] value ──▶ leg b
 ```
 
 With a = 3 and b = 4 the outputs are c `5`, α `36.869897645844`, β `53.130102354156`, area `6`, perimeter `12`, height on c `2.4`, inradius `1`, circumradius `2.5`. With a = 3 and c = 5 the same values come out (b = `4`).

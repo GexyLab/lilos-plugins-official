@@ -1,10 +1,10 @@
-# Constant · Variable (JSON)
+# JSON value
 
 `core.valueJson` · Values · [Core blocks](core) · version 1
 
 Gives a **JSON** value written in its settings: an object, a list, but also a number, a text, a Boolean or `null`. By default it is a **constant**: the value goes out at the start of the schema and does not change. If you link something to its **set** input it becomes a **variable**: the value that arrives replaces the current one, as it is.
 
-It is one of the four Constant · Variable blocks, one per kind of data: [number](core.valueNumber), [text](core.valueText), [Boolean](core.valueBool) and JSON. They all work the same way; only the kind of the value changes. Since version 2.1.0 of Core blocks they take the place of the old single block [Constant · Variable](core.value), which had the setting **Kind**.
+It is one of the four value blocks, one per kind of data: [Number value](core.valueNumber), [String value](core.valueText), [Boolean value](core.valueBool) and JSON value. They all work the same way; only the kind of the value changes. Since version 2.1.0 of Core blocks they take the place of the old single block [Constant · Variable](core.value), which had the setting **Kind**.
 
 ## Inputs
 
@@ -73,7 +73,7 @@ Value in JSON `[3, 1, 2]`: at the start it sends the list, which you can pass to
 
 ## See also
 
-- [Constant · Variable (number)](core.valueNumber), [Constant · Variable (text)](core.valueText) and [Constant · Variable (Boolean)](core.valueBool) for the other kinds of data
+- [Number value](core.valueNumber), [String value](core.valueText) and [Boolean value](core.valueBool) for the other kinds of data
 - [Cast from JSON text (JSON.parse)](core.parseJson) to read a JSON text that arrives
 - [Object literal { }](core.compose) and [Array literal [ ]](core.list) to make an object or a list with values
 - [How a block works](ide/blocks)

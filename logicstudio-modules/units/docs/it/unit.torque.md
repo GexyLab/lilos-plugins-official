@@ -52,7 +52,7 @@ La colonna **Si scrive anche** vale per [Converti (da · a)](unit.convert) e [Le
 ### 1. 120 N·m in lbf·ft
 
 ```
-[Costante · Variabile: 120] valore ──▶ valore [Coppia: N·m · lbf·ft] risultato ──▶ valore [Print (console.log)]
+[Valore Numero: 120] valore ──▶ valore [Coppia: N·m · lbf·ft] risultato ──▶ valore [Print (console.log)]
 ```
 
 Scrive `88.5074579133`.
@@ -62,7 +62,7 @@ Con **Arrotonda** e 2 **Decimali** scrive `88.51`.
 ### 2. 25 kgf·m in N·m
 
 ```
-[Costante · Variabile: 25] valore ──▶ valore [Coppia: kgf·m · N·m] risultato ──▶ valore [Print (console.log)]
+[Valore Numero: 25] valore ──▶ valore [Coppia: kgf·m · N·m] risultato ──▶ valore [Print (console.log)]
 ```
 
 Scrive `245.16625`.

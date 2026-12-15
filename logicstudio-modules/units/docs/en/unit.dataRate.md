@@ -57,7 +57,7 @@ The **Also written** column is for [Convert (from · to)](unit.convert) and [Par
 ### 1. 100 Mbit/s to MB/s
 
 ```
-[Constant · Variable: 100] value ──▶ value [Data rate: Mbit/s · MB/s] result ──▶ value [Print (console.log)]
+[Number value: 100] value ──▶ value [Data rate: Mbit/s · MB/s] result ──▶ value [Print (console.log)]
 ```
 
 Writes `12.5`.
@@ -65,7 +65,7 @@ Writes `12.5`.
 ### 2. 25 MB/s to Mbit/s
 
 ```
-[Constant · Variable: 25] value ──▶ value [Data rate: MB/s · Mbit/s] result ──▶ value [Print (console.log)]
+[Number value: 25] value ──▶ value [Data rate: MB/s · Mbit/s] result ──▶ value [Print (console.log)]
 ```
 
 Writes `200`.

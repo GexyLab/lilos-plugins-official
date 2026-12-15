@@ -53,7 +53,7 @@ The **Also written** column is for [Convert (from · to)](unit.convert) and [Par
 ### 1. 3 gn to m/s²
 
 ```
-[Constant · Variable: 3] value ──▶ value [Acceleration: gn · m/s²] result ──▶ value [Print (console.log)]
+[Number value: 3] value ──▶ value [Acceleration: gn · m/s²] result ──▶ value [Print (console.log)]
 ```
 
 Writes `29.41995`.
@@ -63,7 +63,7 @@ With **Round** and 2 **Decimals** it writes `29.42`.
 ### 2. 20 m/s² to gn
 
 ```
-[Constant · Variable: 20] value ──▶ value [Acceleration: m/s² · gn] result ──▶ value [Print (console.log)]
+[Number value: 20] value ──▶ value [Acceleration: m/s² · gn] result ──▶ value [Print (console.log)]
 ```
 
 Writes `2.03943242596`.

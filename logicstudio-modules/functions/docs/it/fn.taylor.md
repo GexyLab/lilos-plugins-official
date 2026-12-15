@@ -47,7 +47,7 @@ Il blocco deriva la funzione in modo simbolico da 0 a **Ordine** volte, calcola 
 `e^x`, **Ordine** 3, **x₀** = 0:
 
 ```
-[Costante · Variabile: 0] valore ──▶ x₀ [Polinomio di Taylor: e^x] polinomio ──▶ valore [Print (console.log)]
+[Valore Numero: 0] valore ──▶ x₀ [Polinomio di Taylor: e^x] polinomio ──▶ valore [Print (console.log)]
 ```
 
 Scrive `x^3/6 + x^2/2 + x + 1`. **coefficienti** è `[1,1,0.5,0.166666666666667]`.

@@ -51,7 +51,7 @@ At every value that arrives the block computes the function and sends the result
 ### 1. The hyperbolic sine of 1
 
 ```
-[Constant · Variable: 1] value ──▶ x [Hyperbolic functions: sinh] value ──▶ value [Print (console.log)]
+[Number value: 1] value ──▶ x [Hyperbolic functions: sinh] value ──▶ value [Print (console.log)]
 ```
 
 Writes `1.1752011936438`.

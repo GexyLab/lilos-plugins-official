@@ -57,7 +57,7 @@ Quando arriva un valore su **esegui**, il blocco compone il documento e lo inser
 [Intervallo (setInterval): 60 s] impulso ──▶ leggi [Now (data e ora)] ISO ──▶ quando [MongoDB · Inserisci (insertOne · insertMany)] id ──▶ valore [Print (console.log)]
                                  impulso ──▶ esegui
 [Campo numerico: temperatura]    valore ──▶ valore
-[Costante · Variabile: "serra"]  valore ──▶ sensore
+[Valore Stringa: "serra"]        valore ──▶ sensore
 ```
 
 L'impulso dell'[Intervallo (setInterval)](core.every) legge l'ora con [Now (data e ora)](core.now) e avvia il blocco su **esegui**; i valori arrivano agli ingressi aggiunti: ogni minuto un documento `{"sensore": "serra", "valore": 22.5, "quando": "2026-11-11T10:05:00.000Z"}`. Il campo `quando` è un testo; per salvare una data vera mandagli `{"$date": "2026-11-11T10:05:00.000Z"}` con [Oggetto { }](core.compose).

@@ -57,7 +57,7 @@ These are the decimal prefixes of the International System. For the binary prefi
 ### 1. A 4.7 µF capacitor in nanofarads
 
 ```
-[Constant · Variable: 4.7] value ──▶ value [SI prefixes (k, M, m, µ…): µ · n] result ──▶ value [Print (console.log)]
+[Number value: 4.7] value ──▶ value [SI prefixes (k, M, m, µ…): µ · n] result ──▶ value [Print (console.log)]
 ```
 
 Writes `4700`.

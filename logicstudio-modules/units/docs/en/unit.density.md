@@ -53,7 +53,7 @@ The **Also written** column is for [Convert (from · to)](unit.convert) and [Par
 ### 1. 7.85 g/cm³ to kg/m³
 
 ```
-[Constant · Variable: 7.85] value ──▶ value [Density: g/cm³ · kg/m³] result ──▶ value [Print (console.log)]
+[Number value: 7.85] value ──▶ value [Density: g/cm³ · kg/m³] result ──▶ value [Print (console.log)]
 ```
 
 Writes `7850`.
@@ -61,7 +61,7 @@ Writes `7850`.
 ### 2. 62.4 lb/ft³ to kg/m³
 
 ```
-[Constant · Variable: 62.4] value ──▶ value [Density: lb/ft³ · kg/m³] result ──▶ value [Print (console.log)]
+[Number value: 62.4] value ──▶ value [Density: lb/ft³ · kg/m³] result ──▶ value [Print (console.log)]
 ```
 
 Writes `999.552114535`.

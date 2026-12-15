@@ -60,8 +60,8 @@ Poi calcola gli angoli (β = angolo retto − α), l'area `a·b ÷ 2`, il perime
 ### 1. Il triangolo 3-4-5
 
 ```
-[Costante · Variabile: 3] valore ──▶ cateto a [Triangolo rettangolo: °] c ──▶ valore [Print (console.log)]
-[Costante · Variabile: 4] valore ──▶ cateto b
+[Valore Numero: 3] valore ──▶ cateto a [Triangolo rettangolo: °] c ──▶ valore [Print (console.log)]
+[Valore Numero: 4] valore ──▶ cateto b
 ```
 
 Con a = 3 e b = 4 le uscite sono c `5`, α `36.869897645844`, β `53.130102354156`, area `6`, perimetro `12`, altezza su c `2.4`, raggio inscritto `1`, raggio circoscritto `2.5`. Con a = 3 e c = 5 escono gli stessi valori (b = `4`).

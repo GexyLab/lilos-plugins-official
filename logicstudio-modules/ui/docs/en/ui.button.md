@@ -61,17 +61,17 @@ Window «Pump»
 ```
 
 ```
-[Button: Start] pressed ──▶ send [Constant · Variable: yes]  value ──▶ on [Lamp: Running]
-[Button: Stop]  pressed ──▶ send [Constant · Variable: no]   value ──▶ on [Lamp: Running]
+[Button: Start] pressed ──▶ send [Boolean value: yes] value ──▶ on [Lamp: Running]
+[Button: Stop]  pressed ──▶ send [Boolean value: no]  value ──▶ on [Lamp: Running]
 ```
 
-The two [Constant · Variable (Boolean)](core.valueBool) blocks have the **send** input linked (show it with the eye next to the port, in the Properties): they send the value only when you press, not at the start. **Start** turns the lamp on, **Stop** turns it off.
+The two [Boolean value](core.valueBool) blocks have the **send** input linked (show it with the eye next to the port, in the Properties): they send the value only when you press, not at the start. **Start** turns the lamp on, **Stop** turns it off.
 
 To avoid pressing **Start** twice, link the state to the buttons too:
 
 ```
 [Button: Start] pressed ──▶ value [NOT] result ──▶ enabled [Button: Start]
-[Button: Stop]  pressed ──▶ send [Constant · Variable: yes] value ──▶ enabled [Button: Start]
+[Button: Stop]  pressed ──▶ send [Boolean value: yes] value ──▶ enabled [Button: Start]
 ```
 
 After **Start** the button turns off (the [NOT](core.not) of `true` is `false`); **Stop** enables it again.
@@ -109,6 +109,6 @@ In the [Template string](core.format) add the input **n**. At every click the bu
 ## See also
 
 - [Switch](ui.toggle), for an on/off state
-- [Increment (++)](core.increment), [Constant · Variable (Boolean)](core.valueBool)
+- [Increment (++)](core.increment), [Boolean value](core.valueBool)
 - [Windows](ide/windows)
 - [Standard UI components](ui)

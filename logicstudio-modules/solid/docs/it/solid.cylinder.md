@@ -36,8 +36,8 @@ Con raggio *r* e altezza *h*:
 ### 1. Un barattolo: raggio 4, altezza 10
 
 ```
-[Costante · Variabile: 4] valore ──▶ raggio    [Cilindro] volume ──▶ valore [Print (console.log)]
-[Costante · Variabile: 10] valore ──▶ altezza             area totale ──▶ valore [Print (console.log)]
+[Valore Numero: 4] valore ──▶ raggio    [Cilindro] volume ──▶ valore [Print (console.log)]
+[Valore Numero: 10] valore ──▶ altezza             area totale ──▶ valore [Print (console.log)]
 ```
 
 Scrive queste righe, una per uscita:
@@ -50,8 +50,8 @@ Scrive queste righe, una per uscita:
 ### 2. Un tubo: raggio 0,5, altezza 3
 
 ```
-[Costante · Variabile: 0.5] valore ──▶ raggio  [Cilindro] area laterale ──▶ valore [Print (console.log)]
-[Costante · Variabile: 3] valore ──▶ altezza              area di base ──▶ valore [Print (console.log)]
+[Valore Numero: 0.5] valore ──▶ raggio  [Cilindro] area laterale ──▶ valore [Print (console.log)]
+[Valore Numero: 3] valore ──▶ altezza              area di base ──▶ valore [Print (console.log)]
 ```
 
 Scrive queste righe, una per uscita:

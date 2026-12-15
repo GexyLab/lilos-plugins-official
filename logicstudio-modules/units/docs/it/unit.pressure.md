@@ -62,7 +62,7 @@ La colonna **Si scrive anche** vale per [Converti (da · a)](unit.convert) e [Le
 ### 1. 2,2 bar in psi
 
 ```
-[Costante · Variabile: 2.2] valore ──▶ valore [Pressione: bar · psi] risultato ──▶ valore [Print (console.log)]
+[Valore Numero: 2.2] valore ──▶ valore [Pressione: bar · psi] risultato ──▶ valore [Print (console.log)]
 ```
 
 Scrive `31.9083023006`.
@@ -72,7 +72,7 @@ Con **Arrotonda** e 2 **Decimali** scrive `31.91`.
 ### 2. 1013,25 hPa in mmHg
 
 ```
-[Costante · Variabile: 1013.25] valore ──▶ valore [Pressione: hPa · mmHg] risultato ──▶ valore [Print (console.log)]
+[Valore Numero: 1013.25] valore ──▶ valore [Pressione: hPa · mmHg] risultato ──▶ valore [Print (console.log)]
 ```
 
 Scrive `759.999891726`.

@@ -32,8 +32,8 @@ Il blocco aspetta di avere **matrice** e **colonna**; poi, a ogni valore nuovo, 
 ### 1. La seconda colonna
 
 ```
-[Costante · Variabile (JSON): [[1,2,3],[4,5,6]]] valore ──▶ matrice [Colonna m[][c]] colonna ──▶ valore [Print (console.log)]
-[Costante · Variabile: 1]                        valore ──▶ colonna
+[Valore JSON: [[1,2,3],[4,5,6]]] valore ──▶ matrice [Colonna m[][c]] colonna ──▶ valore [Print (console.log)]
+[Valore Numero: 1]               valore ──▶ colonna
 ```
 
 Scrive `[2,5]`. Con colonna `-1` scrive `[3,6]`; con colonna `3` esce «Indice fuori dalla lista».
@@ -43,8 +43,8 @@ Scrive `[2,5]`. Con colonna `-1` scrive `[3,6]`; con colonna `3` esce «Indice f
 Una matrice in cui ogni riga è `[ora, temperatura, umidità]`:
 
 ```
-[Costante · Variabile (JSON): [[8,18.5,60],[12,23,52],[16,21.5,55]]] valore ──▶ matrice [Colonna m[][c]] colonna ──▶ lista [Sum · Min · Max · Avg: media] risultato ──▶ valore [Valore mostrato]
-[Costante · Variabile: 1]                                            valore ──▶ colonna
+[Valore JSON: [[8,18.5,60],[12,23,52],[16,21.5,55]]] valore ──▶ matrice [Colonna m[][c]] colonna ──▶ lista [Sum · Min · Max · Avg: media] risultato ──▶ valore [Valore mostrato]
+[Valore Numero: 1]                                   valore ──▶ colonna
 ```
 
 Mostra la temperatura media: 21. Con colonna 2, l'umidità media: 55,666…

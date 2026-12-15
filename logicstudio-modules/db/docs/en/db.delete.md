@@ -74,7 +74,7 @@ Each time the program starts, the table `temporanea` is emptied.
 
 ```
 [SQL · Delete (DELETE)] rows deleted ──▶ a [Compare (== != < >): a = b] if false ──▶ send [Notify: "Deleted more than expected"]
-                                          [Constant · Variable: 1] value ──▶ b
+                                          [Number value: 1]        value ──▶ b
 ```
 
 To be sure you delete just one, check **rows deleted**: if it is not 1, warn. To really undo, make the deletion inside a [SQL · Transaction (BEGIN · COMMIT · ROLLBACK)](db.transaction) and use **roll back**.

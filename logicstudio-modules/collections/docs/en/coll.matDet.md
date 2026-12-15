@@ -34,7 +34,7 @@ At every matrix that arrives, the block calculates the determinant and sends it 
 ### 1. A 2 × 2 matrix
 
 ```
-[Constant · Variable (JSON): [[1,2],[3,4]]] value ──▶ matrix [Det] determinant ──▶ value [Print (console.log)]
+[JSON value: [[1,2],[3,4]]] value ──▶ matrix [Det] determinant ──▶ value [Print (console.log)]
 ```
 
 It writes `-2` (1×4 − 2×3).
@@ -50,8 +50,8 @@ It writes `-2` (1×4 − 2×3).
 A system of linear equations has only one solution when the determinant of the coefficient matrix is not 0:
 
 ```
-[Constant · Variable (JSON): [[2,1],[1,3]]] value ──▶ matrix [Det] determinant ──▶ value [Absolute value (Math.abs)] result ──▶ a [Compare (== != < >): a > b] result ──▶ on [Lamp]
-                                                                                                                [Constant · Variable: 1e-9] value ──▶ b
+[JSON value: [[2,1],[1,3]]] value ──▶ matrix [Det] determinant ──▶ value [Absolute value (Math.abs)] result ──▶ a [Compare (== != < >): a > b] result ──▶ on [Lamp]
+                                                                                                                [Number value: 1e-9] value ──▶ b
 ```
 
 The determinant is 5: the [Lamp](ui.lamp) turns on.

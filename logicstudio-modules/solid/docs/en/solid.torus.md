@@ -33,8 +33,8 @@ With major radius *R* and tube radius *r*:
 ### 1. A doughnut: R = 3, r = 1
 
 ```
-[Constant · Variable: 3] value ──▶ major radius (centre to tube)  [Torus] volume ──▶ value [Print (console.log)]
-[Constant · Variable: 1] value ──▶ tube radius                            surface ──▶ value [Print (console.log)]
+[Number value: 3] value ──▶ major radius (centre to tube)  [Torus] volume ──▶ value [Print (console.log)]
+[Number value: 1] value ──▶ tube radius                            surface ──▶ value [Print (console.log)]
 ```
 
 Writes these lines, one per output:
@@ -47,8 +47,8 @@ Writes these lines, one per output:
 ### 2. A rubber ring: R = 10, r = 0.5
 
 ```
-[Constant · Variable: 10] value ──▶ major radius (centre to tube)  [Torus] volume ──▶ value [Print (console.log)]
-[Constant · Variable: 0.5] value ──▶ tube radius                           surface ──▶ value [Print (console.log)]
+[Number value: 10] value ──▶ major radius (centre to tube)  [Torus] volume ──▶ value [Print (console.log)]
+[Number value: 0.5] value ──▶ tube radius                           surface ──▶ value [Print (console.log)]
 ```
 
 Writes these lines, one per output:

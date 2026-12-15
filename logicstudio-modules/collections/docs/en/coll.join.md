@@ -46,7 +46,7 @@ How the items become text:
 ### 1. With the default separator
 
 ```
-[Constant · Variable (JSON): ["Anna","Bruno","Carla"]] value ──▶ list [Join] text ──▶ value [Print (console.log)]
+[JSON value: ["Anna","Bruno","Carla"]] value ──▶ list [Join] text ──▶ value [Print (console.log)]
 ```
 
 It writes `Anna, Bruno, Carla`.

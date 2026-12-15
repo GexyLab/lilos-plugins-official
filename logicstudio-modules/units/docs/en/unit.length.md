@@ -60,7 +60,7 @@ The **Also written** column is for [Convert (from · to)](unit.convert) and [Par
 ### 1. 5 mi to km
 
 ```
-[Constant · Variable: 5] value ──▶ value [Length: mi · km] result ──▶ value [Print (console.log)]
+[Number value: 5] value ──▶ value [Length: mi · km] result ──▶ value [Print (console.log)]
 ```
 
 Writes `8.04672`.
@@ -70,7 +70,7 @@ With **Round** and 2 **Decimals** it writes `8.05`.
 ### 2. 180 cm to ft
 
 ```
-[Constant · Variable: 180] value ──▶ value [Length: cm · ft] result ──▶ value [Print (console.log)]
+[Number value: 180] value ──▶ value [Length: cm · ft] result ──▶ value [Print (console.log)]
 ```
 
 Writes `5.90551181102`.

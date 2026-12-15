@@ -31,7 +31,7 @@ A ogni valore su **dimensione** il blocco manda la matrice identità di quella m
 ### 1. 3 × 3
 
 ```
-[Costante · Variabile: 3] valore ──▶ dimensione [Identità (eye)] matrice ──▶ valore [Print (console.log)]
+[Valore Numero: 3] valore ──▶ dimensione [Identità (eye)] matrice ──▶ valore [Print (console.log)]
 ```
 
 Scrive `[[1,0,0],[0,1,0],[0,0,1]]`.
@@ -40,7 +40,7 @@ Scrive `[[1,0,0],[0,1,0],[0,0,1]]`.
 
 ```
 [Identità (eye): 2] matrice ──▶ matrice [Scala (k·A)] matrice ──▶ valore [Print (console.log)]
-[Costante · Variabile: 5]   valore  ──▶ fattore
+[Valore Numero: 5]          valore  ──▶ fattore
 ```
 
 Con dimensione 2 scrive `[[5,0],[0,5]]`.

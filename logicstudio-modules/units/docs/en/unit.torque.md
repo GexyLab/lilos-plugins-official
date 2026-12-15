@@ -52,7 +52,7 @@ The **Also written** column is for [Convert (from · to)](unit.convert) and [Par
 ### 1. 120 N·m to lbf·ft
 
 ```
-[Constant · Variable: 120] value ──▶ value [Torque: N·m · lbf·ft] result ──▶ value [Print (console.log)]
+[Number value: 120] value ──▶ value [Torque: N·m · lbf·ft] result ──▶ value [Print (console.log)]
 ```
 
 Writes `88.5074579133`.
@@ -62,7 +62,7 @@ With **Round** and 2 **Decimals** it writes `88.51`.
 ### 2. 25 kgf·m to N·m
 
 ```
-[Constant · Variable: 25] value ──▶ value [Torque: kgf·m · N·m] result ──▶ value [Print (console.log)]
+[Number value: 25] value ──▶ value [Torque: kgf·m · N·m] result ──▶ value [Print (console.log)]
 ```
 
 Writes `245.16625`.

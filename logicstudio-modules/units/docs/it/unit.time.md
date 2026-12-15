@@ -58,7 +58,7 @@ La colonna **Si scrive anche** vale per [Converti (da · a)](unit.convert) e [Le
 ### 1. 90 min in h
 
 ```
-[Costante · Variabile: 90] valore ──▶ valore [Tempo: min · h] risultato ──▶ valore [Print (console.log)]
+[Valore Numero: 90] valore ──▶ valore [Tempo: min · h] risultato ──▶ valore [Print (console.log)]
 ```
 
 Scrive `1.5`.
@@ -66,7 +66,7 @@ Scrive `1.5`.
 ### 2. 2 d in s
 
 ```
-[Costante · Variabile: 2] valore ──▶ valore [Tempo: d · s] risultato ──▶ valore [Print (console.log)]
+[Valore Numero: 2] valore ──▶ valore [Tempo: d · s] risultato ──▶ valore [Print (console.log)]
 ```
 
 Scrive `172800`.

@@ -70,7 +70,7 @@ The console writes for example `[1, 2, 0, 7]`.
 ### 2. Sending a bulk command
 
 ```
-[Button: Start] pressed ──▶ send [Constant · Variable: JSON [2, 1, 0]] value ──▶ transfer (data to send) [transferIn · transferOut (USB transfer): Bulk, Out, endpoint 2] result ──▶ value [Print (console.log)]
+[Button: Start] pressed ──▶ send [String value: JSON [2, 1, 0]] value ──▶ transfer (data to send) [transferIn · transferOut (USB transfer): Bulk, Out, endpoint 2] result ──▶ value [Print (console.log)]
 ```
 
 The device receives the 3 bytes on endpoint 2; the console writes `{ "status": "ok", "written": 3 }`.

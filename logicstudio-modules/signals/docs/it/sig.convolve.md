@@ -80,11 +80,11 @@ Un segnale con una risposta all'impulso `[1, 0, 0, 0, 0.5]`: l'uscita è il segn
 
 ### 3. Una media mobile con la risposta all'impulso
 
-Una [Costante · Variabile (JSON)](core.valueJson) con `[0.2, 0.2, 0.2, 0.2, 0.2]` come risposta all'impulso **h**: l'uscita è la media mobile di 5 campioni del segnale (come un [Filtro FIR (firwin)](sig.fir) di tipo media mobile, ma su una finestra intera e senza stato tra una finestra e la successiva).
+Una [Valore JSON](core.valueJson) con `[0.2, 0.2, 0.2, 0.2, 0.2]` come risposta all'impulso **h**: l'uscita è la media mobile di 5 campioni del segnale (come un [Filtro FIR (firwin)](sig.fir) di tipo media mobile, ma su una finestra intera e senza stato tra una finestra e la successiva).
 
 ```
 [Generatore (oscillatore)] segnale ──▶ segnale (a) [Convoluzione (np.convolve)] segnale ──▶ segnale o spettro [Per grafico]
-[Costante · Variabile: [0.2, 0.2, 0.2, 0.2, 0.2]] valore ──▶ risposta all'impulso h (b)
+[Valore JSON: [0.2, 0.2, 0.2, 0.2, 0.2]] valore ──▶ risposta all'impulso h (b)
 ```
 
 Con il modo **stessa lunghezza di a** l'uscita ha la lunghezza e il tempo del segnale.

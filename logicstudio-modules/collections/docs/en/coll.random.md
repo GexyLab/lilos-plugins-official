@@ -37,7 +37,7 @@ If you want to draw **only** with the pulse, remove "starts it" from **list**: t
 ### 1. Who buys the coffee
 
 ```
-[Constant · Variable (JSON): ["Anna","Bruno","Carla"]] value ──▶ list [Random item (list does not start it)] item ──▶ value [Value]
+[JSON value: ["Anna","Bruno","Carla"]] value ──▶ list [Random item (list does not start it)] item ──▶ value [Value]
 [Button: Pick]                            pressed ──▶ pick
 ```
 
@@ -46,7 +46,7 @@ At every click the [Value](ui.value) shows one of the three names, for example �
 ### 2. A die
 
 ```
-[Constant · Variable: 6] value ──▶ to [Range (from = 1)] result ──▶ list [Random item] item ──▶ value [Print (console.log)]
+[Number value: 6]        value ──▶ to [Range (from = 1)] result ──▶ list [Random item] item ──▶ value [Print (console.log)]
 [Interval (setInterval): 2 seconds] pulse ──▶ pick
 ```
 

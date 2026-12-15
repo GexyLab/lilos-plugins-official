@@ -1,10 +1,10 @@
-# Constant · Variable (Boolean)
+# Boolean value
 
 `core.valueBool` · Values · [Core blocks](core) · version 1
 
 Gives a **Boolean** (`true` or `false`) chosen in its settings. By default it is a **constant**: the value goes out at the start of the schema and does not change. If you link something to its **set** input it becomes a **variable**: the value that arrives, converted to Boolean, replaces the current one.
 
-It is one of the four Constant · Variable blocks, one per kind of data: [number](core.valueNumber), [text](core.valueText), Boolean and [JSON](core.valueJson). They all work the same way; only the kind of the value changes. Since version 2.1.0 of Core blocks they take the place of the old single block [Constant · Variable](core.value), which had the setting **Kind**.
+It is one of the four value blocks, one per kind of data: [Number value](core.valueNumber), [String value](core.valueText), Boolean value and [JSON value](core.valueJson). They all work the same way; only the kind of the value changes. Since version 2.1.0 of Core blocks they take the place of the old single block [Constant · Variable](core.value), which had the setting **Kind**.
 
 ## Inputs
 
@@ -50,15 +50,15 @@ The value that arrives becomes a Boolean as in [Cast to Boolean (Boolean())](cor
 ### 1. Start and stop a lamp
 
 ```
-[Button: Start] pressed ──▶ send [Constant · Variable (Boolean): ticked]     value ──▶ on [Lamp]
-[Button: Stop]  pressed ──▶ send [Constant · Variable (Boolean): not ticked] value ──▶ on
+[Button: Start] pressed ──▶ send [Boolean value: ticked]     value ──▶ on [Lamp]
+[Button: Stop]  pressed ──▶ send [Boolean value: not ticked] value ──▶ on
 ```
 
 Show **send** with its eye in both blocks and link the [Buttons](ui.button) to it: they send the value only when you press, not at the start. **Start** turns the [Lamp](ui.lamp) on, **Stop** turns it off.
 
 ## See also
 
-- [Constant · Variable (number)](core.valueNumber), [Constant · Variable (text)](core.valueText) and [Constant · Variable (JSON)](core.valueJson) for the other kinds of data
+- [Number value](core.valueNumber), [String value](core.valueText) and [JSON value](core.valueJson) for the other kinds of data
 - [NOT](core.not) to invert a Boolean
 - [Store (set · get)](core.store) for a value to write and read at different moments
 - [How a block works](ide/blocks)

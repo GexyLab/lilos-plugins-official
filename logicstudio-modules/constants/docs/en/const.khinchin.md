@@ -53,5 +53,5 @@ Show with the **eye** the input **send** and the output **symbol**, and add to t
 ## See also
 
 - The other constants of the group "Analysis and dynamical systems": [Euler–Mascheroni constant · γ](const.gamma), [Catalan's constant · G](const.catalan), [Apéry's constant · ζ(3)](const.apery), [Omega constant · Ω](const.omega), [Feigenbaum constant δ · δ](const.feigenbaumDelta), [Feigenbaum constant α · α](const.feigenbaumAlpha)
-- [Constants](constants): the list of all the constants, [Constant · Variable (number)](core.valueNumber) for any number
+- [Constants](constants): the list of all the constants, [Number value](core.valueNumber) for any number
 - [How a block works](ide/blocks)

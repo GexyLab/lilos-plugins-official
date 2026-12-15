@@ -67,7 +67,7 @@ A click on a branch writes the k of that point.
 ### 2. The poles of a given k
 
 ```
-[Constant · Variable: 12] value ──▶ k [Root locus (chart)]
+[Number value: 12] value ──▶ k [Root locus (chart)]
 ```
 
 The squares say where the closed-loop poles are with k = 12.

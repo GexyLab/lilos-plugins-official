@@ -38,8 +38,8 @@ At every new value on an input, the block redoes the join with the latest value 
 ### 1. Two lists
 
 ```
-[Constant · Variable (JSON): [1,2]] value ──▶ a  [Concat lists] result ──▶ value [Print (console.log)]
-[Constant · Variable (JSON): [3]]   value ──▶ b
+[JSON value: [1,2]] value ──▶ a  [Concat lists] result ──▶ value [Print (console.log)]
+[JSON value: [3]]   value ──▶ b
 ```
 
 At start the block runs twice: it writes `[1,2]` (only **a** is there) and then `[1,2,3]`.
@@ -51,9 +51,9 @@ At start the block runs twice: it writes `[1,2]` (only **a** is there) and then 
 Add the **c** input in the Properties:
 
 ```
-[Constant · Variable (JSON): ["lun","mar"]]  value ──▶ a  [Concat lists] result ──▶ items [List]
-[Constant · Variable (JSON): ["mer"]]        value ──▶ b
-[Constant · Variable (JSON): ["gio","ven"]]  value ──▶ c
+[JSON value: ["lun","mar"]] value ──▶ a  [Concat lists] result ──▶ items [List]
+[JSON value: ["mer"]]       value ──▶ b
+[JSON value: ["gio","ven"]] value ──▶ c
 ```
 
 In the end the [List](ui.list) shows `lun, mar, mer, gio, ven`.

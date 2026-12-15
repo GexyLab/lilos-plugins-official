@@ -33,8 +33,8 @@ The block waits until it has **list** and **columns**; then, at every new value,
 ### 1. Six numbers in two rows
 
 ```
-[Constant · Variable (JSON): [1,2,3,4,5,6]] value ──▶ list    [Reshape] matrix ──▶ value [Print (console.log)]
-[Constant · Variable: 3]                    value ──▶ columns
+[JSON value: [1,2,3,4,5,6]] value ──▶ list    [Reshape] matrix ──▶ value [Print (console.log)]
+[Number value: 3]           value ──▶ columns
 ```
 
 It writes `[[1,2,3],[4,5,6]]`. With **columns** 2 it writes `[[1,2],[3,4],[5,6]]`; with **columns** 4 it gives «La lista (6 elementi) non si divide in righe di 4».
@@ -45,7 +45,7 @@ It writes `[[1,2,3],[4,5,6]]`. With **columns** 2 it writes `[[1,2],[3,4],[5,6]]
 [Text field] text ──▶ text [Split: ;] result ──▶ list [Reshape (columns 2)] matrix ──▶ matrix [Det]
 ```
 
-Typing `1; 2; 3; 4` gives the matrix `[["1","2"],["3","4"]]`, but the values are **texts** and the [Det](coll.matDet) gives «La matrice deve contenere solo numeri» ("The matrix must contain only numbers"). For calculations the values must be numbers: use for example a [Constant · Variable (JSON)](core.valueJson) with `[1,2,3,4]`.
+Typing `1; 2; 3; 4` gives the matrix `[["1","2"],["3","4"]]`, but the values are **texts** and the [Det](coll.matDet) gives «La matrice deve contenere solo numeri» ("The matrix must contain only numbers"). For calculations the values must be numbers: use for example a [JSON value](core.valueJson) with `[1,2,3,4]`.
 
 ### 3. Rows of 1
 

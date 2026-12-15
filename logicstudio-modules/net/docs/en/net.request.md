@@ -146,7 +146,7 @@ Settings: **Method** POST, **Address (URL)** `https://example.com/api/measures`,
 
 ```
 [Object literal { }] object ──▶ body [HTTP request (fetch)] status ──▶ a [Compare (== != < >): a = b] if false ──▶ send [Notify: "Sending failed"]
-[Button: Send] pressed ──▶ send                    [Constant · Variable: 201] value ──▶ b
+[Button: Send] pressed ──▶ send                    [Number value: 201] value ──▶ b
 ```
 
 [Object literal { }](core.compose) prepares `{ "sensor": "greenhouse", "temp": 22.5 }`, which goes out as JSON with `Content-Type: application/json`. If the server answers with a status other than 201 (for example 401 if the key is wrong), you receive a [Notify](lilos.notify). Remember: a 401 does not go to **Exception**.

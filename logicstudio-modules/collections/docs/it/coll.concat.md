@@ -38,8 +38,8 @@ A ogni valore nuovo su un ingresso il blocco rifà l'unione con l'ultimo valore 
 ### 1. Due liste
 
 ```
-[Costante · Variabile (JSON): [1,2]] valore ──▶ a  [Concat liste] risultato ──▶ valore [Print (console.log)]
-[Costante · Variabile (JSON): [3]]   valore ──▶ b
+[Valore JSON: [1,2]] valore ──▶ a  [Concat liste] risultato ──▶ valore [Print (console.log)]
+[Valore JSON: [3]]   valore ──▶ b
 ```
 
 All'avvio il blocco gira due volte: scrive `[1,2]` (c'è solo **a**) e poi `[1,2,3]`.
@@ -51,9 +51,9 @@ All'avvio il blocco gira due volte: scrive `[1,2]` (c'è solo **a**) e poi `[1,2
 Aggiungi l'ingresso **c** nelle Proprietà:
 
 ```
-[Costante · Variabile (JSON): ["lun","mar"]]  valore ──▶ a  [Concat liste] risultato ──▶ voci [Elenco]
-[Costante · Variabile (JSON): ["mer"]]        valore ──▶ b
-[Costante · Variabile (JSON): ["gio","ven"]]  valore ──▶ c
+[Valore JSON: ["lun","mar"]] valore ──▶ a  [Concat liste] risultato ──▶ voci [Elenco]
+[Valore JSON: ["mer"]]       valore ──▶ b
+[Valore JSON: ["gio","ven"]] valore ──▶ c
 ```
 
 L'[Elenco](ui.list) mostra alla fine `lun, mar, mer, gio, ven`.

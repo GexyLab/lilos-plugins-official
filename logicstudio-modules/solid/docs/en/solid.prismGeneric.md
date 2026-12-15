@@ -37,9 +37,9 @@ The block does not check that area and perimeter are compatible (for a given are
 ### 1. An L-shaped base: area 12, perimeter 16, height 5
 
 ```
-[Constant · Variable: 12] value ──▶ base area       [Right prism] volume ──▶ value [Print (console.log)]
-[Constant · Variable: 16] value ──▶ base perimeter                lateral area ──▶ value [Print (console.log)]
-[Constant · Variable: 5] value ──▶ height                         total area ──▶ value [Print (console.log)]
+[Number value: 12] value ──▶ base area       [Right prism] volume ──▶ value [Print (console.log)]
+[Number value: 16] value ──▶ base perimeter                lateral area ──▶ value [Print (console.log)]
+[Number value: 5] value ──▶ height                         total area ──▶ value [Print (console.log)]
 ```
 
 Writes these lines, one per output:
@@ -53,9 +53,9 @@ Writes these lines, one per output:
 ### 2. A cylinder seen as a prism (circle of radius 1)
 
 ```
-[Constant · Variable: 3.141592653589793] value ──▶ base area       [Right prism] volume ──▶ value [Print (console.log)]
-[Constant · Variable: 6.283185307179586] value ──▶ base perimeter                total area ──▶ value [Print (console.log)]
-[Constant · Variable: 2] value ──▶ height
+[Number value: 3.141592653589793] value ──▶ base area       [Right prism] volume ──▶ value [Print (console.log)]
+[Number value: 6.283185307179586] value ──▶ base perimeter                total area ──▶ value [Print (console.log)]
+[Number value: 2] value ──▶ height
 ```
 
 Writes these lines, one per output:

@@ -65,7 +65,7 @@ Window "Ranking"
 ```
 
 ```
-[Constant · Variable (JSON): {"Naples": 18, "Rome": 42, "Milan": 31, "Turin": 12}] value ──▶ data [Bars: Subscribers]
+[JSON value: {"Naples": 18, "Rome": 42, "Milan": 31, "Turin": 12}] value ──▶ data [Bars: Subscribers]
 ```
 
 The rows are Rome (42), Milan (31), Naples (18), Turin (12), with the number at the end of each bar. A click on Milan sends `{"category": "Milan", "values": {"Value": 31}, "index": 2, "series": "", "y": 31}`: `index` is 2 because in the data Milan is the third.

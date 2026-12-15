@@ -37,9 +37,9 @@ L'equazione è scritta senza i termini a 0 e senza il coefficiente 1 (`x + y - 2
 ### 1. Il piano orizzontale a quota 5
 
 ```
-[Costante · Variabile: [0,0,5]] valore ──▶ punto 1  [Piano per 3 punti] equazione ──▶ valore [Print (console.log)]
-[Costante · Variabile: [1,0,5]] valore ──▶ punto 2                      normale (versore) ──▶ valore [Print (console.log)]
-[Costante · Variabile: [0,1,5]] valore ──▶ punto 3
+[Valore JSON: [0,0,5]] valore ──▶ punto 1  [Piano per 3 punti] equazione ──▶ valore [Print (console.log)]
+[Valore JSON: [1,0,5]] valore ──▶ punto 2                      normale (versore) ──▶ valore [Print (console.log)]
+[Valore JSON: [0,1,5]] valore ──▶ punto 3
 ```
 
 Scrive queste righe, una per uscita:
@@ -52,9 +52,9 @@ z - 5 = 0
 ### 2. Il piano per i tre assi (1, 0, 0), (0, 1, 0), (0, 0, 1)
 
 ```
-[Costante · Variabile: [1,0,0]] valore ──▶ punto 1  [Piano per 3 punti] piano {a, b, c, d} ──▶ valore [Print (console.log)]
-[Costante · Variabile: [0,1,0]] valore ──▶ punto 2                      equazione ──▶ valore [Print (console.log)]
-[Costante · Variabile: [0,0,1]] valore ──▶ punto 3                      area del triangolo ──▶ valore [Print (console.log)]
+[Valore JSON: [1,0,0]] valore ──▶ punto 1  [Piano per 3 punti] piano {a, b, c, d} ──▶ valore [Print (console.log)]
+[Valore JSON: [0,1,0]] valore ──▶ punto 2                      equazione ──▶ valore [Print (console.log)]
+[Valore JSON: [0,0,1]] valore ──▶ punto 3                      area del triangolo ──▶ valore [Print (console.log)]
 ```
 
 Scrive queste righe, una per uscita:

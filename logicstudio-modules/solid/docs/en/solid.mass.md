@@ -76,7 +76,7 @@ The densities are typical values (the alloy, the moisture and the temperature ma
 ### 1. A block of steel of 2 litres
 
 ```
-[Constant · Variable: 2] value ──▶ volume  [Mass from volume and material: Steel, L] mass (kg) ──▶ value [Print (console.log)]
+[Number value: 2] value ──▶ volume  [Mass from volume and material: Steel, L] mass (kg) ──▶ value [Print (console.log)]
                                                                                      weight (N) ──▶ value [Print (console.log)]
 ```
 
@@ -94,7 +94,7 @@ The weight is hidden by default.
 ### 2. A cube of concrete of 1 m³, with the density chosen in Properties
 
 ```
-[Constant · Variable: 1] value ──▶ volume  [Mass from volume and material: Concrete, m³] mass (kg) ──▶ value [Print (console.log)]
+[Number value: 1] value ──▶ volume  [Mass from volume and material: Concrete, m³] mass (kg) ──▶ value [Print (console.log)]
                                                                                          density (kg/m³) ──▶ value [Print (console.log)]
 ```
 
@@ -110,8 +110,8 @@ Writes these lines, one per output:
 ### 3. A material of your own: 250 cm³ of a resin of 1180 kg/m³
 
 ```
-[Constant · Variable: 250] value ──▶ volume            [Mass from volume and material: Other: the «density» input, cm³] mass (kg) ──▶ value [Print (console.log)]
-[Constant · Variable: 1180] value ──▶ density (kg/m³)
+[Number value: 250] value ──▶ volume            [Mass from volume and material: Other: the «density» input, cm³] mass (kg) ──▶ value [Print (console.log)]
+[Number value: 1180] value ──▶ density (kg/m³)
 ```
 
 Settings: **Material** = Other: the «density» input; **Volume unit** = cm³ (mL).

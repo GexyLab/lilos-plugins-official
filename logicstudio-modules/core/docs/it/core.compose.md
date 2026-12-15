@@ -40,9 +40,9 @@ Per le regole generali (ingressi, «lo avvia», valore iniziale, Exception) vedi
 Aggiungi tre ingressi e chiamali `nome`, `età` e `città`:
 
 ```
-[Costante · Variabile: testo "Ada"] valore ──▶ nome  [Oggetto { }] oggetto ──▶ valore [Print (console.log)]
-[Costante · Variabile: numero 36]   valore ──▶ età
-[Costante · Variabile: testo "Roma"] valore ──▶ città
+[Valore Stringa: testo "Ada"] valore ──▶ nome  [Oggetto { }] oggetto ──▶ valore [Print (console.log)]
+[Valore Stringa: numero 36]   valore ──▶ età
+[Valore Stringa: testo "Roma"] valore ──▶ città
 ```
 
 All'avvio la console scrive tre righe, una per ogni valore che arriva:

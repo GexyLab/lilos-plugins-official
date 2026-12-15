@@ -36,7 +36,7 @@ Un menu a tendina: si vede la scelta fatta, e un clic apre l'elenco delle opzion
 
 **La Selezione mostra sempre un'opzione.** Senza **Scelta all'inizio** mostra la prima. Questo ha una conseguenza importante:
 
-> **Scegliere l'opzione già mostrata non manda niente.** Se all'apertura si vede «Milano» e l'utente la vuole, non c'è modo di mandarla: la Selezione manda qualcosa solo quando la scelta **cambia**. Se lo schema deve sapere la scelta anche quando l'utente non la cambia, o dagli lo stesso valore iniziale con un blocco [Costante · Variabile (testo)](core.valueText), o metti come prima opzione un invito come `— scegli —` e controlla nello schema che non sia quello.
+> **Scegliere l'opzione già mostrata non manda niente.** Se all'apertura si vede «Milano» e l'utente la vuole, non c'è modo di mandarla: la Selezione manda qualcosa solo quando la scelta **cambia**. Se lo schema deve sapere la scelta anche quando l'utente non la cambia, o dagli lo stesso valore iniziale con un blocco [Valore Stringa](core.valueText), o metti come prima opzione un invito come `— scegli —` e controlla nello schema che non sia quello.
 
 **Dallo schema.** Un valore su **valore** mostra l'opzione con quel valore (confrontato come testo). Se nessuna opzione ha quel valore, il menu mostra la prima opzione, anche se lo schema ne aveva chiesta un'altra. Quando arrivano nuove **opzioni**, resta mostrata quella con lo stesso valore di prima, se c'è ancora, altrimenti la prima.
 
@@ -55,7 +55,7 @@ Finestra «Meteo»
 
 ```
 [Selezione: Città] valore ──▶ a [Confronto (== ≠ < >): a ≠ b] risultato ──▶ condizione [If · Else] allora ──▶ nome [Template (formatta): «Hai scelto {nome}»] testo ──▶ testo [Etichetta: label1]
-[Costante · Variabile: «— scegli —»] valore ──▶ b [Confronto (== ≠ < >)]
+[Valore Stringa: «— scegli —»]       valore ──▶ b [Confronto (== ≠ < >)]
 [Selezione: Città] valore ──▶ valore [If · Else]
 ```
 

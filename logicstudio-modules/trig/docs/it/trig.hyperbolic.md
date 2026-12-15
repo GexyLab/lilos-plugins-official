@@ -51,7 +51,7 @@ A ogni valore che arriva il blocco calcola la funzione e manda il risultato su *
 ### 1. Il seno iperbolico di 1
 
 ```
-[Costante · Variabile: 1] valore ──▶ x [Funzioni iperboliche: sinh] valore ──▶ valore [Print (console.log)]
+[Valore Numero: 1] valore ──▶ x [Funzioni iperboliche: sinh] valore ──▶ valore [Print (console.log)]
 ```
 
 Scrive `1.1752011936438`.

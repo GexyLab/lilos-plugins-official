@@ -65,7 +65,7 @@ La colonna **Si scrive anche** vale per [Converti (da · a)](unit.convert) e [Le
 ### 1. 1 gal US in L
 
 ```
-[Costante · Variabile: 1] valore ──▶ valore [Volume: gal US · L] risultato ──▶ valore [Print (console.log)]
+[Valore Numero: 1] valore ──▶ valore [Volume: gal US · L] risultato ──▶ valore [Print (console.log)]
 ```
 
 Scrive `3.785411784`.
@@ -75,7 +75,7 @@ Con **Arrotonda** e 2 **Decimali** scrive `3.79`.
 ### 2. 500 mL in fl oz US
 
 ```
-[Costante · Variabile: 500] valore ──▶ valore [Volume: mL · fl oz US] risultato ──▶ valore [Print (console.log)]
+[Valore Numero: 500] valore ──▶ valore [Volume: mL · fl oz US] risultato ──▶ valore [Print (console.log)]
 ```
 
 Scrive `16.9070113509`.

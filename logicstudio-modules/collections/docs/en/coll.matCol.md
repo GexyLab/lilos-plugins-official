@@ -32,8 +32,8 @@ The block waits until it has **matrix** and **column**; then, at every new value
 ### 1. The second column
 
 ```
-[Constant · Variable (JSON): [[1,2,3],[4,5,6]]] value ──▶ matrix [Column m[][c]] column ──▶ value [Print (console.log)]
-[Constant · Variable: 1]                        value ──▶ column
+[JSON value: [[1,2,3],[4,5,6]]] value ──▶ matrix [Column m[][c]] column ──▶ value [Print (console.log)]
+[Number value: 1]               value ──▶ column
 ```
 
 It writes `[2,5]`. With column `-1` it writes `[3,6]`; with column `3` the output is «Indice fuori dalla lista».
@@ -43,8 +43,8 @@ It writes `[2,5]`. With column `-1` it writes `[3,6]`; with column `3` the outpu
 A matrix in which every row is `[hour, temperature, humidity]`:
 
 ```
-[Constant · Variable (JSON): [[8,18.5,60],[12,23,52],[16,21.5,55]]] value ──▶ matrix [Column m[][c]] column ──▶ list [Sum · Min · Max · Avg: average] result ──▶ value [Value]
-[Constant · Variable: 1]                                            value ──▶ column
+[JSON value: [[8,18.5,60],[12,23,52],[16,21.5,55]]] value ──▶ matrix [Column m[][c]] column ──▶ list [Sum · Min · Max · Avg: average] result ──▶ value [Value]
+[Number value: 1]                                   value ──▶ column
 ```
 
 It shows the average temperature: 21. With column 2, the average humidity: 55.666…

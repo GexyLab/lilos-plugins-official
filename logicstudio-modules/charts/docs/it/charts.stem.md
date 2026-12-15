@@ -118,7 +118,7 @@ Finestra «Filtro»
 ```
 
 ```
-[Costante · Variabile (JSON): [1, 0.8, 0.64, 0.51, 0.41, 0.33]] valore ──▶ dati [Steli: Risposta all'impulso]
+[Valore JSON: [1, 0.8, 0.64, 0.51, 0.41, 0.33]] valore ──▶ dati [Steli: Risposta all'impulso]
 ```
 
 Sei steli, a n = 0…5, ognuno alto quanto il suo valore e con un pallino in cima. Un clic sul terzo manda `{"series": "", "x": 2, "y": 0.64}`.
@@ -126,7 +126,7 @@ Sei steli, a n = 0…5, ognuno alto quanto il suo valore e con un pallino in cim
 ### 2. Segnali a confronto
 
 ```
-[Costante · Variabile (JSON): {"Ingresso": [1, 0, 0, 0], "Uscita": [0.5, 0.25, 0.12, 0.06]}] valore ──▶ dati [Steli: Confronto]
+[Valore JSON: {"Ingresso": [1, 0, 0, 0], "Uscita": [0.5, 0.25, 0.12, 0.06]}] valore ──▶ dati [Steli: Confronto]
 ```
 
 Due serie, con la legenda: per ogni x i due steli stanno affiancati.
@@ -134,7 +134,7 @@ Due serie, con la legenda: per ogni x i due steli stanno affiancati.
 ### 3. Valori molto diversi, in scala logaritmica
 
 ```
-[Costante · Variabile (JSON): [0.001, 0.1, 10, 0]] valore ──▶ dati [Steli: Livelli]
+[Valore JSON: [0.001, 0.1, 10, 0]] valore ──▶ dati [Steli: Livelli]
 ```
 
 Con **Scala dei valori** Logaritmica, 0,001, 0,1 e 10 stanno ognuno a due decadi dal precedente e si leggono tutti. Lo 0 non si disegna e la nota in alto a destra dice «Un valore ≤ 0 non mostrato».

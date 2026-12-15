@@ -90,10 +90,10 @@ Il blocco [readFile](lilos.fileRead) ha il **Formato** testo. Se il file contien
 
 ```
 [Get proprietà (obj.campo): sconto] valore    ──▶ valore [Print (console.log)]
-                       Exception ──▶ invia  [Costante · Variabile (numero): 0] valore ──▶ valore [Print (console.log)]
+                       Exception ──▶ invia  [Valore Numero: 0] valore ──▶ valore [Print (console.log)]
 ```
 
-Quando lo sconto c'è, la console lo scrive; quando manca, al posto dell'errore nella console principale esce `0`: il blocco [Costante · Variabile (numero)](core.valueNumber) ha l'ingresso **invia** collegato, quindi manda il suo `0` solo quando arriva l'errore.
+Quando lo sconto c'è, la console lo scrive; quando manca, al posto dell'errore nella console principale esce `0`: il blocco [Valore Numero](core.valueNumber) ha l'ingresso **invia** collegato, quindi manda il suo `0` solo quando arriva l'errore.
 
 ## Errori
 

@@ -80,11 +80,11 @@ Window «Queue»
 ```
 
 ```
-[Number field: People in the queue] value ──▶ a [Compare (== != < >): a > b] if true  ──▶ send [Constant · Variable: risorse/rosso.png] value ──▶ source [Image: image1]
-[Constant · Variable: 10] value ──▶ b                    if false ──▶ send [Constant · Variable: risorse/verde.png] value ──▶ source
+[Number field: People in the queue] value ──▶ a [Compare (== != < >): a > b] if true  ──▶ send [String value: risorse/rosso.png] value ──▶ source [Image: image1]
+[Number value: 10]        value ──▶ b                    if false ──▶ send [String value: risorse/verde.png] value ──▶ source
 ```
 
-With more than 10 people the image becomes red, otherwise green. The two [Constant · Variable (text)](core.valueText) blocks have the **send** input linked, so they send the path only after the comparison.
+With more than 10 people the image becomes red, otherwise green. The two [String value](core.valueText) blocks have the **send** input linked, so they send the path only after the comparison.
 
 ### 3. The webcam in a window
 

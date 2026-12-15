@@ -31,7 +31,7 @@ At every list that arrives, the block sends its copy backwards.
 ### 1. A list of numbers
 
 ```
-[Constant · Variable (JSON): [1,2,3]] value ──▶ list [Reverse] result ──▶ value [Print (console.log)]
+[JSON value: [1,2,3]] value ──▶ list [Reverse] result ──▶ value [Print (console.log)]
 ```
 
 It writes `[3,2,1]`.
@@ -47,7 +47,7 @@ It writes `[3,2,1]`.
 ### 3. A word backwards
 
 ```
-[Constant · Variable (text): roma] value ──▶ text [Split (empty separator)] result ──▶ list [Reverse] result ──▶ list [Join (empty separator)] text ──▶ value [Print (console.log)]
+[String value: roma] value ──▶ text [Split (empty separator)] result ──▶ list [Reverse] result ──▶ list [Join (empty separator)] text ──▶ value [Print (console.log)]
 ```
 
 It writes `amor`. In the separator of the two settings, delete the default text, leaving the box empty.

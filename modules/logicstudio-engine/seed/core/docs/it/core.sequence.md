@@ -38,18 +38,18 @@ Senza uscite aggiunte, il blocco non fa niente.
 ### 1. Preparare una finestra all'avvio
 
 ```
-[All'avvio (main)] impulso ──▶ avvia [Sequenza (then)] 1 ──▶ invia [Costante · Variabile: 0]        valore ──▶ valore [Indicatore: livello]
-                                          2 ──▶ invia [Costante · Variabile: "Pronto"] valore ──▶ testo [Etichetta: stato]
-                                          3 ──▶ invia [Costante · Variabile: true]     valore ──▶ abilitato [Pulsante: Avvia]
+[All'avvio (main)] impulso ──▶ avvia [Sequenza (then)] 1 ──▶ invia [Valore Numero: 0] valore ──▶ valore [Indicatore: livello]
+                                          2 ──▶ invia [Valore Stringa: "Pronto"] valore ──▶ testo [Etichetta: stato]
+                                          3 ──▶ invia [Valore Booleano: true]    valore ──▶ abilitato [Pulsante: Avvia]
 ```
 
-All'avvio i tre blocchi Costante · Variabile (un numero, un testo e un booleano), che hanno **invia** collegato alla Sequenza (in Proprietà mostra **invia** con l'occhio), partono in quest'ordine: prima l'[Indicatore](ui.gauge) torna a 0, poi l'[Etichetta](ui.label) mostra `Pronto`, poi il [Pulsante](ui.button) diventa premibile.
+All'avvio i tre blocchi Valore Numero, Valore Stringa e Valore Booleano, che hanno **invia** collegato alla Sequenza (in Proprietà mostra **invia** con l'occhio), partono in quest'ordine: prima l'[Indicatore](ui.gauge) torna a 0, poi l'[Etichetta](ui.label) mostra `Pronto`, poi il [Pulsante](ui.button) diventa premibile.
 
 ### 2. Pulire la console e poi scrivere
 
 ```
 [Pulsante: Nuovo giro] premuto ──▶ avvia [Sequenza (then)] 1 ──▶ pulisci [Print (console.log)]
-                                                    2 ──▶ invia [Costante · Variabile: "--- nuovo giro ---"] valore ──▶ valore [Print (console.log)]
+                                                    2 ──▶ invia [Valore Stringa: "--- nuovo giro ---"] valore ──▶ valore [Print (console.log)]
 ```
 
 A ogni clic l'impulso **1** pulisce la console principale e l'impulso **2** ci scrive la riga d'inizio. Pulire è un'operazione rapida, quindi la riga arriva dopo la pulizia; con un passo 1 lento (una richiesta web, un'attesa) l'ordine dei risultati non sarebbe garantito.

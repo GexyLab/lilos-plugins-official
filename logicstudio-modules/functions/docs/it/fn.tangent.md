@@ -49,7 +49,7 @@ Le equazioni sono semplificate: `y = x - 1`, `y = -x/4 + 1`. I numeri non razion
 `x^2` in **x₀** = 1:
 
 ```
-[Costante · Variabile: 1] valore ──▶ x₀ [Retta tangente: x^2] equazione ──▶ valore [Print (console.log)]
+[Valore Numero: 1] valore ──▶ x₀ [Retta tangente: x^2] equazione ──▶ valore [Print (console.log)]
 ```
 
 Scrive `y = 2x - 1`. **Pendenza m** è `2`, **intercetta q** `-1`, **f(x₀)** `1`, **retta normale** `y = -x/2 + 3/2`.

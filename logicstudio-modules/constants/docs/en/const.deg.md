@@ -55,5 +55,5 @@ Show with the **eye** the input **send** and the output **symbol**, and add to t
 ## See also
 
 - The other constants of the group "Classic constants": [Pi (Math.PI) · π](const.pi), [Tau (2π) · τ](const.tau), [Euler's number (Math.E) · e](const.e), [Golden ratio · φ](const.phi), [Silver ratio (1 + √2) · δS](const.silver), [Plastic number · ρ](const.plastic), [Square root of 2 (Math.SQRT2) · √2](const.sqrt2), [Square root of 1/2 (Math.SQRT1_2) · √½](const.sqrtHalf), [Square root of 3 · √3](const.sqrt3), [Natural log of 2 (Math.LN2) · ln 2](const.ln2), [Natural log of 10 (Math.LN10) · ln 10](const.ln10), [Base-2 log of e (Math.LOG2E) · log₂ e](const.log2e), [Base-10 log of e (Math.LOG10E) · log₁₀ e](const.log10e)
-- [Constants](constants): the list of all the constants, [Constant · Variable (number)](core.valueNumber) for any number
+- [Constants](constants): the list of all the constants, [Number value](core.valueNumber) for any number
 - [How a block works](ide/blocks)

@@ -128,7 +128,7 @@ Window "Growth"
 ```
 
 ```
-[Constant · Variable (JSON): [[4, 1.2], [6, 1.9], [7, 2.4], [9, 3.1], [5, 1.5]]] value ──▶ points {x, y} [Scatter: Sun and growth]
+[JSON value: [[4, 1.2], [6, 1.9], [7, 2.4], [9, 3.1], [5, 1.5]]] value ──▶ points {x, y} [Scatter: Sun and growth]
 ```
 
 Five points rising from left to right: more hours of sun (x), more centimetres (y). The box on the rightmost point says "x 9", "y 3.1 cm".

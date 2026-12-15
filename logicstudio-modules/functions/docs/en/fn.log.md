@@ -39,7 +39,7 @@ In functions written as a text (for example in [Evaluate f(x)](fn.eval)) `ln` is
 Function **ln x**, **x** = 2.718281828459045 (the number e): the result is `1`.
 
 ```
-[Constant · Variable: 1000] value ──▶ x [Logarithms: log₁₀ x] result ──▶ value [Print (console.log)]
+[Number value: 1000] value ──▶ x [Logarithms: log₁₀ x] result ──▶ value [Print (console.log)]
 ```
 
 With **log₁₀ x** it writes `3`.

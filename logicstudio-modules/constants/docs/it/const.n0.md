@@ -58,5 +58,5 @@ Mostra con l'**occhio** l'ingresso **invia** e le uscite **simbolo** e **unità*
 ## Vedi anche
 
 - Le altre costanti del gruppo «Fisico-chimiche»: [Costante dei gas · R](const.R), [Costante di Faraday · F](const.F), [Costante di Stefan-Boltzmann · σ](const.sigma), [Costante di spostamento di Wien · b](const.b), [Volume molare del gas ideale (0 °C, 1 atm) · Vm](const.Vm), [Atmosfera standard · atm](const.atm), [Zero Celsius in kelvin · T₀](const.T0)
-- [Costanti](constants): l'elenco di tutte le costanti, [Costante · Variabile (numero)](core.valueNumber) per un numero qualsiasi
+- [Costanti](constants): l'elenco di tutte le costanti, [Valore Numero](core.valueNumber) per un numero qualsiasi
 - [Come funziona un blocco](ide/blocks)

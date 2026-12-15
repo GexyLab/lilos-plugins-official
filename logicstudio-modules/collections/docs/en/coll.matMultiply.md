@@ -36,8 +36,8 @@ The block waits until it has **a** and **b**; then, at every new value on either
 ### 1. 2 × 3 by 3 × 2
 
 ```
-[Constant · Variable (JSON): [[1,2,3],[4,5,6]]]     value ──▶ a  [A × B] result ──▶ value [Print (console.log)]
-[Constant · Variable (JSON): [[1,0],[0,1],[1,1]]]   value ──▶ b
+[JSON value: [[1,2,3],[4,5,6]]]   value ──▶ a  [A × B] result ──▶ value [Print (console.log)]
+[JSON value: [[1,0],[0,1],[1,1]]] value ──▶ b
 ```
 
 It writes `[[4,5],[10,11]]`. For example the first cell is `1×1 + 2×0 + 3×1 = 4`.

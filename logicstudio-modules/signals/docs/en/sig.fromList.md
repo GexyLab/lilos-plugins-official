@@ -48,7 +48,7 @@ A **complex** signal has a real and an imaginary part: `z[n] = x[n] + j·y[n]`. 
 A list of 8 readings taken every 0.5 seconds (fs = 2 Hz) becomes a signal:
 
 ```
-[Constant · Variable: [1, 2, 3, 4, 5, 6, 7, 8]] value ──▶ samples [Signal from list] signal ──▶ signal [Measures (RMS, peak, mean)]
+[JSON value: [1, 2, 3, 4, 5, 6, 7, 8]] value ──▶ samples [Signal from list] signal ──▶ signal [Measures (RMS, peak, mean)]
 ```
 
 With **fs** 2 and **t₀** 0 the samples are at times `0, 0.5, 1, 1.5…`. The list `[1, 2, 3]` with fs 2 gives `{ "fs": 2, "t0": 0, "samples": [1, 2, 3] }`.
@@ -58,8 +58,8 @@ With **fs** 2 and **t₀** 0 the samples are at times `0, 0.5, 1, 1.5…`. The l
 Two lists, real part and imaginary part, of the same length:
 
 ```
-[Constant · Variable: real]      value ──▶ samples        [Signal from list] signal ──▶ signal [FFT (np.fft.fft)]
-[Constant · Variable: imaginary] value ──▶ imaginary part
+[String value: real]      value ──▶ samples        [Signal from list] signal ──▶ signal [FFT (np.fft.fft)]
+[String value: imaginary] value ──▶ imaginary part
 ```
 
 With `[1, 2, 3]` and `[0, 1, 0]` it sends `{ "samples": [1, 2, 3], "im": [0, 1, 0], … }`.

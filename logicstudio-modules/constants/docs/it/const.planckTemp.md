@@ -56,5 +56,5 @@ Mostra con l'**occhio** l'ingresso **invia** e le uscite **simbolo** e **unità*
 ## Vedi anche
 
 - Le altre costanti del gruppo «Gravitazione e unità di Planck»: [Costante di gravitazione universale · G](const.G), [Lunghezza di Planck · lP](const.planckLength), [Massa di Planck · mP](const.planckMass), [Tempo di Planck · tP](const.planckTime)
-- [Costanti](constants): l'elenco di tutte le costanti, [Costante · Variabile (numero)](core.valueNumber) per un numero qualsiasi
+- [Costanti](constants): l'elenco di tutte le costanti, [Valore Numero](core.valueNumber) per un numero qualsiasi
 - [Come funziona un blocco](ide/blocks)

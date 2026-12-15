@@ -49,7 +49,7 @@ Finestra «Attesa»
 
 ```
 [Intervallo (setInterval): 1 s] impulso ──▶ più [Incrementa (++)] conteggio ──▶ a [Moltiplicazione (×)] risultato ──▶ valore (0–100) [Barra: Preparazione…]
-                                         [Costante · Variabile: 10] valore ──▶ b
+                                         [Valore Numero: 10] valore ──▶ b
 ```
 
 Ogni secondo il blocco [Incrementa (++)](core.increment) sale di 1 e la [Moltiplicazione (×)](core.multiply) lo porta in percentuale: la barra mostra 10%, 20%… e dopo 10 secondi 100%. Dopo, il conteggio continua (110, 120…) ma la barra resta piena.
@@ -64,7 +64,7 @@ Finestra «Pausa»
 
 ```
 [Intervallo (setInterval): 1 s] impulso ──▶ più [Incrementa (++)] conteggio ──▶ b [Sottrazione (−)] risultato ──▶ valore (0–100) [Barra: Tempo rimasto]
-                                        [Costante · Variabile: 100] valore ──▶ a
+                                        [Valore Numero: 100] valore ──▶ a
 ```
 
 Per una pausa di 100 secondi: la [Sottrazione (−)](core.subtract) calcola 100 − secondi passati, e la barra si svuota di un centesimo al secondo, senza numero accanto. Sotto lo zero la barra resta vuota.

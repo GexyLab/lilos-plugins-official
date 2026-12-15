@@ -55,7 +55,7 @@ The **Also written** column is for [Convert (from · to)](unit.convert) and [Par
 ### 1. 90 ° to rad
 
 ```
-[Constant · Variable: 90] value ──▶ value [Angle: ° · rad] result ──▶ value [Print (console.log)]
+[Number value: 90] value ──▶ value [Angle: ° · rad] result ──▶ value [Print (console.log)]
 ```
 
 Writes `1.57079632679`.
@@ -65,7 +65,7 @@ With **Round** and 2 **Decimals** it writes `1.57`.
 ### 2. 0.5 rev to °
 
 ```
-[Constant · Variable: 0.5] value ──▶ value [Angle: rev · °] result ──▶ value [Print (console.log)]
+[Number value: 0.5] value ──▶ value [Angle: rev · °] result ──▶ value [Print (console.log)]
 ```
 
 Writes `180`.

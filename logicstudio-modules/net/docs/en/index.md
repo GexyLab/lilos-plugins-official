@@ -82,7 +82,7 @@ Every 5 minutes the program calls a site and, with the [lilOS blocks](lilos), ap
 
 ```
 [Number field: measure] value ──▶ temp [Object literal { }] object ──▶ body [HTTP request (fetch)] status ──▶ a [Compare (== != < >): a < b] if false ──▶ send [Notify: "The server refused the measure"]
-[Button: Send]        pressed ──────────────────────────────────────▶ send            [Constant · Variable: 300] value ──▶ b
+[Button: Send]        pressed ──────────────────────────────────────▶ send            [Number value: 300] value ──▶ b
                                                                           [HTTP request (fetch)] Exception ──▶ send [Notify: "Server not reachable"]
 ```
 

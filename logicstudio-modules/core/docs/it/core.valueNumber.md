@@ -1,10 +1,10 @@
-# Costante · Variabile (numero)
+# Valore Numero
 
 `core.valueNumber` · Valori · [Blocchi di base](core) · versione 1
 
 Dà un **numero** scritto nelle sue impostazioni. Di serie è una **costante**: il numero esce all'avvio dello schema e non cambia. Se colleghi qualcosa al suo ingresso **imposta** diventa una **variabile**: il numero che arriva prende il posto di quello attuale.
 
-È uno dei quattro blocchi Costante · Variabile, uno per ogni tipo di dato: numero, [testo](core.valueText), [booleano](core.valueBool) e [JSON](core.valueJson). Funzionano tutti allo stesso modo; cambia solo il tipo del valore. Dalla versione 2.1.0 di Blocchi di base prendono il posto del vecchio blocco unico [Costante · Variabile](core.value), che aveva l'impostazione **Tipo**.
+È uno dei quattro blocchi Valore, uno per ogni tipo di dato: Valore Numero, [Valore Stringa](core.valueText), [Valore Booleano](core.valueBool) e [Valore JSON](core.valueJson). Funzionano tutti allo stesso modo; cambia solo il tipo del valore. Dalla versione 2.1.0 di Blocchi di base prendono il posto del vecchio blocco unico [Costante · Variabile](core.value), che aveva l'impostazione **Tipo**.
 
 ## Ingressi
 
@@ -52,8 +52,8 @@ Per una variabile da leggere in un momento diverso da quando la scrivi puoi usar
 ### 1. Due costanti da sommare
 
 ```
-[Costante · Variabile (numero): 2] valore ──▶ a  [Somma (+)] risultato ──▶ valore [Print (console.log)]
-[Costante · Variabile (numero): 3] valore ──▶ b
+[Valore Numero: 2] valore ──▶ a  [Somma (+)] risultato ──▶ valore [Print (console.log)]
+[Valore Numero: 3] valore ──▶ b
 ```
 
 Niente collegato agli ingressi nascosti. All'avvio la console mostra `2` e poi `5` (la [Somma (+)](core.add) gira a ogni valore che arriva).
@@ -61,7 +61,7 @@ Niente collegato agli ingressi nascosti. All'avvio la console mostra `2` e poi `
 ### 2. Una variabile: la soglia scelta dall'utente
 
 ```
-[Cursore: Soglia] valore ──▶ imposta [Costante · Variabile (numero): 30] valore ──▶ b [Confronto (== ≠ < >): a > b]
+[Cursore: Soglia] valore ──▶ imposta [Valore Numero: 30] valore ──▶ b [Confronto (== ≠ < >): a > b]
 [Intervallo (setInterval): 5 s] impulso ──▶ … temperatura ──▶ a
 ```
 
@@ -75,7 +75,7 @@ Valore `30`. All'avvio il confronto riceve 30; ogni volta che l'utente sposta il
 
 ## Vedi anche
 
-- [Costante · Variabile (testo)](core.valueText), [Costante · Variabile (booleano)](core.valueBool) e [Costante · Variabile (JSON)](core.valueJson) per gli altri tipi di dato
+- [Valore Stringa](core.valueText), [Valore Booleano](core.valueBool) e [Valore JSON](core.valueJson) per gli altri tipi di dato
 - [Costanti](constants) per π, la velocità della luce e le altre costanti già pronte
 - [Memoria (set · get)](core.store) per un valore da scrivere e leggere in momenti diversi, che si può anche svuotare
 - [All'avvio (main)](core.onStart) per un semplice impulso alla partenza

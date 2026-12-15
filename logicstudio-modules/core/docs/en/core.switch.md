@@ -49,7 +49,7 @@ Add three outputs and name them `rosso`, `giallo`, `verde`:
 [Selection: color] value ──▶ value [Switch · Case] rosso     ──▶ send [Notify: Stop]
                                            giallo    ──▶ send [Notify: Slow down]
                                            verde     ──▶ send [Notify: Go]
-                                           otherwise ──▶ send [Constant · Variable: "unknown color"] value ──▶ value [Print (console.log)]
+                                           otherwise ──▶ send [String value: "unknown color"] value ──▶ value [Print (console.log)]
 ```
 
 If the [Selection](ui.select) sends `giallo`, the notification **Slow down** goes off. If it sends `blu`, **otherwise** goes off and the console writes `unknown color`.

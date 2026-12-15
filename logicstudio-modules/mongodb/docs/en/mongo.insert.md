@@ -57,7 +57,7 @@ When a value arrives on **run**, the block builds the document and inserts it wi
 [Interval (setInterval): 60 s] pulse ──▶ read [Now (date and time)] ISO ──▶ quando [MongoDB · Insert (insertOne · insertMany)] ids ──▶ value [Print (console.log)]
                                pulse ──▶ run
 [Number field: temperatura]    value ──▶ valore
-[Constant · Variable: "serra"] value ──▶ sensore
+[String value: "serra"]        value ──▶ sensore
 ```
 
 The pulse of the [Interval (setInterval)](core.every) reads the time with [Now (date and time)](core.now) and starts the block on **run**; the values arrive at the added inputs: every minute a document `{"sensore": "serra", "valore": 22.5, "quando": "2026-11-11T10:05:00.000Z"}`. The `quando` field is a text; to save a real date send it `{"$date": "2026-11-11T10:05:00.000Z"}` built with [Object literal { }](core.compose).

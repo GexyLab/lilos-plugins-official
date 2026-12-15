@@ -41,8 +41,8 @@ At every pair (r, θ) the block computes `x = r × cos θ` and `y = r × sin θ`
 ### 1. A point on the y axis
 
 ```
-[Constant · Variable: 2] value ──▶ r (distance) [Polar → cartesian: °] y ──▶ value [Print (console.log)]
-[Constant · Variable: 90] value ──▶ θ (angle)
+[Number value: 2] value ──▶ r (distance) [Polar → cartesian: °] y ──▶ value [Print (console.log)]
+[Number value: 90] value ──▶ θ (angle)
 ```
 
 Writes `2`. The x is `0`.

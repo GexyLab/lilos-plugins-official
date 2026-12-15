@@ -57,7 +57,7 @@ Window «Fridge»
 
 ```
 [readFile: ~/fridge.txt] content ──▶ value [Type cast: number] result ──▶ a [Compare (== != < >): a > b] result ──▶ on [Lamp: Too hot]
-[Constant · Variable: 8] value ──▶ b [Compare (== != < >)]
+[Number value: 8]        value ──▶ b [Compare (== != < >)]
 ```
 
 At 9 degrees the red lamp turns on; at 6 it turns off.
@@ -75,14 +75,14 @@ Window «Service»
 Add to the [Switch · Case](core.switch) block the outputs **ok**, **warning**, **error**:
 
 ```
-[Constant · Variable: yes] value ──▶ on [Lamp: Service status]
+[Boolean value: yes] value ──▶ on [Lamp: Service status]
 [Interval (setInterval): 30 s] pulse ──▶ read [readFile: ~/status.txt] content ──▶ text [Trim spaces (trim)] result ──▶ value [Switch · Case]
-[Switch · Case] ok      ──▶ send [Constant · Variable: green]  value ──▶ color [Lamp: Service status]
-        warning ──▶ send [Constant · Variable: yellow] value ──▶ color
-        error   ──▶ send [Constant · Variable: red]    value ──▶ color
+[Switch · Case] ok      ──▶ send [String value: green] value ──▶ color [Lamp: Service status]
+        warning ──▶ send [String value: yellow] value ──▶ color
+        error   ──▶ send [String value: red]    value ──▶ color
 ```
 
-The file `status.txt` contains one word: `ok`, `warning` or `error`. The first [Constant · Variable (Boolean)](core.valueBool) block (nothing on **send**) turns the lamp on at the start; the other three, [Constant · Variable (text)](core.valueText) blocks, have the **send** input linked (show it with the eye next to the port, in the Properties), so they send the color only when needed. Until the file is read, the lamp is on in its color from the Properties.
+The file `status.txt` contains one word: `ok`, `warning` or `error`. The first [Boolean value](core.valueBool) block (nothing on **send**) turns the lamp on at the start; the other three, [String value](core.valueText) blocks, have the **send** input linked (show it with the eye next to the port, in the Properties), so they send the color only when needed. Until the file is read, the lamp is on in its color from the Properties.
 
 ## Accessibility
 

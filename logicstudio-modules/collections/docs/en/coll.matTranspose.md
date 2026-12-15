@@ -31,7 +31,7 @@ At every matrix that arrives, the block sends the transpose: the cell in row *i*
 ### 1. A 2 × 3 matrix
 
 ```
-[Constant · Variable (JSON): [[1,2,3],[4,5,6]]] value ──▶ matrix [Transpose] matrix ──▶ value [Print (console.log)]
+[JSON value: [[1,2,3],[4,5,6]]] value ──▶ matrix [Transpose] matrix ──▶ value [Print (console.log)]
 ```
 
 It writes `[[1,4],[2,5],[3,6]]` (3 × 2).

@@ -65,7 +65,7 @@ The **Also written** column is for [Convert (from · to)](unit.convert) and [Par
 ### 1. 1 gal US to L
 
 ```
-[Constant · Variable: 1] value ──▶ value [Volume: gal US · L] result ──▶ value [Print (console.log)]
+[Number value: 1] value ──▶ value [Volume: gal US · L] result ──▶ value [Print (console.log)]
 ```
 
 Writes `3.785411784`.
@@ -75,7 +75,7 @@ With **Round** and 2 **Decimals** it writes `3.79`.
 ### 2. 500 mL to fl oz US
 
 ```
-[Constant · Variable: 500] value ──▶ value [Volume: mL · fl oz US] result ──▶ value [Print (console.log)]
+[Number value: 500] value ──▶ value [Volume: mL · fl oz US] result ──▶ value [Print (console.log)]
 ```
 
 Writes `16.9070113509`.

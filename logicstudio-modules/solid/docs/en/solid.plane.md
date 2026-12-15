@@ -37,9 +37,9 @@ The equation is written without the terms that are 0 and without the coefficient
 ### 1. The horizontal plane at height 5
 
 ```
-[Constant · Variable: [0,0,5]] value ──▶ point 1  [Plane through 3 points] equation ──▶ value [Print (console.log)]
-[Constant · Variable: [1,0,5]] value ──▶ point 2                           normal (unit) ──▶ value [Print (console.log)]
-[Constant · Variable: [0,1,5]] value ──▶ point 3
+[JSON value: [0,0,5]] value ──▶ point 1  [Plane through 3 points] equation ──▶ value [Print (console.log)]
+[JSON value: [1,0,5]] value ──▶ point 2                           normal (unit) ──▶ value [Print (console.log)]
+[JSON value: [0,1,5]] value ──▶ point 3
 ```
 
 Writes these lines, one per output:
@@ -52,9 +52,9 @@ z - 5 = 0
 ### 2. The plane through the three axes (1, 0, 0), (0, 1, 0), (0, 0, 1)
 
 ```
-[Constant · Variable: [1,0,0]] value ──▶ point 1  [Plane through 3 points] plane {a, b, c, d} ──▶ value [Print (console.log)]
-[Constant · Variable: [0,1,0]] value ──▶ point 2                           equation ──▶ value [Print (console.log)]
-[Constant · Variable: [0,0,1]] value ──▶ point 3                           triangle area ──▶ value [Print (console.log)]
+[JSON value: [1,0,0]] value ──▶ point 1  [Plane through 3 points] plane {a, b, c, d} ──▶ value [Print (console.log)]
+[JSON value: [0,1,0]] value ──▶ point 2                           equation ──▶ value [Print (console.log)]
+[JSON value: [0,0,1]] value ──▶ point 3                           triangle area ──▶ value [Print (console.log)]
 ```
 
 Writes these lines, one per output:

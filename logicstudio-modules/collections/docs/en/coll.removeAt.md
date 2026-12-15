@@ -34,8 +34,8 @@ The block waits until it has **list** and **index**, then at every new value it 
 ### 1. Removing the last
 
 ```
-[Constant · Variable (JSON): [1,2,3]] value ──▶ list  [Remove (splice)] result  ──▶ value [Print (console.log)]
-[Constant · Variable: -1]             value ──▶ index             removed ──▶ value [Print (console.log)]
+[JSON value: [1,2,3]] value ──▶ list  [Remove (splice)] result  ──▶ value [Print (console.log)]
+[Number value: -1]    value ──▶ index             removed ──▶ value [Print (console.log)]
 ```
 
 The two consoles write `[1,2]` and `3`.
@@ -44,20 +44,20 @@ The two consoles write `[1,2]` and `3`.
 
 ```
 [Store (set · get): Send when set] value ──▶ list  [Remove (splice)] result ──▶ set [Store (set · get)]
-[Button: Next] pressed ──▶ send [Constant · Variable: 0] value ──▶ index    removed ──▶ value [Print (console.log)]
+[Button: Next] pressed ──▶ send [Number value: 0] value ──▶ index    removed ──▶ value [Print (console.log)]
 ```
 
-Give the **set** input of the Store (set · get) block the starting value `["Anna","Bruno","Carla"]`, remove "starts it" from the **list** input and, in the Properties, show the **send** input of the [Constant · Variable (number)](core.valueNumber) with its eye and link the Button to it: the block then sends only on the pulse, not at the start. At every click on the [Button](ui.button) the Constant · Variable sends 0 on **index**: the console writes `Anna`, then `Bruno`, then `Carla`, and the Store block keeps who is left. At the fourth click the queue is empty and the output is «Indice fuori dalla lista».
+Give the **set** input of the Store (set · get) block the starting value `["Anna","Bruno","Carla"]`, remove "starts it" from the **list** input and, in the Properties, show the **send** input of the [Number value](core.valueNumber) with its eye and link the Button to it: the block then sends only on the pulse, not at the start. At every click on the [Button](ui.button) the Number value block sends 0 on **index**: the console writes `Anna`, then `Bruno`, then `Carla`, and the Store block keeps who is left. At the fourth click the queue is empty and the output is «Indice fuori dalla lista».
 
 ### 3. Removing a value by searching for it
 
 ```
-[Constant · Variable (JSON): ["a","b","c"]] value ──▶ list  [Includes · IndexOf] index ──▶ index [Remove (splice)] result ──▶ value [Print (console.log)]
-[Constant · Variable (text): b]             value ──▶ value
-[Constant · Variable (JSON): ["a","b","c"]] value ──▶ list [Remove (splice)]
+[JSON value: ["a","b","c"]] value ──▶ list  [Includes · IndexOf] index ──▶ index [Remove (splice)] result ──▶ value [Print (console.log)]
+[String value: b]           value ──▶ value
+[JSON value: ["a","b","c"]] value ──▶ list [Remove (splice)]
 ```
 
-(The same Constant · Variable block linked to two blocks.) [Includes · IndexOf](coll.contains) finds `b` at position 1 and the console writes `["a","c"]`. Careful: if you look for a value that is not there (`z`), the index is -1 and the block removes the **last** item (`["a","b"]`). Check **found** first, for example with [If · Else](core.if), or use [Filter](coll.filter) with "a ≠ b", which removes all the equal items and does not go wrong if the value is missing.
+(The same JSON value block linked to two blocks.) [Includes · IndexOf](coll.contains) finds `b` at position 1 and the console writes `["a","c"]`. Careful: if you look for a value that is not there (`z`), the index is -1 and the block removes the **last** item (`["a","b"]`). Check **found** first, for example with [If · Else](core.if), or use [Filter](coll.filter) with "a ≠ b", which removes all the equal items and does not go wrong if the value is missing.
 
 ## Errors
 

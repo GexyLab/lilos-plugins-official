@@ -58,7 +58,7 @@ La colonna **Si scrive anche** vale per [Converti (da · a)](unit.convert) e [Le
 ### 1. 2000 kcal in kWh
 
 ```
-[Costante · Variabile: 2000] valore ──▶ valore [Energia: kcal · kWh] risultato ──▶ valore [Print (console.log)]
+[Valore Numero: 2000] valore ──▶ valore [Energia: kcal · kWh] risultato ──▶ valore [Print (console.log)]
 ```
 
 Scrive `2.32444444444`.
@@ -68,7 +68,7 @@ Con **Arrotonda** e 2 **Decimali** scrive `2.32`.
 ### 2. 1 kWh in MJ
 
 ```
-[Costante · Variabile: 1] valore ──▶ valore [Energia: kWh · MJ] risultato ──▶ valore [Print (console.log)]
+[Valore Numero: 1] valore ──▶ valore [Energia: kWh · MJ] risultato ──▶ valore [Print (console.log)]
 ```
 
 Scrive `3.6`.

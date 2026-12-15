@@ -45,7 +45,7 @@ An empty list gives `[]`.
 ### 1. Numbers and texts
 
 ```
-[Constant · Variable (JSON): [1,"1",1,2,2]] value ──▶ list [Distinct] result ──▶ value [Print (console.log)]
+[JSON value: [1,"1",1,2,2]] value ──▶ list [Distinct] result ──▶ value [Print (console.log)]
 ```
 
 It writes `[1,"1",2]`.
@@ -53,7 +53,7 @@ It writes `[1,"1",2]`.
 ### 2. The customers' cities
 
 ```
-[Constant · Variable (JSON): [{"nome":"Anna","città":"Roma"},{"nome":"Bruno","città":"Milano"},{"nome":"Carla","città":"Roma"}]] value ──▶ list [Map field: città] result ──▶ list [Distinct] result ──▶ value [Print (console.log)]
+[JSON value: [{"nome":"Anna","città":"Roma"},{"nome":"Bruno","città":"Milano"},{"nome":"Carla","città":"Roma"}]] value ──▶ list [Map field: città] result ──▶ list [Distinct] result ──▶ value [Print (console.log)]
 ```
 
 It writes `["Roma","Milano"]`. Without [Map field](coll.pluck), with **Field** `città` on Distinct, you would get the customers instead (Anna and Bruno), one per city.

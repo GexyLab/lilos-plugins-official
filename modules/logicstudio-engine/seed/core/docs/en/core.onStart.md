@@ -50,10 +50,10 @@ For the general rules see [How a block works](ide/blocks).
 ### 1. A message at start
 
 ```
-[On start (main)] pulse ──▶ send [Constant · Variable (text): "Program started"] value ──▶ value [Print (console.log): information]
+[On start (main)] pulse ──▶ send [String value: "Program started"] value ──▶ value [Print (console.log): information]
 ```
 
-At every start the console writes `Program started`. You get the same with the [Constant · Variable (text)](core.valueText) block alone, with nothing linked to **send** (so it sends the value once when the schema starts); On start (main) is useful when the same block must also start for other reasons: with a link on **send**, the block sends only at every pulse, and the pulse of On start (main) gives it its start too.
+At every start the console writes `Program started`. You get the same with the [String value](core.valueText) block alone, with nothing linked to **send** (so it sends the value once when the schema starts); On start (main) is useful when the same block must also start for other reasons: with a link on **send**, the block sends only at every pulse, and the pulse of On start (main) gives it its start too.
 
 ### 2. A question to the user as soon as it starts
 
@@ -76,7 +76,7 @@ The [Sequence (then)](core.sequence) block has three added outputs, **1**, **2**
 ## See also
 
 - [Interval (setInterval)](core.every) for pulses that repeat
-- The Constant · Variable blocks (for example [Constant · Variable (number)](core.valueNumber)), which send by themselves at start if **send** is not linked
+- The value blocks (for example [Number value](core.valueNumber)), which send by themselves at start if **send** is not linked
 - [Sequence (then)](core.sequence)
 - [Testing and active programs](ide/run)
 - [How a block works](ide/blocks)

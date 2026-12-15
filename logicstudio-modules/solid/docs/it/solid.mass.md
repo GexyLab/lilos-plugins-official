@@ -76,7 +76,7 @@ Le densità sono valori tipici (la lega, l'umidità e la temperatura le fanno va
 ### 1. Un blocco di acciaio da 2 litri
 
 ```
-[Costante · Variabile: 2] valore ──▶ volume  [Massa da volume e materiale: Acciaio, L] massa (kg) ──▶ valore [Print (console.log)]
+[Valore Numero: 2] valore ──▶ volume  [Massa da volume e materiale: Acciaio, L] massa (kg) ──▶ valore [Print (console.log)]
                                                                                        peso (N) ──▶ valore [Print (console.log)]
 ```
 
@@ -94,7 +94,7 @@ Il peso è nascosto di serie.
 ### 2. Un cubo di calcestruzzo da 1 m³, con la densità scelta nelle Proprietà
 
 ```
-[Costante · Variabile: 1] valore ──▶ volume  [Massa da volume e materiale: Calcestruzzo, m³] massa (kg) ──▶ valore [Print (console.log)]
+[Valore Numero: 1] valore ──▶ volume  [Massa da volume e materiale: Calcestruzzo, m³] massa (kg) ──▶ valore [Print (console.log)]
                                                                                              densità (kg/m³) ──▶ valore [Print (console.log)]
 ```
 
@@ -110,8 +110,8 @@ Scrive queste righe, una per uscita:
 ### 3. Un materiale tuo: 250 cm³ di una resina da 1180 kg/m³
 
 ```
-[Costante · Variabile: 250] valore ──▶ volume            [Massa da volume e materiale: Altro: l'ingresso «densità», cm³] massa (kg) ──▶ valore [Print (console.log)]
-[Costante · Variabile: 1180] valore ──▶ densità (kg/m³)
+[Valore Numero: 250] valore ──▶ volume            [Massa da volume e materiale: Altro: l'ingresso «densità», cm³] massa (kg) ──▶ valore [Print (console.log)]
+[Valore Numero: 1180] valore ──▶ densità (kg/m³)
 ```
 
 Impostazioni: **Materiale** = Altro: l'ingresso «densità»; **Unità del volume** = cm³ (mL).

@@ -56,7 +56,7 @@ With **Choose the prefix** the block changes the unit's prefix, when the unit al
 ### 1. A temperature with one decimal
 
 ```
-[Constant · Variable: 21.456] value ──▶ value [Format measure] text ──▶ text [Label]
+[Number value: 21.456] value ──▶ value [Format measure] text ──▶ text [Label]
 ```
 
 With **unit** `°C` (the input's starting value) and **Decimals** 1, the label shows `21.5 °C`.

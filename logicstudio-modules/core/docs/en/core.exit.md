@@ -45,8 +45,8 @@
 ### 1. An exit code for a script
 
 ```
-[Compare (== != < >): a > b] if true  ──▶ send [Constant · Variable: 1] value ──▶ value [Exit]
-[Compare (== != < >): a > b] if false ──▶ send [Constant · Variable: 0] value ──▶ value [Exit]
+[Compare (== != < >): a > b] if true  ──▶ send [Number value: 1] value ──▶ value [Exit]
+[Compare (== != < >): a > b] if false ──▶ send [Number value: 0] value ──▶ value [Exit]
 ```
 
 From a terminal of the computer, `lilos logic run controllo.lsch && echo all good` writes «all good» only if the comparison is false (code 0).

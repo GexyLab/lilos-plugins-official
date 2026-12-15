@@ -58,7 +58,7 @@ Scrive `[2,4]`; il modulo è 4.47213595499958 e le formule sono `{"x":"2x","y":"
 Funzione `x^2 + 3x*y + y^2` e il punto `[1, 2]`:
 
 ```
-[Costante · Variabile (JSON): [1, 2]] valore ──▶ punto [Gradiente ∇f: x^2 + 3x*y + y^2] lista ──▶ valore [Print (console.log)]
+[Valore JSON: [1, 2]] valore ──▶ punto [Gradiente ∇f: x^2 + 3x*y + y^2] lista ──▶ valore [Print (console.log)]
 ```
 
 Scrive `[8,7]`.

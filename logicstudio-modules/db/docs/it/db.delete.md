@@ -74,7 +74,7 @@ Ogni volta che il programma parte, la tabella `temporanea` si svuota.
 
 ```
 [SQL · Elimina (DELETE)] righe cancellate ──▶ a [Confronto (== ≠ < >): a = b] se falso ──▶ invia [Notify: "Ne ho cancellate più del previsto"]
-                                                [Costante · Variabile: 1] valore ──▶ b
+                                                [Valore Numero: 1] valore ──▶ b
 ```
 
 Per essere sicuro di cancellarne una sola, controlla **righe cancellate**: se non è 1, avvisa. Per annullare davvero, fai la cancellazione dentro una [SQL · Transazione (BEGIN · COMMIT · ROLLBACK)](db.transaction) e usa **annulla**.

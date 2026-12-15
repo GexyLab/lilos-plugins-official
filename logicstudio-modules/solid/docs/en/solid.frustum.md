@@ -39,9 +39,9 @@ With *r* = *R* the frustum becomes a cylinder.
 ### 1. A bucket: radii 12 and 9, height 20
 
 ```
-[Constant · Variable: 12] value ──▶ big radius   [Frustum of a cone] volume ──▶ value [Print (console.log)]
-[Constant · Variable: 9] value ──▶ small radius                      apothem (slant height) ──▶ value [Print (console.log)]
-[Constant · Variable: 20] value ──▶ height                           lateral area ──▶ value [Print (console.log)]
+[Number value: 12] value ──▶ big radius   [Frustum of a cone] volume ──▶ value [Print (console.log)]
+[Number value: 9] value ──▶ small radius                      apothem (slant height) ──▶ value [Print (console.log)]
+[Number value: 20] value ──▶ height                           lateral area ──▶ value [Print (console.log)]
 ```
 
 Writes these lines, one per output:
@@ -55,9 +55,9 @@ Writes these lines, one per output:
 ### 2. With equal radii it is a cylinder
 
 ```
-[Constant · Variable: 2] value ──▶ big radius    [Frustum of a cone] volume ──▶ value [Print (console.log)]
-[Constant · Variable: 2] value ──▶ small radius                      total area ──▶ value [Print (console.log)]
-[Constant · Variable: 5] value ──▶ height
+[Number value: 2] value ──▶ big radius    [Frustum of a cone] volume ──▶ value [Print (console.log)]
+[Number value: 2] value ──▶ small radius                      total area ──▶ value [Print (console.log)]
+[Number value: 5] value ──▶ height
 ```
 
 Writes these lines, one per output:

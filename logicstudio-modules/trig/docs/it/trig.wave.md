@@ -58,7 +58,7 @@ dove `forma(θ)` va sempre da −1 a 1, secondo la **Forma**:
 ### 1. Una sinusoide a un tempo dato
 
 ```
-[Costante · Variabile: 0.25] valore ──▶ t (secondi) [Onda: sinusoide, 1 Hz] valore ──▶ valore [Print (console.log)]
+[Valore Numero: 0.25] valore ──▶ t (secondi) [Onda: sinusoide, 1 Hz] valore ──▶ valore [Print (console.log)]
 ```
 
 Scrive `1` (un quarto di periodo). Con t = 0,125 scrive `0.707106781186547`.

@@ -54,8 +54,8 @@ Un punto con due valori `[x, y]` vale `[x, y, 0]`: per **Scala** due fattori `[2
 ### 1. Ruotare un punto di 90° attorno a z
 
 ```
-[Costante · Variabile: [1,0,0]] valore ──▶ punto o lista di punti  [Trasforma punti: Ruota attorno all'asse z per il centro] punto o lista di punti ──▶ valore [Print (console.log)]
-[Costante · Variabile: 90] valore ──▶ angolo
+[Valore JSON: [1,0,0]] valore ──▶ punto o lista di punti  [Trasforma punti: Ruota attorno all'asse z per il centro] punto o lista di punti ──▶ valore [Print (console.log)]
+[Valore Numero: 90] valore ──▶ angolo
 ```
 
 Impostazioni: **Trasformazione** = Ruota attorno all'asse z per il centro.
@@ -65,8 +65,8 @@ Scrive `[0,1,0]`.
 ### 2. Spostare tre punti insieme
 
 ```
-[Costante · Variabile: [[0,0,0],[1,0,0],[1,1,0]]] valore ──▶ punto o lista di punti  [Trasforma punti: Trasla del vettore] punto o lista di punti ──▶ valore [Print (console.log)]
-[Costante · Variabile: [10,20,30]] valore ──▶ vettore (spostamento, fattori, asse)
+[Valore JSON: [[0,0,0],[1,0,0],[1,1,0]]] valore ──▶ punto o lista di punti  [Trasforma punti: Trasla del vettore] punto o lista di punti ──▶ valore [Print (console.log)]
+[Valore JSON: [10,20,30]] valore ──▶ vettore (spostamento, fattori, asse)
 ```
 
 Impostazioni: **Trasformazione** = Trasla del vettore.
@@ -78,9 +78,9 @@ Una lista di punti esce come una lista di punti.
 ### 3. Raddoppiare un punto rispetto a un centro
 
 ```
-[Costante · Variabile: [3,3,3]] valore ──▶ punto o lista di punti                [Trasforma punti: Scala dei fattori [kx, ky, kz] dal centro] punto o lista di punti ──▶ valore [Print (console.log)]
-[Costante · Variabile: [2,2,2]] valore ──▶ vettore (spostamento, fattori, asse)
-[Costante · Variabile: [1,1,1]] valore ──▶ centro
+[Valore JSON: [3,3,3]] valore ──▶ punto o lista di punti                [Trasforma punti: Scala dei fattori [kx, ky, kz] dal centro] punto o lista di punti ──▶ valore [Print (console.log)]
+[Valore JSON: [2,2,2]] valore ──▶ vettore (spostamento, fattori, asse)
+[Valore JSON: [1,1,1]] valore ──▶ centro
 ```
 
 Impostazioni: **Trasformazione** = Scala dei fattori [kx, ky, kz] dal centro.

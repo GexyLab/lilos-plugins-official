@@ -76,7 +76,7 @@ Finestra «Confronto»
 ```
 
 ```
-[Costante · Variabile (JSON): {"Velocità": {"Auto A": 8, "Auto B": 6}, "Costo": {"Auto A": 5, "Auto B": 8}, "Qualità": {"Auto A": 7, "Auto B": 6}, "Sicurezza": {"Auto A": 9, "Auto B": 7}, "Comfort": {"Auto A": 6, "Auto B": 8}}] valore ──▶ dati [Radar: Auto]
+[Valore JSON: {"Velocità": {"Auto A": 8, "Auto B": 6}, "Costo": {"Auto A": 5, "Auto B": 8}, "Qualità": {"Auto A": 7, "Auto B": 6}, "Sicurezza": {"Auto A": 9, "Auto B": 7}, "Comfort": {"Auto A": 6, "Auto B": 8}}] valore ──▶ dati [Radar: Auto]
 ```
 
 Cinque assi e due figure con la legenda «Auto A» e «Auto B». Con Minimo 0 e Massimo 10 un voto 10 tocca il bordo. Un clic sull'asse «Costo» manda `{"category": "Costo", "values": {"Auto A": 5, "Auto B": 8}, "index": 1}`.

@@ -57,7 +57,7 @@ The block calculates ∫ f(x) dx from **a** to **b** with the chosen **method**:
 ### 1. The area of one hump of the sine
 
 ```
-[Constant · Variable: pi] value ──▶ b [Definite integral: sin(x), a = 0] integral ──▶ value [Print (console.log)]
+[String value: pi] value ──▶ b [Definite integral: sin(x), a = 0] integral ──▶ value [Print (console.log)]
 ```
 
 Writes `2`.
