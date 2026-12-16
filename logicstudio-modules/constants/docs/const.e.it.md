@@ -1,0 +1,69 @@
+# Numero di Nepero (Math.E) · e
+
+`const.e` · Costanti matematiche · [Costanti](./index.it.md) · versione 1
+
+Manda il valore di **Numero di Nepero (Math.E)** (e): `2.718281828459045`. Il valore è il numero a doppia precisione più vicino al valore vero.
+
+## Indice
+
+- [Ingressi](#ingressi)
+- [Uscite](#uscite)
+- [Come funziona](#come-funziona)
+- [Esempi](#esempi)
+  - [1. Il valore all'avvio](#1-il-valore-allavvio)
+  - [2. A ogni clic, con il simbolo](#2-a-ogni-clic-con-il-simbolo)
+- [Vedi anche](#vedi-anche)
+
+## Ingressi
+
+| Porta | Tipo | Descrizione |
+|---|---|---|
+| **invia** (`send`) | impulso | Nascosto di serie: per collegarlo, mostralo con l'**occhio** accanto alla porta nelle **Proprietà**. Se è collegato, il valore esce **solo** a ogni impulso che arriva qui (quello che arriva non conta, anche `false` o `0`). Se non è collegato, il valore esce una volta all'avvio dello schema. |
+
+## Uscite
+
+| Porta | Tipo | Descrizione |
+|---|---|---|
+| **valore** (`value`) | numero | Il valore: `2.718281828459045`. |
+| **simbolo** (`symbol`) | testo | Nascosta di serie. Il simbolo: `e`. |
+| **Exception** (`error`) | oggetto | Non ne manda: il valore è fisso e il blocco non ha impostazioni. |
+
+## Come funziona
+
+| invia | Cosa fa |
+|---|---|
+| non collegato | Manda il valore una volta, all'avvio dello schema, su tutte le uscite. |
+| collegato | Manda il valore a ogni impulso su **invia**, mai all'avvio. |
+
+Il blocco manda prima di tutto **valore**, poi le altre uscite. Le uscite nascoste mandano lo stesso il loro valore: mostrale con l'**occhio** nelle **Proprietà** per collegarle.
+
+Il valore è un numero a doppia precisione, come tutti i numeri di Logic Studio e di JavaScript: ha 15-17 cifre significative, e un calcolo può dare un risultato leggermente diverso da quello esatto. Per mostrarlo arrotondato usa [Template (formatta)](../core/core.format.it.md) o [Arrotonda (Math.round)](../core/core.round.it.md).
+
+**Nota.** È proprio la costante di JavaScript.
+
+Per le regole generali (ingressi nascosti, Exception) vedi [Come funziona un blocco](../../ide/blocks.it.md).
+
+## Esempi
+
+### 1. Il valore all'avvio
+
+```
+[Numero di Nepero (Math.E) · e] valore ──▶ valore [Print (console.log)]
+```
+
+All'avvio dello schema l'ultima riga della console è `2.718281828459045`.
+
+### 2. A ogni clic, con il simbolo
+
+```
+[Pulsante] premuto ──▶ invia [Numero di Nepero (Math.E) · e] valore  ──▶ v [Template (formatta): {s} = {v}] testo ──▶ valore [Print (console.log)]
+                                                             simbolo ──▶ s
+```
+
+Mostra con l'**occhio** l'ingresso **invia** e l'uscita **simbolo**, e aggiungi al [Template (formatta)](../core/core.format.it.md) gli ingressi `s` e `v`. All'avvio non esce niente; a ogni clic sul pulsante l'ultima riga della console è `e = 2.718281828459045`.
+
+## Vedi anche
+
+- Le altre costanti del gruppo «Le costanti classiche»: [Pi greco (Math.PI) · π](./const.pi.it.md), [Tau (2π) · τ](./const.tau.it.md), [Sezione aurea · φ](./const.phi.it.md), [Rapporto argenteo (1 + √2) · δS](./const.silver.it.md), [Numero plastico · ρ](./const.plastic.it.md), [Radice di 2 (Math.SQRT2) · √2](./const.sqrt2.it.md), [Radice di 1/2 (Math.SQRT1_2) · √½](./const.sqrtHalf.it.md), [Radice di 3 · √3](./const.sqrt3.it.md), [Logaritmo naturale di 2 (Math.LN2) · ln 2](./const.ln2.it.md), [Logaritmo naturale di 10 (Math.LN10) · ln 10](./const.ln10.it.md), [Logaritmo in base 2 di e (Math.LOG2E) · log₂ e](./const.log2e.it.md), [Logaritmo in base 10 di e (Math.LOG10E) · log₁₀ e](./const.log10e.it.md), [Un grado in radianti (π/180) · °](./const.deg.it.md)
+- [Costanti](./index.it.md): l'elenco di tutte le costanti, [Valore Numero](../core/core.valueNumber.it.md) per un numero qualsiasi
+- [Come funziona un blocco](../../ide/blocks.it.md)

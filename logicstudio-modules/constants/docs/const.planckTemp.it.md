@@ -1,0 +1,70 @@
+# Temperatura di Planck · TP
+
+`const.planckTemp` · Costanti fisiche · [Costanti](./index.it.md) · versione 1
+
+Manda il valore di **Temperatura di Planck** (TP): `1.416784e+32` K, con incertezza standard `1.6e+27`. Il valore è quello raccomandato **CODATA 2022** (pubblicato dal NIST nel 2024).
+
+## Indice
+
+- [Ingressi](#ingressi)
+- [Uscite](#uscite)
+- [Come funziona](#come-funziona)
+- [Esempi](#esempi)
+  - [1. Il valore all'avvio](#1-il-valore-allavvio)
+  - [2. A ogni clic, con il simbolo e l'unità](#2-a-ogni-clic-con-il-simbolo-e-lunità)
+- [Vedi anche](#vedi-anche)
+
+## Ingressi
+
+| Porta | Tipo | Descrizione |
+|---|---|---|
+| **invia** (`send`) | impulso | Nascosto di serie: per collegarlo, mostralo con l'**occhio** accanto alla porta nelle **Proprietà**. Se è collegato, il valore esce **solo** a ogni impulso che arriva qui (quello che arriva non conta, anche `false` o `0`). Se non è collegato, il valore esce una volta all'avvio dello schema. |
+
+## Uscite
+
+| Porta | Tipo | Descrizione |
+|---|---|---|
+| **valore** (`value`) | numero | Il valore: `1.416784e+32`. |
+| **simbolo** (`symbol`) | testo | Nascosta di serie. Il simbolo: `TP`. |
+| **unità** (`unit`) | testo | Nascosta di serie. L'unità SI del valore: `K`. |
+| **incertezza** (`uncertainty`) | numero | Nascosta di serie. L'incertezza standard, nella stessa unità del valore: `1.6e+27`. |
+| **Exception** (`error`) | oggetto | Non ne manda: il valore è fisso e il blocco non ha impostazioni. |
+
+## Come funziona
+
+| invia | Cosa fa |
+|---|---|
+| non collegato | Manda il valore una volta, all'avvio dello schema, su tutte le uscite. |
+| collegato | Manda il valore a ogni impulso su **invia**, mai all'avvio. |
+
+Il blocco manda prima di tutto **valore**, poi le altre uscite. Le uscite nascoste mandano lo stesso il loro valore: mostrale con l'**occhio** nelle **Proprietà** per collegarle.
+
+Il valore è un numero a doppia precisione, come tutti i numeri di Logic Studio e di JavaScript: ha 15-17 cifre significative, e un calcolo può dare un risultato leggermente diverso da quello esatto. Per mostrarlo arrotondato usa [Template (formatta)](../core/core.format.it.md) o [Arrotonda (Math.round)](../core/core.round.it.md).
+
+Per le regole generali (ingressi nascosti, Exception) vedi [Come funziona un blocco](../../ide/blocks.it.md).
+
+## Esempi
+
+### 1. Il valore all'avvio
+
+```
+[Temperatura di Planck · TP] valore ──▶ valore [Print (console.log)]
+```
+
+All'avvio dello schema l'ultima riga della console è `1.416784e+32`.
+
+### 2. A ogni clic, con il simbolo e l'unità
+
+```
+[Pulsante] premuto ──▶ invia [Temperatura di Planck · TP] valore  ──▶ v [Template (formatta): {s} = {v} {un}] testo ──▶ valore [Print (console.log)]
+                                                          simbolo ──▶ s
+                                                          unità   ──▶ un
+```
+
+Mostra con l'**occhio** l'ingresso **invia** e le uscite **simbolo** e **unità**, e aggiungi al [Template (formatta)](../core/core.format.it.md) gli ingressi `s`, `v` e `un`. All'avvio non esce niente; a ogni clic sul pulsante l'ultima riga della console è `TP = 1.416784e+32 K`.
+
+## Vedi anche
+
+- Le altre costanti del gruppo «Gravitazione e unità di Planck»: [Costante di gravitazione universale · G](./const.G.it.md), [Lunghezza di Planck · lP](./const.planckLength.it.md), [Massa di Planck · mP](./const.planckMass.it.md), [Tempo di Planck · tP](./const.planckTime.it.md)
+- [Costanti](./index.it.md): l'elenco di tutte le costanti, [Valore Numero](../core/core.valueNumber.it.md) per un numero qualsiasi
+- [Come funziona un blocco](../../ide/blocks.it.md)

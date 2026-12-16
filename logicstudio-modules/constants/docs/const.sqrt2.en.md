@@ -1,0 +1,69 @@
+# Square root of 2 (Math.SQRT2) · √2
+
+`const.sqrt2` · Math constants · [Constants](./index.en.md) · version 1
+
+Sends the value of **Square root of 2 (Math.SQRT2)** (√2): `1.4142135623730951`. The value is the double-precision number closest to the true value.
+
+## Contents
+
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [How it works](#how-it-works)
+- [Examples](#examples)
+  - [1. The value at the start](#1-the-value-at-the-start)
+  - [2. At each click, with the symbol](#2-at-each-click-with-the-symbol)
+- [See also](#see-also)
+
+## Inputs
+
+| Port | Type | Description |
+|---|---|---|
+| **send** (`send`) | pulse | Hidden by default: to link it, show it with the **eye** next to the port in **Properties**. If linked, the value goes out **only** at each pulse that arrives here (what arrives does not matter, even `false` or `0`). If not linked, the value goes out once at the start of the schema. |
+
+## Outputs
+
+| Port | Type | Description |
+|---|---|---|
+| **value** (`value`) | number | The value: `1.4142135623730951`. |
+| **symbol** (`symbol`) | text | Hidden by default. The symbol: `√2`. |
+| **Exception** (`error`) | object | It sends none: the value is fixed and the block has no settings. |
+
+## How it works
+
+| send | What it does |
+|---|---|
+| not linked | Sends the value once, at the start of the schema, on all the outputs. |
+| linked | Sends the value at each pulse on **send**, never at the start. |
+
+The block sends **value** first, then the other outputs. Hidden outputs send their value anyway: show them with the **eye** in **Properties** to link them.
+
+The value is a double-precision number, like all the numbers in Logic Studio and JavaScript: it has 15-17 significant digits, and a calculation can give a result slightly different from the exact one. To show it rounded use [Template string](../core/core.format.en.md) or [Round (Math.round)](../core/core.round.en.md).
+
+**Note.** It is exactly the JavaScript constant.
+
+For the general rules (hidden inputs, Exception) see [How a block works](../../ide/blocks.en.md).
+
+## Examples
+
+### 1. The value at the start
+
+```
+[Square root of 2 (Math.SQRT2) · √2] value ──▶ value [Print (console.log)]
+```
+
+At the start of the schema the last line of the console is `1.4142135623730951`.
+
+### 2. At each click, with the symbol
+
+```
+[Button] pressed ──▶ send [Square root of 2 (Math.SQRT2) · √2] value  ──▶ v [Template string: {s} = {v}] text ──▶ value [Print (console.log)]
+                                                               symbol ──▶ s
+```
+
+Show with the **eye** the input **send** and the output **symbol**, and add to the [Template string](../core/core.format.en.md) the inputs `s` and `v`. Nothing goes out at the start; at each click on the button the last line of the console is `√2 = 1.4142135623730951`.
+
+## See also
+
+- The other constants of the group "Classic constants": [Pi (Math.PI) · π](./const.pi.en.md), [Tau (2π) · τ](./const.tau.en.md), [Euler's number (Math.E) · e](./const.e.en.md), [Golden ratio · φ](./const.phi.en.md), [Silver ratio (1 + √2) · δS](./const.silver.en.md), [Plastic number · ρ](./const.plastic.en.md), [Square root of 1/2 (Math.SQRT1_2) · √½](./const.sqrtHalf.en.md), [Square root of 3 · √3](./const.sqrt3.en.md), [Natural log of 2 (Math.LN2) · ln 2](./const.ln2.en.md), [Natural log of 10 (Math.LN10) · ln 10](./const.ln10.en.md), [Base-2 log of e (Math.LOG2E) · log₂ e](./const.log2e.en.md), [Base-10 log of e (Math.LOG10E) · log₁₀ e](./const.log10e.en.md), [One degree in radians (π/180) · °](./const.deg.en.md)
+- [Constants](./index.en.md): the list of all the constants, [Number value](../core/core.valueNumber.en.md) for any number
+- [How a block works](../../ide/blocks.en.md)

@@ -17,4 +17,4 @@ Il resto della matematica è altrove:
 
 Gli errori (funzione non valida, punto non definito, calcolo troppo lungo…) escono dalla porta «Exception» del blocco, o vanno nella console principale se non è collegata.
 
-Documentazione (italiano e inglese) in `docs/`, mostrata nell'IDE. Richiede il motore `logicstudio-engine`.
+Documentazione (italiano e inglese) in `doc/user/reference/blocks/numeric/` del repository, copiata nel pacchetto in `docs/` e mostrata nell'IDE. Richiede il motore `logicstudio-engine`.

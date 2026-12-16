@@ -2,7 +2,7 @@
 
 Il **debugger** di Logic Studio (D117) come **plugin**: osserva i blocchi mentre il programma gira, lo mette in pausa e lo fa andare avanti un evento alla volta, lo ferma sui punti di interruzione e fa agire le regole del Trigger su qualsiasi evento. Lavora solo con i programmi che parte l'IDE e che l'IDE guarda (Prova e i test), mai con i programmi attivi. Il motore lo porta nel suo `seed/` e lo installa per tutti una volta; un amministratore può toglierlo.
 
-Guida per l'utente: `docs/it/index.md` e `docs/en/index.md` (pagina `debugger/index`).
+Guida per l'utente: `doc/user/reference/blocks/debugger/index.it.md` e `index.en.md` nella radice del repository (pagina `debugger/index`), copiate nel pacchetto in `docs/`.
 
 ## Le parti
 
@@ -33,6 +33,6 @@ Il worker del motore (`engine/worker.js`) prende `debuggers(engine)` dal primo p
 - Le operazioni di `POST /programs/:id/control`: `debug`, `debugPause`, `debugResume`, `debugStep`, `debugInspect`, per ogni programma guardato dall'IDE.
 - Nei test il runner (`modules/test/lib/runner.js`) dà la sua sonda al programma di ogni scenario (`host.debug`) e la pausa è una sola.
 
-Vedi `engine/docs/it/plugins.md` (sezione «Il debugger») e `doc/api.md`.
+Vedi `doc/developer/reference/engine/plugins.it.md` (sezione «Il debugger») e `doc/developer/reference/engine-api.it.md`.
 
 Richiede il motore `logicstudio-engine` 3.1.0 e Logic Studio IDE 3.1.0 o successivi.
